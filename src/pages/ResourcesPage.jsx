@@ -30,9 +30,9 @@ const RESOURCES = [
 
 const ResourcesPage = () => {
   useSEO({
-    title: 'App Development & Playbooks Hyderabad | Creativals',
-    description: 'Growth guides & insights from top app development companies in hyderabad. Download playbooks, Figma wireframes & SEO blueprints.',
-    keywords: 'app development companies in hyderabad, app developers in hyderabad, designers in hyderabad, design agency hyderabad, digital marketing resources hyderabad',
+    title: 'Growth Templates & Marketing Resource Vault | Creativals',
+    description: 'Download internal marketing templates, ROAS calculators, Figma wireframes, and outreach sequences from Creativals.',
+    noindex: true,
   });
 
   return (
@@ -77,7 +77,7 @@ const ResourcesPage = () => {
               <Reveal key={r.n} delay={i * 120}>
                 <div className={`cx-card ${r.tilt}`} style={{ height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 24 }}>
-                    <div style={mono({ fontWeight: 600, fontSize: 30, letterSpacing: '.06em', lineHeight: 1, color: '#4F46E5' })}>.{r.n}</div>
+                    <div style={mono({ fontWeight: 600, fontSize: 30, letterSpacing: '.06em', lineHeight: 1, color: '#4F46E5' })}>{`.${r.n}`}</div>
                     <span className="cx-tag cx-tag-ink">{r.type}</span>
                   </div>
                   <div style={{ fontWeight: 800, fontSize: 22, margin: '0 0 12px', letterSpacing: '-0.01em' }}>{r.title}</div>

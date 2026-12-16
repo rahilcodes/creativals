@@ -1,9 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, Marquee, SecNum, waLink } from '../components/ui/primitives';
+import { Reveal, Marquee, SecNum, waLink, mono } from '../components/ui/primitives';
 import { ALL_CLIENTS, INDUSTRIES, COUNTRIES, COUNTRY_FLAGS } from '../data/clientData';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
 
 const HERO_STATS = [
   { v: '160+', l: 'Clients served' },
@@ -44,37 +42,37 @@ const ResultsPage = () => {
       {/* ── 01 · HERO — indigo ─────────────────────────────────── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 12, fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', marginBottom: 30 })}>
               <span className="cx-dot" /> Proven results · Real businesses
             </div>
           </Reveal>
-          <Reveal delay={60}>
+          <Reveal immediate>
             <h1 className="cx-display cx-h1" style={{ marginBottom: 28, maxWidth: 1050 }}>
               160+ businesses.<br />
               7 countries.<br />
               <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>One system that works.</span>
             </h1>
           </Reveal>
-          <Reveal delay={140}>
-            <p className="cx-lead cx-lead-light" style={{ maxWidth: 620, color: 'rgba(244,242,236,.75)', marginBottom: 54 }}>
+          <Reveal immediate>
+            <p className="cx-lead cx-lead-light" style={{ maxWidth: 620, marginBottom: 54 }}>
               From a local furniture store in Hyderabad to Florida's top realtor — we've built growth systems
               for <strong style={{ color: '#FFD84D' }}>160+ businesses across 22+ industries</strong>.
             </p>
           </Reveal>
 
-          <Reveal delay={200}>
-            <div id="revenue-generated" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 26, borderTop: '1px solid rgba(244,242,236,.3)', paddingTop: 40, marginBottom: 48 }}>
+          <Reveal immediate>
+            <ul id="revenue-generated" style={{ listStyle: 'none', padding: '40px 0 0', margin: '0 0 48px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 26, borderTop: '1px solid rgba(244,242,236,.3)' }}>
               {HERO_STATS.map((s) => (
-                <div key={s.l}>
+                <li key={s.l}>
                   <div style={{ fontWeight: 900, fontStretch: '120%', fontSize: 'clamp(38px,4.4vw,58px)', lineHeight: 1, color: '#FFD84D' }}>{s.v}</div>
                   <div style={mono({ fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', opacity: .75, marginTop: 10 })}>{s.l}</div>
-                </div>
+                </li>
               ))}
-            </div>
+            </ul>
           </Reveal>
 
-          <Reveal delay={260}>
+          <Reveal immediate>
             <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
               <a href="#client-wall" className="cx-btn cx-btn-yellow cx-btn-lg">Browse all 160+ clients →</a>
               <a href={waLink('Hi! I saw your results page and want a free growth audit.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-outline-cream cx-btn-lg">Get my free audit</a>
@@ -136,31 +134,31 @@ const ResultsPage = () => {
 
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.14em', textTransform: 'uppercase', opacity: .6, marginBottom: 26 })}>
-              Showing {filtered.length} of {ALL_CLIENTS.length} clients
+              {`Showing ${filtered.length} of ${ALL_CLIENTS.length} clients`}
             </div>
           </Reveal>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(290px, 1fr))', gap: 18 }}>
             {filtered.map((c, i) => (
               <Reveal key={`${c.name}-${c.industry}`} delay={(i % 6) * 60}>
-                <div className="cx-card" style={{ padding: '26px 24px', height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: 12 }}>
+                <article className="cx-card" style={{ padding: '26px 24px', height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: 12 }}>
                   <div style={mono({ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, fontSize: 10.5, letterSpacing: '.1em', textTransform: 'uppercase', opacity: .6 })}>
                     <span>{c.industry}</span>
-                    <span style={{ flex: 'none' }}>{COUNTRY_FLAGS[c.country]} {c.country}</span>
+                    <span style={{ flex: 'none' }}>{`${COUNTRY_FLAGS[c.country]} ${c.country}`}</span>
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-                    <div style={{ fontWeight: 800, fontSize: 17.5, letterSpacing: '-0.01em' }}>{c.name}</div>
+                    <h3 style={{ fontWeight: 800, fontSize: 17.5, letterSpacing: '-0.01em', margin: 0 }}>{c.name}</h3>
                     {c.badge && <span className="cx-tag cx-tag-yellow">{c.badge.text}</span>}
                   </div>
                   <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55, color: 'rgba(23,21,26,.7)', flex: 1 }}>{c.result}</p>
                   {c.services.length > 0 && (
-                    <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+                    <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                       {c.services.map((s) => (
-                        <span key={s} style={mono({ fontSize: 10, letterSpacing: '.06em', textTransform: 'uppercase', border: '1px solid rgba(23,21,26,.35)', borderRadius: 999, padding: '4px 10px' })}>{s}</span>
+                        <li key={s} style={mono({ fontSize: 10, letterSpacing: '.06em', textTransform: 'uppercase', border: '1px solid rgba(23,21,26,.35)', borderRadius: 999, padding: '4px 10px' })}>{s}</li>
                       ))}
-                    </div>
+                    </ul>
                   )}
-                </div>
+                </article>
               </Reveal>
             ))}
           </div>

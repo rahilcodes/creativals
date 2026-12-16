@@ -1,9 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { aboutPageSchema } from '../config/schema';
+import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
 
 const TEAM = [
   {
@@ -41,6 +40,15 @@ const TEAM = [
     avatar: '/farhan.webp',
     quote: '"Design is not decoration. It\'s direction."',
     link: '/mohammed-farhan-azeez',
+  },
+  {
+    name: 'Syed Ahmed Ali Shadab',
+    role: 'Chief Marketing Officer',
+    handle: '@shadab',
+    owns: ['Marketing Strategy', 'Brand Scaling', 'Market Expansion', 'Campaigns'],
+    avatar: '/shadab.webp',
+    quote: '"Growth begins where vision meets execution."',
+    link: '/syed-ahmed-ali-shadab',
   },
 ];
 
@@ -88,9 +96,10 @@ const LETTER = [
 
 const AboutPage = () => {
   useSEO({
-    title: 'About Creativals | Digital Marketing Company, Hyderabad',
-    description: 'Meet the team behind Creativals — a Hyderabad-based execution powerhouse that has scaled 160+ brands globally. Growth engines, not just campaigns.',
-    keywords: 'about creativals, digital marketing agency hyderabad, best digital marketing company hyderabad, founder rahil, growth agency india',
+    title: 'About Creativals | Global Digital Marketing & Web Agency',
+    description: 'Meet the team behind Creativals — a global digital growth and web engineering agency headquartered in Hyderabad, scaling 160+ brands worldwide.',
+    keywords: 'about creativals, global digital marketing agency, web engineering agency, growth agency india, hyderabad headquarters',
+    schema: aboutPageSchema(),
   });
 
   return (
@@ -98,25 +107,25 @@ const AboutPage = () => {
       {/* ── HERO — indigo ── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
               <span className="cx-dot" />
               Inside Creativals · Est. 2019 · Hyderabad, India
             </div>
           </Reveal>
-          <Reveal delay={60}>
+          <Reveal immediate>
             <h1 className="cx-display cx-h1" style={{ marginBottom: 30 }}>
               We don't run campaigns.<br />
               <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>We build growth engines.</span>
             </h1>
           </Reveal>
-          <Reveal delay={140}>
+          <Reveal immediate>
             <p style={{ margin: '0 0 38px', maxWidth: 560, fontSize: 18, lineHeight: 1.55, color: 'rgba(244,242,236,.85)', textWrap: 'pretty' }}>
               Creativals was born from one frustration — watching businesses bleed money on agencies that measured
               success in posts and impressions, not revenue. We exist to change that.
             </p>
           </Reveal>
-          <Reveal delay={200}>
+          <Reveal immediate>
             <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
               <a href={waLink('Hi! I want to know more about Creativals.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
                 Talk to the Team →
@@ -155,32 +164,32 @@ const AboutPage = () => {
               </div>
             </Reveal>
             <Reveal delay={180}>
-              <div className="cx-card tilt-r" style={{ boxSizing: 'border-box' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FF5F57', marginBottom: 22 })}>
+              <article className="cx-card tilt-r" style={{ boxSizing: 'border-box' }}>
+                <h3 style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FF5F57', margin: '0 0 22px' })}>
                   What we were built to fix
-                </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+                </h3>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 14 }}>
                   {AGENCY_SINS.map((s) => (
-                    <div key={s} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.5, color: 'rgba(23,21,26,.75)' }}>
-                      <span style={mono({ color: '#FF5F57', fontWeight: 600, flex: 'none' })}>✗</span>
+                    <li key={s} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.5, color: 'rgba(23,21,26,.75)' }}>
+                      <span aria-hidden="true" style={mono({ color: '#FF5F57', fontWeight: 600, flex: 'none' })}>✗</span>
                       {s}
-                    </div>
+                    </li>
                   ))}
-                </div>
+                </ul>
                 <div style={{ marginTop: 26, paddingTop: 20, borderTop: '2px solid #17151A', fontWeight: 800, fontSize: 15 }}>
                   <span style={{ color: '#3DDC84' }}>✓</span> Creativals is the antidote to all of the above.
                 </div>
-              </div>
+              </article>
             </Reveal>
           </div>
 
           {/* mission + vision */}
           <div className="cx-grid2" style={{ alignItems: 'stretch' }}>
             <Reveal delay={80}>
-              <div className="cx-card-indigo" style={{ height: '100%', boxSizing: 'border-box' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 18 })}>
+              <article className="cx-card-indigo" style={{ height: '100%', boxSizing: 'border-box' }}>
+                <h3 style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', margin: '0 0 18px' })}>
                   Our mission
-                </div>
+                </h3>
                 <p style={{ margin: 0, fontSize: 21, fontWeight: 700, lineHeight: 1.5, letterSpacing: '-0.01em' }}>
                   "To help Indian and global businesses grow through reliable execution systems, smart marketing,
                   strong branding, and technology-enabled operations."
@@ -188,22 +197,22 @@ const AboutPage = () => {
                 <p style={{ margin: '20px 0 0', fontSize: 14.5, fontStyle: 'italic', color: 'rgba(244,242,236,.75)' }}>
                   Businesses deserve partners who care about results, not reports.
                 </p>
-              </div>
+              </article>
             </Reveal>
             <Reveal delay={140}>
-              <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 18 })}>
+              <article className="cx-card" style={{ height: '100%', boxSizing: 'border-box' }}>
+                <h3 style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', margin: '0 0 18px' })}>
                   The 5-year vision
-                </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 13 }}>
+                </h3>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 13 }}>
                   {VISION.map((v) => (
-                    <div key={v} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.55, color: 'rgba(23,21,26,.75)' }}>
-                      <span style={{ color: '#3DDC84', fontWeight: 900, flex: 'none' }}>✓</span>
+                    <li key={v} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.55, color: 'rgba(23,21,26,.75)' }}>
+                      <span aria-hidden="true" style={{ color: '#3DDC84', fontWeight: 900, flex: 'none' }}>✓</span>
                       {v}
-                    </div>
+                    </li>
                   ))}
-                </div>
-              </div>
+                </ul>
+              </article>
             </Reveal>
           </div>
         </div>
@@ -230,7 +239,7 @@ const AboutPage = () => {
           <Reveal delay={160}>
             <div className="cx-card" style={{ marginBottom: 28, boxSizing: 'border-box', padding: 'clamp(30px, 4vw, 48px)' }}>
               <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 20 })}>
-                A note from the founder — {TEAM[0].handle}
+                {`A note from the founder — ${TEAM[0].handle}`}
               </div>
               <p style={{ margin: '0 0 22px', fontWeight: 900, fontSize: 'clamp(22px, 2.6vw, 30px)', lineHeight: 1.25, letterSpacing: '-0.02em', textTransform: 'uppercase', fontStretch: '115%' }}>
                 Most agencies are built on buzzwords. We built ours on blood.
@@ -250,20 +259,20 @@ const AboutPage = () => {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: 22 }}>
             {TEAM.map((m, i) => (
               <Reveal key={m.name} delay={i * 90}>
-                <div className={`cx-card ${i % 2 ? 'tilt-r' : 'tilt-l'}`} style={{ height: '100%', boxSizing: 'border-box', padding: '30px 26px' }}>
+                <article className={`cx-card ${i % 2 ? 'tilt-r' : 'tilt-l'}`} style={{ height: '100%', boxSizing: 'border-box', padding: '30px 26px' }}>
                   <div style={{ width: 96, height: 96, borderRadius: 16, overflow: 'hidden', border: '2px solid #17151A', marginBottom: 20 }}>
                     <img src={m.avatar} alt={m.name} width={96} height={96} loading="lazy" decoding="async" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
                   </div>
                   <div style={mono({ fontSize: 10.5, fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 8 })}>
-                    {m.role} · {m.handle}
+                    {`${m.role} · ${m.handle}`}
                   </div>
-                  <div style={{ fontWeight: 900, fontSize: 19, lineHeight: 1.15, letterSpacing: '-0.01em', marginBottom: 12 }}>{m.name}</div>
+                  <h3 style={{ fontWeight: 900, fontSize: 19, lineHeight: 1.15, letterSpacing: '-0.01em', margin: '0 0 12px' }}>{m.name}</h3>
                   <p style={{ margin: '0 0 18px', fontSize: 13.5, fontStyle: 'italic', lineHeight: 1.6, color: 'rgba(23,21,26,.65)' }}>{m.quote}</p>
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginBottom: m.link ? 16 : 0 }}>
+                  <ul style={{ listStyle: 'none', padding: 0, margin: `0 0 ${m.link ? 16 : 0}px`, display: 'flex', flexWrap: 'wrap', gap: 6 }}>
                     {m.owns.map((o) => (
-                      <span key={o} className="cx-tag cx-tag-indigo">{o}</span>
+                      <li key={o} className="cx-tag cx-tag-indigo">{o}</li>
                     ))}
-                  </div>
+                  </ul>
                   {m.link && (
                     <div style={{ marginTop: 14, paddingTop: 12, borderTop: '1px solid rgba(23,21,26,.1)' }}>
                       <Link to={m.link} className="cx-flink" style={{ ...mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.08em', color: '#4F46E5' }) }}>
@@ -271,7 +280,7 @@ const AboutPage = () => {
                       </Link>
                     </div>
                   )}
-                </div>
+                </article>
               </Reveal>
             ))}
           </div>
@@ -311,7 +320,7 @@ const AboutPage = () => {
             {VALUES.map((v, i) => (
               <Reveal key={v.n} delay={i * 60} className="cx-sysrow" style={{ gridTemplateColumns: '90px 1fr 1.4fr' }}>
                 <div style={{ fontWeight: 900, fontSize: 40, fontStretch: '120%', color: '#FFD84D' }}>{v.n}</div>
-                <div style={{ fontWeight: 800, fontSize: 22, letterSpacing: '-0.01em' }}>{v.title}</div>
+                <h3 style={{ fontWeight: 800, fontSize: 22, letterSpacing: '-0.01em', margin: 0 }}>{v.title}</h3>
                 <div className="cx-sysdesc" style={{ fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.65)' }}>{v.desc}</div>
               </Reveal>
             ))}

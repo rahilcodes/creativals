@@ -13,16 +13,16 @@ const ServicePage = () => {
   // mentions the service once. Data files may override via metaTitle/metaDesc
   // (used by the keyword-mapped on-page pass). Title case preserved — never
   // lowercase service names (breaks SEO/UI/UX/CRM/API/AI casing).
-  const localTitle = service ? service.metaTitle || `${service.title} in Hyderabad | Creativals` : '';
-  const localDesc = service
+  const serviceTitle = service ? service.metaTitle || `${service.title} Agency | Creativals` : '';
+  const serviceDesc = service
     ? service.metaDesc ||
-      `${service.title} in Hyderabad by Creativals — strategy, execution, and measurable results for local businesses and global brands.`
+      `${service.title} systems by Creativals — strategy, execution, and measurable lead generation for global and Indian businesses.`
     : '';
 
   useSEO({
-    title: localTitle,
-    description: localDesc,
-    keywords: service ? `${service.title} Hyderabad, ${service.title} agency Hyderabad, ${service.title} company in Hyderabad` : '',
+    title: serviceTitle.length > 60 ? `${service.title} | Creativals` : serviceTitle,
+    description: serviceDesc,
+    keywords: service ? `${service.title}, ${service.title} agency, ${service.title} services, creativals` : '',
     // Service schema + FAQPage (every service page renders a real FAQ block)
     schema: service ? [serviceSchema(service), faqSchema(service.faqs)].filter(Boolean) : null,
   });

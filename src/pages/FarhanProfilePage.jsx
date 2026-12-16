@@ -1,8 +1,51 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
+import { faqSchema } from '../config/schema';
+import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
 
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+const FARHAN_GUIDES = [
+  {
+    to: '/services/brand-identity',
+    tag: 'IDENTITY SYSTEMS',
+    title: 'Brand Identity & Typography',
+    desc: 'Cohesive positioning, visual systems, color palettes, and multi-channel brand kits.',
+  },
+  {
+    to: '/services/ui-ux-design',
+    tag: 'PRODUCT UX',
+    title: 'Enterprise UI/UX Architecture',
+    desc: 'User flows, scalable Figma component libraries, and conversion-focused prototypes.',
+  },
+  {
+    to: '/services/print-packaging',
+    tag: 'PACKAGING & PRINT',
+    title: 'D2C Packaging & Print Prepress',
+    desc: 'Die-lines, unboxing UX, hospitality menus, and CMYK press-verified brochures.',
+  },
+  {
+    to: '/services/pitch-decks',
+    tag: 'SALES ASSETS',
+    title: 'Investor & Enterprise Pitch Decks',
+    desc: 'Narrative-led sales presentations and clean data visualization that close deals.',
+  },
+];
+
+const FARHAN_FAQS = [
+  {
+    q: 'What creative capabilities does Mohammed Farhan Azeez lead at Creativals?',
+    a: 'Mohammed Farhan Azeez directs visual brand identity, UI/UX design systems in Figma, direct-response ad creative and Reels production, commercial photography, investor pitch decks, and D2C packaging.',
+  },
+  {
+    q: 'How is Creativals design work engineered for ad and web conversion rather than pure aesthetics?',
+    a: 'Every layout, thumbnail, and 3-second video hook is structured around contrast hierarchy, buyer objection handling, clear mobile legibility, and measurable click-to-lead performance.',
+  },
+  {
+    q: 'Do you handle both digital assets and physical print or product packaging?',
+    a: 'Yes. Brand identity guidelines flow directly into social kits, UI tokens, web landing pages, commercial product shoots, and print-ready packaging die-lines.',
+  },
+];
 
 const FARHAN_PILLARS = [
   {
@@ -46,24 +89,37 @@ const FarhanProfilePage = () => {
     title: 'Mohammed Farhan Azeez | Creative Director at Creativals',
     description: 'Meet Mohammed Farhan Azeez, Creative Director at Creativals. Crafting direct-response video ad creative, brand identity, and UI/UX design systems.',
     keywords: 'Mohammed Farhan Azeez, Farhan Azeez, Creative Director Creativals, brand identity designer hyderabad, direct response video ads, UI UX designer',
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Person',
-      name: 'Mohammed Farhan Azeez',
-      alternateName: 'Farhan Azeez',
-      jobTitle: 'Creative Director',
-      worksFor: {
-        '@type': 'Organization',
-        name: 'Creativals',
-        url: 'https://creativals.com',
+    schema: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        '@id': 'https://creativals.com/mohammed-farhan-azeez#person',
+        name: 'Mohammed Farhan Azeez',
+        alternateName: 'Farhan Azeez',
+        jobTitle: 'Creative Director',
+        worksFor: {
+          '@type': 'Organization',
+          '@id': 'https://creativals.com/#organization',
+          name: 'Creativals',
+          url: 'https://creativals.com',
+        },
+        url: 'https://creativals.com/mohammed-farhan-azeez',
+        image: 'https://creativals.com/farhan.webp',
+        sameAs: [
+          'https://in.linkedin.com/in/mohammed-farhan-azeez',
+        ],
+        knowsAbout: [
+          'Brand Identity Systems',
+          'UI/UX Interface Design',
+          'Direct-Response Video Ads',
+          'Pitch Decks',
+          'Packaging & Print Prepress',
+          'Commercial Photography',
+        ],
+        description: 'Creative Director at Creativals. Directing visual identity, direct-response ad creative, motion graphics, and UI/UX design systems.',
       },
-      url: 'https://creativals.com/mohammed-farhan-azeez',
-      image: 'https://creativals.com/farhan.webp',
-      sameAs: [
-        'https://in.linkedin.com/in/mohammed-farhan-azeez',
-      ],
-      description: 'Creative Director at Creativals. Directing visual identity, direct-response ad creative, motion graphics, and UI/UX design systems.',
-    },
+      faqSchema(FARHAN_FAQS),
+    ].filter(Boolean),
   });
 
   return (
@@ -71,7 +127,7 @@ const FarhanProfilePage = () => {
       {/* ── HERO SECTION ── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
               <span className="cx-dot" />
               Inside Creativals · Executive Profile · @farhan
@@ -80,22 +136,22 @@ const FarhanProfilePage = () => {
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 48, alignItems: 'center' }}>
             <div>
-              <Reveal delay={60}>
+              <Reveal immediate>
                 <h1 className="cx-display cx-h1" style={{ marginBottom: 16 }}>
                   Mohammed Farhan Azeez
                 </h1>
               </Reveal>
-              <Reveal delay={100}>
+              <Reveal immediate>
                 <div style={{ fontSize: 'clamp(18px, 2.2vw, 24px)', fontWeight: 700, color: '#FFD84D', marginBottom: 24, fontStyle: 'italic' }}>
                   Creative Director · Brand & UI/UX Strategist
                 </div>
               </Reveal>
-              <Reveal delay={140}>
-                <p style={{ margin: '0 0 32px', fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.88)', maxWidth: 540 }}>
+              <Reveal immediate>
+                <p style={{ margin: '0 0 32px', fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.92)', maxWidth: 540 }}>
                   Directing creative strategy, visual identity, and high-conversion UI/UX at Creativals. Farhan turns brand storytelling into measurable direct-response performance.
                 </p>
               </Reveal>
-              <Reveal delay={180}>
+              <Reveal immediate>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
                   <a
                     href="https://in.linkedin.com/in/mohammed-farhan-azeez"
@@ -284,7 +340,18 @@ const FarhanProfilePage = () => {
         </div>
       </section>
 
-      {/* ── SECTION 4 — CONTACT / CTA ── */}
+      {/* ── SECTION 4 — PLAYBOOKS & EXECUTIVE Q&A ── */}
+      <LeadershipPlaybooksSection
+        name="Mohammed Farhan Azeez"
+        subtitle="by Farhan’s creative team."
+        intro="Explore brand identity guidelines, Figma UI/UX systems, investor pitch decks, and conversion-focused packaging crafted under Mohammed Farhan Azeez."
+        guides={FARHAN_GUIDES}
+        faqs={FARHAN_FAQS}
+        excludePath="/mohammed-farhan-azeez"
+        mono={mono}
+      />
+
+      {/* ── SECTION 5 — CONTACT / CTA ── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>

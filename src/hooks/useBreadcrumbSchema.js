@@ -4,6 +4,7 @@ import { breadcrumbSchema } from '../config/schema.js';
 
 const STATIC_LABELS = {
   services: 'Services',
+  'digital-marketing-agency-hyderabad': 'Digital Marketing Agency Hyderabad',
   industries: 'Industries',
   results: 'Results',
   pricing: 'Pricing',

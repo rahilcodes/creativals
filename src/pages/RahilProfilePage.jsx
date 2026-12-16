@@ -1,8 +1,8 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { faqSchema } from '../config/schema';
+import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
 
 const RAHIL_PILLARS = [
   {
@@ -41,29 +41,84 @@ const RAHIL_LAWS = [
   { title: 'Trust by Default', desc: 'Honest, direct communication with clients even when it is uncomfortable.' },
 ];
 
+const RAHIL_GUIDES = [
+  {
+    to: '/blog/digital-marketing-pricing-hyderabad-2026',
+    tag: 'PRICING GUIDE',
+    title: 'Digital Marketing Agency Cost in Hyderabad (2026)',
+    desc: 'Retainer ranges, custom web engineering tiers, and ROI math without vague retainers.',
+  },
+  {
+    to: '/blog/wordpress-vs-custom-website-development-hyderabad',
+    tag: 'WEB ENGINEERING',
+    title: 'WordPress vs Custom Website Development',
+    desc: 'Lessons from 300+ production builds on speed, Core Web Vitals, and maintainability.',
+  },
+  {
+    to: '/blog/ai-automation-workflows-for-smes-hyderabad',
+    tag: 'AI & AUTOMATION',
+    title: 'AI & Workflow Automations for Growing SMEs',
+    desc: 'Practical CRM routing, n8n pipelines, and instant WhatsApp qualification loops.',
+  },
+  {
+    to: '/blog/digital-marketing-for-hospitals-real-estate-hyderabad',
+    tag: 'VERTICAL GROWTH',
+    title: 'Growth Systems for Hospitals & Real Estate',
+    desc: 'Patient privacy, site-visit qualification, and high-trust buyer journeys.',
+  },
+];
+
+const RAHIL_FAQS = [
+  {
+    q: 'Who is Mohammed Rahil Azeez?',
+    a: 'Mohammed Rahil Azeez is the Founder & CEO of Creativals, a digital marketing, web engineering, and AI automation agency headquartered in Kondapur, Hyderabad, serving clients across India, US, UK, Canada, UAE, and Australia since 2019.',
+  },
+  {
+    q: 'What does Rahil oversee directly for Creativals clients?',
+    a: 'Rahil leads growth architecture, unit-economics strategy, conversion systems, enterprise client partnerships, and executive accountability reviews across paid acquisition, technical SEO, and custom software delivery.',
+  },
+  {
+    q: 'What industries does Creativals specialize in under Rahil’s leadership?',
+    a: 'Core verticals include healthcare hospitals and specialty clinics, schools and colleges, real estate developers, hospitality groups, D2C e-commerce brands, and B2B technology companies.',
+  },
+];
+
 const RahilProfilePage = () => {
   useSEO({
     title: 'Mohammed Rahil Azeez | Founder & CEO at Creativals',
-    description: 'Meet Mohammed Rahil Azeez, Founder & CEO at Creativals. Building execution-focused growth engines, strategic client systems, and business scaling.',
-    keywords: 'Mohammed Rahil Azeez, Rahil Azeez, Founder Creativals, CEO Creativals, digital marketing hyderabad, growth agency leader',
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Person',
-      name: 'Mohammed Rahil Azeez',
-      alternateName: 'Rahil Azeez',
-      jobTitle: 'Founder & CEO',
-      worksFor: {
-        '@type': 'Organization',
-        name: 'Creativals',
-        url: 'https://creativals.com',
+    description: 'Meet Mohammed Rahil Azeez, Founder & CEO at Creativals (Hyderabad). Leading ROI-driven SEO, performance marketing, custom web systems, and AI scaling.',
+    keywords: 'Mohammed Rahil Azeez, Mohammed Rahil, Rahil Azeez, Founder Creativals, CEO Creativals, digital marketing hyderabad, growth agency leader',
+    schema: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        '@id': 'https://creativals.com/mohammed-rahil-azeez#person',
+        name: 'Mohammed Rahil Azeez',
+        alternateName: ['Mohammed Rahil', 'Rahil Azeez'],
+        jobTitle: 'Founder & CEO',
+        worksFor: {
+          '@type': 'Organization',
+          '@id': 'https://creativals.com/#organization',
+          name: 'Creativals',
+          url: 'https://creativals.com',
+        },
+        url: 'https://creativals.com/mohammed-rahil-azeez',
+        image: 'https://creativals.com/rahil.webp',
+        sameAs: [
+          'https://in.linkedin.com/in/mohammed-rahil-azeez',
+        ],
+        knowsAbout: [
+          'Digital Marketing Strategy',
+          'Technical SEO',
+          'Conversion Rate Optimization',
+          'Performance Advertising',
+          'Custom Web Engineering',
+          'AI Workflow Automation',
+        ],
+        description: 'Founder & CEO of Creativals. Leading execution-driven digital marketing, brand strategy, and growth systems for 160+ companies since 2019.',
       },
-      url: 'https://creativals.com/mohammed-rahil-azeez',
-      image: 'https://creativals.com/rahil.webp',
-      sameAs: [
-        'https://in.linkedin.com/in/mohammed-rahil-azeez',
-      ],
-      description: 'Founder & CEO of Creativals. Leading execution-driven digital marketing, brand strategy, and growth systems for 160+ companies globally.',
-    },
+      faqSchema(RAHIL_FAQS),
+    ].filter(Boolean),
   });
 
   return (
@@ -71,7 +126,7 @@ const RahilProfilePage = () => {
       {/* ── HERO SECTION ── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
               <span className="cx-dot" />
               Inside Creativals · Executive Profile · @rahil
@@ -80,22 +135,22 @@ const RahilProfilePage = () => {
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 48, alignItems: 'center' }}>
             <div>
-              <Reveal delay={60}>
+              <Reveal immediate>
                 <h1 className="cx-display cx-h1" style={{ marginBottom: 16 }}>
                   Mohammed Rahil Azeez
                 </h1>
               </Reveal>
-              <Reveal delay={100}>
+              <Reveal immediate>
                 <div style={{ fontSize: 'clamp(18px, 2.2vw, 24px)', fontWeight: 700, color: '#FFD84D', marginBottom: 24, fontStyle: 'italic' }}>
                   Founder & CEO · Visionary Lead
                 </div>
               </Reveal>
-              <Reveal delay={140}>
+              <Reveal immediate>
                 <p style={{ margin: '0 0 32px', fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.88)', maxWidth: 540 }}>
                   Founded Creativals in 2019 out of frustration with vanity-obsessed agencies. Rahil leads Creativals with a relentless obsession with measurable revenue growth and zero excuses.
                 </p>
               </Reveal>
-              <Reveal delay={180}>
+              <Reveal immediate>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
                   <a
                     href="https://in.linkedin.com/in/mohammed-rahil-azeez"
@@ -273,7 +328,18 @@ const RahilProfilePage = () => {
         </div>
       </section>
 
-      {/* ── SECTION 4 — CONTACT / CTA ── */}
+      {/* ── SECTION 4 — PLAYBOOKS & EXECUTIVE Q&A (CREAM) ── */}
+      <LeadershipPlaybooksSection
+        name="Mohammed Rahil Azeez"
+        subtitle="across Creativals & clients."
+        intro="Explore the technical architecture, transparent agency pricing benchmarks, and AI automation frameworks overseen directly by Mohammed Rahil Azeez across our studio team."
+        guides={RAHIL_GUIDES}
+        faqs={RAHIL_FAQS}
+        excludePath="/mohammed-rahil-azeez"
+        mono={mono}
+      />
+
+      {/* ── SECTION 5 — CONTACT / CTA ── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>

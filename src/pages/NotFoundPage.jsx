@@ -1,12 +1,15 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { WA_INDIA } from '../components/ui/primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { WA_INDIA, mono } from '../components/ui/primitives';
 
 const NotFoundPage = () => {
-  useSEO({ title: 'Page Not Found | Creativals', description: 'This page does not exist. Explore Creativals growth systems instead.' });
+  useSEO({
+    title: 'Page Not Found | Creativals',
+    description: 'This page does not exist. Explore Creativals growth systems instead.',
+    noindex: true,
+    robotsContent: 'noindex, nofollow',
+  });
 
   return (
     <section style={{ background: '#4F46E5', color: '#F4F2EC', minHeight: 'calc(100vh - 72px)', display: 'flex', alignItems: 'center' }}>

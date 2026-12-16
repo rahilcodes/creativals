@@ -1,6 +1,5 @@
 import puppeteer from 'puppeteer';
 import fs from 'fs';
-import path from 'path';
 
 async function processImage() {
   const browser = await puppeteer.launch({ headless: 'shell' });

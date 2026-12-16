@@ -9,15 +9,15 @@ const IndustryPage = () => {
   const { slug } = useParams();
   const industry = getIndustryBySlug(slug);
 
-  const localTitle = industry ? industry.metaTitle || `${industry.title} Marketing Agency in Hyderabad | Creativals` : '';
-  const localDesc = industry
-    ? industry.metaDesc || `We build custom growth systems for ${industry.title} in Hyderabad. See how Creativals helps local businesses dominate their market and scale profitably.`
+  const industryTitle = industry ? industry.metaTitle || `${industry.title} Marketing Agency | Creativals` : '';
+  const industryDesc = industry
+    ? industry.metaDesc || `We build custom growth systems for ${industry.title} businesses worldwide. See how Creativals drives qualified leads, bookings, and sustainable scale.`
     : '';
 
   useSEO({
-    title: localTitle,
-    description: localDesc,
-    keywords: industry ? `${industry.title} marketing Hyderabad, ${industry.title} digital marketing agency Hyderabad, grow ${industry.title} business Hyderabad` : '',
+    title: industryTitle.length > 60 ? `${industry.title} Marketing | Creativals` : industryTitle,
+    description: industryDesc,
+    keywords: industry ? `${industry.title} marketing, ${industry.title} digital marketing agency, grow ${industry.title} business` : '',
     // FAQPage only — every industry page renders a real FAQ block
     schema: industry ? faqSchema(industry.faqs) : null,
   });

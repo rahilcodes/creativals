@@ -1,26 +1,31 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { getRelatedServices } from '../data/allServices';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { getAllArticles } from '../data/blogArticles';
+import { Reveal, SecNum, waLink, CALENDLY_URL, mono } from '../components/ui/primitives';
+import DeepDiveSection from '../components/ui/DeepDiveSection';
 
 const ServicePageTemplate = ({ service }) => {
   const related = getRelatedServices(service.relatedServices || []);
+  const relatedGuides = getAllArticles().filter((a) => (a.relatedServices || []).includes(service.slug));
   const wa = waLink(`Hi! I'm interested in ${service.title} for my business.`);
   const [headLine1, ...headRest] = service.heroHeadline.split('\n');
+  const isOrganicSeo = service.slug === 'search-engine-optimization' || service.slug === 'local-maps-gbp';
+  const hasDeepDive = Boolean(service.deepDive);
+  const faqSecNum = hasDeepDive ? '06' : '05';
+  const relSecNum = hasDeepDive ? '07' : '06';
 
   return (
     <div>
       {/* ── HERO — indigo ─────────────────────────────────────── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '8px 16px', marginBottom: 30 })}>
-              <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />{service.category}
+              <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />{`${service.category} · ${service.title}`}
             </div>
           </Reveal>
-          <Reveal delay={60}>
+          <Reveal immediate>
             <h1 className="cx-display cx-h1" style={{ marginBottom: 28 }}>
               {headLine1}
               {headRest.length > 0 && (
@@ -31,13 +36,20 @@ const ServicePageTemplate = ({ service }) => {
               )}
             </h1>
           </Reveal>
-          <Reveal delay={140}>
-            <p className="cx-lead cx-lead-light" style={{ maxWidth: 620, marginBottom: 38 }}>{service.heroSub}</p>
+          <Reveal immediate>
+            <p className="cx-lead cx-lead-light" style={{ maxWidth: 640, marginBottom: 38 }}>{service.heroSub}</p>
           </Reveal>
-          <Reveal delay={200}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 24, flexWrap: 'wrap' }}>
-              <a href={wa} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">Get Free Audit →</a>
-              <span style={mono({ fontSize: 12, letterSpacing: '.08em', textTransform: 'uppercase', opacity: .7 })}>Free audit · No commitment</span>
+          <Reveal immediate>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
+              <a href={wa} target="_blank" rel="noreferrer" data-track-location={`service_hero:${service.slug}`} className="cx-btn cx-btn-lg cx-btn-yellow">Get Free Audit →</a>
+              <Link
+                to={`/contact#service=${encodeURIComponent(service.title)}`}
+                data-track-location={`service_hero_scope:${service.slug}`}
+                className="cx-btn cx-btn-lg cx-btn-outline-cream"
+              >
+                Request Scope Brief →
+              </Link>
+              <span style={mono({ fontSize: 12, letterSpacing: '.08em', textTransform: 'uppercase', opacity: .94 })}>Free audit · No commitment</span>
             </div>
           </Reveal>
         </div>
@@ -50,13 +62,13 @@ const ServicePageTemplate = ({ service }) => {
           <div style={{ marginBottom: 56 }}>
             <Reveal delay={60}>
               <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-                Why most businesses<br />
-                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>fail at this.</span>
+                {`Why ${service.title} fails`}<br />
+                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>without a connected system.</span>
               </h2>
             </Reveal>
             <Reveal delay={140}>
               <p className="cx-lead" style={{ maxWidth: 620 }}>
-                If any of these sound familiar, you're losing money right now.
+                If any of these bottlenecks look familiar, your budget is leaking before enquiries reach your team.
               </p>
             </Reveal>
           </div>
@@ -65,10 +77,10 @@ const ServicePageTemplate = ({ service }) => {
               <Reveal key={f.title} delay={i * 100}>
                 <div className={`cx-card ${i % 2 === 0 ? 'tilt-l' : 'tilt-r'}`} style={{ height: '100%', boxSizing: 'border-box' }}>
                   <div style={mono({ display: 'inline-block', fontSize: 10.5, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', background: '#FF5F57', color: '#FFFFFF', borderRadius: 999, padding: '5px 12px', marginBottom: 22 })}>
-                    Failure 0{i + 1}
+                    {`Failure 0${i + 1}`}
                   </div>
-                  <div style={{ fontWeight: 800, fontSize: 21, letterSpacing: '-0.01em', marginBottom: 12 }}>{f.title}</div>
-                  <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.68)' }}>{f.desc}</p>
+                  <h3 style={{ fontWeight: 800, fontSize: 21, letterSpacing: '-0.01em', margin: '0 0 12px' }}>{f.title}</h3>
+                  <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.78)' }}>{f.desc}</p>
                 </div>
               </Reveal>
             ))}
@@ -82,8 +94,8 @@ const ServicePageTemplate = ({ service }) => {
           <Reveal><SecNum n="02" label="The numbers" yellow /></Reveal>
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 56 }}>
-              Proof,<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>not promises.</span>
+              {`${service.title} benchmarks`}<br />
+              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>and sector impact.</span>
             </h2>
           </Reveal>
           <div className="cx-grid3" style={{ marginBottom: 64 }}>
@@ -137,8 +149,8 @@ const ServicePageTemplate = ({ service }) => {
           <Reveal><SecNum n="03" label="The method" dark /></Reveal>
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 18 }}>
-              We don't sell a service.<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>We build a system.</span>
+              {`How our ${service.title} system`}<br />
+              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>turns intent into enquiries.</span>
             </h2>
           </Reveal>
           <Reveal delay={120}>
@@ -153,7 +165,7 @@ const ServicePageTemplate = ({ service }) => {
                 <div style={{ fontWeight: 800, fontSize: 24, letterSpacing: '-0.01em' }}>{s.step}</div>
                 <div className="cx-sysdesc" style={{ fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.65)' }}>{s.desc}</div>
                 <div className="cx-systag" style={mono({ fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', border: '1px solid rgba(244,242,236,.35)', borderRadius: 999, padding: '8px 14px', whiteSpace: 'nowrap' })}>
-                  Step {i + 1}/{service.systemSteps.length}
+                  {`Step ${i + 1}/${service.systemSteps.length}`}
                 </div>
               </Reveal>
             ))}
@@ -161,7 +173,7 @@ const ServicePageTemplate = ({ service }) => {
           <Reveal>
             <div style={{ marginTop: 52, display: 'flex', alignItems: 'center', gap: 24, flexWrap: 'wrap' }}>
               <a href={wa} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-cream">Build this for my business →</a>
-              <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .55 })}>FREE AUDIT · NO COMMITMENT · REPLY IN 2 HRS</span>
+              <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .82 })}>FREE AUDIT · NO COMMITMENT · REPLY IN 2 HRS</span>
             </div>
           </Reveal>
         </div>
@@ -173,8 +185,8 @@ const ServicePageTemplate = ({ service }) => {
           <Reveal><SecNum n="04" label="What you get" /></Reveal>
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 56 }}>
-              Deliverables,<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>and why they work.</span>
+              {`${service.title} deliverables`}<br />
+              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>and why each step converts.</span>
             </h2>
           </Reveal>
           <div className="cx-grid2">
@@ -184,7 +196,7 @@ const ServicePageTemplate = ({ service }) => {
                 <ul style={{ margin: 0, padding: 0, listStyle: 'none' }}>
                   {service.outcomes.map((o, i) => (
                     <li key={o} style={{ display: 'flex', gap: 14, alignItems: 'baseline', padding: '12px 0', borderTop: i > 0 ? '1px solid rgba(23,21,26,.12)' : 'none', fontSize: 15.5, fontWeight: 600, lineHeight: 1.5 }}>
-                      <span aria-hidden="true" style={mono({ fontSize: 12, color: '#4F46E5', fontWeight: 600 })}>0{i + 1}</span>
+                      <span aria-hidden="true" style={mono({ fontSize: 12, color: '#4F46E5', fontWeight: 600 })}>{`0${i + 1}`}</span>
                       {o}
                     </li>
                   ))}
@@ -196,9 +208,13 @@ const ServicePageTemplate = ({ service }) => {
                 <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 22 })}>Why this works</div>
                 <p style={{ margin: 0, fontSize: 16.5, lineHeight: 1.7, color: 'rgba(244,242,236,.9)', flex: 1 }}>{service.mechanism}</p>
                 <div style={{ marginTop: 28, borderTop: '1px solid rgba(244,242,236,.25)', paddingTop: 20 }}>
-                  <div style={{ fontWeight: 800, fontSize: 18, marginBottom: 6 }}>100% money-back guarantee</div>
+                  <div style={{ fontWeight: 800, fontSize: 18, marginBottom: 6 }}>
+                    {isOrganicSeo ? 'Transparent KPI accountability' : '100% money-back guarantee'}
+                  </div>
                   <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: 'rgba(244,242,236,.75)' }}>
-                    If we don't hit the agreed KPIs in the first month, you get your money back. No questions.
+                    {isOrganicSeo
+                      ? 'Weekly execution logs, Google Search Console before-and-after benchmarks, and realistic milestone tracking — zero black-box promises.'
+                      : "If we don't hit the agreed KPIs in the first month, you get your money back. No questions."}
                   </p>
                 </div>
               </div>
@@ -207,16 +223,19 @@ const ServicePageTemplate = ({ service }) => {
         </div>
       </section>
 
-      {/* ── 05 FAQ — cream ────────────────────────────────────── */}
+      {/* ── OPTIONAL DEEP-DIVE GUIDE — white ───────────────────── */}
+      <DeepDiveSection deepDive={service.deepDive} secNum="05" label="Strategy & Scope" />
+
+      {/* ── FAQ — cream ────────────────────────────────────── */}
       <section style={{ background: '#F4F2EC', color: '#17151A', borderTop: '1px solid rgba(23,21,26,.12)' }}>
         <div className="cx-wrap cx-section">
           <div className="cx-grid-faq">
             <div>
-              <Reveal><SecNum n="05" label="Questions" /></Reveal>
+              <Reveal><SecNum n={faqSecNum} label="Questions" /></Reveal>
               <Reveal delay={60}>
                 <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-                  Asked,<br />
-                  <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>answered.</span>
+                  {`${service.title} questions`}<br />
+                  <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>answered clearly.</span>
                 </h2>
               </Reveal>
               <Reveal delay={140}>
@@ -239,34 +258,72 @@ const ServicePageTemplate = ({ service }) => {
         </div>
       </section>
 
-      {/* ── 06 RELATED SYSTEMS — cream ────────────────────────── */}
-      {related.length > 0 && (
+      {/* ── RELATED SYSTEMS — cream ────────────────────────── */}
+      {(related.length > 0 || relatedGuides.length > 0) && (
         <section style={{ background: '#F4F2EC', color: '#17151A', borderTop: '1px solid rgba(23,21,26,.12)' }}>
           <div className="cx-wrap cx-section">
-            <Reveal><SecNum n="06" label="Related systems" /></Reveal>
+            <Reveal><SecNum n={relSecNum} label="Related systems" /></Reveal>
             <Reveal delay={60}>
               <h2 className="cx-display cx-h2" style={{ marginBottom: 48 }}>
-                Plugs into<br />
-                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>these systems.</span>
+                Systems that scale alongside<br />
+                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>{`${service.title.toLowerCase()}.`}</span>
               </h2>
             </Reveal>
-            <div className="cx-grid3" style={{ gap: 18 }}>
-              {related.map((r, i) => (
-                <Reveal key={r.slug} delay={i * 80}>
-                  <Link
-                    to={`/services/${r.slug}`}
-                    className="cx-card-invert"
-                    style={{ padding: '22px 24px', height: '100%', boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14 }}
-                  >
-                    <span style={{ fontWeight: 800, fontSize: 16.5, letterSpacing: '-0.01em' }}>{r.title}</span>
-                    <span aria-hidden="true" style={{ fontWeight: 900, fontSize: 18, flex: 'none' }}>→</span>
-                  </Link>
-                </Reveal>
-              ))}
-            </div>
+            {related.length > 0 && (
+              <div className="cx-grid3" style={{ gap: 18 }}>
+                {related.map((r, i) => (
+                  <Reveal key={r.slug} delay={i * 80}>
+                    <Link
+                      to={`/services/${r.slug}`}
+                      className="cx-card-invert"
+                      style={{ padding: '22px 24px', height: '100%', boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14 }}
+                    >
+                      <span style={{ fontWeight: 800, fontSize: 16.5, letterSpacing: '-0.01em' }}>{r.title}</span>
+                      <span aria-hidden="true" style={{ fontWeight: 900, fontSize: 18, flex: 'none' }}>→</span>
+                    </Link>
+                  </Reveal>
+                ))}
+              </div>
+            )}
+            {relatedGuides.length > 0 && (
+              <div style={{ marginTop: related.length > 0 ? 34 : 0 }}>
+                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 14 })}>
+                  Technical guides &amp; cost breakdowns
+                </div>
+                <div className="cx-grid2" style={{ gap: 16 }}>
+                  {relatedGuides.slice(0, 4).map((g) => (
+                    <Link
+                      key={g.slug}
+                      to={`/blog/${g.slug}`}
+                      className="cx-card"
+                      style={{
+                        background: '#FFFFFF',
+                        border: '2px solid #17151A',
+                        borderRadius: 14,
+                        padding: '18px 22px',
+                        textDecoration: 'none',
+                        color: '#17151A',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        justifyContent: 'space-between',
+                        gap: 8,
+                      }}
+                    >
+                      <span style={mono({ fontSize: 10.5, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', color: '#4F46E5' })}>
+                        {`${g.category} · ${g.readTime}`}
+                      </span>
+                      <span style={{ fontWeight: 800, fontSize: 15.5, lineHeight: 1.35, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
+                        <span>{g.title}</span>
+                        <span aria-hidden="true" style={{ fontWeight: 900, flex: 'none' }}>→</span>
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
             <Reveal>
               <div style={{ marginTop: 40, display: 'flex', justifyContent: 'center' }}>
-                <Link to="/services" className="cx-btn cx-btn-outline-ink">View all 30+ services →</Link>
+                <Link to="/services" className="cx-btn cx-btn-outline-ink">View all 34 services →</Link>
               </div>
             </Reveal>
           </div>
@@ -279,7 +336,7 @@ const ServicePageTemplate = ({ service }) => {
           <Reveal>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 22 }}>
               Ready to build your<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>{service.title.toLowerCase()} system?</span>
+              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>{`${service.title.toLowerCase()} system?`}</span>
             </h2>
           </Reveal>
           <Reveal delay={80}>
@@ -289,8 +346,12 @@ const ServicePageTemplate = ({ service }) => {
           </Reveal>
           <Reveal delay={160}>
             <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18 }}>
-              <a href={wa} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">Get Free Audit on WhatsApp →</a>
-              <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .7, textTransform: 'uppercase' })}>Takes 30 seconds · No spam · Just real help</span>
+              <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap', justifyContent: 'center' }}>
+                <a href={wa} target="_blank" rel="noreferrer" data-track-location={`service_final_wa:${service.slug}`} className="cx-btn cx-btn-lg cx-btn-yellow">Get Free Audit on WhatsApp →</a>
+                <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`service_final_calendly:${service.slug}`} className="cx-btn cx-btn-lg cx-btn-outline-cream">Book 30-Min Call →</a>
+                <Link to={`/contact#service=${encodeURIComponent(service.title)}`} className="cx-btn cx-btn-lg cx-btn-outline-cream">Written Scope →</Link>
+              </div>
+              <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .82, textTransform: 'uppercase' })}>Takes 30 seconds · No spam · Just real help</span>
             </div>
           </Reveal>
         </div>

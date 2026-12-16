@@ -6,7 +6,19 @@ import { ORG } from '../config/organization.js';
 // Pages may override with their own `image` (absolute URL) when variants exist.
 const DEFAULT_OG_IMAGE = `${ORG.url}/og-default.png`;
 
-export const useSEO = ({ title, description, keywords, schema, abstract, image }) => {
+export const useSEO = ({
+  title,
+  description,
+  keywords,
+  schema,
+  abstract,
+  image,
+  ogLocale,
+  ogAlt,
+  ogType = 'website',
+  noindex = false,
+  robotsContent,
+}) => {
   const { pathname } = useLocation();
 
   useEffect(() => {
@@ -36,18 +48,37 @@ export const useSEO = ({ title, description, keywords, schema, abstract, image }
     if (keywords) setMeta('keywords', keywords);
     if (abstract) setMeta('abstract', abstract);
 
+    let robotsTag;
+    const prevRobots = document.querySelector('meta[name="robots"]')?.getAttribute('content') ?? null;
+    if (noindex || robotsContent) {
+      robotsTag = document.querySelector('meta[name="robots"]');
+      if (!robotsTag) {
+        robotsTag = document.createElement('meta');
+        robotsTag.setAttribute('name', 'robots');
+        document.head.appendChild(robotsTag);
+      }
+      robotsTag.content = robotsContent || 'noindex, follow';
+    } else {
+      const existingRobots = document.querySelector('meta[name="robots"]');
+      if (existingRobots) existingRobots.remove();
+    }
+
     // Open Graph / Twitter card (og:url mirrors the canonical URL exactly)
     const clean = pathname.replace(/\/+$/, '') || '/';
     setMeta('og:url', clean === '/' ? `${ORG.url}/` : `${ORG.url}${clean}`, true);
-    setMeta('og:type', 'website', true);
+    setMeta('og:type', ogType || 'website', true);
     setMeta('og:site_name', ORG.name, true);
-    setMeta('og:locale', 'en_IN', true);
+    setMeta('og:locale', ogLocale || (clean === '/' ? 'en_US' : 'en_IN'), true);
 
     const ogImage = image || DEFAULT_OG_IMAGE;
     setMeta('og:image', ogImage, true);
     setMeta('og:image:width', '1200', true);
     setMeta('og:image:height', '630', true);
-    setMeta('og:image:alt', `${ORG.name} — digital growth agency, Hyderabad`, true);
+    setMeta(
+      'og:image:alt',
+      ogAlt || (clean === '/' ? `${ORG.name} — Global Digital Marketing & Web Growth Agency` : `${ORG.name} — digital marketing & web growth agency`),
+      true
+    );
     setMeta('twitter:card', 'summary_large_image');
     setMeta('twitter:image', ogImage);
 
@@ -64,8 +95,12 @@ export const useSEO = ({ title, description, keywords, schema, abstract, image }
     }
 
     return () => {
-      // Remove schema on unmount to prevent lingering on other pages
+      // Remove schema and route-level robots directive on unmount
       if (script) script.remove();
+      if (robotsTag) {
+        if (prevRobots !== null) robotsTag.content = prevRobots;
+        else robotsTag.remove();
+      }
     };
-  }, [title, description, keywords, schema, abstract, image, pathname]);
+  }, [title, description, keywords, schema, abstract, image, ogLocale, ogAlt, ogType, noindex, robotsContent, pathname]);
 };

@@ -37,6 +37,7 @@ const PlaybooksPage = () => {
   useSEO({
     title: 'Growth Playbooks & Frameworks | Creativals',
     description: 'Steal our exact step-by-step systems. Deep tactical breakdowns of how we scale B2B, Healthcare, and D2C brands.',
+    noindex: true,
   });
 
   return (

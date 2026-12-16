@@ -24,15 +24,51 @@ export const orgSchema = () => {
     foundingDate: ORG.foundingDate,
     address: { '@type': 'PostalAddress', ...ORG.address },
     areaServed: [
-      { '@type': 'City', name: 'Hyderabad' },
       { '@type': 'Country', name: 'India' },
+      { '@type': 'Country', name: 'United States' },
+      { '@type': 'Country', name: 'United Kingdom' },
+      { '@type': 'Country', name: 'Canada' },
+      { '@type': 'Country', name: 'United Arab Emirates' },
+      { '@type': 'Country', name: 'Australia' },
     ],
     sameAs: ORG.sameAs,
+    knowsAbout: [
+      'Digital Marketing',
+      'Search Engine Optimization (SEO)',
+      'Custom Web Development',
+      'WordPress Development',
+      'Shopify E-commerce Development',
+      'Google Ads & Paid Acquisition',
+      'AI Chatbots & Workflow Automation',
+      'Conversion Rate Optimization',
+    ],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Creativals Digital Growth Systems',
+      itemListElement: [
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Search Engine Optimization (SEO)', url: `${BASE}/services/search-engine-optimization` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Google Ads & PPC Management', url: `${BASE}/services/google-ads-ppc` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Custom Website & WordPress Development', url: `${BASE}/services/wordpress-development` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Shopify & E-commerce Development', url: `${BASE}/services/shopify-development` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'AI Chatbots & Workflow Automations', url: `${BASE}/services/workflow-automations` } },
+      ],
+    },
   };
   if (ORG.email) schema.email = ORG.email;
   if (ORG.phone) schema.telephone = ORG.phone; // omitted until TODO_PHONE is set
   return schema;
 };
+
+export const webSiteSchema = () => ({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${BASE}/#website`,
+  url: `${BASE}/`,
+  name: `${ORG.name} — Global Digital Marketing & Web Agency`,
+  description: ORG.description,
+  publisher: { '@id': `${BASE}/#organization` },
+  inLanguage: 'en',
+});
 
 export const serviceSchema = (service) => ({
   '@context': 'https://schema.org',
@@ -48,8 +84,12 @@ export const serviceSchema = (service) => ({
     url: BASE,
   },
   areaServed: [
-    { '@type': 'City', name: 'Hyderabad' },
     { '@type': 'Country', name: 'India' },
+    { '@type': 'Country', name: 'United States' },
+    { '@type': 'Country', name: 'United Kingdom' },
+    { '@type': 'Country', name: 'Canada' },
+    { '@type': 'Country', name: 'United Arab Emirates' },
+    { '@type': 'Country', name: 'Australia' },
   ],
 });
 
@@ -76,6 +116,45 @@ export const contactPageSchema = () => ({
   about: { '@id': `${BASE}/#organization` },
 });
 
+export const aboutPageSchema = () => ({
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  '@id': `${BASE}/about-us`,
+  url: `${BASE}/about-us`,
+  name: `About ${ORG.name}`,
+  about: { '@id': `${BASE}/#organization` },
+});
+
+export const localAgencySchema = ({
+  path = '/digital-marketing-agency-hyderabad',
+  name = `${ORG.name} — Hyderabad`,
+  description = 'Hyderabad digital marketing, SEO, Google Ads, custom website, WordPress, Shopify, and AI automation agency headquartered in Kondapur, Hyderabad.',
+} = {}) => {
+  const pageUrl = `${BASE}${path}`;
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'ProfessionalService',
+    '@id': `${pageUrl}#localbusiness`,
+    name,
+    url: pageUrl,
+    logo: ORG.logo,
+    image: ORG.logo,
+    description,
+    address: { '@type': 'PostalAddress', ...ORG.address },
+    areaServed: [
+      { '@type': 'City', name: 'Hyderabad' },
+      { '@type': 'City', name: 'Secunderabad' },
+      { '@type': 'State', name: 'Telangana' },
+      { '@type': 'Country', name: 'India' },
+    ],
+    parentOrganization: { '@id': `${BASE}/#organization` },
+    sameAs: ORG.sameAs,
+  };
+  if (ORG.email) schema.email = ORG.email;
+  if (ORG.phone) schema.telephone = ORG.phone;
+  return schema;
+};
+
 // Returns null when there are no FAQs so callers can .filter(Boolean).
 export const faqSchema = (faqs) =>
   Array.isArray(faqs) && faqs.length > 0
@@ -96,15 +175,16 @@ export const articleSchema = (article) => ({
   '@type': 'Article',
   headline: article.title,
   description: article.metaDesc || article.excerpt,
+  image: article.image || `${BASE}/og-default.png`,
   datePublished: article.date,
   dateModified: article.date,
   url: `${BASE}/blog/${article.slug}`,
   mainEntityOfPage: { '@type': 'WebPage', '@id': `${BASE}/blog/${article.slug}` },
   author: {
-    '@type': 'Organization',
-    '@id': `${BASE}/#organization`,
-    name: ORG.name,
-    url: BASE,
+    '@type': 'Person',
+    '@id': `${BASE}/mohammed-rahil-azeez#person`,
+    name: 'Mohammed Rahil Azeez',
+    url: `${BASE}/mohammed-rahil-azeez`,
   },
   publisher: {
     '@type': 'Organization',

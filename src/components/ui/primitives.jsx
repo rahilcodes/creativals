@@ -3,18 +3,55 @@ import React, { useEffect, useRef, useState } from 'react';
 
 export const WA_INDIA = 'https://wa.me/917997001700';
 export const WA_USA = 'https://wa.me/16286284743';
+export const CALENDLY_URL = 'https://calendly.com/smmcreativals/30min';
+export const CONTACT_EMAIL = 'hello@creativals.com';
 
-export const waLink = (msg) => `${WA_INDIA}?text=${encodeURIComponent(msg)}`;
+export const waLink = (msg, phone = WA_INDIA) => {
+  const base = phone.startsWith('http') ? phone : `https://wa.me/${phone.replace(/[^0-9]/g, '')}`;
+  return `${base}?text=${encodeURIComponent(msg)}`;
+};
+
+/** Shared monospace style helper inheriting var(--font-mono) metric-matched fallbacks. */
+export const mono = (extra = {}) => ({ fontFamily: 'var(--font-mono)', ...extra });
+
+/* Dispatch GA4 custom conversion events via gtag() so GTM-M6FJ68LD / G-EKLGREG19Y receives them directly. */
+export const trackEvent = (eventName, params = {}) => {
+  if (typeof window === 'undefined') return;
+  window.dataLayer = window.dataLayer || [];
+  if (typeof window.gtag === 'function') {
+    window.gtag('event', eventName, { transport_type: 'beacon', ...params });
+  } else {
+    window.dataLayer.push({ event: eventName, ...params });
+  }
+};
+
+/** Capture outbound conversion link clicks (WhatsApp, Calendly, email, phone) uniformly across routes. */
+export const trackConversionLinkClick = (event) => {
+  const link = event?.target?.closest?.('a[href]');
+  if (!link) return;
+  const href = link.getAttribute('href') || '';
+  const pagePath = typeof window !== 'undefined' ? window.location.pathname : '/';
+  const location = link.dataset.trackLocation || pagePath;
+  if (href.includes('wa.me/')) {
+    trackEvent('whatsapp_cta_click', { location, page_path: pagePath, link_url: href.split('?')[0] });
+  } else if (href.includes('calendly.com')) {
+    trackEvent('calendly_cta_click', { location, page_path: pagePath, link_url: href.split('?')[0] });
+  } else if (href.startsWith('mailto:')) {
+    trackEvent('email_cta_click', { location, page_path: pagePath });
+  } else if (href.startsWith('tel:')) {
+    trackEvent('phone_cta_click', { location, page_path: pagePath });
+  }
+};
 
 /* Scroll-reveal wrapper — replicates the design's data-reveal behaviour.
-   delay is in ms and staggers the entrance. */
-export function Reveal({ delay = 0, as: Tag = 'div', className = '', style, children, ...rest }) {
+   Set immediate={true} for above-the-fold hero elements so LCP/CLS never stall. */
+export function Reveal({ delay = 0, immediate = false, as: Tag = 'div', className = '', style, children, ...rest }) {
   const ref = useRef(null);
-  const [inView, setInView] = useState(
-    () => typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  );
+  // Keep initial render deterministic between prerender snapshot and hydrateRoot.
+  const [inView, setInView] = useState(immediate);
 
   useEffect(() => {
+    if (immediate || inView) return;
     const el = ref.current;
     if (!el) return;
     const io = new IntersectionObserver(
@@ -28,7 +65,7 @@ export function Reveal({ delay = 0, as: Tag = 'div', className = '', style, chil
     );
     io.observe(el);
     return () => io.disconnect();
-  }, []);
+  }, [immediate, inView]);
 
   return (
     <Tag
@@ -55,7 +92,7 @@ export function Marquee({ children, speed = 22, reverse = false, style, segStyle
 }
 
 /* Spinning circular text badge with a center action. */
-export function SpinBadge({ text, size = 116, href = WA_INDIA, inset = 35, style }) {
+export function SpinBadge({ text, size = 116, href = WA_INDIA, inset = 35, style, trackLocation }) {
   const r = size * 0.457;
   const c = size / 2 + 3;
   return (
@@ -65,7 +102,7 @@ export function SpinBadge({ text, size = 116, href = WA_INDIA, inset = 35, style
           <defs>
             <path id={`cx-circ-${size}`} d={`M${c},${c} m-${r},0 a${r},${r} 0 1,1 ${r * 2},0 a${r},${r} 0 1,1 -${r * 2},0`} />
           </defs>
-          <text style={{ fontFamily: "'IBM Plex Mono',monospace", fontSize: 13, letterSpacing: '.22em', fill: '#F4F2EC' }}>
+          <text style={{ fontFamily: 'var(--font-mono)', fontSize: 13, letterSpacing: '.22em', fill: '#F4F2EC' }}>
             <textPath href={`#cx-circ-${size}`}>{text}</textPath>
           </text>
         </svg>
@@ -74,6 +111,7 @@ export function SpinBadge({ text, size = 116, href = WA_INDIA, inset = 35, style
         href={href}
         target="_blank"
         rel="noreferrer"
+        data-track-location={trackLocation}
         aria-label="Get a free audit on WhatsApp"
         style={{
           position: 'absolute', inset, borderRadius: '50%', background: '#FFD84D', color: '#17151A',

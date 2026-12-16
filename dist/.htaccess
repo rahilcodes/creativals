@@ -12,6 +12,10 @@
   RewriteCond %{THE_REQUEST} \s/+dist/ [NC]
   RewriteRule ^(.*)$ /$1 [R=301,L]
 
+  # 0. Direct requests to /404 or /404.html return real HTTP 404.
+  RewriteCond %{THE_REQUEST} \s/+404(?:\.html)?[\s?] [NC]
+  RewriteRule ^ - [R=404,L]
+
   # 1. Real files (assets, images, fonts, verification files, snapshots
   #    addressed directly) are served as-is.
   RewriteCond %{REQUEST_FILENAME} -f

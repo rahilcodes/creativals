@@ -1,9 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { getRelatedServices } from '../data/allServices';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { Reveal, SecNum, waLink, CALENDLY_URL, mono } from '../components/ui/primitives';
+import DeepDiveSection from '../components/ui/DeepDiveSection';
 
 const IndustryPageTemplate = ({ industry }) => {
   const waMsg = `Hi! I run a business in the ${industry.title} industry. I want a free growth audit.`;
@@ -11,33 +10,43 @@ const IndustryPageTemplate = ({ industry }) => {
   // Topical per-industry service set (audit: cross-links were one fixed
   // 5-service list sitewide) — curated slugs live in industries.js.
   const relatedServices = getRelatedServices(industry.relatedServices || []);
+  const hasDeepDive = Boolean(industry.deepDive);
+  const faqSec = hasDeepDive ? '05' : '04';
+  const relSec = hasDeepDive ? '06' : '05';
+  const ctaSec = hasDeepDive ? (relatedServices.length > 0 ? '07' : '06') : (relatedServices.length > 0 ? '06' : '05');
 
   return (
     <div>
       {/* ── HERO (indigo) ──────────────────────────────────────── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 140, paddingBottom: 96 }}>
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 34 })}>
               <span className="cx-dot" />
-              Industry growth system · {industry.title}
+              {`Industry growth system · ${industry.title}`}
             </div>
           </Reveal>
-          <Reveal delay={60}>
+          <Reveal immediate>
             <h1 className="cx-display cx-h1" style={{ maxWidth: 1050 }}>
               {headLine1}<br />
               <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>{headLine2}</span>
             </h1>
           </Reveal>
-          <Reveal delay={140}>
+          <Reveal immediate>
             <p className="cx-lead cx-lead-light" style={{ maxWidth: 620, marginTop: 30 }}>{industry.heroSub}</p>
           </Reveal>
-          <Reveal delay={200}>
+          <Reveal immediate>
             <div style={{ display: 'flex', alignItems: 'center', gap: 16, marginTop: 38, flexWrap: 'wrap' }}>
-              <a href={waLink(waMsg)} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
+              <a href={waLink(waMsg)} target="_blank" rel="noreferrer" data-track-location={`industry_hero:${industry.slug}`} className="cx-btn cx-btn-lg cx-btn-yellow">
                 Get my free audit →
               </a>
-              <Link to="/contact" className="cx-btn cx-btn-lg cx-btn-outline-cream">Talk to us</Link>
+              <Link
+                to={`/contact#industry=${encodeURIComponent(industry.title)}`}
+                data-track-location={`industry_hero_scope:${industry.slug}`}
+                className="cx-btn cx-btn-lg cx-btn-outline-cream"
+              >
+                Request Audit Brief →
+              </Link>
             </div>
           </Reveal>
         </div>
@@ -49,7 +58,7 @@ const IndustryPageTemplate = ({ industry }) => {
           <Reveal><SecNum n="01" label="The problem" /></Reveal>
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 24, maxWidth: 980 }}>
-              Why most {industry.title.toLowerCase()} businesses<br />
+              {`Why most ${industry.problemHeadingNoun || `${industry.title.toLowerCase()} businesses`}`}<br />
               <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>leave money on the table.</span>
             </h2>
           </Reveal>
@@ -62,7 +71,7 @@ const IndustryPageTemplate = ({ industry }) => {
               <Reveal key={p} delay={(i % 3) * 60}>
                 <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box', padding: '30px 28px' }}>
                   <div style={mono({ fontSize: 12, fontWeight: 600, letterSpacing: '.12em', color: '#FF5F57', marginBottom: 14 })}>
-                    ✕ LEAK {String(i + 1).padStart(2, '0')}
+                    {`✕ LEAK ${String(i + 1).padStart(2, '0')}`}
                   </div>
                   <div style={{ fontWeight: 700, fontSize: 16.5, lineHeight: 1.45 }}>{p}</div>
                 </div>
@@ -78,8 +87,8 @@ const IndustryPageTemplate = ({ industry }) => {
           <Reveal><SecNum n="02" label="The numbers" yellow /></Reveal>
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 56 }}>
-              What the system<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>actually produces.</span>
+              {`${industry.title} metrics`}<br />
+              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>and growth benchmarks.</span>
             </h2>
           </Reveal>
 
@@ -88,7 +97,7 @@ const IndustryPageTemplate = ({ industry }) => {
               <Reveal key={m.label} delay={i * 80}>
                 <div style={{ borderTop: '4px solid #17151A', paddingTop: 22 }}>
                   <div style={{ fontWeight: 900, fontStretch: '122%', fontSize: 'clamp(52px,6vw,84px)', lineHeight: .9, letterSpacing: '-0.03em' }}>{m.value}</div>
-                  <div style={mono({ fontSize: 12, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', marginTop: 14, opacity: .7 })}>{m.label}</div>
+                  <div style={mono({ fontSize: 12, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', marginTop: 14, opacity: .82 })}>{m.label}</div>
                 </div>
               </Reveal>
             ))}
@@ -107,7 +116,7 @@ const IndustryPageTemplate = ({ industry }) => {
                     <span style={{ fontWeight: 900 }}>→</span>
                     <span style={mono({ fontSize: 12.5, fontWeight: 600, padding: '6px 12px', borderRadius: 999, background: '#FFD84D', color: '#17151A' })}>{cs.after}</span>
                   </div>
-                  <div style={mono({ fontSize: 11.5, letterSpacing: '.06em', opacity: .6 })}>SYSTEM: {cs.system.toUpperCase()}</div>
+                  <div style={mono({ fontSize: 11.5, letterSpacing: '.06em', opacity: .82 })}>{`SYSTEM: ${cs.system.toUpperCase()}`}</div>
                 </div>
               </Reveal>
             ))}
@@ -122,8 +131,8 @@ const IndustryPageTemplate = ({ industry }) => {
           <Reveal><SecNum n="03" label="How we fix it" dark /></Reveal>
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-              The system<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>we deploy.</span>
+              {`Full-stack system for`}<br />
+              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>{`${industry.title.toLowerCase()}.`}</span>
             </h2>
           </Reveal>
           <Reveal delay={140}>
@@ -170,16 +179,19 @@ const IndustryPageTemplate = ({ industry }) => {
         </div>
       </section>
 
-      {/* ── 04 · FAQ (cream) ───────────────────────────────────── */}
+      {/* ── OPTIONAL STRATEGY DEEP-DIVE — white ──────────────── */}
+      <DeepDiveSection deepDive={industry.deepDive} secNum="04" label="Strategy & Scope" />
+
+      {/* ── FAQ (cream) ───────────────────────────────────────── */}
       {industry.faqs && industry.faqs.length > 0 && (
         <section style={{ background: '#F4F2EC', color: '#17151A' }}>
           <div className="cx-wrap cx-section">
             <div className="cx-grid-faq">
               <div>
-                <Reveal><SecNum n="04" label="Questions" /></Reveal>
+                <Reveal><SecNum n={faqSec} label="Questions" /></Reveal>
                 <Reveal delay={60}>
                   <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-                    Things {industry.title.toLowerCase()}<br />
+                    {`Things ${industry.faqSubject || `${industry.title.toLowerCase()} owners`}`}<br />
                     <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>owners ask us.</span>
                   </h2>
                 </Reveal>
@@ -199,15 +211,15 @@ const IndustryPageTemplate = ({ industry }) => {
         </section>
       )}
 
-      {/* ── 05 · SYSTEMS FOR THIS INDUSTRY (cream) ─────────────── */}
+      {/* ── SYSTEMS FOR THIS INDUSTRY (cream) ─────────────────── */}
       {relatedServices.length > 0 && (
         <section style={{ background: '#F4F2EC', color: '#17151A', borderTop: '1px solid rgba(23,21,26,.12)' }}>
           <div className="cx-wrap cx-section">
-            <Reveal><SecNum n="05" label="Systems for this industry" /></Reveal>
+            <Reveal><SecNum n={relSec} label="Systems for this industry" /></Reveal>
             <Reveal delay={60}>
               <h2 className="cx-display cx-h2" style={{ marginBottom: 48 }}>
                 What we deploy for<br />
-                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>{industry.title.toLowerCase()}.</span>
+                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>{`${industry.title.toLowerCase()}.`}</span>
               </h2>
             </Reveal>
             <div className="cx-grid2" style={{ gap: 18 }}>
@@ -226,23 +238,23 @@ const IndustryPageTemplate = ({ industry }) => {
             </div>
             <Reveal>
               <div style={{ marginTop: 40, display: 'flex', justifyContent: 'center' }}>
-                <Link to="/services" className="cx-btn cx-btn-outline-ink">View all 30+ services →</Link>
+                <Link to="/services" className="cx-btn cx-btn-outline-ink">View all 34 services →</Link>
               </div>
             </Reveal>
           </div>
         </section>
       )}
 
-      {/* ── 06 · FINAL CTA (indigo) ────────────────────────────── */}
+      {/* ── FINAL CTA (indigo) ────────────────────────────────── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="06" label="Free · No commitment" dark /></Reveal>
+          <Reveal><SecNum n={ctaSec} label="Free · No commitment" dark /></Reveal>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 40, flexWrap: 'wrap' }}>
             <div>
               <Reveal delay={60}>
                 <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
                   Ready to grow your<br />
-                  <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>{industry.title.toLowerCase()} business?</span>
+                  <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>{`${industry.title.toLowerCase()} business?`}</span>
                 </h2>
               </Reveal>
               <Reveal delay={140}>
@@ -253,12 +265,16 @@ const IndustryPageTemplate = ({ industry }) => {
               </Reveal>
             </div>
             <Reveal delay={200}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
-                <a href={waLink(waMsg)} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
+              <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
+                <a href={waLink(waMsg)} target="_blank" rel="noreferrer" data-track-location={`industry_final_wa:${industry.slug}`} className="cx-btn cx-btn-lg cx-btn-yellow">
                   Chat on WhatsApp — it's free →
                 </a>
-                <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .75 })}>NO COMMITMENT · NO PITCH · JUST REAL HELP</span>
+                <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`industry_final_calendly:${industry.slug}`} className="cx-btn cx-btn-lg cx-btn-outline-cream">
+                  Book 30-Min Call →
+                </a>
+                <Link to="/pricing" className="cx-btn cx-btn-lg cx-btn-outline-cream">View Plans →</Link>
               </div>
+              <div style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .82, marginTop: 14 })}>NO COMMITMENT · NO PITCH · JUST REAL HELP</div>
             </Reveal>
           </div>
         </div>

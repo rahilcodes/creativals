@@ -3,7 +3,7 @@ import { Reveal, SecNum } from '../ui/primitives';
 
 const CARDS = [
   {
-    tag: 'Symptom A', big: '₹0', title: 'Spent on ads. Zero leads.', tilt: 'tilt-l',
+    tag: 'Symptom A', big: '$0', title: 'Spent on ads. Zero leads.', tilt: 'tilt-l',
     body: "You ran ads. Got clicks. Zero enquiries. The moment the budget stopped, so did everything else. That wasn't marketing — that was burning cash.",
   },
   {
@@ -37,12 +37,12 @@ const Problem = () => (
       <div className="cx-grid3">
         {CARDS.map((c, i) => (
           <Reveal key={c.tag} delay={i * 120}>
-            <div className={`cx-card ${c.tilt}`} style={{ height: '100%', boxSizing: 'border-box' }}>
+            <article className={`cx-card ${c.tilt}`} style={{ height: '100%', boxSizing: 'border-box' }}>
               <div className="cx-badge" style={{ fontSize: 11, padding: '6px 12px', marginBottom: 24 }}>{c.tag}</div>
               <div style={{ fontWeight: 900, fontSize: 64, fontStretch: '120%', lineHeight: 1, color: '#4F46E5' }}>{c.big}</div>
-              <div style={{ fontWeight: 800, fontSize: 22, margin: '16px 0 12px', letterSpacing: '-0.01em' }}>{c.title}</div>
+              <h3 style={{ fontWeight: 800, fontSize: 22, margin: '16px 0 12px', letterSpacing: '-0.01em' }}>{c.title}</h3>
               <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.68)' }}>{c.body}</p>
-            </div>
+            </article>
           </Reveal>
         ))}
       </div>

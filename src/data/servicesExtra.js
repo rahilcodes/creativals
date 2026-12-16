@@ -1,56 +1,115 @@
 // Remaining 27 services — compact format, same structure
 // Helper to generate consistent service objects
-const s = (slug, title, cat, headline, sub, m, fails, approach, steps, inds, cases, outs, mech, faqs, related) => ({
+const s = (slug, title, cat, headline, sub, m, fails, approach, steps, inds, cases, outs, mech, faqs, related, extra = {}) => ({
   slug, title, category: cat,
-  // metaTitle intentionally omitted — ServicePage's template stays ≤60 chars.
-  metaDesc: sub,
+  // metaTitle intentionally optional — ServicePage's template stays ≤60 chars.
+  metaDesc: extra.metaDesc || sub,
   heroHeadline: headline, heroSub: sub, metrics: m, failReasons: fails,
   systemApproach: approach, systemSteps: steps, industries: inds,
   caseStudies: cases, outcomes: outs, mechanism: mech, faqs, relatedServices: related,
+  ...extra,
 });
 
 const extraServices = [
   s('local-maps-gbp','Local Maps & GBP','Marketing & Growth',
-    'Own your city.\nDominate local search.',
-    'Get found when customers search "near me." We optimize your Google Business Profile and local presence to drive foot traffic.',
-    [{value:'Top 3',label:'Map Pack Rank'},{value:'4.8★',label:'Avg Client Rating'},{value:'60%',label:'More Walk-ins'}],
-    [{title:'No GBP optimization',desc:'Profile incomplete, no reviews strategy, wrong categories.'},{title:'No local citations',desc:'Business not listed on key Indian directories.'},{title:'Ignoring reviews',desc:'No system to generate and respond to Google reviews.'}],
+    'Local SEO & Maps\nVisibility Systems.',
+    'Get found when customers search near your locations. We optimize your Google Business Profile, NAP citations, and local landing pages to drive high-intent visits and calls.',
+    [{value:'Top 3',label:'Map Pack Focus'},{value:'4.8★',label:'Review Velocity Goal'},{value:'50+',label:'Directory Citations'}],
+    [{title:'No GBP optimization',desc:'Profile incomplete, no reviews strategy, wrong categories.'},{title:'No local citations',desc:'Business not listed cleanly on key regional directories or conflicting NAP.'},{title:'Ignoring reviews',desc:'No system to generate and respond to Google reviews.'}],
     'We build local dominance systems: GBP optimization → review engine → local citations → Maps ads.',
-    [{step:'GBP Audit',desc:'Complete profile optimization — categories, attributes, photos, posts.'},{step:'Review Engine',desc:'Automated review request system via WhatsApp after every transaction.'},{step:'Citation Building',desc:'List your business on 50+ Indian directories for authority signals.'},{step:'Local Ads',desc:'Google Maps ads targeting "near me" searches in your city.'}],
-    [{name:'Restaurants',result:'60% more walk-ins'},{name:'Healthcare',result:'Top 3 Map Pack'},{name:'Fitness',result:'80% review growth'}],
+    [{step:'GBP Audit',desc:'Complete profile optimization — categories, attributes, photos, posts.'},{step:'Review Engine',desc:'Automated review request system via WhatsApp after every transaction.'},{step:'Citation Building',desc:'List your business consistently across regional & industry directories.'},{step:'Local Ads',desc:'Google Maps ads targeting high-intent near-me searches across your service radius.'}],
+    [{name:'Restaurants',result:'Higher local walk-ins'},{name:'Healthcare',result:'Map Pack visibility'},{name:'Fitness',result:'Consistent review growth'}],
     [], // verified client case studies only (CLAUDE.md content policy); empty = hidden
-    ['Full GBP optimization','Review generation system','50+ directory listings','Local Maps ad campaigns','Monthly local ranking report'],
-    'Local search is the highest-intent traffic. When someone searches "dentist near me," they want to book NOW. We make sure you show up first.',
-    [{q:'How long to rank in Maps?',a:'Most clients see Map Pack results in 30-60 days with proper GBP optimization and review generation.'},{q:'Do you manage Google reviews?',a:'Yes. We set up automated review requests and help you respond professionally to all reviews.'},{q:'What is a citation?',a:'A citation is a mention of your business name, address, and phone on other websites. It helps Google trust your location data.'},{q:'Do I need a physical location?',a:'For Google Maps, yes. Service-area businesses can still rank but need a verified GBP.'},{q:'How many reviews do I need?',a:'Quality matters more than quantity. We aim for 5+ reviews/month with 4.5+ star average.'}],
-    ['search-engine-optimization','google-ads-ppc','social-media-management']),
+    ['Full GBP optimization','Review generation system','NAP consistency & directory listings','Local Maps ad campaigns','Monthly local ranking report'],
+    'Local search is high-intent traffic. Whether someone searches for a clinic, school, or service provider near them in Hyderabad, Bengaluru, London, or Toronto, consistent NAP and verified GBP signals determine who appears in the Map Pack.',
+    [{q:'How long to rank in Maps?',a:'Most clients see Map Pack improvements in 30-60 days with proper GBP optimization, NAP alignment, and steady review generation.'},{q:'Do you manage Google reviews?',a:'Yes. We set up automated review requests and help you respond professionally to all reviews.'},{q:'What is a citation?',a:'A citation is a mention of your business name, address, and phone on other websites. Consistent NAP helps Google trust your location data.'},{q:'Do I need a physical location?',a:'For Google Maps, yes. Service-area businesses can still rank with a verified GBP.'},{q:'How many reviews do I need?',a:'Quality and consistency matter most — we aim for steady monthly authentic reviews with thoughtful owner replies.'}],
+    ['search-engine-optimization','google-ads-ppc','social-media-management'],
+    {
+      metaTitle: 'Local SEO & Google Business Profile Agency | Creativals',
+      metaDesc: 'Local SEO and Google Business Profile management by Creativals. Fix multi-location NAP citations, earn authentic reviews, and win Google Maps visibility.',
+      deepDive: {
+        heading: 'Local SEO & Multi-Location Google Maps Visibility',
+        intro: 'High-intent local buyers check the Google Map Pack before clicking organic websites. We pair verified Google Business Profile optimization with clean NAP consistency and local landing architecture across Hyderabad, India, and international service territories.',
+        blocks: [
+          { title: 'Complete GBP Category & Service Alignment', body: 'Configure primary/secondary categories, structured service menus, geo-tagged real photography, and regular local update posts.' },
+          { title: 'Clean Directory NAP & Citation Cleanup', body: 'Eliminate conflicting addresses and legacy phone numbers across Clutch, DesignRush, GoodFirms, Apple Business Connect, Bing Places, and regional business directories.' },
+          { title: 'Automated WhatsApp Review Velocity', body: 'Send one-tap post-service Google review links via WhatsApp so authentic customer feedback compounds steadily each month.' },
+          { title: 'Neighborhood & Service Hub Schema', body: 'Connect GBP listings to fast-loading LocalBusiness/ProfessionalService landing pages for measurable calls and directions.' },
+        ],
+        links: [
+          { to: '/seo-company-hyderabad', label: 'SEO Company in Hyderabad' },
+          { to: '/industries/healthcare', label: 'Healthcare Local SEO' },
+          { to: '/industries/schools-colleges', label: 'School & College Local SEO' },
+        ],
+      },
+    }),
 
   s('social-media-management','Social Media Management','Marketing & Growth',
-    'Social media that\nsells. Not just posts.',
-    'We build social presence systems that generate leads — not just likes. Strategy, content, and engagement built for conversion.',
+    'Social media marketing\nthat sells.',
+    'Full-service social media marketing turning Instagram, LinkedIn, and Facebook content into qualified WhatsApp and pipeline leads globally — not vanity likes.',
     [{value:'200%',label:'Engagement Growth'},{value:'3x',label:'Lead From Social'},{value:'30',label:'Posts/Month'}],
     [{title:'Posting without strategy',desc:'Random content with no conversion intent or audience targeting.'},{title:'No engagement system',desc:'Ignoring DMs, comments, and community-building opportunities.'},{title:'Vanity metrics',desc:'Measuring followers instead of leads generated from social.'}],
     'Content strategy → production → scheduling → community management → lead capture.',
-    [{step:'Strategy',desc:'Define audience, content pillars, and conversion goals.'},{step:'Content Production',desc:'30+ branded posts/month — reels, carousels, stories.'},{step:'Community Management',desc:'Daily engagement, DM responses, comment strategy.'},{step:'Lead Capture',desc:'bio links, story CTAs, DM automation for lead qualification.'}],
-    [{name:'E-Commerce',result:'3x social-driven sales'},{name:'Restaurants',result:'200% engagement growth'},{name:'Fitness',result:'80 leads/mo from Instagram'}],
+    [{step:'Strategy',desc:'Define audience, content pillars, and conversion goals.'},{step:'Content Production',desc:'30+ branded posts/month — reels, carousels, stories.'},{step:'Community Management',desc:'Daily engagement, DM responses, comment strategy.'},{step:'Lead Capture',desc:'Bio links, story CTAs, DM automation for lead qualification.'}],
+    [{name:'E-Commerce',result:'3x social-driven sales'},{name:'Restaurants',result:'200% engagement growth'},{name:'Fitness',result:'Consistent Instagram leads'}],
     [],
     ['Custom content strategy','30+ posts/month','Daily community management','Monthly analytics report','Lead capture system setup'],
-    'Social media works when content drives action. We create content that builds authority and funnels followers into WhatsApp leads.',
-    [{q:'How many posts per month?',a:'30+ including reels, carousels, and stories. All branded and strategy-aligned.'},{q:'Do you handle DMs?',a:'Yes. We manage your inbox and qualify leads before passing to your team.'},{q:'Which platforms?',a:'Instagram, Facebook, LinkedIn — based on where your customers are.'},{q:'Do I need to provide content?',a:'No. We handle everything — photography direction, copywriting, design, and scheduling.'},{q:'Can social media actually generate leads?',a:'Yes. With the right strategy, social becomes a consistent lead channel. Our clients average 30-80 qualified leads/month from social alone.'}],
-    ['paid-social-ads','short-form-content','social-media-graphics']),
+    'Social media works when content drives action. Creativals creates branded carousels, reels, and LinkedIn authority assets engineered to funnel prospects straight into WhatsApp and sales calls.',
+    [{q:'How many posts per month?',a:'30+ including reels, carousels, and stories. All branded and strategy-aligned.'},{q:'Do you handle DMs?',a:'Yes. We manage your inbox and qualify leads before passing to your team.'},{q:'Which platforms?',a:'Instagram, Facebook, LinkedIn — based on where your customers are.'},{q:'Do I need to provide content?',a:'No. We handle everything — photography direction, copywriting, design, and scheduling.'},{q:'Can social media actually generate leads?',a:'Yes. With clear CTAs, DM flows, and paid retargeting, social becomes a consistent inbound channel.'}],
+    ['paid-social-ads','short-form-content','social-media-graphics'],
+    {
+      metaTitle: 'Social Media Marketing & Content Agency | Creativals',
+      metaDesc: 'Full-service social media marketing services turning Instagram Reels, LinkedIn & Facebook content into qualified WhatsApp and B2B leads globally.',
+      deepDive: {
+        heading: 'Social Media Marketing Services Built Around Pipeline & Leads',
+        intro: 'Operating from our Hyderabad headquarters for B2B and consumer brands across India and global markets, brands comparing social media marketing services do not need prettier filler graphics — they need consistent authority and DM-to-WhatsApp lead capture across buyer feeds.',
+        blocks: [
+          { title: 'Platform-Specific Growth Pillars', body: 'We tailor formats for Instagram Reels, LinkedIn B2B authority, and local community discovery so every post serves awareness, trust, or direct enquiry capture.' },
+          { title: 'Short-Form Video + Graphic Consistency', body: 'Our creative desk pairs scroll-stopping reels with branded carousel frameworks so your feed looks unmistakably unified.' },
+          { title: 'DM & Bio-Link Conversion Flows', body: 'Every bio link and comment/DM trigger connects to fast WhatsApp lead capture rather than dead-end links.' },
+          { title: 'Monthly Creative Iteration', body: 'We review saves, shares, reach, and inbound enquiry sources monthly to double down on winning angles.' },
+        ],
+        links: [
+          { to: '/services/paid-social-ads', label: 'Paid Social Ads' },
+          { to: '/services/direct-response-video', label: 'Direct Response Video' },
+          { to: '/services/brand-identity', label: 'Brand Identity Systems' },
+          { to: '/digital-marketing-agency-hyderabad', label: 'Social Media Agency in Hyderabad' },
+        ],
+      },
+    }),
 
   s('email-marketing','Email Marketing','Marketing & Growth',
-    'Your inbox is a\nrevenue machine.',
-    'We build email systems that nurture leads, recover abandoned carts, and turn one-time buyers into repeat customers.',
+    'Lifecycle email marketing\nthat compounds.',
+    'Targeted email marketing and retention systems that nurture B2B leads, recover abandoned carts, and turn one-time buyers into repeat customers globally.',
     [{value:'42%',label:'Avg Open Rate'},{value:'₹44',label:'Revenue Per Email'},{value:'2.3x',label:'Repeat Purchase Rate'}],
     [{title:'Batch-and-blast',desc:'Sending the same email to everyone with no segmentation.'},{title:'No automations',desc:'Missing welcome sequences, cart recovery, and win-back flows.'},{title:'Bad deliverability',desc:'Emails landing in spam because of poor technical setup.'}],
     'List hygiene → segmentation → automated flows → campaign calendar → performance optimization.',
-    [{step:'Technical Setup',desc:'Domain authentication, warm-up, deliverability audit.'},{step:'Flow Architecture',desc:'Welcome, cart recovery, post-purchase, win-back — all automated.'},{step:'Segmentation',desc:'Split your audience by behavior, purchase history, and engagement.'},{step:'Campaign Engine',desc:'Weekly/bi-weekly campaigns with A/B tested subject lines.'}],
+    [{step:'Technical Setup',desc:'Domain authentication (SPF, DKIM, DMARC), warm-up, deliverability audit.'},{step:'Flow Architecture',desc:'Welcome, cart recovery, post-purchase, win-back — all automated.'},{step:'Segmentation',desc:'Split your audience by behavior, purchase history, and engagement.'},{step:'Campaign Engine',desc:'Weekly/bi-weekly campaigns with A/B tested subject lines.'}],
     [{name:'E-Commerce',result:'2.3x repeat purchases'},{name:'Education',result:'35% webinar attendance'},{name:'Hotels',result:'18% direct re-booking rate'}],
     [],
     ['Full email infrastructure setup','Automated flow design (5+ flows)','Segmented campaign calendar','A/B testing framework','Monthly performance report'],
-    'Email is the highest-ROI channel in marketing. For every ₹1 spent, businesses see ₹36-44 back. We build the system that makes this automatic.',
+    'Email delivers compounding retention without paying for every click again. We combine clean SPF/DKIM/DMARC deliverability with automated Klaviyo, Mailchimp, or Brevo lifecycle flows.',
     [{q:'Which email platform do you use?',a:'We work with Klaviyo, Mailchimp, or Brevo — depending on your business size and needs.'},{q:'How do you grow my email list?',a:'Through lead magnets, website popups, social captures, and WhatsApp opt-ins.'},{q:'Will my emails land in spam?',a:'We handle full technical setup — SPF, DKIM, DMARC — and warm up your domain properly.'},{q:'How often should I send emails?',a:'2-4 emails/week for e-commerce. 1-2/week for services. We optimize frequency based on data.'},{q:'Can you recover abandoned carts?',a:'Yes. Our cart recovery flows typically recover 15-28% of abandoned carts.'}],
-    ['whatsapp-sms-marketing','conversion-optimization','ecommerce-stores']),
+    ['whatsapp-sms-marketing','conversion-optimization','ecommerce-development'],
+    {
+      metaTitle: 'Email Marketing & Retention Agency | Creativals',
+      metaDesc: 'Lifecycle email marketing agency for D2C and B2B brands globally. Automated flows, cart recovery, Klaviyo/Brevo setup & inbox deliverability.',
+      deepDive: {
+        heading: 'Email Marketing & Lifecycle Automation for B2B & E-commerce Retention',
+        intro: 'Acquisition gets expensive fast if subscribers never receive a second touchpoint. Our lifecycle email architecture turns one-time site visitors and trial leads into repeat revenue.',
+        blocks: [
+          { title: 'Inbox Placement & Domain Authentication', body: 'Full SPF, DKIM, DMARC, and custom tracking domain configuration so campaigns land in the Primary tab instead of Promotions or Spam.' },
+          { title: 'E-commerce Cart & Browse Recovery', body: 'Multi-step abandoned cart, browse recovery, and post-purchase cross-sell sequences engineered for Shopify and WooCommerce stores.' },
+          { title: 'B2B Lead Nurture Sequences', body: 'Educational drip tracks for Indian and international SMEs, EdTech, and enterprise buyers who need proof before booking a call.' },
+          { title: 'Behavior-Based Segmentation', body: 'Zero batch-and-blast fatigue: segments split by engagement recency, category interest, and purchase value.' },
+        ],
+        links: [
+          { to: '/services/ecommerce-development', label: 'E-commerce Store Systems' },
+          { to: '/services/whatsapp-sms-marketing', label: 'WhatsApp & SMS Marketing' },
+          { to: '/industries/ecommerce-brands', label: 'E-commerce Growth Agency' },
+        ],
+      },
+    }),
 
   s('whatsapp-sms-marketing','WhatsApp & SMS Marketing','Marketing & Growth',
     'Close deals where your\ncustomers already are.',
@@ -64,11 +123,29 @@ const extraServices = [
     ['WhatsApp Business API setup','Automated conversation flows','CRM integration','Broadcast campaign system','Performance dashboard'],
     'WhatsApp has 98% open rates in India. No other channel comes close. We turn this into a sales system — not a chat tool.',
     [{q:'Do I need WhatsApp Business API?',a:'For automation at scale, yes. We handle the full setup and approval process.'},{q:'Will it feel robotic?',a:'No. Our flows are designed to feel human. We use conditional logic and personalization.'},{q:'Can I broadcast messages?',a:'Yes. With proper opt-in, we set up targeted broadcast campaigns for promotions and updates.'},{q:'How does this integrate with my CRM?',a:'We connect WhatsApp to your CRM so every conversation is tracked and attributed.'},{q:'What about WhatsApp policy compliance?',a:'We build all flows within Meta\'s business messaging policies. No spam, no violations.'}],
-    ['lead-generation-funnels','crm-management','workflow-automations']),
+    ['lead-generation-funnels','crm-management','workflow-automations'],
+    {
+      metaTitle: 'WhatsApp Business & SMS Automation Agency | Creativals',
+      metaDesc: 'Automated WhatsApp Business API and SMS sales funnels with CRM sync, instant lead qualification & high-reply follow-ups worldwide.',
+      deepDive: {
+        heading: 'WhatsApp Business API & Automated Sales Follow-Up Systems',
+        intro: 'Phone calls go unanswered and emails land in promotions folders. We deploy compliant WhatsApp Business API qualification bots, instant brochure delivery, and CRM-tracked SMS fallbacks so every ad click receives a response within 10 seconds.',
+        blocks: [
+          { title: '10-Second Speed-to-Lead Triggers', body: 'Website enquiries, Meta Lead Ads, and Click-to-WhatsApp ads automatically launch guided qualification prompts before buyer intent cools down.' },
+          { title: 'Approved Utility & Carousel Templates', body: 'Structure Meta-approved fee brochures, clinic slot reminders, order updates, and abandoned checkout recovery messages without risking account bans.' },
+          { title: 'Live CRM Pipeline & Agent Handoff', body: 'Every reply logs directly into HubSpot or Zoho with source attribution, routing hot prospects straight to your human closer.' },
+        ],
+        links: [
+          { to: '/services/crm-management', label: 'CRM Setup & Pipeline Sync' },
+          { to: '/services/workflow-automations', label: 'n8n & Workflow Automation' },
+          { to: '/services/lead-generation-funnels', label: 'Lead Generation Funnels' },
+        ],
+      },
+    }),
 
   s('lead-generation-funnels','Lead Generation Funnels','Marketing & Growth',
-    'Stop losing leads.\nCapture them.',
-    'We build conversion funnels that qualify traffic and deliver sales-ready leads to your WhatsApp — automatically.',
+    'Full-funnel lead generation\nengineered to close.',
+    'End-to-end lead generation agency building high-converting landing pages, search/social ad funnels, and WhatsApp CRM automation that pre-qualify prospects worldwide.',
     [{value:'32%',label:'Avg Conversion Rate'},{value:'₹85',label:'Avg Cost Per Lead'},{value:'500+',label:'Leads Generated/Month'}],
     [{title:'No funnel',desc:'Sending ad traffic to homepage with no lead capture mechanism.'},{title:'Too many steps',desc:'Long forms and complicated processes that kill conversion rates.'},{title:'No qualification',desc:'Getting low-quality leads because there\'s no filtering.'}],
     'Traffic source → landing page → lead magnet → qualification → WhatsApp handoff.',
@@ -76,9 +153,28 @@ const extraServices = [
     [{name:'Education',result:'4x more enrolments'},{name:'Real Estate',result:'3x site visit bookings'},{name:'Professional Services',result:'5x qualified leads'}],
     [],
     ['Custom landing page design','Lead qualification system','WhatsApp auto-delivery','A/B testing','Weekly performance optimization'],
-    'Funnels work because they focus attention. One page, one offer, one action. We strip away everything that doesn\'t convert.',
-    [{q:'What conversion rate can I expect?',a:'Our funnels average 25-35% conversion rates. Some hit 45%+ depending on the offer and audience.'},{q:'Do you build the landing pages?',a:'Yes. We design, write, and develop every landing page from scratch.'},{q:'How do leads get delivered?',a:'Directly to your WhatsApp with a pre-filled message. Or into your CRM — your choice.'},{q:'Can you A/B test funnels?',a:'Yes. We run continuous split tests on headlines, CTAs, and offers to maximize conversion.'},{q:'What if my offer isn\'t strong enough?',a:'We help you craft the right offer during the audit. The offer is 80% of funnel success.'}],
-    ['paid-social-ads','landing-pages','conversion-optimization']),
+    'Funnels work because they focus attention. One page, one offer, one action — filtering tire-kickers so your sales team speaks only with qualified buyers.',
+    [{q:'What conversion rate can I expect?',a:'Our funnels average 25-35% conversion rates depending on the offer and audience.'},{q:'Do you build the landing pages?',a:'Yes. We design, write, and develop every landing page from scratch.'},{q:'How do leads get delivered?',a:'Directly to your WhatsApp with a pre-filled message, or into your CRM.'},{q:'Can you A/B test funnels?',a:'Yes. We run continuous split tests on headlines, CTAs, and offers to maximize conversion.'},{q:'What if my offer isn\'t strong enough?',a:'We help you craft the right offer during the audit. The offer is 80% of funnel success.'}],
+    ['paid-social-ads','landing-pages','conversion-optimization'],
+    {
+      metaTitle: 'B2B & Commercial Lead Generation Agency | Creativals',
+      metaDesc: 'Full-stack lead generation agency building qualified B2B & high-ticket funnels, fast landing pages, and automated CRM/WhatsApp follow-up systems.',
+      deepDive: {
+        heading: 'End-to-End Lead Generation Systems for B2B & High-Ticket Brands',
+        intro: 'Generating cheap unverified phone numbers wastes sales capacity. Creativals aligns targeted Google and Meta acquisition with conversion landing pages, budget filters, and instant CRM routing for regional and international sales teams.',
+        blocks: [
+          { title: 'Multi-Step Intent Qualification', body: 'Replace generic "Contact Us" forms with clean 2-step budget, location, and urgency qualifiers that raise sales close rates.' },
+          { title: 'Dedicated Offer & Vertical Funnels', body: 'Build custom high-speed funnels tailored to hospitals, luxury real estate, schools/colleges, and B2B decision-makers.' },
+          { title: 'Instant WhatsApp & CRM Speed-to-Lead', body: 'Automated WhatsApp brochure/booking confirmations arrive in under 10 seconds while every lead logs directly into Zoho or HubSpot.' },
+          { title: 'Closed-Loop Attribution', body: 'Track every cost-per-qualified-lead and WhatsApp click cleanly inside GA4 rather than guessing which campaign worked.' },
+        ],
+        links: [
+          { to: '/industries/schools-colleges', label: 'Education & Admission Funnels' },
+          { to: '/industries/real-estate', label: 'Real Estate Site Visit Funnels' },
+          { to: '/services/crm-management', label: 'CRM Pipeline Setup' },
+        ],
+      },
+    }),
 
   s('conversion-optimization','Conversion Optimization','Marketing & Growth',
     'You don\'t need more traffic.\nYou need more conversions.',
@@ -92,7 +188,26 @@ const extraServices = [
     ['Full conversion audit report','Heatmap & session recording analysis','A/B testing program','CTA optimization','Monthly CRO report'],
     'Most websites convert at 1-2%. Every percentage point increase means significantly more revenue from the same traffic. CRO is the highest-leverage activity in digital marketing.',
     [{q:'How quickly will I see results?',a:'First A/B test results within 14 days. Meaningful lifts within 30-60 days.'},{q:'What tools do you use?',a:'Hotjar for heatmaps, Google Optimize or VWO for A/B testing, GA4 for analytics.'},{q:'Do I need a lot of traffic for CRO?',a:'We need at least 1,000 monthly visitors for statistically significant tests.'},{q:'What gets tested?',a:'Headlines, CTAs, form length, page layout, trust signals, pricing display — anything that impacts conversion.'},{q:'Is this a one-time fix?',a:'No. CRO is an ongoing optimization loop. We continuously test and improve.'}],
-    ['landing-pages','lead-generation-funnels','google-ads-ppc']),
+    ['landing-pages','lead-generation-funnels','google-ads-ppc'],
+    {
+      metaTitle: 'Conversion Rate Optimization (CRO) Agency | Creativals',
+      metaDesc: 'Conversion rate optimization agency driving measurable lift across A/B testing, heatmaps, and mobile landing page UX for higher acquisition ROI.',
+      deepDive: {
+        heading: 'Conversion Optimization That Multiplies Paid & Organic Lead Yield',
+        intro: 'Raising ad spend without fixing mobile form friction and page hierarchy wastes budget. Our CRO sprint uncovers exactly where qualified buyers drop off across desktop and mobile journeys.',
+        blocks: [
+          { title: 'GA4 Funnel & Heatmap Diagnostics', body: 'Map scroll depth, form abandonment, and CTA hesitation points across high-traffic landing and service pages.' },
+          { title: 'Above-the-Fold Value Clarity', body: 'Rewrite headline hooks, proof strips, and primary CTAs so visitors grasp your core offer within 5 seconds.' },
+          { title: 'Friction-Free WhatsApp & Form UX', body: 'Balance qualified form fields with instant WhatsApp routing while tracking every micro-conversion accurately in GA4.' },
+          { title: 'Structured Split-Test Cadence', body: 'Ship disciplined 14-day experiments across layout, pricing framing, and social proof backed by statistical rigor.' },
+        ],
+        links: [
+          { to: '/services/landing-pages', label: 'High-Converting Landing Pages' },
+          { to: '/services/lead-generation-funnels', label: 'Lead Generation Funnels' },
+          { to: '/digital-marketing-agency-hyderabad', label: 'Digital Marketing Agency Hyderabad' },
+        ],
+      },
+    }),
 
   s('influencer-partnerships','Influencer Partnerships','Marketing & Growth',
     'Real influence.\nReal customers.',
@@ -106,7 +221,25 @@ const extraServices = [
     ['Influencer research & vetting','Campaign strategy & briefs','Contract negotiation','Performance tracking setup','Monthly campaign report'],
     'Micro-influencers convert 6x better than mega-influencers. We find the right 10-20 creators who actually drive sales for your specific audience.',
     [{q:'What size influencers do you work with?',a:'Primarily micro (10K-100K) and nano (1K-10K) — they have the highest engagement and trust.'},{q:'How do you track ROI?',a:'Unique discount codes, UTM links, and dedicated landing pages per influencer.'},{q:'Which platforms?',a:'Instagram, YouTube, and increasingly LinkedIn for B2B.'},{q:'How much should I budget?',a:'Starting at ₹50,000/month for micro-influencer campaigns. We recommend 3-month minimum commitments.'},{q:'Do you handle outreach?',a:'Yes. We manage the entire process — research, outreach, negotiation, briefing, and reporting.'}],
-    ['social-media-management','paid-social-ads','short-form-content']),
+    ['social-media-management','paid-social-ads','short-form-content'],
+    {
+      metaTitle: 'Influencer & Creator Marketing Agency | Creativals',
+      metaDesc: 'Micro-influencer and creator marketing with audience vetting, UTM and promo attribution, and high-ROAS Reels campaigns for D2C and consumer brands.',
+      deepDive: {
+        heading: 'Attribution-Tracked Micro-Influencer & Creator Campaigns',
+        intro: 'Sponsoring accounts solely by follower count wastes budget on low-intent impressions. We vet creators on real audience geography, engagement authenticity, and hook delivery — then license winning creator reels directly into paid Meta spark/whitelisting ads.',
+        blocks: [
+          { title: 'Audience Quality & Geo Vetting', body: 'Screen creator engagement ratios, comment sentiment, and regional or international audience overlap before signing deliverables.' },
+          { title: 'Conversion Briefs & Whitelisting Rights', body: 'Script authentic product demos with tracked promo codes, UTM links, and paid-media usage rights so top creator reels scale beyond organic reach.' },
+          { title: 'Creator-to-Conversion Reporting', body: 'Measure clicks, landed cost per enquiry, and cohort sales directly in GA4 rather than guessing from screenshot views.' },
+        ],
+        links: [
+          { to: '/services/paid-social-ads', label: 'Meta Ads Whitelisting' },
+          { to: '/services/short-form-content', label: 'Short-Form Video Production' },
+          { to: '/industries/ecommerce-brands', label: 'D2C & E-commerce Growth' },
+        ],
+      },
+    }),
 ];
 
 export default extraServices;

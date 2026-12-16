@@ -43,13 +43,24 @@ function readAppSource() {
   return fs.readFileSync(path.join(__dirname, '../src/App.jsx'), 'utf8');
 }
 
-// Component name -> source file, parsed from App.jsx's eager and lazy imports.
+// Component name -> source file, parsed from App.jsx and routeLoaders.js.
 function getComponentFiles(appSource) {
   const map = {};
   for (const m of appSource.matchAll(/import\s+(\w+)\s+from\s+'\.\/(pages\/[\w-]+)'/g))
     map[m[1]] = `src/${m[2]}.jsx`;
   for (const m of appSource.matchAll(/const\s+(\w+)\s*=\s*lazy\(\(\)\s*=>\s*import\('\.\/(pages\/[\w-]+)'\)\)/g))
     map[m[1]] = `src/${m[2]}.jsx`;
+  try {
+    const loadersSource = fs.readFileSync(path.join(__dirname, '../src/routeLoaders.js'), 'utf8');
+    const fnToFile = {};
+    for (const m of loadersSource.matchAll(/export\s+const\s+(load\w+)\s*=\s*\(\)\s*=>\s*import\('\.\/(pages\/[\w-]+)'\)/g))
+      fnToFile[m[1]] = `src/${m[2]}.jsx`;
+    for (const m of loadersSource.matchAll(/(\w+)\s*:\s*(load\w+)/g)) {
+      if (fnToFile[m[2]]) map[m[1]] = fnToFile[m[2]];
+    }
+  } catch {
+    /* ignore if routeLoaders.js absent */
+  }
   return map;
 }
 

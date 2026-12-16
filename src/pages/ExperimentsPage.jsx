@@ -10,6 +10,7 @@ const ExperimentsPage = () => {
   useSEO({
     title: 'Growth Experiments | Internal Testing | Creativals',
     description: 'We don\'t guess. We test. Read about our active marketing experiments, A/B testing methodologies, and conversion insights.',
+    noindex: true,
   });
 
   return (

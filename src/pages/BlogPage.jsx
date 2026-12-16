@@ -1,83 +1,19 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
+import { getAllArticles } from '../data/blogArticles';
+import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
 
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
-
-const CATEGORIES = ['All', 'App Development', 'Web Engineering', 'E-Commerce', 'SEO & Local', 'Web Portals'];
-
-const ARTICLES = [
-  {
-    id: 1,
-    slug: 'app-development-companies-hyderabad-guide',
-    title: 'App Development Companies in Hyderabad: 2026 Architecture & Cost Guide',
-    excerpt: 'A comprehensive breakdown of native vs cross-platform React Native development, backend API scalability, and true cost estimates for Hyderabad businesses.',
-    category: 'App Development',
-    readTime: '6 min read',
-    date: 'August 2026',
-    featured: true,
-    tag: 'FEATURED GUIDE',
-  },
-  {
-    id: 2,
-    slug: 'custom-web-development-vs-templates',
-    title: 'Custom Web Development vs Templates: What Actually Scales in 2026?',
-    excerpt: 'Why pre-made themes cost more in lost conversions and slow load times than building clean, conversion-engineered custom websites.',
-    category: 'Web Engineering',
-    readTime: '5 min read',
-    date: 'August 2026',
-    featured: false,
-  },
-  {
-    id: 3,
-    slug: 'shopify-vs-woocommerce-conversion-breakdown',
-    title: 'Shopify vs WooCommerce: The High-Volume Conversion Playbook',
-    excerpt: 'Comparing cart recovery flows, Indian payment gateway integrations (Razorpay, COD verification), and mobile checkout speeds.',
-    category: 'E-Commerce',
-    readTime: '7 min read',
-    date: 'July 2026',
-    featured: false,
-  },
-  {
-    id: 4,
-    slug: 'ranking-local-commercial-keywords-hyderabad',
-    title: 'How to Rank #1 for Commercial Local Keywords in Hyderabad',
-    excerpt: 'Step-by-step strategy on localized JSON-LD schema, cluster hub architecture, and Core Web Vitals optimization.',
-    category: 'SEO & Local',
-    readTime: '8 min read',
-    date: 'July 2026',
-    featured: false,
-  },
-  {
-    id: 5,
-    slug: 'enterprise-web-portal-architecture',
-    title: 'Enterprise Web Portals: Security, Concurrency & Matching Engines',
-    excerpt: 'How we build high-concurrency matrimonial, travel, and B2B portals with role-based access control and instant search.',
-    category: 'Web Portals',
-    readTime: '6 min read',
-    date: 'June 2026',
-    featured: false,
-  },
-  {
-    id: 6,
-    slug: 'speed-and-conversion-flaws-mobile-traffic',
-    title: '5 Speed & UX Flaws Killing Mobile Web Conversions (And Fixes)',
-    excerpt: 'Over 60% of traffic in India is mobile. Fix these 5 critical load and layout bugs to instantly improve lead quality.',
-    category: 'Web Engineering',
-    readTime: '4 min read',
-    date: 'June 2026',
-    featured: false,
-  },
-];
+const ARTICLES = getAllArticles();
+const CATEGORIES = ['All', ...new Set(ARTICLES.map((a) => a.category))];
 
 const BlogPage = () => {
   const [activeCategory, setActiveCategory] = useState('All');
 
   useSEO({
-    title: 'App Development & Playbooks Hyderabad | Creativals',
-    description: 'Growth guides, web engineering insights & app development breakdowns from Hyderabad\'s top digital execution agency.',
-    keywords: 'app development companies in hyderabad, app developers in hyderabad, designers in hyderabad, web development blog hyderabad, software services agency hyderabad',
+    title: 'Digital Marketing, Web Dev & SEO Blog | Creativals',
+    description: 'Engineering, SEO, custom WordPress, Shopify conversion, and AI growth playbooks from Creativals — serving global brands and India markets.',
+    keywords: 'digital marketing blog, technical seo guides, custom web development blog, shopify vs woocommerce, hyderabad seo guides',
   });
 
   const filteredArticles = activeCategory === 'All' 
@@ -91,21 +27,21 @@ const BlogPage = () => {
       {/* 1. HERO SECTION — Dark Ink */}
       <section style={{ background: '#17151A', color: '#F4F2EC', borderBottom: '4px solid #17151A' }}>
         <div className="cx-wrap cx-section">
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 28 })}>
               <span className="cx-dot" />
               Creativals Insights & Playbooks
             </div>
           </Reveal>
-          <Reveal delay={60}>
+          <Reveal immediate>
             <h1 className="cx-display cx-h1" style={{ marginBottom: 28, maxWidth: 840 }}>
               Engineering,<br />
               <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>growth & code.</span>
             </h1>
           </Reveal>
-          <Reveal delay={140}>
+          <Reveal immediate>
             <p style={{ margin: 0, maxWidth: 620, fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.85)' }}>
-              Deep-dive technical guides on app development in Hyderabad, custom web architecture, e-commerce conversion engines, and local SEO domination.
+              Deep-dive technical guides on global and local SEO, custom WordPress and web architecture, e-commerce conversion engines, and AI automation workflows.
             </p>
           </Reveal>
         </div>
@@ -120,8 +56,8 @@ const BlogPage = () => {
               <Reveal delay={60}>
                 <div>
                   <div style={{ display: 'flex', gap: 12, alignItems: 'center', marginBottom: 16 }}>
-                    <span className="cx-tag cx-tag-ink">{featuredPost.tag}</span>
-                    <span style={mono({ fontSize: 12, fontWeight: 700 })}>{featuredPost.readTime} · {featuredPost.date}</span>
+                    <span className="cx-tag cx-tag-ink">{featuredPost.tag || 'FEATURED GUIDE'}</span>
+                    <span style={mono({ fontSize: 12, fontWeight: 700 })}>{`${featuredPost.readTime} · ${featuredPost.dateDisplay || featuredPost.date}`}</span>
                   </div>
                   <h2 className="cx-display cx-h2" style={{ marginBottom: 20, color: '#17151A' }}>
                     {featuredPost.title}
@@ -196,7 +132,7 @@ const BlogPage = () => {
                     boxSizing: 'border-box',
                     display: 'flex',
                     flexDirection: 'column',
-                    justify: 'space-between',
+                    justifyContent: 'space-between',
                     background: '#FFFFFF',
                     border: '2px solid #17151A',
                     borderRadius: 16,
@@ -251,9 +187,20 @@ const BlogPage = () => {
             </p>
           </Reveal>
           <Reveal delay={200}>
-            <a href={waLink('Hi! I visited your blog and want to consult on a web/app development project.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
-              Get Free Growth Audit →
-            </a>
+            <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18 }}>
+              <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap', justifyContent: 'center' }}>
+                <a href={waLink('Hi! I visited your blog and want to consult on a web/app development project.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
+                  Get Free Growth Audit →
+                </a>
+                <Link to="/services" className="cx-btn cx-btn-lg cx-btn-outline-cream">Explore All 34 Services →</Link>
+                <Link to="/pricing" className="cx-btn cx-btn-lg cx-btn-outline-cream">Compare Pricing Plans →</Link>
+              </div>
+              <div style={{ display: 'flex', gap: 18, flexWrap: 'wrap', justifyContent: 'center', fontSize: 13.5 }}>
+                <Link to="/digital-marketing-agency-hyderabad" style={{ color: '#FFD84D', textDecoration: 'underline', textUnderlineOffset: 3 }}>Digital Marketing Agency Hyderabad</Link>
+                <Link to="/seo-company-hyderabad" style={{ color: '#FFD84D', textDecoration: 'underline', textUnderlineOffset: 3 }}>SEO Company Hyderabad</Link>
+                <Link to="/website-development-company-hyderabad" style={{ color: '#FFD84D', textDecoration: 'underline', textUnderlineOffset: 3 }}>Web Development Hyderabad</Link>
+              </div>
+            </div>
           </Reveal>
         </div>
       </section>

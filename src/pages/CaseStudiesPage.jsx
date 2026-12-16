@@ -1,8 +1,6 @@
 import React, { useState } from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
 
 const CASES = [
   {
@@ -95,7 +93,7 @@ const TAGS = ['All', 'Hotels', 'Food', 'Education', 'Auto'];
 
 const KEY_NUMBERS = [
   { v: '160+', l: 'Businesses Scaled' },
-  { v: '50M+', l: 'Combined Views' },
+  { v: '500M+', l: 'Combined Views' },
   { v: '22+', l: 'Industries' },
   { v: '7', l: 'Countries' },
 ];
@@ -103,7 +101,7 @@ const KEY_NUMBERS = [
 const THEMES = {
   indigo: { bg: '#4F46E5', fg: '#F4F2EC', accent: '#FFD84D', body: 'rgba(244,242,236,.8)', dim: 'rgba(244,242,236,.65)', line: 'rgba(244,242,236,.3)', blockBg: 'rgba(23,21,26,.22)', border: 'none' },
   ink: { bg: '#17151A', fg: '#F4F2EC', accent: '#FFD84D', body: 'rgba(244,242,236,.8)', dim: 'rgba(244,242,236,.65)', line: 'rgba(244,242,236,.3)', blockBg: 'rgba(244,242,236,.06)', border: 'none' },
-  white: { bg: '#FFFFFF', fg: '#17151A', accent: '#4F46E5', body: 'rgba(23,21,26,.72)', dim: 'rgba(23,21,26,.55)', line: 'rgba(23,21,26,.25)', blockBg: '#F4F2EC', border: '2px solid #17151A' },
+  white: { bg: '#FFFFFF', fg: '#17151A', accent: '#4F46E5', body: 'rgba(23,21,26,.78)', dim: 'rgba(23,21,26,.78)', line: 'rgba(23,21,26,.25)', blockBg: '#F4F2EC', border: '2px solid #17151A' },
 };
 
 function CaseCard({ cs, theme, index }) {
@@ -113,7 +111,7 @@ function CaseCard({ cs, theme, index }) {
       <article style={{ background: t.bg, color: t.fg, border: t.border, borderRadius: 18, padding: 'clamp(28px, 4vw, 48px)', boxSizing: 'border-box' }}>
         {/* meta row */}
         <div style={mono({ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, flexWrap: 'wrap', fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: t.dim, marginBottom: 26 })}>
-          <span>Case file {String(index + 1).padStart(2, '0')} · {cs.industry}</span>
+          <span>{`Case file ${String(index + 1).padStart(2, '0')} · ${cs.industry}`}</span>
           <span className={theme === 'white' ? 'cx-tag cx-tag-indigo' : 'cx-tag cx-tag-yellow'}>{cs.tag}</span>
         </div>
 
@@ -143,12 +141,12 @@ function CaseCard({ cs, theme, index }) {
         </div>
 
         {/* what we did */}
-        <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: t.dim, marginBottom: 14 })}>What we did</div>
-        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginBottom: 32 }}>
+        <h4 style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: t.dim, margin: '0 0 14px' })}>What we did</h4>
+        <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 32px', display: 'flex', gap: 10, flexWrap: 'wrap' }}>
           {cs.what_we_did.map((w) => (
-            <span key={w} style={mono({ fontSize: 11, letterSpacing: '.05em', textTransform: 'uppercase', border: `1px solid ${t.line}`, borderRadius: 999, padding: '7px 13px' })}>{w}</span>
+            <li key={w} style={mono({ fontSize: 11, letterSpacing: '.05em', textTransform: 'uppercase', border: `1px solid ${t.line}`, borderRadius: 999, padding: '7px 13px' })}>{w}</li>
           ))}
-        </div>
+        </ul>
 
         <a
           href={waLink(`Hi! I want similar results for my business like you did for ${cs.client}.`)}
@@ -167,9 +165,9 @@ const CaseStudiesPage = () => {
   const [activeTag, setActiveTag] = useState('All');
 
   useSEO({
-    title: 'Marketing Case Studies in Hyderabad | Creativals',
-    description: 'View our proven marketing results. See how Creativals helps Hyderabad businesses and global brands achieve 300%+ ROI with predictable growth engines.',
-    keywords: 'marketing case studies, marketing results hyderabad, best marketing agency in hyderabad case studies',
+    title: 'Digital Marketing & Web Case Studies | Creativals',
+    description: 'Proven digital marketing and web results across hospitality, automotive, education & commerce helping Indian and global brands scale revenue.',
+    keywords: 'digital marketing case studies, client growth results, hospitality marketing roi, automotive lead generation case study',
   });
 
   const filtered = activeTag === 'All' ? CASES : CASES.filter((c) => c.tag === activeTag);
@@ -180,32 +178,32 @@ const CaseStudiesPage = () => {
       {/* ── HERO — indigo ──────────────────────────────────────── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 12, fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', marginBottom: 30 })}>
               <span className="cx-dot" /> Real numbers · Real businesses
             </div>
           </Reveal>
-          <Reveal delay={60}>
+          <Reveal immediate>
             <h1 className="cx-display cx-h1" style={{ marginBottom: 28 }}>
               Proof, not promises.<br />
               <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>Results that speak.</span>
             </h1>
           </Reveal>
-          <Reveal delay={140}>
-            <p className="cx-lead cx-lead-light" style={{ maxWidth: 620, color: 'rgba(244,242,236,.75)', marginBottom: 54 }}>
+          <Reveal immediate>
+            <p className="cx-lead cx-lead-light" style={{ maxWidth: 620, marginBottom: 54 }}>
               We don't hide behind vague claims. These are the real businesses, real challenges, and real
               numbers from our work. No exaggeration. No borrowed credibility.
             </p>
           </Reveal>
-          <Reveal delay={200}>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: 26, borderTop: '1px solid rgba(244,242,236,.3)', paddingTop: 40 }}>
+          <Reveal immediate>
+            <ul style={{ listStyle: 'none', padding: '40px 0 0', margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: 26, borderTop: '1px solid rgba(244,242,236,.3)' }}>
               {KEY_NUMBERS.map((s) => (
-                <div key={s.l}>
+                <li key={s.l}>
                   <div style={{ fontWeight: 900, fontStretch: '120%', fontSize: 'clamp(34px,4vw,52px)', lineHeight: 1, color: '#FFD84D' }}>{s.v}</div>
                   <div style={mono({ fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', opacity: .75, marginTop: 10 })}>{s.l}</div>
-                </div>
+                </li>
               ))}
-            </div>
+            </ul>
           </Reveal>
         </div>
       </section>

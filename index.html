@@ -2,19 +2,43 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#4F46E5" />
-    <meta name="description" content="Creativals builds growth systems — ads, landing pages, CRM, and 24/7 WhatsApp follow-up — that turn strangers into revenue. 160+ clients across 7 countries. Guaranteed, or your money back." />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Creativals — More Customers. Less Guessing." />
-    <meta property="og:description" content="We don't run ads. We build growth systems that turn strangers into revenue. Guaranteed, or your money back." />
     <link rel="preload" href="/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/archivo-var-italic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/ibm-plex-mono-600.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin />
-    <title>Creativals — More Customers. Less Guessing.</title>
+    <meta name="description" content="Creativals is a global digital marketing and web agency building SEO, paid ads, custom websites, and automation systems that convert visitors into leads." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Global Digital Marketing &amp; Web Agency | Creativals" />
+    <meta property="og:description" content="Creativals is a global digital marketing and web agency building SEO, paid ads, custom websites, and automation systems that convert visitors into leads." />
+    <title>Global Digital Marketing &amp; Web Agency | Creativals</title>
+    <!-- Google tag (gtag.js) - deferred until interaction or post-load to avoid hydration TBT -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      (function(){
+        var loaded = false;
+        function loadGtm() {
+          if (loaded) return;
+          loaded = true;
+          if (document.querySelector('script[src*="googletagmanager.com/gtm.js"]')) return;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-M6FJ68LD';
+          document.head.appendChild(s);
+        }
+        ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function(ev) {
+          window.addEventListener(ev, loadGtm, { once: true, passive: true });
+        });
+        window.addEventListener('load', function() {
+          setTimeout(loadGtm, 800);
+        }, { once: true });
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -42,7 +42,7 @@ const FinalCTA = () => {
             </Reveal>
             <Reveal delay={200}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 16, marginTop: 38, flexWrap: 'wrap' }}>
-                <a href={WA_INDIA} target="_blank" rel="noreferrer" className="cx-btn cx-btn-yellow" style={{ padding: '21px 34px', fontSize: 14 }}>
+                <a href={WA_INDIA} target="_blank" rel="noreferrer" data-track-location="final_cta" className="cx-btn cx-btn-yellow" style={{ padding: '21px 34px', fontSize: 14 }}>
                   Claim Free Brand Audit →
                 </a>
                 <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .75 })}>100% FREE · 30-MIN CALL</span>
@@ -50,7 +50,7 @@ const FinalCTA = () => {
             </Reveal>
           </div>
           <Reveal delay={100} className="cx-hide-md">
-            <SpinBadge text="FREE AUDIT · NO CONTRACTS · FREE AUDIT · " size={150} inset={45} style={{ marginTop: 20 }} />
+            <SpinBadge text="FREE AUDIT · NO CONTRACTS · FREE AUDIT · " size={150} inset={45} style={{ marginTop: 20 }} trackLocation="final_cta_spin_badge" />
           </Reveal>
         </div>
 

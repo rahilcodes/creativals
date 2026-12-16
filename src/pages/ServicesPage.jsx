@@ -1,9 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, WA_INDIA } from '../components/ui/primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { faqSchema } from '../config/schema';
+import { Reveal, SecNum, WA_INDIA, mono } from '../components/ui/primitives';
 
 /* Same slug/title mapping as the Navbar services mega-menu */
 const SERVICE_COLS = [
@@ -64,14 +63,38 @@ const SERVICE_COLS = [
   },
 ];
 
+const SERVICES_FAQS = [
+  {
+    q: 'Do you build both websites and digital marketing campaigns under one roof?',
+    a: 'Yes. Across 34 growth systems we combine custom React, WordPress (300+ client builds), Shopify, and WooCommerce engineering with technical SEO, Google Ads, Paid Social, and WhatsApp/CRM automation so traffic never lands on slow or disconnected pages.',
+  },
+  {
+    q: 'Do you serve international clients alongside Indian businesses?',
+    a: 'Yes. While our headquarters operates out of Kondapur, Hyderabad, Creativals is a global digital agency partnering with clients across India (Hyderabad, Bengaluru, Mumbai, Delhi, Chennai) and international markets including the USA, UK, Canada, UAE, Malaysia, and Australia.',
+  },
+  {
+    q: 'Can businesses hire Creativals for individual services or full retainers?',
+    a: 'Both. You can start with a targeted web development, SEO, or Google Ads scope or engage our team on a monthly Growth System retainer (starting at ₹25,000/month Starter System and ₹55,000/month Growth Engine, plus custom international retainers).',
+  },
+  {
+    q: 'How long before SEO and paid campaigns produce measurable outcomes?',
+    a: 'Google Ads, Meta Ads, and landing-page conversion systems generally capture initial enquiries within 7–14 days of launch. Organic SEO compounds over 3–6 months through technical speed fixes, keyword-mapped landing pages, internal link architecture, and authoritative citations.',
+  },
+  {
+    q: 'Are there long-term lock-in contracts?',
+    a: 'No. Monthly growth retainers operate month-to-month with transparent weekly execution tracking across Google Search Console, GA4, and CRM enquiry volume.',
+  },
+];
+
+const SERVICES_SCHEMA = [faqSchema(SERVICES_FAQS)].filter(Boolean);
+
 const ServicesPage = () => {
   useSEO({
-    title: 'Digital Marketing Services in Hyderabad | Creativals',
-    description: 'From local SEO to paid ads and web development, explore the premium digital marketing services we offer to scale Hyderabad businesses profitably.',
-    keywords: 'digital marketing services hyderabad, seo services hyderabad, paid ads hyderabad, web development company hyderabad',
-    // No inline schema — Service schema belongs to the individual service
-    // pages (built from src/config/schema.js); this listing page carries
-    // BreadcrumbList via PageLayout.
+    title: 'Digital Marketing, Web & AI Growth Services | Creativals',
+    description: 'Explore 34 full-stack digital marketing, SEO, WordPress, Shopify, paid ads, and AI automation systems engineered for global and Indian businesses.',
+    keywords: 'digital marketing services, seo agency, wordpress development agency, shopify development, custom websites, ai workflow automation',
+    ogLocale: 'en_US',
+    schema: SERVICES_SCHEMA,
   });
 
   return (
@@ -79,27 +102,27 @@ const ServicesPage = () => {
       {/* ── HERO — indigo ─────────────────────────────────────── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '8px 16px', marginBottom: 30 })}>
-              <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />30+ Systems. One Team.
+              <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />34 Growth Systems · Global Delivery · Hyderabad HQ
             </div>
           </Reveal>
-          <Reveal delay={60}>
+          <Reveal immediate>
             <h1 className="cx-display cx-h1" style={{ marginBottom: 28 }}>
-              We don't offer services.<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>We build growth systems.</span>
+              Full-stack marketing<br />
+              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>&amp; web growth systems.</span>
             </h1>
           </Reveal>
-          <Reveal delay={140}>
+          <Reveal immediate>
             <p className="cx-lead cx-lead-light" style={{ maxWidth: 640, marginBottom: 38 }}>
-              Every capability below is designed to work as part of a connected system — not as a standalone
-              campaign. Traffic. Conversion. Closing. That's the loop.
+              Full-stack digital marketing and engineering systems — SEO, Google Ads, social media, custom websites,
+              WordPress, Shopify, and AI automations built to convert traffic into qualified leads worldwide.
             </p>
           </Reveal>
-          <Reveal delay={200}>
+          <Reveal immediate>
             <div style={{ display: 'flex', alignItems: 'center', gap: 24, flexWrap: 'wrap' }}>
               <a href={WA_INDIA} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">Get a Free System Audit →</a>
-              <span style={mono({ fontSize: 12, letterSpacing: '.1em', textTransform: 'uppercase', opacity: .75 })}>
+              <span style={mono({ fontSize: 12, letterSpacing: '.1em', textTransform: 'uppercase', opacity: .94 })}>
                 Traffic → Conversion → Closing
               </span>
             </div>
@@ -107,7 +130,7 @@ const ServicesPage = () => {
         </div>
       </section>
 
-      {/* ── ALL 30 SYSTEMS — cream ────────────────────────────── */}
+      {/* ── ALL 34 SYSTEMS — cream ────────────────────────────── */}
       <section style={{ background: '#F4F2EC', color: '#17151A' }}>
         <div className="cx-wrap cx-section">
           {SERVICE_COLS.map((col, ci) => (
@@ -138,6 +161,167 @@ const ServicesPage = () => {
               </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* ── 04 CONNECTED SYSTEM ARCHITECTURE — white ─────────────── */}
+      <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '1px solid rgba(23,21,26,.12)' }}>
+        <div className="cx-wrap cx-section">
+          <Reveal><SecNum n="04" label="How systems plug together" /></Reveal>
+          <Reveal delay={60}>
+            <h2 className="cx-display cx-h2" style={{ marginBottom: 20, maxWidth: 920 }}>
+              Built as one revenue stack.<br />
+              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Zero vendor gaps.</span>
+            </h2>
+          </Reveal>
+          <Reveal delay={100}>
+            <p className="cx-lead" style={{ maxWidth: 740, marginBottom: 42 }}>
+              {'Running isolated campaigns rarely compounds. From our Kondapur, Hyderabad HQ, we partner with global brands across the US, UK, Canada, UAE, and Australia as well as regional companies via our dedicated '}
+              <Link to="/digital-marketing-agency-hyderabad" style={{ color: '#4F46E5', fontWeight: 700 }}>
+                Hyderabad digital marketing
+              </Link>
+              {', '}
+              <Link to="/seo-company-hyderabad" style={{ color: '#4F46E5', fontWeight: 700 }}>
+                Hyderabad SEO
+              </Link>
+              {', and '}
+              <Link to="/website-development-company-hyderabad" style={{ color: '#4F46E5', fontWeight: 700 }}>
+                Hyderabad website development
+              </Link>
+              {' pages. Every layer connects cleanly into the next:'}
+            </p>
+          </Reveal>
+
+          <div className="cx-grid3" style={{ gap: 24 }}>
+            <Reveal delay={40}>
+              <div className="cx-card" style={{ background: '#F4F2EC', height: '100%', boxSizing: 'border-box' }}>
+                <h3 style={{ fontSize: 20, fontWeight: 800, margin: '0 0 12px' }}>01 · Demand &amp; Search Capture</h3>
+                <p style={{ margin: '0 0 18px', fontSize: 15, lineHeight: 1.65, color: 'rgba(23,21,26,.78)' }}>
+                  {'Pair compounding '}
+                  <Link to="/services/search-engine-optimization" style={{ color: '#4F46E5', fontWeight: 600 }}>SEO services</Link>
+                  {' and '}
+                  <Link to="/services/local-maps-gbp" style={{ color: '#4F46E5', fontWeight: 600 }}>Local Maps visibility</Link>
+                  {' with high-intent '}
+                  <Link to="/services/google-ads-ppc" style={{ color: '#4F46E5', fontWeight: 600 }}>Google Ads</Link>
+                  {' and '}
+                  <Link to="/services/social-media-management" style={{ color: '#4F46E5', fontWeight: 600 }}>social media systems</Link>
+                  {' so buyers find you at every stage.'}
+                </p>
+              </div>
+            </Reveal>
+            <Reveal delay={100}>
+              <div className="cx-card" style={{ background: '#F4F2EC', height: '100%', boxSizing: 'border-box' }}>
+                <h3 style={{ fontSize: 20, fontWeight: 800, margin: '0 0 12px' }}>02 · High-Speed Web &amp; Storefronts</h3>
+                <p style={{ margin: '0 0 18px', fontSize: 15, lineHeight: 1.65, color: 'rgba(23,21,26,.78)' }}>
+                  {'Backed by 300+ '}
+                  <Link to="/services/wordpress-development" style={{ color: '#4F46E5', fontWeight: 600 }}>WordPress</Link>
+                  {', '}
+                  <Link to="/services/shopify-development" style={{ color: '#4F46E5', fontWeight: 600 }}>Shopify</Link>
+                  {', and '}
+                  <Link to="/services/custom-websites" style={{ color: '#4F46E5', fontWeight: 600 }}>custom web engineering</Link>
+                  {' builds optimized for Core Web Vitals, mobile UX, and instant GA4 attribution.'}
+                </p>
+              </div>
+            </Reveal>
+            <Reveal delay={160}>
+              <div className="cx-card" style={{ background: '#F4F2EC', height: '100%', boxSizing: 'border-box' }}>
+                <h3 style={{ fontSize: 20, fontWeight: 800, margin: '0 0 12px' }}>03 · CRM, Retention &amp; AI</h3>
+                <p style={{ margin: '0 0 18px', fontSize: 15, lineHeight: 1.65, color: 'rgba(23,21,26,.78)' }}>
+                  {'Connect every form and ad click directly into '}
+                  <Link to="/services/crm-management" style={{ color: '#4F46E5', fontWeight: 600 }}>CRM pipelines</Link>
+                  {', '}
+                  <Link to="/services/ai-chatbots" style={{ color: '#4F46E5', fontWeight: 600 }}>AI chatbots</Link>
+                  {', and '}
+                  <Link to="/services/workflow-automations" style={{ color: '#4F46E5', fontWeight: 600 }}>workflow automations</Link>
+                  {' — backed by transparent packages on our '}
+                  <Link to="/pricing" style={{ color: '#4F46E5', fontWeight: 600 }}>pricing page</Link>
+                  {'.'}
+                </p>
+              </div>
+            </Reveal>
+          </div>
+
+          <Reveal delay={180}>
+            <div style={{ marginTop: 48, paddingTop: 38, borderTop: '1px solid rgba(23,21,26,.12)' }}>
+              <div style={mono({ fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 18 })}>
+                Recommended Engineering &amp; Growth Playbooks
+              </div>
+              <div className="cx-grid3" style={{ gap: 16 }}>
+                {[
+                  { to: '/blog/enterprise-web-portal-architecture', label: 'Web Portal Development Hyderabad', cat: 'Web Portals' },
+                  { to: '/blog/ranking-local-commercial-keywords-hyderabad', label: 'Commercial Local SEO Strategy', cat: 'SEO & Local' },
+                  { to: '/blog/custom-web-development-vs-templates', label: 'Custom Web Dev vs. Templates', cat: 'Web Engineering' },
+                  { to: '/blog/shopify-vs-woocommerce-conversion-breakdown', label: 'Shopify vs. WooCommerce Guide', cat: 'E-commerce' },
+                  { to: '/blog/speed-and-conversion-flaws-mobile-traffic', label: 'Mobile Speed & UX Fixes', cat: 'Conversion' },
+                  { to: '/blog/digital-marketing-pricing-hyderabad-2026', label: '2026 Agency Pricing & ROI', cat: 'Pricing Guide' },
+                ].map((guide) => (
+                  <Link
+                    key={guide.to}
+                    to={guide.to}
+                    className="cx-card"
+                    style={{
+                      background: '#F4F2EC',
+                      border: '2px solid #17151A',
+                      borderRadius: 14,
+                      padding: '18px 20px',
+                      textDecoration: 'none',
+                      color: '#17151A',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      justifyContent: 'space-between',
+                      gap: 10,
+                    }}
+                  >
+                    <span style={mono({ fontSize: 10.5, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', color: '#4F46E5' })}>
+                      {guide.cat}
+                    </span>
+                    <span style={{ fontWeight: 800, fontSize: 15.5, lineHeight: 1.35, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
+                      <span>{guide.label}</span>
+                      <span aria-hidden="true" style={{ fontWeight: 900, flex: 'none' }}>→</span>
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* ── 05 SERVICES FAQ — cream ───────────────────────────────── */}
+      <section style={{ background: '#F4F2EC', color: '#17151A', borderTop: '1px solid rgba(23,21,26,.12)' }}>
+        <div className="cx-wrap cx-section">
+          <div className="cx-grid-faq">
+            <div>
+              <Reveal><SecNum n="05" label="Common questions" /></Reveal>
+              <Reveal delay={60}>
+                <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
+                  Choosing the right<br />
+                  <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>growth system.</span>
+                </h2>
+              </Reveal>
+              <Reveal delay={120}>
+                <p className="cx-lead" style={{ marginBottom: 28 }}>
+                  Answers on scope, WordPress &amp; web delivery, monthly retainers, and how campaigns start producing enquiries.
+                </p>
+              </Reveal>
+              <Link to="/digital-marketing-agency-hyderabad" className="cx-btn cx-btn-outline-ink">
+                Explore Hyderabad Agency Hub →
+              </Link>
+            </div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+              {SERVICES_FAQS.map((f, i) => (
+                <Reveal key={f.q} delay={i * 50}>
+                  <details className="cx-faq" open={i === 0}>
+                    <summary>
+                      <h3>{f.q}</h3>
+                      <span className="plus">+</span>
+                    </summary>
+                    <p>{f.a}</p>
+                  </details>
+                </Reveal>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 

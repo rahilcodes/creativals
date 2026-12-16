@@ -16,7 +16,11 @@ const REPO_ROOT = path.join(__dirname, '..');
 const BASE_URL = 'https://creativals.com';
 
 // ── 1+2. Routes from the router, dynamic patterns expanded from data files ──
-const { routePaths, urls, errors } = getExpandedRoutes();
+const { routePaths, urls: allUrls, errors } = getExpandedRoutes();
+
+// Exclude noindex thin/teaser routes from sitemap.xml (still prerendered by prerender.js)
+const NOINDEX_ROUTES = new Set(['/products', '/experiments', '/playbooks', '/resources']);
+const urls = allUrls.filter(({ url }) => !NOINDEX_ROUTES.has(url));
 
 // ── Real <lastmod> from git: last commit touching the URL's source files. ────
 // Files with uncommitted changes count as modified today (they'll ship in the

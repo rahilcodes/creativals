@@ -6,7 +6,7 @@ const STEPS = [
   { n: '02', title: 'A page built to close', tag: 'Convert', body: 'Not a generic homepage — a focused landing page engineered to turn clicks into enquiries. A closer, not a brochure.' },
   { n: '03', title: 'CRM & lead tracking', tag: 'Capture', body: 'Every lead captured, tagged, and tracked automatically. Nothing falls through the cracks. Ever.' },
   { n: '04', title: '24/7 automation', tag: 'Nurture', body: 'Auto follow-up on WhatsApp & email. Your leads get nurtured around the clock — even the ones who enquire at 2 AM.' },
-  { n: '05', title: 'Revenue, not reports', tag: 'Close ₹', close: true, body: 'You receive warm, ready-to-buy leads — not traffic metrics that only look good in a PDF.' },
+  { n: '05', title: 'Revenue, not reports', tag: 'Close ROI', close: true, body: 'You receive warm, ready-to-buy leads — not traffic metrics that only look good in a PDF.' },
 ];
 
 const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
@@ -55,8 +55,8 @@ const SystemMethod = () => {
         </Reveal>
         <Reveal delay={120}>
           <p className="cx-lead cx-lead-light" style={{ margin: '0 0 64px', maxWidth: 560, color: 'rgba(244,242,236,.7)' }}>
-            A machine keeps working while you sleep. Here is the exact architecture we deploy for every client —
-            five parts, one outcome. Watch the lead travel as you scroll.
+            A growth system connects search and paid traffic, fast conversion pages, CRM tracking, and 24/7 automation
+            into five coordinated layers operating across timezones. Watch the lead travel as you scroll.
           </p>
         </Reveal>
 
@@ -89,8 +89,8 @@ const SystemMethod = () => {
 
         <Reveal>
           <div style={{ marginTop: 52, display: 'flex', alignItems: 'center', gap: 24, flexWrap: 'wrap' }}>
-            <a href={WA_INDIA} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-cream">Build this for my business →</a>
-            <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .55 })}>FREE AUDIT · NO COMMITMENT · REPLY IN 2 HRS</span>
+            <a href={WA_INDIA} target="_blank" rel="noreferrer" data-track-location="system_method" className="cx-btn cx-btn-lg cx-btn-cream">Build this for my business →</a>
+            <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .8 })}>FREE AUDIT · NO COMMITMENT · REPLY IN 2 HRS</span>
           </div>
         </Reveal>
       </div>

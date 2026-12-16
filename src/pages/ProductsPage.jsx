@@ -37,6 +37,7 @@ const ProductsPage = () => {
   useSEO({
     title: 'Our Internal Products & Tools | Creativals',
     description: 'We build proprietary software and internal tools to give our clients an unfair advantage. Explore our ecosystem of products.',
+    noindex: true,
   });
 
   return (

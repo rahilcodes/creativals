@@ -1,38 +1,38 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { getRelatedServices } from '../data/allServices';
+import { Reveal, SecNum, waLink, CALENDLY_URL, mono } from '../components/ui/primitives';
 
 const BlogArticleTemplate = ({ article, allArticles }) => {
   const related = (article.relatedSlugs || [])
     .map((s) => allArticles.find((a) => a.slug === s))
     .filter(Boolean);
+  const relatedServices = getRelatedServices(article.relatedServices || []);
 
   return (
     <>
       {/* ── HERO ─────────────────────────────────────────────────── */}
       <section style={{ background: '#17151A', color: '#F4F2EC', borderBottom: '4px solid #17151A' }}>
         <div className="cx-wrap cx-section">
-          <Reveal>
+          <Reveal immediate>
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap', marginBottom: 28 }}>
               <Link to="/blog" className="cx-flink" style={{ color: 'rgba(244,242,236,.6)', fontSize: 13 }}>← Back to Blog</Link>
               <span style={{ width: 4, height: 4, borderRadius: '50%', background: 'rgba(244,242,236,.3)' }} />
               <span className="cx-tag cx-tag-indigo">{article.category}</span>
             </div>
           </Reveal>
-          <Reveal delay={60}>
+          <Reveal immediate>
             <h1 className="cx-display cx-h2" style={{ marginBottom: 20, maxWidth: 820 }}>
               {article.title}
             </h1>
           </Reveal>
-          <Reveal delay={120}>
+          <Reveal immediate>
             <div style={mono({ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap', fontSize: 12, color: 'rgba(244,242,236,.6)' })}>
               <span>{article.dateDisplay}</span>
               <span style={{ width: 4, height: 4, borderRadius: '50%', background: 'rgba(244,242,236,.3)' }} />
               <span>{article.readTime}</span>
               <span style={{ width: 4, height: 4, borderRadius: '50%', background: 'rgba(244,242,236,.3)' }} />
-              <span>By Creativals</span>
+              <Link to="/mohammed-rahil-azeez" style={{ color: 'rgba(244,242,236,.9)', textDecoration: 'underline', textUnderlineOffset: 3 }}>By Mohammed Rahil Azeez</Link>
             </div>
           </Reveal>
         </div>
@@ -41,7 +41,7 @@ const BlogArticleTemplate = ({ article, allArticles }) => {
       {/* ── ARTICLE BODY ─────────────────────────────────────────── */}
       <section style={{ background: '#F4F2EC', color: '#17151A' }}>
         <div className="cx-wrap cx-section">
-          <div className="cx-article-layout" style={{ display: 'grid', gridTemplateColumns: '1fr', gap: 48, maxWidth: 820 }}>
+          <article className="cx-article-layout" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 48, maxWidth: 820 }}>
 
             {/* Table of Contents */}
             <Reveal>
@@ -76,7 +76,7 @@ const BlogArticleTemplate = ({ article, allArticles }) => {
             {/* Article Sections */}
             {article.sections.map((sec, i) => (
               <Reveal key={sec.id} delay={i * 60}>
-                <article id={sec.id} style={{ scrollMarginTop: 100 }}>
+                <section id={sec.id} style={{ scrollMarginTop: 100 }}>
                   <h2 style={{
                     fontSize: 'clamp(22px, 2.6vw, 28px)',
                     fontWeight: 800,
@@ -93,12 +93,35 @@ const BlogArticleTemplate = ({ article, allArticles }) => {
                     style={{ fontSize: 16.5, lineHeight: 1.75, color: 'rgba(23,21,26,.85)' }}
                     dangerouslySetInnerHTML={{ __html: sec.body }}
                   />
-                </article>
+                </section>
               </Reveal>
             ))}
-          </div>
+          </article>
         </div>
       </section>
+
+      {/* ── RELATED SERVICES ─────────────────────────────────────── */}
+      {relatedServices.length > 0 && (
+        <section style={{ background: '#FFD84D', color: '#17151A', borderTop: '4px solid #17151A' }}>
+          <div className="cx-wrap cx-section">
+            <Reveal><SecNum n="+" label="Explore Related Systems" yellow /></Reveal>
+            <div className="cx-grid3" style={{ gap: 18 }}>
+              {relatedServices.map((svc, i) => (
+                <Reveal key={svc.slug} delay={i * 60}>
+                  <Link
+                    to={`/services/${svc.slug}`}
+                    className="cx-card-invert"
+                    style={{ padding: '22px 24px', height: '100%', boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14 }}
+                  >
+                    <span style={{ fontWeight: 800, fontSize: 16.5, letterSpacing: '-0.01em' }}>{svc.title}</span>
+                    <span aria-hidden="true" style={{ fontWeight: 900, fontSize: 18, flex: 'none' }}>→</span>
+                  </Link>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ── RELATED ARTICLES ─────────────────────────────────────── */}
       {related.length > 0 && (
@@ -158,14 +181,29 @@ const BlogArticleTemplate = ({ article, allArticles }) => {
             </p>
           </Reveal>
           <Reveal delay={200}>
-            <a
-              href={waLink(`Hi! I just read your article "${article.title}" and would like to discuss a project.`)}
-              target="_blank"
-              rel="noreferrer"
-              className="cx-btn cx-btn-lg cx-btn-yellow"
-            >
-              Get Free Growth Audit →
-            </a>
+            <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap', justifyContent: 'center' }}>
+              <a
+                href={waLink(`Hi! I just read your article "${article.title}" and would like to discuss a project.`)}
+                target="_blank"
+                rel="noreferrer"
+                data-track-location={`blog_article_cta:${article.slug}`}
+                className="cx-btn cx-btn-lg cx-btn-yellow"
+              >
+                Get Free Growth Audit →
+              </a>
+              <Link to="/pricing" className="cx-btn cx-btn-lg cx-btn-outline-cream">
+                Compare Plans &amp; Pricing →
+              </Link>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noreferrer"
+                data-track-location={`blog_article_calendly:${article.slug}`}
+                className="cx-btn cx-btn-lg cx-btn-outline-cream"
+              >
+                Book 30-Min Call →
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

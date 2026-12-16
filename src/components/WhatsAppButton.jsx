@@ -1,14 +1,15 @@
 import React, { useState } from 'react';
-import { X, ArrowRight, MessageCircle, Calendar } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { X, ArrowRight, MessageCircle, Calendar, FileText } from 'lucide-react';
+import { CALENDLY_URL, WA_INDIA, WA_USA, waLink, mono } from './ui/primitives';
 
-const WA_MSG = encodeURIComponent('Hi! I want a free Growth Audit for my business.');
+const DOCK_WA_MSG = 'Hi! I want a free Growth Audit for my business.';
 const ACTIONS = [
-  { id: 'wa-in', Icon: MessageCircle, label: 'WhatsApp India', sub: '+91 799 700 1700', href: `https://wa.me/917997001700?text=${WA_MSG}` },
-  { id: 'wa-us', Icon: MessageCircle, label: 'WhatsApp USA', sub: '+1 628 628 4743', href: `https://wa.me/16286284743?text=${WA_MSG}` },
-  { id: 'book', Icon: Calendar, label: 'Book a Strategy Call', sub: '30-min free · No pressure', href: 'https://calendly.com/smmcreativals/30min' },
+  { id: 'wa-in', Icon: MessageCircle, label: 'WhatsApp India', sub: '+91 799 700 1700', href: waLink(DOCK_WA_MSG, WA_INDIA) },
+  { id: 'wa-us', Icon: MessageCircle, label: 'WhatsApp USA / Global', sub: '+1 628 628 4743', href: waLink(DOCK_WA_MSG, WA_USA) },
+  { id: 'book', Icon: Calendar, label: 'Book a Strategy Call', sub: '30-min free · No pressure', href: CALENDLY_URL },
+  { id: 'brief', Icon: FileText, label: 'Written Audit Scope', sub: 'Submit site URL & goal', to: '/contact#audit-form' },
 ];
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
 
 const ContactDock = () => {
   const [open, setOpen] = useState(false);
@@ -30,19 +31,33 @@ const ContactDock = () => {
             </button>
           </div>
           <div style={{ padding: '0.5rem' }}>
-            {ACTIONS.map(({ id, Icon, label, sub, href }) => (
-              <a key={id} href={href} target="_blank" rel="noreferrer" className="cx-dock-item"
-                style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', padding: '0.65rem 0.7rem', borderRadius: 10, textDecoration: 'none', color: '#F4F2EC', marginBottom: '0.2rem', transition: 'background .15s' }}>
-                <div style={{ width: 34, height: 34, borderRadius: 10, background: '#FFD84D', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#17151A', flexShrink: 0 }}>
-                  <Icon size={15} />
-                </div>
-                <div style={{ flex: 1, minWidth: 0 }}>
-                  <div style={{ fontSize: '0.8rem', fontWeight: 700, lineHeight: 1.2 }}>{label}</div>
-                  <div style={mono({ fontSize: '0.58rem', opacity: .5, marginTop: '0.1rem' })}>{sub}</div>
-                </div>
-                <ArrowRight size={12} color="#FFD84D" style={{ flexShrink: 0 }} />
-              </a>
-            ))}
+            {ACTIONS.map(({ id, Icon, label, sub, href, to }) => {
+              const content = (
+                <>
+                  <div style={{ width: 34, height: 34, borderRadius: 10, background: '#FFD84D', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#17151A', flexShrink: 0 }}>
+                    <Icon size={15} />
+                  </div>
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div style={{ fontSize: '0.8rem', fontWeight: 700, lineHeight: 1.2 }}>{label}</div>
+                    <div style={mono({ fontSize: '0.58rem', opacity: .5, marginTop: '0.1rem' })}>{sub}</div>
+                  </div>
+                  <ArrowRight size={12} color="#FFD84D" style={{ flexShrink: 0 }} />
+                </>
+              );
+              const sharedStyle = {
+                display: 'flex', alignItems: 'center', gap: '0.6rem', padding: '0.65rem 0.7rem',
+                borderRadius: 10, textDecoration: 'none', color: '#F4F2EC', marginBottom: '0.2rem', transition: 'background .15s',
+              };
+              return to ? (
+                <Link key={id} to={to} onClick={() => setOpen(false)} className="cx-dock-item" style={sharedStyle}>
+                  {content}
+                </Link>
+              ) : (
+                <a key={id} href={href} target="_blank" rel="noreferrer" className="cx-dock-item" data-track-location={`floating_dock:${id}`} style={sharedStyle}>
+                  {content}
+                </a>
+              );
+            })}
           </div>
         </div>
       )}

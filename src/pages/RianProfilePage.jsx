@@ -1,8 +1,51 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
+import { faqSchema } from '../config/schema';
+import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
 
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+const RIAN_GUIDES = [
+  {
+    to: '/services/ai-chatbots',
+    tag: 'AI SYSTEMS',
+    title: 'AI Chatbots & Automated Support',
+    desc: '24/7 qualification agents grounded on business documentation and CRM handoff rules.',
+  },
+  {
+    to: '/services/workflow-automations',
+    tag: 'N8N & ZAPIER',
+    title: 'Workflow & CRM Automations',
+    desc: 'Zero-gap routing pipelines syncing Meta, Google Ads, WhatsApp, Zoho, and HubSpot.',
+  },
+  {
+    to: '/blog/enterprise-web-portal-architecture',
+    tag: 'PORTAL ENGINEERING',
+    title: 'High-Concurrency Web Portals',
+    desc: 'Elasticsearch, role-based access control, and scalable database architecture.',
+  },
+  {
+    to: '/blog/ai-automation-workflows-for-smes-hyderabad',
+    tag: 'SME PLAYBOOK',
+    title: 'AI Workflow Systems for Growing Teams',
+    desc: 'Practical automation blueprints reducing manual admin overhead and response delays.',
+  },
+];
+
+const RIAN_FAQS = [
+  {
+    q: 'What technology systems does Mohammed Rian Azeez lead at Creativals?',
+    a: 'Mohammed Rian Azeez oversees custom React and Next.js application architecture, high-concurrency web portals, self-hosted n8n workflow automations, API middleware integrations, and domain-grounded AI chatbots.',
+  },
+  {
+    q: 'Why does Creativals build custom web code instead of off-the-shelf templates?',
+    a: 'Pre-built multi-purpose themes carry render-blocking scripts and plugin vulnerabilities that hurt mobile Core Web Vitals. Custom code achieves sub-second speed, clean structured data, and tailors cleanly to CRM and portal workflows.',
+  },
+  {
+    q: 'How quickly can businesses deploy WhatsApp and CRM workflow automation?',
+    a: 'Core lead capture routing, HubSpot/Zoho pipeline sync, and WhatsApp Business API notification sequences are typically engineered, tested, and launched within 1 to 3 weeks.',
+  },
+];
 
 const TECH_PILLARS = [
   {
@@ -46,24 +89,37 @@ const RianProfilePage = () => {
     title: 'Mohammed Rian Azeez | Head of Tech at Creativals',
     description: 'Meet Mohammed Rian Azeez, Head of Tech & Systems at Creativals. Engineering automated growth engines, custom web architectures, and AI ops.',
     keywords: 'Mohammed Rian Azeez, Rian Azeez, Head of Tech Creativals, Creativals tech, AI automation hyderabad, custom web development',
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Person',
-      name: 'Mohammed Rian Azeez',
-      alternateName: 'Rian Azeez',
-      jobTitle: 'Head of Tech & Systems',
-      worksFor: {
-        '@type': 'Organization',
-        name: 'Creativals',
-        url: 'https://creativals.com',
+    schema: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        '@id': 'https://creativals.com/mohammed-rian-azeez#person',
+        name: 'Mohammed Rian Azeez',
+        alternateName: 'Rian Azeez',
+        jobTitle: 'Head of Tech & Systems',
+        worksFor: {
+          '@type': 'Organization',
+          '@id': 'https://creativals.com/#organization',
+          name: 'Creativals',
+          url: 'https://creativals.com',
+        },
+        url: 'https://creativals.com/mohammed-rian-azeez',
+        image: 'https://creativals.com/rian.webp',
+        sameAs: [
+          'https://in.linkedin.com/in/mohammed-rian-azeez',
+        ],
+        knowsAbout: [
+          'React & Vite Engineering',
+          'Enterprise Web Portals',
+          'n8n Workflow Automation',
+          'REST & Webhook API Integrations',
+          'AI Chatbots',
+          'Cloud Infrastructure',
+        ],
+        description: 'Head of Tech & Systems at Creativals. Architecting automated business growth engines, custom web platforms, AI chatbots, and high-uptime cloud infrastructure.',
       },
-      url: 'https://creativals.com/mohammed-rian-azeez',
-      image: 'https://creativals.com/rian.webp',
-      sameAs: [
-        'https://in.linkedin.com/in/mohammed-rian-azeez',
-      ],
-      description: 'Head of Tech & Systems at Creativals. Architecting automated business growth engines, custom web platforms, AI chatbots, and high-uptime cloud infrastructure.',
-    },
+      faqSchema(RIAN_FAQS),
+    ].filter(Boolean),
   });
 
   return (
@@ -71,7 +127,7 @@ const RianProfilePage = () => {
       {/* ── HERO SECTION ── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
               <span className="cx-dot" />
               Inside Creativals · Executive Profile · @rian
@@ -80,22 +136,22 @@ const RianProfilePage = () => {
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '48px', alignItems: 'center' }}>
             <div>
-              <Reveal delay={60}>
+              <Reveal immediate>
                 <h1 className="cx-display cx-h1" style={{ marginBottom: 16 }}>
                   Mohammed Rian Azeez
                 </h1>
               </Reveal>
-              <Reveal delay={100}>
+              <Reveal immediate>
                 <div style={{ fontSize: 'clamp(18px, 2.2vw, 24px)', fontWeight: 700, color: '#FFD84D', marginBottom: 24, fontStyle: 'italic' }}>
                   Head of Tech & Systems · Co-Founder
                 </div>
               </Reveal>
-              <Reveal delay={140}>
-                <p style={{ margin: '0 0 32px', fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.88)', maxWidth: 540 }}>
+              <Reveal immediate>
+                <p style={{ margin: '0 0 32px', fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.92)', maxWidth: 540 }}>
                   Architecting the technical backbone of Creativals. Rian transforms complex business operations into high-speed, automated execution systems that scale revenue effortlessly.
                 </p>
               </Reveal>
-              <Reveal delay={180}>
+              <Reveal immediate>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
                   <a
                     href="https://in.linkedin.com/in/mohammed-rian-azeez"
@@ -107,7 +163,7 @@ const RianProfilePage = () => {
                     LinkedIn Profile ↗
                   </a>
                   <a
-                    href={waLink('Hi Rian! I read your profile on Creativals and want to discuss a tech project.')}
+                    href={waLink('Hi Rian! I read your profile on Creativals and want to discuss a tech project.', '+919701633754')}
                     target="_blank"
                     rel="noreferrer"
                     className="cx-btn cx-btn-lg"
@@ -284,7 +340,18 @@ const RianProfilePage = () => {
         </div>
       </section>
 
-      {/* ── SECTION 4 — CONTACT / CTA ── */}
+      {/* ── SECTION 4 — PLAYBOOKS & EXECUTIVE Q&A ── */}
+      <LeadershipPlaybooksSection
+        name="Mohammed Rian Azeez"
+        subtitle="by Rian’s tech team."
+        intro="Explore core web engineering architectures, automated lead routing playbooks, and domain-grounded AI agents designed under Mohammed Rian Azeez."
+        guides={RIAN_GUIDES}
+        faqs={RIAN_FAQS}
+        excludePath="/mohammed-rian-azeez"
+        mono={mono}
+      />
+
+      {/* ── SECTION 5 — CONTACT / CTA ── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>
@@ -315,7 +382,7 @@ const RianProfilePage = () => {
                 LinkedIn Profile ↗
               </a>
               <a
-                href={waLink('Hi Rian! I read your profile on Creativals and want to consult on website and automation tech.')}
+                href={waLink('Hi Rian! I read your profile on Creativals and want to consult on website and automation tech.', '+919701633754')}
                 target="_blank"
                 rel="noreferrer"
                 className="cx-btn cx-btn-lg"

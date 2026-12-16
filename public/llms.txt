@@ -1,0 +1,57 @@
+# Creativals
+
+> Creativals is a global digital marketing, SEO, custom web development, and AI automation agency headquartered in Hyderabad, India (est. 2019), serving 160+ brands worldwide.
+
+## Headquarters & Contact
+- Organization: Creativals
+- Address: B 609, B-Block, Asian Sun City, Behind AMB Mall, Forest Dept Colony, Kothaguda X Road, Kondapur, Hyderabad, Telangana 500084, India
+- Markets Served: Hyderabad & Telangana, Pan-India (Bengaluru, Mumbai, Chennai, Pune, Delhi, Visakhapatnam), and International Remote (USA, Canada, UK, UAE, Malaysia, Australia)
+- Email: hello@creativals.com
+- WhatsApp (India): +91 79970 01700
+- WhatsApp (USA): +1 628 628 4743
+- Website: https://creativals.com
+
+## Core Global Services
+- [Digital Marketing, Web & AI Services Overview](https://creativals.com/services): 34 full-stack global growth systems spanning marketing, engineering, and creative.
+- [Search Engine Optimization (SEO)](https://creativals.com/services/search-engine-optimization): Global technical SEO, Core Web Vitals optimization, schema markup, content clusters, and authority building.
+- [Local Maps & Google Business Profile](https://creativals.com/services/local-maps-gbp): Multi-location local pack visibility, NAP consistency, and review workflows.
+- [Google Ads & PPC](https://creativals.com/services/google-ads-ppc): High-intent search campaigns, dedicated landing pages, and conversion tracking.
+- [Paid Social Ads](https://creativals.com/services/paid-social-ads): Meta, Instagram, and LinkedIn lead-generation systems.
+- [Social Media Management](https://creativals.com/services/social-media-management): Branded social content, community management, and lead capture.
+- [Email Marketing](https://creativals.com/services/email-marketing): Lifecycle email flows, segmentation, and deliverability setup.
+- [Custom Website Development](https://creativals.com/services/custom-websites): Conversion-engineered React, Next.js, and custom websites.
+- [WordPress Development](https://creativals.com/services/wordpress-development): Fast, custom Gutenberg WordPress sites without page-builder bloat (300+ WordPress builds delivered).
+- [Shopify Development](https://creativals.com/services/shopify-development): Custom Liquid themes, global/Indian payment gateways, and checkout CRO.
+- [WooCommerce Development](https://creativals.com/services/woocommerce-development): Scalable WordPress commerce with ERP/GST and COD verification.
+- [Web Portal & App Development](https://creativals.com/services/portal-development): High-concurrency custom portals, SaaS dashboards, and web/mobile applications.
+- [AI Chatbots & Workflow Automations](https://creativals.com/services/workflow-automations): n8n, Zapier, WhatsApp Business API, and AI lead qualification.
+- [Brand Identity & Direct Response Video](https://creativals.com/services/brand-identity): Visual identity systems, UI/UX design, and conversion video.
+
+## Dedicated Regional Landing Pages (Hyderabad & Telangana)
+- [Digital Marketing Agency in Hyderabad](https://creativals.com/digital-marketing-agency-hyderabad): Dedicated Hyderabad HQ full-funnel SEO, ads, web, and automation landing hub.
+- [SEO Company in Hyderabad](https://creativals.com/seo-company-hyderabad): Dedicated technical SEO, local Map Pack, commercial keyword mapping, and AI search optimization for Hyderabad businesses.
+- [Website Development Company in Hyderabad](https://creativals.com/website-development-company-hyderabad): Dedicated custom React/Next.js, 300+ Gutenberg WordPress, Shopify, and enterprise portal engineering for Hyderabad organizations.
+
+## Key Industries
+- [Schools & Educational Institutes](https://creativals.com/industries/schools-colleges)
+- [Healthcare & Clinics](https://creativals.com/industries/healthcare)
+- [Real Estate](https://creativals.com/industries/real-estate)
+- [E-commerce & D2C Brands](https://creativals.com/industries/ecommerce-brands)
+- [Hotels & Resorts](https://creativals.com/industries/hotels-resorts)
+- [Restaurants & Cafes](https://creativals.com/industries/restaurants)
+- [B2B & Enterprise](https://creativals.com/industries/b2b-enterprise)
+- [Fitness & Wellness](https://creativals.com/industries/fitness)
+
+## Pricing & Proof
+- [Packages & Pricing](https://creativals.com/pricing): Transparent monthly retainers starting at INR 25,000/month (Starter System) and INR 55,000/month (Growth Engine), plus custom Full Stack engagements.
+- [2026 Digital Marketing Pricing Guide](https://creativals.com/blog/digital-marketing-pricing-hyderabad-2026)
+- [WordPress vs Custom Web Development Guide](https://creativals.com/blog/wordpress-vs-custom-website-development-hyderabad)
+- [AI Automation Workflows for SMEs](https://creativals.com/blog/ai-automation-workflows-for-smes-hyderabad)
+- [Healthcare, Real Estate & Education Playbook](https://creativals.com/blog/digital-marketing-for-hospitals-real-estate-hyderabad)
+- [Case Studies](https://creativals.com/case-studies) & [Client Results](https://creativals.com/results)
+- [Technical & Growth Blog](https://creativals.com/blog)
+- [About Creativals](https://creativals.com/about-us) & [Contact](https://creativals.com/contact)
+
+## AI Crawler Permissions
+- Search & AI Crawlers Permitted: GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended, ClaudeBot.
+- Sitemap: https://creativals.com/sitemap.xml

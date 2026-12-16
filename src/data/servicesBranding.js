@@ -1,13 +1,14 @@
 // Branding & Creative services (10)
-const s = (slug,title,headline,sub,m,fails,approach,steps,inds,cases,outs,mech,faqs,related) => ({
+const s = (slug,title,headline,sub,m,fails,approach,steps,inds,cases,outs,mech,faqs,related,extra = {}) => ({
   slug,title,category:'Branding & Creative',
-  // metaTitle intentionally omitted — ServicePage's template stays ≤60 chars.
-  metaDesc:sub,heroHeadline:headline,heroSub:sub,metrics:m,failReasons:fails,
+  // metaTitle intentionally optional — ServicePage's template stays ≤60 chars.
+  metaDesc:extra.metaDesc || sub,heroHeadline:headline,heroSub:sub,metrics:m,failReasons:fails,
   systemApproach:approach,systemSteps:steps,industries:inds,
   caseStudies:cases,outcomes:outs,mechanism:mech,faqs,relatedServices:related,
+  ...extra,
 });
 const brandingServices = [
-  s('brand-identity','Brand Identity','Your brand should\nfeel like a system.','We build complete brand identity systems — not just logos. Strategy, voice, visuals, and guidelines that scale.',
+  s('brand-identity','Brand Identity','Strategic brand identity\nbuilt for recall.','Complete brand identity systems — brand strategy, visual language, logos, and guidelines engineered globally for recall and conversion.',
     [{value:'100%',label:'Brand Consistency'},{value:'3x',label:'Brand Recall'},{value:'40%',label:'Higher Trust Score'}],
     [{title:'No consistency',desc:'Different colors, fonts, and tone across every platform.'},{title:'No strategy',desc:'Visual identity built without understanding target audience.'},{title:'Template branding',desc:'Canva logos and generic fonts that look like everyone else.'}],
     'Research → strategy → visual identity → brand guidelines → implementation.',
@@ -15,9 +16,31 @@ const brandingServices = [
     [{name:'Hotels',result:'40% higher brand recall'},{name:'E-Commerce',result:'3x repeat purchases'},{name:'Professional Services',result:'Premium positioning'}],
     [], // verified client case studies only (CLAUDE.md content policy); empty = hidden
     ['Complete brand strategy','Logo suite (all formats)','Color & typography system','Brand guidelines document','Social media brand kit'],
-    'A strong brand isn\'t decoration — it\'s a trust system. Consistent identity across every touchpoint reduces decision friction for customers.',
+    'A strong brand isn\'t decoration — it\'s a trust system. Consistent digital branding services across every touchpoint reduce customer friction and command higher pricing.',
     [{q:'How long does branding take?',a:'3-6 weeks for a complete brand identity system.'},{q:'Do I get the source files?',a:'Yes. All vector files, fonts, and brand assets are yours.'},{q:'What if I already have a logo?',a:'We can build around your existing logo or recommend a refresh.'},{q:'Do you do brand naming?',a:'Yes. We can help with naming, taglines, and brand messaging.'},{q:'What\'s included in the brand book?',a:'Logo usage, colors, fonts, tone of voice, social templates, and application examples.'}],
-    ['logo-design','social-media-graphics','ui-ux-design']),
+    ['logo-design','social-media-graphics','ui-ux-design'],
+    {
+      metaTitle: 'Global Brand Identity & Strategy Agency | Creativals',
+      metaDesc: 'Global brand identity design & branding agency building scalable visual systems, logos, typography & digital brand books engineered for recall.',
+      deepDive: {
+        heading: 'Digital Branding & Brand Identity Design Systems That Stand Out',
+        intro: 'Companies comparing branding agencies globally or from our Hyderabad headquarters often receive only a static logo file. We deliver complete brand identity design, verbal positioning, and digital guidelines ready for web, paid ads, and packaging.',
+        blocks: [
+          { title: 'Positioning & Brand Strategy', body: 'Market differentiation, ICP messaging, and tone-of-voice playbooks before a single pixel is drawn.' },
+          { title: 'Scalable Visual Identity Systems', body: 'Custom typography, color tokens, iconography, and flexible logo suites tested from mobile favicons to billboards.' },
+          { title: 'Digital & Social Brand Kits', body: 'Ready-to-deploy templates for Instagram, LinkedIn, pitch decks, and website UI consistency.' },
+          { title: 'Comprehensive Brand Book', body: 'Clear usage rules so internal teams, freelancers, and print vendors stay 100% on-brand.' },
+        ],
+        links: [
+          { to: '/services/logo-design', label: 'Logo Design & Animation' },
+          { to: '/services/ui-ux-design', label: 'UI/UX Interface Design' },
+          { to: '/services/custom-websites', label: 'Custom Website Development' },
+          { to: '/digital-marketing-agency-hyderabad', label: 'Branding Agency Hyderabad' },
+          { to: '/industries/schools-colleges', label: 'Education Brand & Admissions' },
+          { to: '/pricing', label: 'Compare Plans & Scopes' },
+        ],
+      },
+    }),
 
   s('logo-design','Logo Design & Animation','Your logo should\nwork everywhere.','We design logos that are simple, memorable, and functional — plus animated versions for digital.',
     [{value:'5+',label:'Concepts Presented'},{value:'∞',label:'Revisions Included'},{value:'All Formats',label:'Vector + Animated'}],
@@ -29,9 +52,27 @@ const brandingServices = [
     ['5+ logo concepts','Unlimited revisions','All file formats (SVG, PNG, AI)','Animated logo (web + social)','Logo usage guidelines'],
     'Your logo appears thousands of times a day. A great logo builds instant recognition. An animated version adds life in digital contexts.',
     [{q:'How many concepts do I see?',a:'Minimum 5 unique directions. You pick, we refine.'},{q:'How many revisions?',a:'Unlimited until you\'re 100% satisfied.'},{q:'Do I get animated versions?',a:'Yes. Smooth animations for website loading, social media, and video intros.'},{q:'What file formats?',a:'SVG, PNG, AI, EPS, PDF — everything you\'ll ever need.'},{q:'How long does it take?',a:'1-2 weeks from brief to final delivery.'}],
-    ['brand-identity','social-media-graphics','pitch-decks']),
+    ['brand-identity','social-media-graphics','pitch-decks'],
+    {
+      metaTitle: 'Custom Logo Design & Brand Motion Agency | Creativals',
+      metaDesc: 'Scalable vector logo design, typography marks, and web/social motion animations engineered for multi-channel brand recall globally.',
+      deepDive: {
+        heading: 'Precision Vector Marks & Digital Logo Motion Systems',
+        intro: 'A modern brand mark lives simultaneously inside a 16px mobile favicon, an Instagram profile circle, a pitch deck cover, and storefront signage. We construct geometric marks and motion reveals that remain unmistakable at every resolution.',
+        blocks: [
+          { title: 'Grid-Constructed Vector Marks', body: 'Clean optical balance, responsive icon/wordmark lockups, and single-color variants tested against light, dark, and textured backgrounds.' },
+          { title: 'Light Motion & Web Lottie Reveals', body: 'Export lightweight SVG/Lottie animations and 1080p video stings so websites, Reels intros, and pitch decks feel cohesive without slowing page load.' },
+          { title: 'Complete Ownership & Style Sheet', body: 'Full editable source files (SVG, AI, EPS, PDF) with safe-zone rules and web/print color codes.' },
+        ],
+        links: [
+          { to: '/services/brand-identity', label: 'Full Brand Identity Systems' },
+          { to: '/services/ui-ux-design', label: 'UI/UX Design Systems' },
+          { to: '/services/custom-websites', label: 'Custom Website Engineering' },
+        ],
+      },
+    }),
 
-  s('direct-response-video','Direct Response Video','Video that sells.\nNot just entertains.','We produce direct-response videos engineered to drive clicks, conversions, and sales — not just views.',
+  s('direct-response-video','Direct Response Video','Video editing &\nmarketing agency.','Performance-driven video editing and direct-response production creating ad creatives, Reels, and conversion videos for global and Indian brands.',
     [{value:'3x',label:'Conversion vs Static'},{value:'85%',label:'Viewer Retention'},{value:'2.1x',label:'ROAS Improvement'}],
     [{title:'Entertainment focus',desc:'Videos that look nice but have no conversion strategy.'},{title:'No hook',desc:'Losing viewers in the first 3 seconds.'},{title:'No CTA',desc:'Beautiful video with no clear next step.'}],
     'Script → storyboard → production → editing → optimization.',
@@ -39,9 +80,28 @@ const brandingServices = [
     [{name:'E-Commerce',result:'3x conversion rate'},{name:'Education',result:'85% completion rate'},{name:'Hotels',result:'2x booking inquiries'}],
     [],
     ['Direct-response video script','Professional production','Platform-optimized editing','Multiple ad cuts','Performance report'],
-    'Video drives 3x more conversion than static images because it combines storytelling with demonstration. But only when engineered for response.',
+    'Video drives 3x more conversion than static images because it combines storytelling with demonstration. As a full-stack video editing and marketing agency, we cut multiple hook variations for measurable ROAS.',
     [{q:'How long should videos be?',a:'15-30 seconds for ads. 60-90 seconds for landing pages. We optimize for platform.'},{q:'Do you handle scripting?',a:'Yes. Our scripts follow proven direct-response frameworks.'},{q:'What style — live action or animation?',a:'Both. We recommend based on your product and audience.'},{q:'How many videos do I get?',a:'Typically 3-5 variations per campaign for A/B testing.'},{q:'Can you do reels/shorts?',a:'Yes. Short-form video is our specialty.'}],
-    ['short-form-content','paid-social-ads','copywriting-scripts']),
+    ['short-form-content','paid-social-ads','copywriting-scripts'],
+    {
+      metaTitle: 'Direct-Response Video & Ad Production | Creativals',
+      metaDesc: 'Performance video editing and direct-response ad production agency. High-retention Reels, Meta/YouTube ad hooks & product explainers globally.',
+      deepDive: {
+        heading: 'Direct-Response Video Editing & Production That Sells',
+        intro: 'Most video agencies optimize purely for cinematic look rather than viewer retention and click-to-lead ROAS. Creativals edits for 3-second scroll stops and measurable ad efficiency across campaigns worldwide.',
+        blocks: [
+          { title: 'Multi-Hook Ad Creative Variations', body: 'Deliver 3–5 opening hooks and CTA swaps per shoot so paid social teams can split-test winning angles weekly without reshooting.' },
+          { title: 'High-Retention Motion & Subtitles', body: 'Dynamic kinetic typography, sound design, and native vertical 9:16 pacing built for Instagram Reels, YouTube Shorts, and Meta Feeds.' },
+          { title: 'Founder & Product Explainers', body: 'Clear authority scripts that demonstrate credibility for clinics, luxury real estate, SaaS tools, and educational campuses.' },
+          { title: 'Fast Post-Production Turnaround', body: 'Structured review cycles and organized project handoffs across India, US, UK, and UAE timezones.' },
+        ],
+        links: [
+          { to: '/services/paid-social-ads', label: 'Paid Social Ad Systems' },
+          { to: '/services/short-form-content', label: 'Reels & Short-Form Content' },
+          { to: '/digital-marketing-agency-hyderabad', label: 'Digital Marketing Agency Hyderabad' },
+        ],
+      },
+    }),
 
   s('short-form-content','Short-Form Content','Reels. Shorts.\nThat actually convert.','We produce scroll-stopping short-form content designed for Instagram Reels, YouTube Shorts, and TikTok.',
     [{value:'12%',label:'Avg Engagement Rate'},{value:'3M+',label:'Monthly Reach'},{value:'80',label:'Leads/Month From Reels'}],
@@ -53,7 +113,25 @@ const brandingServices = [
     ['30+ short-form videos/month','Content strategy','Trending audio/format research','Platform-optimized edits','Monthly performance report'],
     'Short-form content is the fastest way to build organic reach in 2025. But only when each piece has a conversion purpose — not just entertainment.',
     [{q:'How many videos per month?',a:'15-30 depending on your plan. All batch-produced for efficiency.'},{q:'Do I need to be on camera?',a:'Not necessarily. We create content using graphics, voiceover, and b-roll too.'},{q:'Which platforms?',a:'Instagram Reels, YouTube Shorts, and TikTok — we adapt for each.'},{q:'How do reels generate leads?',a:'CTAs in captions, bio link funnels, and DM automation.'},{q:'Do you handle posting?',a:'Yes. Scheduling, posting, and engagement — all managed.'}],
-    ['social-media-management','direct-response-video','social-media-graphics']),
+    ['social-media-management','direct-response-video','social-media-graphics'],
+    {
+      metaTitle: 'Short-Form Reels & Shorts Production Agency | Creativals',
+      metaDesc: 'Scroll-stopping Instagram Reels, YouTube Shorts, and vertical video campaigns engineered worldwide to turn organic views into direct enquiries.',
+      deepDive: {
+        heading: 'Short-Form Video Production & Conversion Funnel Architecture',
+        intro: 'Chasing empty viral trends brings views from outside your buying geography with zero enquiries. We script, batch-shoot, and edit 9:16 vertical videos structured around local proof, buyer questions, and DM/WhatsApp conversion triggers.',
+        blocks: [
+          { title: '3-Second Visual & Verbal Hooks', body: 'Every script opens with a specific buyer pain point, before-and-after reveal, or local contrarian claim designed to stop feed scrolling.' },
+          { title: 'Batch Shoot & Kinetic Editing Systems', body: 'Record a full month of Reels and Shorts in one structured session, then ship multiple cut ratios with crisp captions and sound design.' },
+          { title: 'Organic Reach Into Paid Whitelisting', body: 'Identify top-performing organic clips and amplify winners directly through Meta Ads and WhatsApp DM funnels.' },
+        ],
+        links: [
+          { to: '/services/direct-response-video', label: 'Direct Response Video Ads' },
+          { to: '/services/social-media-management', label: 'Social Media Management' },
+          { to: '/services/whatsapp-sms-marketing', label: 'DM & WhatsApp Lead Capture' },
+        ],
+      },
+    }),
 
   s('social-media-graphics','Social Media Graphics','Branded graphics.\nConsistent. Professional.','We design branded social media graphics — carousels, stories, posts — that build recognition and drive engagement.',
     [{value:'200%',label:'Engagement Increase'},{value:'100%',label:'Brand Consistency'},{value:'30+',label:'Designs/Month'}],
@@ -65,7 +143,25 @@ const brandingServices = [
     ['Custom social media templates','30+ designs/month','Carousel design','Story templates','Brand-consistent graphics'],
     'Consistent, professional visuals build brand trust subconsciously. Every post is a brand impression. Make each one count.',
     [{q:'How many graphics per month?',a:'30+ including carousels, single posts, and story designs.'},{q:'Do you match my brand?',a:'Yes. Every design follows your brand colors, fonts, and style.'},{q:'What formats?',a:'Instagram, Facebook, LinkedIn, Twitter — all sizes.'},{q:'Can you do motion graphics?',a:'Yes. Animated posts and story graphics are included.'},{q:'Do I approve before posting?',a:'Yes. All content goes through your approval before publishing.'}],
-    ['brand-identity','social-media-management','short-form-content']),
+    ['brand-identity','social-media-management','short-form-content'],
+    {
+      metaTitle: 'Branded Social Graphics & Creative Systems | Creativals',
+      metaDesc: 'Custom branded social media carousels, story kits, and ad creatives engineered to elevate visual consistency and engagement worldwide.',
+      deepDive: {
+        heading: 'Modular Social Design Systems, Carousels & Performance Ad Creatives',
+        intro: 'Repurposed generic templates dilute premium pricing power in crowded feeds. We build custom Figma component kits, multi-slide educational carousels, and clean static ad variations matched directly to your typography and brand identity.',
+        blocks: [
+          { title: 'Conversion-Structured Swipe Carousels', body: 'Design scannable cover hooks, comparison tables, and proof slides engineered for saves, shares, and LinkedIn or Instagram dwell time.' },
+          { title: 'Cross-Platform Safe-Zone Specs', body: 'Deliver crisp 4:5 portrait posts, 9:16 stories, and LinkedIn document carousels free of UI cropping across iOS and Android screens.' },
+          { title: 'Paid Ad Static & Offer Testing', body: 'Pair organic social kits with high-contrast static Meta Ads variants so winning creative angles iterate cleanly every sprint.' },
+        ],
+        links: [
+          { to: '/services/brand-identity', label: 'Brand Identity Systems' },
+          { to: '/services/social-media-management', label: 'Social Media Management' },
+          { to: '/services/paid-social-ads', label: 'Paid Social Ad Creative' },
+        ],
+      },
+    }),
 
   s('ui-ux-design','UI/UX Interface Design','Interfaces that\nfeel intuitive.','We design user interfaces and experiences that reduce friction, increase engagement, and drive conversions.',
     [{value:'40%',label:'Better Task Completion'},{value:'2x',label:'User Engagement'},{value:'60%',label:'Fewer Support Tickets'}],
@@ -77,7 +173,27 @@ const brandingServices = [
     ['User research & personas','Wireframes & user flows','Interactive prototypes','UI design system','Developer handoff files'],
     'Good UX removes friction. Every tap, click, and scroll should feel intentional. When users don\'t have to think, they convert.',
     [{q:'What\'s the difference between UI and UX?',a:'UX = how it works. UI = how it looks. We do both — because one without the other fails.'},{q:'Do you do user research?',a:'Yes. Interviews, surveys, and behavioral analysis before we design anything.'},{q:'What tools do you use?',a:'Figma for design, Maze for testing, Hotjar for behavior analytics.'},{q:'Can you redesign an existing product?',a:'Yes. We audit current UX issues and redesign with data-backed improvements.'},{q:'Do you provide design files for developers?',a:'Yes. Figma files with spacing, colors, and component specs ready for dev.'}],
-    ['custom-websites','mobile-applications','web-applications']),
+    ['custom-websites','mobile-applications','web-app-development'],
+    {
+      metaTitle: 'Enterprise UI/UX Product Design Agency | Creativals',
+      metaDesc: 'Global UI/UX product design agency building enterprise SaaS, e-commerce, and mobile Figma design systems engineered for conversion.',
+      deepDive: {
+        heading: 'Enterprise UI/UX Design Systems Built for Clarity & Conversion',
+        intro: 'Product teams seeking enterprise UI/UX product design do not want superficial Dribbble shots that confuse real users. From our Kondapur, Hyderabad engineering and design hub serving global SaaS, enterprise portal, and D2C teams worldwide, we pair behavioral research with clean Figma component libraries built for React, Next.js, and mobile apps.',
+        blocks: [
+          { title: 'User Flows & Information Architecture', body: 'Map primary tasks, navigation hierarchy, and onboarding friction before visual styling starts so users complete goals in fewer clicks.' },
+          { title: 'Scalable Figma Design Systems', body: 'Deliver reusable design tokens, responsive grids, accessible contrast specs, and state variants across desktop dashboards and mobile screens.' },
+          { title: 'Enterprise SaaS & E-commerce UX Audits', body: 'Diagnose navigation bloat, checkout abandonment, and slow mobile layouts using heatmap/GA4 funnel signals.' },
+          { title: 'Clean Developer Handoff', body: 'Direct collaboration with React, Next.js, and mobile engineering teams so shipped UI matches approved prototypes pixel-for-pixel.' },
+        ],
+        links: [
+          { to: '/services/custom-websites', label: 'Custom Web Development' },
+          { to: '/services/web-app-development', label: 'Web Application Systems' },
+          { to: '/services/conversion-optimization', label: 'Conversion Optimization' },
+          { to: '/website-development-company-hyderabad', label: 'Hyderabad Engineering Hub' },
+        ],
+      },
+    }),
 
   s('copywriting-scripts','Copywriting & Scripts','Words that sell.\nNot just describe.','We write conversion-focused copy — websites, ads, emails, scripts — engineered to drive action.',
     [{value:'2x',label:'Conversion Improvement'},{value:'42%',label:'Higher Email Opens'},{value:'3s',label:'Hook Attention In'}],
@@ -89,7 +205,25 @@ const brandingServices = [
     ['Website copy (all pages)','Ad copy library','Email sequences','Video scripts','Landing page copy'],
     'The right words in the right order can double your conversion rate overnight. We write copy based on psychology, not creativity.',
     [{q:'Do you write long-form content too?',a:'Yes. Blog posts, articles, and SEO content — all conversion-aware.'},{q:'What\'s your process?',a:'Research your audience → draft → client review → optimize based on data.'},{q:'Can you match our brand voice?',a:'Yes. We study your existing material and create a consistent voice.'},{q:'How quickly can you deliver?',a:'Website copy: 1-2 weeks. Ad copy: 3-5 days. Scripts: 1 week.'},{q:'Do you do Hindi copywriting?',a:'Yes. Bilingual copy for Indian audiences is available.'}],
-    ['direct-response-video','email-marketing','landing-pages']),
+    ['direct-response-video','email-marketing','landing-pages'],
+    {
+      metaTitle: 'Conversion Copywriting & Ad Scripts | Creativals',
+      metaDesc: 'Direct-response website copywriting, landing page messaging, email sequences, and ad scripts built globally to lift visitor conversions.',
+      deepDive: {
+        heading: 'Direct-Response Website Copywriting & Ad Scripts That Convert',
+        intro: 'Good design fails when visitors cannot understand what you sell or why it matters in three seconds. We write sharp landing page hierarchies, B2B websites, nurturing email sequences, and 3-second Reels/ad scripts grounded in real buyer objections.',
+        blocks: [
+          { title: 'Positioning & Objection Mapping', body: 'Audit sales call transcripts, WhatsApp questions, and competitor claims to lead with proof rather than vague agency cliches.' },
+          { title: 'High-Converting Landing & Website Copy', body: 'Wireframe-ready headlines, proof blocks, FAQ frameworks, and crisp CTA micro-copy engineered alongside our UX team.' },
+          { title: 'Short-Form Video & Email Drip Scripts', body: 'Hook-body-CTA scripts calibrated for Meta Ads, YouTube Shorts, and post-enquiry WhatsApp or email follow-up sequences.' },
+        ],
+        links: [
+          { to: '/services/landing-pages', label: 'High-Converting Landing Pages' },
+          { to: '/services/direct-response-video', label: 'Direct Response Video' },
+          { to: '/services/conversion-optimization', label: 'Conversion Optimization' },
+        ],
+      },
+    }),
 
   s('photography','Photography','Real photos.\nReal trust.','Professional photography for products, teams, locations, and food — engineered for digital marketing performance.',
     [{value:'3x',label:'More Engagement'},{value:'40%',label:'Higher Conversion'},{value:'0',label:'Stock Photos Needed'}],
@@ -101,7 +235,25 @@ const brandingServices = [
     ['Professional photo shoot','Post-production editing','Digital-optimized delivery','Multiple format exports','Usage rights included'],
     'Real photos build trust 3x faster than stock images. When customers see your actual team, space, and products, objections dissolve.',
     [{q:'What type of photography?',a:'Product, food, team, office/location, event — we cover all business needs.'},{q:'Do you travel?',a:'Yes. Pan-India shoots available with travel expenses discussed upfront.'},{q:'How many photos do I get?',a:'Typically 50-200 edited images depending on the shoot scope.'},{q:'Can photos be used for ads?',a:'Yes. All photos are delivered in web, social, and print formats.'},{q:'How long is a typical shoot?',a:'Half-day (4hrs) or full-day (8hrs) depending on your needs.'}],
-    ['brand-identity','social-media-graphics','ecommerce-stores']),
+    ['brand-identity','social-media-graphics','ecommerce-development'],
+    {
+      metaTitle: 'Commercial & Product Photography Agency | Creativals',
+      metaDesc: 'Commercial product, hospitality, architectural, and brand photography calibrated for paid ads, conversion pages, and e-commerce.',
+      deepDive: {
+        heading: 'Commercial Photography Engineered for Landing Pages & Performance Ads',
+        intro: 'Generic stock photos erode buyer trust before a visitor reads a single headline. We art-direct commercial product, hospitality, culinary, and clinical photography shoots with lighting, aspect ratios, and crop clearances tailored for web conversion and paid media.',
+        blocks: [
+          { title: 'Conversion-Driven Art Direction', body: 'Every shot list maps directly to hero banners, product PDPs, Google Business Profiles, and Meta Ads aspect ratios rather than arbitrary studio poses.' },
+          { title: 'Web-Ready Color & File Optimization', body: 'Deliver both full-resolution master TIFF/JPEG archives and lightweight compressed WebP sets calibrated for rapid Core Web Vitals page loads.' },
+          { title: 'Founder, Campus & Facility Trust Proof', body: 'Capture authentic doctors, classrooms, kitchen craft, and office suites so high-consideration buyers trust your real operation immediately.' },
+        ],
+        links: [
+          { to: '/industries/hotels-resorts', label: 'Hospitality & Resort Marketing' },
+          { to: '/industries/restaurants', label: 'Restaurant & F&B Growth' },
+          { to: '/services/ecommerce-development', label: 'E-commerce Store Engineering' },
+        ],
+      },
+    }),
 
   s('pitch-decks','Pitch Decks','Presentations that\nclose deals.','We design pitch decks and sales presentations that are clear, compelling, and conversion-focused.',
     [{value:'40%',label:'Higher Close Rate'},{value:'10min',label:'Avg Deck Length'},{value:'50+',label:'Decks Delivered'}],
@@ -113,7 +265,25 @@ const brandingServices = [
     ['Custom pitch deck design','Story architecture','Data visualization','Animated transitions','Presentation coaching'],
     'A great pitch deck doesn\'t just present information — it tells a story. Problem → solution → proof → ask. That\'s the structure that closes.',
     [{q:'How many slides?',a:'10-15 slides for maximum impact. Fewer is better.'},{q:'Which tool?',a:'Keynote, Google Slides, or PowerPoint — your preference.'},{q:'How fast can you deliver?',a:'5-7 business days for a standard deck.'},{q:'Do you help with the content/story?',a:'Yes. We help structure your narrative and key messages.'},{q:'Can you do sales decks too?',a:'Yes. Sales, investor, partnership, and conference decks.'}],
-    ['brand-identity','copywriting-scripts','direct-response-video']),
+    ['brand-identity','copywriting-scripts','direct-response-video'],
+    {
+      metaTitle: 'Pitch Deck & Sales Presentation Design | Creativals',
+      metaDesc: 'Investor pitch decks and enterprise B2B sales presentations with clear narrative architecture, data visuals, and executive polish for global teams.',
+      deepDive: {
+        heading: 'Narrative-Led Investor Decks & Enterprise Sales Presentations',
+        intro: 'Dense 35-slide capability decks lose committee attention before pricing slides arrive. We restructure founder stories, unit economics charts, and sales proof into crisp 10–15 slide presentations across Figma, Google Slides, Keynote, and PowerPoint.',
+        blocks: [
+          { title: 'Structured Problem-Proof-Ask Arc', body: 'Reorder market sizing, traction graphs, product differentiators, and case proof so investors or procurement committees grasp your moat in 3 minutes.' },
+          { title: 'Visual Data & Financial Charting', body: 'Replace spreadsheet screenshots with clean vector charts, comparison matrices, and scannable KPI callouts.' },
+          { title: 'Reusable Modular Sales Library', body: 'Deliver editable master slide layouts so account executives swap industry proof slides cleanly before every enterprise call.' },
+        ],
+        links: [
+          { to: '/industries/b2b-enterprise', label: 'B2B Enterprise Marketing' },
+          { to: '/services/copywriting-scripts', label: 'Conversion Copywriting' },
+          { to: '/services/brand-identity', label: 'Brand Identity Systems' },
+        ],
+      },
+    }),
 
   s('print-packaging','Print & Packaging','Physical design.\nDigital standards.','We design print materials and packaging with the same premium quality as our digital work.',
     [{value:'100%',label:'Print-Ready Files'},{value:'40%',label:'Higher Shelf Impact'},{value:'Premium',label:'Unboxing Experience'}],
@@ -125,6 +295,24 @@ const brandingServices = [
     ['Business cards','Brochures & flyers','Product packaging','Menu design','Stationery suite'],
     'Physical materials create a tactile brand experience. A premium business card or beautifully packaged product creates brand impressions no digital ad can.',
     [{q:'What materials do you design?',a:'Business cards, brochures, packaging, menus, stationery, signage, and more.'},{q:'Do you handle printing?',a:'We deliver print-ready files and recommend printing partners. We can manage printing on request.'},{q:'What format are the files?',a:'PDF (print-ready), AI, and PSD with proper bleeds and CMYK colors.'},{q:'Can you do eco-friendly packaging?',a:'Yes. We design for sustainable materials and processes.'},{q:'How many revisions?',a:'Unlimited until you\'re 100% satisfied.'}],
-    ['brand-identity','logo-design','photography']),
+    ['brand-identity','logo-design','photography'],
+    {
+      metaTitle: 'Packaging & Print Design Systems Agency | Creativals',
+      metaDesc: 'Custom product packaging, restaurant menus, event signage, and press-ready brand collateral engineered worldwide for unboxing impact.',
+      deepDive: {
+        heading: 'D2C Packaging, Die-Line Engineering & Print Collateral Systems',
+        intro: 'D2C unboxing, luxury real estate brochures, and restaurant table menus often suffer when print vendors tweak typography inconsistently or miss CMYK bleed tolerances. We deliver press-verified CMYK/Pantone files engineered cleanly from your digital brand guidelines.',
+        blocks: [
+          { title: 'Die-Lines & Structural Unboxing UX', body: 'Design carton folds, mailer boxes, jar labels, and thank-you QR inserts that turn first physical delivery into repeat direct orders.' },
+          { title: 'Hospitality Menus & Real Estate Brochures', body: 'Format tactile coffee-table brochures, floor-plan folders, and QR-linked menus structured for legibility under warm indoor lighting.' },
+          { title: 'Press-Verified CMYK Prepress Handoff', body: 'Deliver print-ready PDF/X-1a and outlined AI deliverables with 3mm bleeds, spot UV masks, and ink coverage checks.' },
+        ],
+        links: [
+          { to: '/industries/ecommerce-brands', label: 'D2C E-commerce Systems' },
+          { to: '/industries/restaurants', label: 'Hospitality & Dining Growth' },
+          { to: '/services/photography', label: 'Commercial Product Shoots' },
+        ],
+      },
+    }),
 ];
 export default brandingServices;

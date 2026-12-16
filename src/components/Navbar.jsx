@@ -1,7 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
-import { WA_INDIA } from './ui/primitives';
+import { WA_INDIA, mono } from './ui/primitives';
 
 /* ─── data ──────────────────────────────────────────────────── */
 
@@ -60,8 +60,8 @@ const SERVICE_COLS = [
 const RESULTS_LINKS = [
   { to: '/case-studies', title: 'Case Studies', desc: 'Real client transformations' },
   { to: '/results#client-wall', title: 'Client Proof Wall', desc: 'Browse all 160+ clients' },
-  { to: '/results', title: 'Client Results', desc: 'Real outcomes across 22+ industries' },
-  { to: '/results', title: 'Global Reach', desc: '7 countries · 3 continents' },
+  { to: '/results', title: 'Client Results', desc: 'Outcomes across 22+ industries & 7 countries' },
+  { to: '/approach', title: 'Our Approach', desc: 'How we build predictable growth engines' },
 ];
 
 const CITIES = [
@@ -83,7 +83,7 @@ const ABOUT_COLS = [
     head: 'What we build', sub: 'Built in-house for scale.', quote: '"Used by our clients before it\'s public"',
     items: [
       { to: '/products', title: 'Our Products', desc: 'In-house SaaS & tools' },
-      { to: '/automations', title: 'Automations', desc: 'Infrastructure that scales' },
+      { to: '/services/workflow-automations', title: 'Automations', desc: 'AI & CRM workflows that scale' },
       { to: '/experiments', title: 'Experiments', desc: 'What we\'re testing now' },
     ],
   },
@@ -91,7 +91,7 @@ const ABOUT_COLS = [
     head: 'What we teach', sub: 'Playbooks behind our results.', quote: '"Everything we use to scale clients"',
     items: [
       { to: '/blog', title: 'Blog & Insights', desc: 'Tech & growth playbooks' },
-      { to: '/academy', title: 'Academy', desc: 'Structured learning' },
+      { to: 'https://learn.creativals.com/', title: 'Academy', desc: 'Structured learning portal', external: true },
       { to: '/playbooks', title: 'Playbooks', desc: 'Proven frameworks' },
       { to: '/resources', title: 'Resources', desc: 'Guides and templates' },
     ],
@@ -106,8 +106,6 @@ const INDUSTRY_PICKS = [
   { to: '/industries/restaurants', title: 'Restaurants', desc: 'Fill your tables daily.', tag: ['FAST GROWTH', 'indigo'] },
   { to: '/industries/b2b-enterprise', title: 'B2B Enterprise', desc: 'Dialed sales meetings.' },
 ];
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
 
 /* ─── component ─────────────────────────────────────────────── */
 
@@ -141,7 +139,7 @@ const Navbar = () => {
       aria-expanded={dropdown ? menu === dropdown : undefined}
       aria-haspopup={dropdown ? 'menu' : undefined}
     >
-      {label} {dropdown && <span className="chev">▼</span>}
+      {dropdown ? `${label} ` : label}{dropdown && <span className="chev">▼</span>}
     </Link>
   );
 
@@ -171,16 +169,20 @@ const Navbar = () => {
         </button>
       </div>
 
-      {/* ═══ SERVICES MEGA PANEL ═══ */}
-      {menu === 'services' && (
-        <div className="cx-mega cx-hide-md" onMouseEnter={() => open('services')} role="menu">
-          <div className="cx-mega-pad">
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '2px solid #17151A', paddingBottom: 16, marginBottom: 26 }}>
-              <span style={mono({ fontSize: 12, fontWeight: 600, letterSpacing: '.18em', textTransform: 'uppercase' })}>Growth systems &amp; infrastructure</span>
-              <span style={mono({ fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 8, opacity: .6 })}>
-                <span className="cx-dot" style={{ width: 7, height: 7, background: '#4F46E5' }} />30 services · one system
-              </span>
-            </div>
+      {/* ═══ SERVICES MEGA PANEL (always rendered in DOM for SEO crawlability; toggled via CSS .is-open) ═══ */}
+      <div
+        className={`cx-mega cx-hide-md${menu === 'services' ? ' is-open' : ''}`}
+        onMouseEnter={() => open('services')}
+        role="menu"
+        aria-hidden={menu !== 'services'}
+      >
+        <div className="cx-mega-pad">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '2px solid #17151A', paddingBottom: 16, marginBottom: 26 }}>
+            <span style={mono({ fontSize: 12, fontWeight: 600, letterSpacing: '.18em', textTransform: 'uppercase' })}>Growth systems &amp; infrastructure</span>
+            <span style={mono({ fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 8, opacity: .8 })}>
+              <span className="cx-dot" style={{ width: 7, height: 7, background: '#4F46E5' }} />34 services · one system
+            </span>
+          </div>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 290px', gap: 38 }}>
               {SERVICE_COLS.map((col) => (
                 <div key={col.head}>
@@ -213,11 +215,14 @@ const Navbar = () => {
             </div>
           </div>
         </div>
-      )}
 
       {/* ═══ RESULTS MEGA PANEL ═══ */}
-      {menu === 'results' && (
-        <div className="cx-mega cx-hide-md" onMouseEnter={() => open('results')} role="menu">
+      <div
+        className={`cx-mega cx-hide-md${menu === 'results' ? ' is-open' : ''}`}
+        onMouseEnter={() => open('results')}
+        role="menu"
+        aria-hidden={menu !== 'results'}
+      >
           <div className="cx-mega-pad">
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.15fr .85fr', gap: 38 }}>
               <div>
@@ -257,11 +262,14 @@ const Navbar = () => {
             </div>
           </div>
         </div>
-      )}
 
       {/* ═══ INDUSTRIES MEGA PANEL ═══ */}
-      {menu === 'industries' && (
-        <div className="cx-mega cx-hide-md" onMouseEnter={() => open('industries')} role="menu">
+      <div
+        className={`cx-mega cx-hide-md${menu === 'industries' ? ' is-open' : ''}`}
+        onMouseEnter={() => open('industries')}
+        role="menu"
+        aria-hidden={menu !== 'industries'}
+      >
           <div className="cx-mega-pad">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', borderBottom: '2px solid #17151A', paddingBottom: 16, marginBottom: 26 }}>
               <span style={mono({ fontSize: 12, fontWeight: 600, letterSpacing: '.18em', textTransform: 'uppercase' })}>Choose your business type</span>
@@ -321,43 +329,52 @@ const Navbar = () => {
             </div>
           </div>
         </div>
-      )}
 
       {/* ═══ ABOUT MEGA PANEL ═══ */}
-      {menu === 'about' && (
-        <div className="cx-mega cx-hide-md" onMouseEnter={() => open('about')} role="menu">
-          <div className="cx-mega-pad">
-            <div style={{ display: 'grid', gridTemplateColumns: '340px 1fr 1fr 1fr', gap: 38 }}>
-              <div style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 16, padding: '28px 26px', display: 'flex', flexDirection: 'column' }}>
-                <div style={mono({ fontSize: 10, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 14 })}>World-class systems</div>
-                <div style={{ fontWeight: 900, fontStretch: '118%', textTransform: 'uppercase', fontSize: 27, letterSpacing: '-0.01em', marginBottom: 12 }}>Inside Creativals</div>
-                <p style={{ margin: '0 0 20px', fontSize: 14, lineHeight: 1.55, color: 'rgba(244,242,236,.72)', flex: 1 }}>We don't just run marketing. We build systems, products, and playbooks that scale businesses.</p>
-                <div style={{ border: '1px solid rgba(244,242,236,.25)', borderRadius: 12, padding: '14px 16px', fontSize: 13, lineHeight: 1.4, marginBottom: 18 }}>
-                  Trusted by <strong style={{ color: '#FFD84D' }}>120+ growing brands</strong> across industries.
-                </div>
-                <Link to="/about-us" style={{ fontWeight: 800, fontSize: 15, color: '#F4F2EC', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 10 }}>
-                  Explore our story <span style={{ fontWeight: 900 }}>→</span>
-                </Link>
+      <div
+        className={`cx-mega cx-hide-md${menu === 'about' ? ' is-open' : ''}`}
+        onMouseEnter={() => open('about')}
+        role="menu"
+        aria-hidden={menu !== 'about'}
+      >
+        <div className="cx-mega-pad">
+          <div style={{ display: 'grid', gridTemplateColumns: '340px 1fr 1fr 1fr', gap: 38 }}>
+            <div style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 16, padding: '28px 26px', display: 'flex', flexDirection: 'column' }}>
+              <div style={mono({ fontSize: 10, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 14 })}>World-class systems</div>
+              <div style={{ fontWeight: 900, fontStretch: '118%', textTransform: 'uppercase', fontSize: 27, letterSpacing: '-0.01em', marginBottom: 12 }}>Inside Creativals</div>
+              <p style={{ margin: '0 0 20px', fontSize: 14, lineHeight: 1.55, color: 'rgba(244,242,236,.8)', flex: 1 }}>We don't just run marketing. We build systems, products, and playbooks that scale businesses.</p>
+              <div style={{ border: '1px solid rgba(244,242,236,.25)', borderRadius: 12, padding: '14px 16px', fontSize: 13, lineHeight: 1.4, marginBottom: 18 }}>
+                Trusted by <strong style={{ color: '#FFD84D' }}>160+ growing brands</strong> across industries.
               </div>
-              {ABOUT_COLS.map((col) => (
-                <div key={col.head}>
-                  <div className="cx-mega-colhead" style={{ marginBottom: 6 }}>{col.head}</div>
-                  <div style={{ fontSize: 12.5, opacity: .6, marginBottom: 16 }}>{col.sub}</div>
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-                    {col.items.map((l) => (
+              <Link to="/about-us" style={{ fontWeight: 800, fontSize: 15, color: '#F4F2EC', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 10 }}>
+                Explore our story <span style={{ fontWeight: 900 }}>→</span>
+              </Link>
+            </div>
+            {ABOUT_COLS.map((col) => (
+              <div key={col.head}>
+                <div className="cx-mega-colhead" style={{ marginBottom: 6 }}>{col.head}</div>
+                <div style={{ fontSize: 12.5, opacity: .78, marginBottom: 16 }}>{col.sub}</div>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+                  {col.items.map((l) =>
+                    l.external ? (
+                      <a key={l.title} href={l.to} target="_blank" rel="noreferrer" className="cx-mega-block" style={{ padding: '9px 12px' }}>
+                        <span className="bt" style={{ fontSize: 15 }}>{l.title}</span>
+                        <span className="bd">{l.desc}</span>
+                      </a>
+                    ) : (
                       <Link key={l.title} to={l.to} className="cx-mega-block" style={{ padding: '9px 12px' }}>
                         <span className="bt" style={{ fontSize: 15 }}>{l.title}</span>
                         <span className="bd">{l.desc}</span>
                       </Link>
-                    ))}
-                  </div>
-                  {col.quote && <div style={{ fontSize: 12.5, fontStyle: 'italic', opacity: .55, marginTop: 16 }}>{col.quote}</div>}
+                    )
+                  )}
                 </div>
-              ))}
-            </div>
+                {col.quote && <div style={{ fontSize: 12.5, fontStyle: 'italic', opacity: .78, marginTop: 16 }}>{col.quote}</div>}
+              </div>
+            ))}
           </div>
         </div>
-      )}
+      </div>
 
       {/* ═══ MOBILE MENU ═══ */}
       {mobileOpen && (
@@ -382,7 +399,7 @@ const Navbar = () => {
                     ))}
                   </div>
                 ))}
-                <Link to="/services" className="cx-mob-sublink" style={{ fontWeight: 800, color: '#4F46E5' }}>All 30 services →</Link>
+                <Link to="/services" className="cx-mob-sublink" style={{ fontWeight: 800, color: '#4F46E5' }}>All 34 services →</Link>
               </div>
             )}
 
@@ -433,12 +450,19 @@ const Navbar = () => {
                 {ABOUT_COLS.map((col) => (
                   <div key={col.head} style={{ marginBottom: 18 }}>
                     <div className="cx-mega-colhead" style={{ marginBottom: 8 }}>{col.head}</div>
-                    {col.items.map((l) => (
-                      <Link key={l.title} to={l.to} className="cx-mob-sublink" style={{ display: 'block' }}>
-                        <span style={{ display: 'block', fontWeight: 800 }}>{l.title}</span>
-                        <span style={{ display: 'block', fontSize: 12.5, opacity: .6, marginTop: 2 }}>{l.desc}</span>
-                      </Link>
-                    ))}
+                    {col.items.map((l) =>
+                      l.external ? (
+                        <a key={l.title} href={l.to} target="_blank" rel="noreferrer" className="cx-mob-sublink" style={{ display: 'block' }}>
+                          <span style={{ display: 'block', fontWeight: 800 }}>{l.title}</span>
+                          <span style={{ display: 'block', fontSize: 12.5, opacity: .78, marginTop: 2 }}>{l.desc}</span>
+                        </a>
+                      ) : (
+                        <Link key={l.title} to={l.to} className="cx-mob-sublink" style={{ display: 'block' }}>
+                          <span style={{ display: 'block', fontWeight: 800 }}>{l.title}</span>
+                          <span style={{ display: 'block', fontSize: 12.5, opacity: .78, marginTop: 2 }}>{l.desc}</span>
+                        </Link>
+                      )
+                    )}
                   </div>
                 ))}
               </div>

@@ -1,8 +1,6 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
 
 const STEPS = [
   {
@@ -64,8 +62,8 @@ const TOOLS = [
 const ApproachPage = () => {
   useSEO({
     title: 'Growth Marketing Strategy & Execution | Creativals',
-    description: 'The Creativals Growth Engine™ — a 5-step digital marketing framework for predictable lead generation and revenue growth for Hyderabad businesses.',
-    keywords: 'marketing strategy hyderabad, growth marketing framework, lead generation process, performance marketing hyderabad',
+    description: 'The Creativals Growth Engine™ — a 5-step digital marketing and engineering framework built for predictable pipeline growth across India and global markets.',
+    keywords: 'growth marketing strategy, digital marketing framework, full funnel lead generation process, conversion optimization system',
   });
 
   return (
@@ -73,27 +71,27 @@ const ApproachPage = () => {
       {/* ── HERO — indigo ── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
               <span className="cx-dot" />
               Proprietary system · 5 steps · One outcome
             </div>
           </Reveal>
-          <Reveal delay={60}>
+          <Reveal immediate>
             <h1 className="cx-display cx-h1" style={{ marginBottom: 30 }}>
               The Creativals<br />
               <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>Growth Engine™</span>
             </h1>
           </Reveal>
-          <Reveal delay={140}>
-            <p style={{ margin: '0 0 26px', maxWidth: 560, fontSize: 18, lineHeight: 1.55, color: 'rgba(244,242,236,.85)', textWrap: 'pretty' }}>
+          <Reveal immediate>
+            <p style={{ margin: '0 0 26px', maxWidth: 560, fontSize: 18, lineHeight: 1.55, color: 'rgba(244,242,236,.92)', textWrap: 'pretty' }}>
               A 5-step framework built to turn business chaos into predictable, compounding growth. Not a checklist —
               a system.
             </p>
           </Reveal>
-          <Reveal delay={200}>
+          <Reveal immediate>
             <p style={mono({ margin: 0, fontSize: 13, lineHeight: 1.8, letterSpacing: '.04em', color: 'rgba(244,242,236,.7)', maxWidth: 620 })}>
-              Most agencies ask <em style={{ color: '#F4F2EC' }}>"What service do you want?"</em> — We ask{' '}
+              {'Most agencies ask '}<em style={{ color: '#F4F2EC' }}>"What service do you want?"</em>{' — We ask '}
               <span style={{ color: '#FFD84D', fontWeight: 600 }}>"Where is your business leaking growth?"</span>
             </p>
           </Reveal>
@@ -119,17 +117,19 @@ const ApproachPage = () => {
 
           <div>
             {STEPS.map((s, i) => (
-              <Reveal key={s.n} delay={i * 70} className="cx-sysrow">
+              <Reveal key={s.n} delay={i * 70} as="article" className="cx-sysrow">
                 <div style={{ fontWeight: 900, fontSize: 46, fontStretch: '120%', color: '#FFD84D' }}>{s.n}</div>
                 <div>
                   <div style={mono({ fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: 'rgba(244,242,236,.5)', marginBottom: 8 })}>{s.label}</div>
-                  <div style={{ fontWeight: 800, fontSize: 24, letterSpacing: '-0.01em', lineHeight: 1.15 }}>{s.headline}</div>
+                  <h3 style={{ fontWeight: 800, fontSize: 24, letterSpacing: '-0.01em', lineHeight: 1.15, margin: 0 }}>{s.headline}</h3>
                 </div>
                 <div className="cx-sysdesc">
                   <p style={{ margin: '0 0 12px', fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.65)' }}>{s.desc}</p>
-                  <div style={mono({ fontSize: 11, lineHeight: 1.9, letterSpacing: '.05em', textTransform: 'uppercase', color: 'rgba(244,242,236,.45)' })}>
-                    {s.bullets.join(' · ')}
-                  </div>
+                  <ul style={{ ...mono({ fontSize: 11, lineHeight: 1.9, letterSpacing: '.05em', textTransform: 'uppercase', color: 'rgba(244,242,236,.45)' }), listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexWrap: 'wrap', gap: '0 10px' }}>
+                    {s.bullets.map((b, bi) => (
+                      <li key={b}>{bi > 0 ? `· ${b}` : b}</li>
+                    ))}
+                  </ul>
                 </div>
                 <div
                   className="cx-systag"
@@ -177,11 +177,11 @@ const ApproachPage = () => {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: 22, marginBottom: 56 }}>
             {TIMELINE.map((t, i) => (
               <Reveal key={t.period} delay={i * 90}>
-                <div className={`cx-card ${i % 2 ? 'tilt-r' : 'tilt-l'}`} style={{ height: '100%', boxSizing: 'border-box', padding: '30px 26px' }}>
+                <article className={`cx-card ${i % 2 ? 'tilt-r' : 'tilt-l'}`} style={{ height: '100%', boxSizing: 'border-box', padding: '30px 26px' }}>
                   <div className="cx-badge" style={{ fontSize: 11, padding: '6px 12px', marginBottom: 20 }}>{t.period}</div>
-                  <div style={{ fontWeight: 800, fontSize: 20, letterSpacing: '-0.01em', marginBottom: 10 }}>{t.milestone}</div>
+                  <h3 style={{ fontWeight: 800, fontSize: 20, letterSpacing: '-0.01em', margin: '0 0 10px' }}>{t.milestone}</h3>
                   <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.68)' }}>{t.desc}</p>
-                </div>
+                </article>
               </Reveal>
             ))}
           </div>
@@ -189,47 +189,47 @@ const ApproachPage = () => {
           {/* hard nos + stack */}
           <div className="cx-grid2" style={{ alignItems: 'stretch' }}>
             <Reveal delay={80}>
-              <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box' }}>
+              <article className="cx-card" style={{ height: '100%', boxSizing: 'border-box' }}>
                 <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FF5F57', marginBottom: 10 })}>
                   Our hard nos
                 </div>
-                <div style={{ fontWeight: 800, fontSize: 21, letterSpacing: '-0.01em', marginBottom: 20 }}>
+                <h3 style={{ fontWeight: 800, fontSize: 21, letterSpacing: '-0.01em', margin: '0 0 20px' }}>
                   What we deliberately refuse to do.
-                </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 13 }}>
+                </h3>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 13 }}>
                   {WONT_DO.map((w) => (
-                    <div key={w} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.5, color: 'rgba(23,21,26,.72)' }}>
-                      <span style={mono({ color: '#FF5F57', fontWeight: 600, flex: 'none' })}>✗</span>
+                    <li key={w} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.5, color: 'rgba(23,21,26,.72)' }}>
+                      <span aria-hidden="true" style={mono({ color: '#FF5F57', fontWeight: 600, flex: 'none' })}>✗</span>
                       {w}
-                    </div>
+                    </li>
                   ))}
-                </div>
+                </ul>
                 <p style={{ margin: '22px 0 0', fontSize: 13.5, fontStyle: 'italic', color: 'rgba(23,21,26,.55)' }}>
                   Most agencies do this. We don't. These boundaries are what keep our quality — and your results — consistent.
                 </p>
-              </div>
+              </article>
             </Reveal>
             <Reveal delay={140}>
-              <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box' }}>
+              <article className="cx-card" style={{ height: '100%', boxSizing: 'border-box' }}>
                 <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 10 })}>
                   Our stack
                 </div>
-                <div style={{ fontWeight: 800, fontSize: 21, letterSpacing: '-0.01em', marginBottom: 24 }}>
+                <h3 style={{ fontWeight: 800, fontSize: 21, letterSpacing: '-0.01em', margin: '0 0 24px' }}>
                   Professional-grade tools. Measurable outcomes.
-                </div>
+                </h3>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '24px 20px' }}>
                   {TOOLS.map((g) => (
                     <div key={g.cat}>
                       <div style={mono({ fontSize: 10.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 10 })}>{g.cat}</div>
-                      <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+                      <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 6 }}>
                         {g.items.map((item) => (
-                          <div key={item} style={{ fontSize: 14, color: 'rgba(23,21,26,.72)' }}>· {item}</div>
+                          <li key={item} style={{ fontSize: 14, color: 'rgba(23,21,26,.72)' }}>{`· ${item}`}</li>
                         ))}
-                      </div>
+                      </ul>
                     </div>
                   ))}
                 </div>
-              </div>
+              </article>
             </Reveal>
           </div>
         </div>

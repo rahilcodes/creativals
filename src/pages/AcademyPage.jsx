@@ -83,7 +83,7 @@ const AcademyPage = () => {
                 <div className={`cx-card ${m.tilt}`} style={{ height: '100%', boxSizing: 'border-box' }}>
                   <div style={{ fontWeight: 900, fontSize: 56, fontStretch: '120%', lineHeight: 1, color: '#4F46E5', marginBottom: 20 }}>{m.n}</div>
                   <div style={mono({ fontSize: 10, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'rgba(23,21,26,.5)', marginBottom: 8 })}>
-                    Module {i + 1}
+                    {`Module ${i + 1}`}
                   </div>
                   <div style={{ fontWeight: 800, fontSize: 22, margin: '0 0 12px', letterSpacing: '-0.01em' }}>{m.title}</div>
                   <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.68)' }}>{m.desc}</p>

@@ -6,7 +6,7 @@
 // Business phone is NOT finalized yet (open item with the founders).
 // Leave empty — schema builders omit `telephone` while this is empty.
 // When the permanent number is confirmed, set it here in E.164 form (+91...).
-export const TODO_PHONE = '';
+export const TODO_PHONE = '+917997001700';
 
 export const ORG = {
   name: 'Creativals',
@@ -16,7 +16,7 @@ export const ORG = {
   phone: TODO_PHONE,
   foundingDate: '2019',
   description:
-    'Creativals is a Hyderabad-based agency for custom website development, e-commerce, UI/UX, SEO, Google Ads, branding, and AI automation.',
+    'Creativals is a global digital marketing and web development agency headquartered in Hyderabad, India, delivering SEO, custom websites, e-commerce, paid ads, and AI automation worldwide.',
   address: {
     streetAddress:
       'B 609, B-Block, Asian Sun City, Behind AMB Mall, Forest Dept Colony, Kothaguda X Road, Kondapur',

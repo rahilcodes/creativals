@@ -1,8 +1,51 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
+import { faqSchema } from '../config/schema';
+import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
 
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+const AHMED_GUIDES = [
+  {
+    to: '/services/search-engine-optimization',
+    tag: 'ORGANIC GROWTH',
+    title: 'Technical & Local SEO Systems',
+    desc: 'Core Web Vitals engineering, JSON-LD entities, and commercial keyword architecture.',
+  },
+  {
+    to: '/services/google-ads-ppc',
+    tag: 'PAID SEARCH',
+    title: 'High-Intent Google Ads & PPC',
+    desc: 'Keyword-isolated Search campaigns and offline CRM conversion tracking.',
+  },
+  {
+    to: '/services/influencer-partnerships',
+    tag: 'CREATOR ROAS',
+    title: 'Attribution-Tracked Creators',
+    desc: 'Local creator campaigns wired with UTMs, promo tracking, and paid whitelisting.',
+  },
+  {
+    to: '/blog/ranking-local-commercial-keywords-hyderabad',
+    tag: 'HYDERABAD SEO',
+    title: 'Ranking Commercial Local Keywords',
+    desc: 'Localized cluster hubs, GBP prominence, and Core Web Vitals optimization.',
+  },
+];
+
+const AHMED_FAQS = [
+  {
+    q: 'What marketing disciplines does Syed Ahmed oversee at Creativals?',
+    a: 'Syed Ahmed directs technical and local SEO strategy, Google Ads PPC, Meta performance advertising, influencer attribution, and end-to-end GA4/CRM revenue tracking across India and international accounts.',
+  },
+  {
+    q: 'How does Creativals prevent wasted spend across Google and Meta Ads?',
+    a: 'We separate high-intent capture campaigns from awareness ad sets, enforce strict negative keyword hygiene, pair ads with single-goal landing pages, and track qualified pipeline outcomes back into ad platforms.',
+  },
+  {
+    q: 'When do organic SEO and local search improvements begin showing measurable movement?',
+    a: 'Technical Core Web Vitals and indexation recovery typically register in Google Search Console within 2 to 4 weeks, while commercial non-branded keyword rankings compound over 3 to 6 months.',
+  },
+];
 
 const AHMED_PILLARS = [
   {
@@ -31,7 +74,7 @@ const AHMED_METRICS = [
   { value: '500M+', label: 'Organic & Ad Views Generated' },
   { value: '3.5x', label: 'Average Client ROAS' },
   { value: '80+', label: 'Active Funnels Managed' },
-  { value: '#1', label: 'Local Search Positions Held' },
+  { value: 'Top 3', label: 'Local Search Rankings Earned' },
 ];
 
 const AHMED_LAWS = [
@@ -46,23 +89,35 @@ const AhmedProfilePage = () => {
     title: 'Syed Ahmed | Head of Marketing & Growth at Creativals',
     description: 'Meet Syed Ahmed, Head of Marketing & Growth at Creativals. Scaling performance ads, SEO rankings, and revenue acquisition engines for 160+ brands.',
     keywords: 'Syed Ahmed, Ahmed Creativals, Head of Marketing Creativals, growth marketer hyderabad, performance ads expert, SEO specialist hyderabad',
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Person',
-      name: 'Syed Ahmed',
-      jobTitle: 'Head of Marketing & Growth',
-      worksFor: {
-        '@type': 'Organization',
-        name: 'Creativals',
-        url: 'https://creativals.com',
+    schema: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        '@id': 'https://creativals.com/syed-ahmed#person',
+        name: 'Syed Ahmed',
+        jobTitle: 'Head of Marketing & Growth',
+        worksFor: {
+          '@type': 'Organization',
+          '@id': 'https://creativals.com/#organization',
+          name: 'Creativals',
+          url: 'https://creativals.com',
+        },
+        url: 'https://creativals.com/syed-ahmed',
+        image: 'https://creativals.com/ahmed.webp',
+        sameAs: [
+          'https://in.linkedin.com/in/syed-ahmed-creativals',
+        ],
+        knowsAbout: [
+          'Technical & Local SEO',
+          'Google Ads PPC',
+          'Paid Social Advertising',
+          'Influencer Attribution',
+          'GA4 & Conversion Analytics',
+        ],
+        description: 'Head of Marketing & Growth at Creativals. Leading performance advertising, search engine optimization, analytics, and conversion funnels.',
       },
-      url: 'https://creativals.com/syed-ahmed',
-      image: 'https://creativals.com/ahmed.webp',
-      sameAs: [
-        'https://in.linkedin.com/in/syed-ahmed-creativals',
-      ],
-      description: 'Head of Marketing & Growth at Creativals. Leading performance advertising, search engine optimization, analytics, and conversion funnels.',
-    },
+      faqSchema(AHMED_FAQS),
+    ].filter(Boolean),
   });
 
   return (
@@ -70,7 +125,7 @@ const AhmedProfilePage = () => {
       {/* ── HERO SECTION ── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
               <span className="cx-dot" />
               Inside Creativals · Executive Profile · @ahmed
@@ -79,22 +134,22 @@ const AhmedProfilePage = () => {
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 48, alignItems: 'center' }}>
             <div>
-              <Reveal delay={60}>
+              <Reveal immediate>
                 <h1 className="cx-display cx-h1" style={{ marginBottom: 16 }}>
                   Syed Ahmed
                 </h1>
               </Reveal>
-              <Reveal delay={100}>
+              <Reveal immediate>
                 <div style={{ fontSize: 'clamp(18px, 2.2vw, 24px)', fontWeight: 700, color: '#FFD84D', marginBottom: 24, fontStyle: 'italic' }}>
                   Head of Marketing & Growth · Media Strategist
                 </div>
               </Reveal>
-              <Reveal delay={140}>
-                <p style={{ margin: '0 0 32px', fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.88)', maxWidth: 540 }}>
+              <Reveal immediate>
+                <p style={{ margin: '0 0 32px', fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.92)', maxWidth: 540 }}>
                   Spearheading growth strategy, paid acquisition, and SEO at Creativals. Ahmed transforms ad budgets into high-yield, predictable customer acquisition engines.
                 </p>
               </Reveal>
-              <Reveal delay={180}>
+              <Reveal immediate>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
                   <a
                     href="https://in.linkedin.com/in/syed-ahmed-creativals"
@@ -283,7 +338,18 @@ const AhmedProfilePage = () => {
         </div>
       </section>
 
-      {/* ── SECTION 4 — CONTACT / CTA ── */}
+      {/* ── SECTION 4 — PLAYBOOKS & EXECUTIVE Q&A ── */}
+      <LeadershipPlaybooksSection
+        name="Syed Ahmed"
+        subtitle="by Ahmed’s growth team."
+        intro="Explore core search engine optimization architectures, paid media acquisition pipelines, and attribution systems led by Syed Ahmed."
+        guides={AHMED_GUIDES}
+        faqs={AHMED_FAQS}
+        excludePath="/syed-ahmed"
+        mono={mono}
+      />
+
+      {/* ── SECTION 5 — CONTACT / CTA ── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>

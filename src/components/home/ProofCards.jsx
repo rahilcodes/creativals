@@ -9,7 +9,7 @@ const CASES = [
     theme: 'indigo',
     meta: ['Hospitality · India', '12 months'],
     front: { big: '30M', plus: true, label: 'Views in one year', name: 'Glampinn Valley', body: 'From a scenic resort with zero digital presence to a movement in one year. 30M+ views. 30K followers. End-to-end ecosystem.', pills: ['30M+ VIEWS', '30K FOLLOWERS'] },
-    back: { big: '₹0', label: 'Online bookings, before', name: 'Completely invisible', body: 'A scenic resort with zero digital presence, no social strategy, and zero online bookings. Beautiful place — nobody knew it existed.', pills: ['NO WEBSITE', 'NO STRATEGY'] },
+    back: { big: '0', label: 'Online bookings, before', name: 'Completely invisible', body: 'A scenic resort with zero digital presence, no social strategy, and zero online bookings. Beautiful place — nobody knew it existed.', pills: ['NO WEBSITE', 'NO STRATEGY'] },
   },
   {
     theme: 'ink',
@@ -38,7 +38,7 @@ function CaseCard({ data, delay }) {
 
   return (
     <Reveal delay={delay}>
-      <div
+      <article
         style={{
           background: t.bg, color: t.fg, border: t.border, borderRadius: 18, padding: '34px 30px',
           display: 'flex', flexDirection: 'column', height: '100%', boxSizing: 'border-box',
@@ -55,13 +55,13 @@ function CaseCard({ data, delay }) {
             {face.big}{face.plus && <span style={{ fontSize: 32 }}>+</span>}
           </div>
           <div style={mono({ fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', opacity: .7, margin: '8px 0 22px' })}>{face.label}</div>
-          <div style={{ fontWeight: 800, fontSize: 23, letterSpacing: '-0.01em', marginBottom: 12 }}>{face.name}</div>
+          <h3 style={{ fontWeight: 800, fontSize: 23, letterSpacing: '-0.01em', margin: '0 0 12px' }}>{face.name}</h3>
           <p style={{ margin: '0 0 22px', fontSize: 14.5, lineHeight: 1.6, color: t.body, flex: 1 }}>{face.body}</p>
-          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+          <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', gap: 10, flexWrap: 'wrap' }}>
             {face.pills.map((p) => (
-              <span key={p} style={mono({ fontSize: 11, letterSpacing: '.06em', border: `1px solid ${t.pill}`, borderRadius: 999, padding: '6px 12px', opacity: flipped ? .7 : 1 })}>{p}</span>
+              <li key={p} style={mono({ fontSize: 11, letterSpacing: '.06em', border: `1px solid ${t.pill}`, borderRadius: 999, padding: '6px 12px', opacity: flipped ? .7 : 1 })}>{p}</li>
             ))}
-          </div>
+          </ul>
         </div>
         <button
           onClick={() => setFlipped(!flipped)}
@@ -74,7 +74,7 @@ function CaseCard({ data, delay }) {
         >
           {flipped ? 'See the after →' : '⟲ See their before'}
         </button>
-      </div>
+      </article>
     </Reveal>
   );
 }
@@ -92,7 +92,7 @@ const ProofCards = () => (
         </Reveal>
         <Reveal delay={140}>
           <p className="cx-lead" style={{ maxWidth: 620 }}>
-            Not hypotheticals. Real numbers from real businesses across India and 7 countries that trusted the system.
+            Not hypotheticals. Real numbers from real businesses across 7 countries that trusted the system.
           </p>
         </Reveal>
       </div>

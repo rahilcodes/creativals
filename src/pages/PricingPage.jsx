@@ -1,8 +1,9 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { faqSchema } from '../config/schema';
+import { Reveal, SecNum, waLink, CALENDLY_URL, CONTACT_EMAIL, mono } from '../components/ui/primitives';
+import QuickAuditBox from '../components/ui/QuickAuditBox';
 
 const TIERS = [
   {
@@ -85,9 +86,10 @@ const FAQS = [
 
 const PricingPage = () => {
   useSEO({
-    title: 'Digital Marketing Packages & Pricing Hyderabad | Creativals',
-    description: 'Transparent digital marketing pricing for Hyderabad businesses. No hidden fees, no long-term traps. Get a massive ROI with our growth packages.',
-    keywords: 'digital marketing packages hyderabad, seo pricing hyderabad, marketing agency cost hyderabad',
+    title: 'Digital Marketing & Web Development Pricing | Creativals',
+    description: 'Transparent digital marketing retainers and custom web development pricing for global and Indian businesses. Start with a free growth audit.',
+    keywords: 'digital marketing pricing, seo agency packages, web development pricing, transparent digital marketing retainers, creativals pricing',
+    schema: faqSchema(FAQS),
   });
 
   return (
@@ -95,29 +97,45 @@ const PricingPage = () => {
       {/* ── HERO (indigo) ──────────────────────────────────────── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 140, paddingBottom: 96 }}>
-          <Reveal>
+          <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 34 })}>
               <span className="cx-dot" />
               100% money-back guarantee
             </div>
           </Reveal>
-          <Reveal delay={60}>
+          <Reveal immediate>
             <h1 className="cx-display cx-h1">
               Pay for results.<br />
               <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>Not for promises.</span>
             </h1>
           </Reveal>
-          <Reveal delay={140}>
+          <Reveal immediate>
             <p className="cx-lead cx-lead-light" style={{ maxWidth: 620, marginTop: 30 }}>
               No hidden fees. No 12-month lockdowns. Every plan starts with a free audit so you know exactly what
               you're investing in.
             </p>
           </Reveal>
-          <Reveal delay={200}>
+          <Reveal immediate>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 38 }}>
               {['MONEY-BACK GUARANTEE', 'MONTH-TO-MONTH AFTER 3 MONTHS', 'FREE AUDIT INCLUDED'].map((t) => (
                 <span key={t} style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.08em', border: '1px solid rgba(244,242,236,.4)', borderRadius: 999, padding: '8px 14px' })}>{t}</span>
               ))}
+            </div>
+          </Reveal>
+          <Reveal immediate>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 16, marginTop: 32, flexWrap: 'wrap' }}>
+              <a href="#pricing-audit" className="cx-btn cx-btn-lg cx-btn-yellow">
+                Build Custom Scope Audit ↓
+              </a>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noreferrer"
+                data-track-location="pricing_hero_calendly"
+                className="cx-btn cx-btn-lg cx-btn-outline-cream"
+              >
+                Book 30-Min Call →
+              </a>
             </div>
           </Reveal>
         </div>
@@ -128,10 +146,15 @@ const PricingPage = () => {
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="01" label="The plans" /></Reveal>
           <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 60 }}>
+            <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
               Three systems.<br />
               <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Zero traps.</span>
             </h2>
+            <p style={{ margin: '0 0 44px', maxWidth: 660, fontSize: 16, lineHeight: 1.6, color: 'rgba(23,21,26,.8)' }}>
+              Pricing below is shown in INR for Indian teams; international engagements in the US, UK, UAE, Canada,
+              Malaysia, and Australia can be billed in USD, GBP, or AED. Direct ad spend is always paid straight to
+              your own Google or Meta accounts.
+            </p>
           </Reveal>
 
           <div className="cx-grid3" style={{ gap: 22, alignItems: 'stretch' }}>
@@ -142,17 +165,17 @@ const PricingPage = () => {
                   style={{ display: 'flex', flexDirection: 'column', height: '100%', boxSizing: 'border-box', ...(tier.popular ? { border: '2px solid #17151A' } : {}) }}
                 >
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, marginBottom: 18 }}>
-                    <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', opacity: .6 })}>
+                    <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: tier.popular ? 'rgba(244,242,236,.84)' : 'rgba(23,21,26,.78)' })}>
                       {String(i + 1).padStart(2, '0')}
                     </div>
                     {tier.popular && <span className="cx-tag cx-tag-yellow">POPULAR</span>}
                     {!tier.popular && tier.badge && <span className="cx-tag cx-tag-indigo">{tier.badge.toUpperCase()}</span>}
                   </div>
                   <div style={{ fontWeight: 800, fontSize: 22, letterSpacing: '-0.01em', marginBottom: 8 }}>{tier.name}</div>
-                  <p style={{ margin: '0 0 22px', fontSize: 14.5, lineHeight: 1.6, opacity: .75 }}>{tier.desc}</p>
+                  <p style={{ margin: '0 0 22px', fontSize: 14.5, lineHeight: 1.6, opacity: .9 }}>{tier.desc}</p>
                   <div style={{ marginBottom: 26 }}>
                     <span style={{ fontWeight: 900, fontStretch: '120%', fontSize: 46, letterSpacing: '-0.02em' }}>{tier.price}</span>
-                    <span style={mono({ fontSize: 12, opacity: .6, marginLeft: 6 })}>{tier.period}</span>
+                    <span style={mono({ fontSize: 12, opacity: .82, marginLeft: 6 })}>{tier.period}</span>
                   </div>
                   <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 30px', display: 'flex', flexDirection: 'column', gap: 12, flex: 1 }}>
                     {tier.features.map((f) => (
@@ -165,11 +188,30 @@ const PricingPage = () => {
                   <a
                     href={waLink(tier.whatsapp)}
                     target="_blank" rel="noreferrer"
+                    data-track-location={`pricing_card_wa:${tier.name}`}
                     className={`cx-btn ${tier.popular ? 'cx-btn-yellow' : 'cx-btn-outline-ink'}`}
                     style={{ display: 'block' }}
                   >
-                    {tier.cta} →
+                    {`${tier.cta} →`}
                   </a>
+                  <Link
+                    to={`/contact#plan=${encodeURIComponent(tier.name)}`}
+                    data-track-location={`pricing_card_scope:${tier.name}`}
+                    style={mono({
+                      display: 'block',
+                      textAlign: 'center',
+                      fontSize: 11,
+                      fontWeight: 600,
+                      letterSpacing: '.08em',
+                      textTransform: 'uppercase',
+                      marginTop: 14,
+                      color: tier.popular ? '#FFD84D' : '#4F46E5',
+                      textDecoration: 'underline',
+                      textUnderlineOffset: 3,
+                    })}
+                  >
+                    Or request written scope →
+                  </Link>
                 </div>
               </Reveal>
             ))}
@@ -191,17 +233,17 @@ const PricingPage = () => {
           <Reveal delay={120}>
             <div style={{ borderRadius: 18, overflow: 'hidden', border: '2px solid #F4F2EC' }}>
               <div className="cx-cmp-row cx-cmp-head" style={mono({ gridTemplateColumns: '1.1fr 1fr 1fr 1fr', fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', background: '#17151A', color: '#F4F2EC', borderTop: 'none' })}>
-                <div style={{ padding: '18px 26px', opacity: .6 }}>Feature</div>
-                <div style={{ padding: '18px 26px', opacity: .6 }}>Starter System</div>
+                <div style={{ padding: '18px 26px', opacity: .82 }}>Feature</div>
+                <div style={{ padding: '18px 26px', opacity: .82 }}>Starter System</div>
                 <div style={{ padding: '18px 26px', background: '#FFD84D', color: '#17151A', fontWeight: 600 }}>Growth Engine</div>
-                <div style={{ padding: '18px 26px', opacity: .6 }}>Full Stack System</div>
+                <div style={{ padding: '18px 26px', opacity: .82 }}>Full Stack System</div>
               </div>
               {CMP_ROWS.map(([label, starter, growth, full]) => (
                 <div key={label} className="cx-cmp-row" style={{ gridTemplateColumns: '1.1fr 1fr 1fr 1fr' }}>
                   <div className="cx-cmp-t" style={{ fontWeight: 800 }}>{label}</div>
-                  <div className="cx-cmp-c" data-col="Starter System" style={{ color: 'rgba(23,21,26,.55)' }}>{starter}</div>
+                  <div className="cx-cmp-c" data-col="Starter System" style={{ color: 'rgba(23,21,26,.78)' }}>{starter}</div>
                   <div className="cx-cmp-c" data-col="Growth Engine" style={{ fontWeight: 600, background: '#FFF8E0' }}>{growth}</div>
-                  <div className="cx-cmp-c" data-col="Full Stack System" style={{ color: 'rgba(23,21,26,.55)' }}>{full}</div>
+                  <div className="cx-cmp-c" data-col="Full Stack System" style={{ color: 'rgba(23,21,26,.78)' }}>{full}</div>
                 </div>
               ))}
             </div>
@@ -225,9 +267,14 @@ const PricingPage = () => {
                   back. That's the commitment.
                 </p>
               </div>
-              <a href={waLink('Hi! I want to discuss pricing and get a free audit.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-ink" style={{ whiteSpace: 'nowrap', color: '#FFD84D' }}>
-                Claim free audit →
-              </a>
+              <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', alignItems: 'center' }}>
+                <a href={waLink('Hi! I want to discuss pricing and get a free audit.')} target="_blank" rel="noreferrer" data-track-location="pricing_guarantee_wa" className="cx-btn cx-btn-ink" style={{ whiteSpace: 'nowrap', color: '#FFD84D' }}>
+                  Claim free audit →
+                </a>
+                <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="pricing_guarantee_calendly" className="cx-btn cx-btn-outline-ink" style={{ whiteSpace: 'nowrap' }}>
+                  Book 30-Min Call →
+                </a>
+              </div>
             </div>
           </Reveal>
         </div>
@@ -260,11 +307,11 @@ const PricingPage = () => {
         </div>
       </section>
 
-      {/* ── 05 · FINAL CTA (indigo) ────────────────────────────── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      {/* ── 05 · FINAL CTA + INLINE AUDIT BUILDER (indigo) ─────── */}
+      <section id="pricing-audit" style={{ background: '#4F46E5', color: '#F4F2EC', scrollMarginTop: 72 }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="05" label="Still deciding?" dark /></Reveal>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 40, flexWrap: 'wrap' }}>
+          <div className="cx-grid2" style={{ gap: 40, alignItems: 'start' }}>
             <div>
               <Reveal delay={60}>
                 <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
@@ -273,18 +320,39 @@ const PricingPage = () => {
                 </h2>
               </Reveal>
               <Reveal delay={140}>
-                <p className="cx-lead cx-lead-light" style={{ maxWidth: 520 }}>
-                  Get a free audit. We'll recommend the exact system your business needs.
+                <p className="cx-lead cx-lead-light" style={{ maxWidth: 520, marginBottom: 28 }}>
+                  Share your website or current goal. We audit your funnel, speed, and acquisition setup — then recommend the smallest scope engineered for measurable ROI.
                 </p>
               </Reveal>
+              <Reveal delay={180}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap', marginBottom: 24 }}>
+                  <a href={waLink('Hi! I want to discuss pricing and get a free audit.')} target="_blank" rel="noreferrer" data-track-location="pricing_cta" className="cx-btn cx-btn-yellow">
+                    WhatsApp India Desk →
+                  </a>
+                  <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="pricing_bottom_calendly" className="cx-btn cx-btn-outline-cream">
+                    Book 30-Min Call →
+                  </a>
+                </div>
+                <div style={mono({ fontSize: 11.5, letterSpacing: '.08em', opacity: .82, lineHeight: 1.7 })}>
+                  <span>{'100% FREE · WRITTEN BRIEF OR LIVE AUDIT · EMAIL: '}</span>
+                  <a
+                    href={`mailto:${CONTACT_EMAIL}`}
+                    data-track-location="pricing_bottom_email"
+                    style={{ color: '#FFD84D', textDecoration: 'underline', textUnderlineOffset: 3 }}
+                  >
+                    {CONTACT_EMAIL.toUpperCase()}
+                  </a>
+                </div>
+              </Reveal>
             </div>
-            <Reveal delay={200}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
-                <a href={waLink('Hi! I want to discuss pricing and get a free audit.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
-                  Get free audit →
-                </a>
-                <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .75 })}>100% FREE · NO OBLIGATION</span>
-              </div>
+
+            <Reveal delay={120}>
+              <QuickAuditBox
+                source="pricing_inline_audit"
+                defaultGoal="Growth Engine (₹55,000/mo)"
+                heading="Get Your Custom Scope Brief"
+                subtitle="Pick your stage & market to receive a written roadmap — no 12-month lock-in."
+              />
             </Reveal>
           </div>
         </div>

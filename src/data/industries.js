@@ -35,21 +35,48 @@ const industries = [
     ],
     relatedServices: ['local-maps-gbp', 'photography', 'direct-response-video', 'social-media-management'],
     mechanism: 'By mathematically testing thousands of visual hooks (drone shots, luxury close-ups, experiences) against targeted audiences, we discover exactly what makes a traveler book. We then push that winning creative through aggressive retargeting until the user converts on your direct ecosystem.',
+    deepDive: {
+      heading: 'Direct Hospitality Booking Architecture',
+      intro: 'Hotels, resorts, and destination stays lose 15% to 25% of room revenue when every inquiry flows through online travel agencies (OTAs). Our hospitality system builds direct search demand, short-form resort storytelling, and frictionless mobile room-booking flows so more guests reserve directly on your domain.',
+      blocks: [
+        {
+          title: 'High-Intent Search & Brand Protection',
+          body: 'Travelers comparing resorts search property names, weekend staycation queries, and destination wedding venues. We capture branded and unbranded searches before third-party aggregators outbid your own listing.',
+        },
+        {
+          title: 'Visual Hooks & Seasonal Packages',
+          body: 'Rooms, dining, spa experiences, and banquet lawns need experiential reels and carousel ads structured around weekday occupancy, corporate offsites, and family holiday offers.',
+        },
+        {
+          title: 'Booking Engine & WhatsApp Concierge',
+          body: 'Dedicated rate-comparison landing pages and instant WhatsApp quote routing recover hesitant travelers who leave multi-step reservation forms.',
+        },
+      ],
+      links: [
+        { to: '/services/local-maps-gbp', label: 'Hospitality Maps & GBP SEO' },
+        { to: '/services/direct-response-video', label: 'Resort Video Creatives' },
+        { to: '/services/landing-pages', label: 'Direct Booking Landing Pages' },
+        { to: '/services/whatsapp-sms-marketing', label: 'Guest Concierge Automation' },
+      ],
+    },
     faqs: [
       { q: 'How fast can you fill empty rooms?', a: 'Once the direct booking funnel is live, we typically see booking attribution within the first 7–14 days depending on offer strength and retargeting pool size.' },
       { q: 'Do we need a new website?', a: 'Not necessarily. If your current website cannot convert, we deploy high-converting subdomain landing pages specifically engineered for paid traffic.' },
       { q: 'Will this hurt our OTA ranking?', a: 'No. The goal is to maximize direct bookings to increase margin, not to shut off OTAs. We balance both to ensure peak occupancy.' },
+      { q: 'Can you market banquet halls and corporate offsites alongside rooms?', a: 'Yes. We run separate search and lead-qualification funnels for destination weddings, MICE events, and group bookings so high-ticket inquiries route directly to your sales desk.' },
     ],
   },
   {
     slug: 'schools-colleges',
     title: 'Schools & Educational Institutes',
+    problemHeadingNoun: 'schools & educational institutes',
+    faqSubject: 'school, college & EdTech leaders',
     accentColor: '#2563EB',
     glowColor: 'rgba(37,99,235,0.35)',
-    metaTitle: 'Education Marketing Agency | Admissions Growth | Creativals',
-    metaDesc: 'Student enrollment pipelines for schools, colleges, and EdTech — high-volume admission systems built on local SEO and targeted paid funnels.',
+    metaTitle: 'Admission Marketing Agency for Schools | Creativals',
+    metaDesc: 'Admission marketing agency helping schools, colleges, and EdTech brands scale student enrollment via SEO, Google Ads & WhatsApp funnels.',
     heroHeadline: 'Fill every seat before\nadmissions even begin.',
-    heroSub: 'We build aggressive, high-volume enrollment systems for schools, colleges, and coaching institutes. Stop hoping for walk-ins and start predicting your batch sizes.',
+    heroSub: 'As a specialized admission marketing agency, we build high-intent enrollment pipelines for schools, colleges, and EdTech brands worldwide, backed by deep India and Hyderabad admissions proof.',
     industryProblem: 'The education market is brutally saturated. Parents compare 10 different institutes. If your digital presence looks exactly like the school down the street, you lose the enrollment to whoever has the better marketing.',
     painPoints: [
       'Walk-in admissions are declining every year',
@@ -76,9 +103,29 @@ const industries = [
     ],
     relatedServices: ['local-maps-gbp', 'search-engine-optimization', 'lead-generation-funnels', 'crm-management'],
     mechanism: 'Trust is the only currency in education. We use Direct Response Video to put your best faculty and campus on display, mixed with undeniable social proof (parent testimonials). This instantly creates an emotional desire to enroll before parents even visit.',
+    deepDive: {
+      heading: 'How Our Admission Marketing Systems Scale Schools, Colleges & EdTech',
+      intro: 'Traditional seasonal newspaper ads burn budget during peak admission months and disappear the day enrollment closes. Our specialized admission marketing agency builds year-round organic search authority alongside high-intent parent search, campus Map Pack rankings, and counselor booking funnels across Hyderabad, India, and international programs.',
+      blocks: [
+        { title: 'Hyper-Local Parent Search & Maps SEO', body: 'Rank cleanly when parents search for CBSE/IB schools, engineering or degree colleges, and coaching campuses near Kondapur, Madhapur, Jubilee Hills, Secunderabad, and high-intent regional hubs.' },
+        { title: 'Instant WhatsApp & CRM Counselor Routing', body: 'Prospectus downloads and campus-visit enquiries trigger instant WhatsApp fee-structure delivery and webhook sync into Zoho CRM or Meritto (NoPaperForms) so counselors follow up within 60 seconds.' },
+        { title: 'High-Concurrency Admission Portals', body: 'Fast landing pages and custom web portals engineered to handle peak results-day and admission-window traffic surges without mobile slowdowns or form timeouts.' },
+        { title: 'Counselor Call & Campus Visit Attribution', body: 'Separate inquiry sources cleanly across Google Search, Instagram/Meta Lead Ads, and organic rankings directly in GA4 so marketing spend follows confirmed campus visits and paid enrollments.' },
+      ],
+      links: [
+        { to: '/seo-company-hyderabad', label: 'SEO Company Hyderabad' },
+        { to: '/digital-marketing-agency-hyderabad', label: 'Digital Marketing Agency Hyderabad' },
+        { to: '/services/lead-generation-funnels', label: 'Admission Lead Funnels' },
+        { to: '/pricing', label: 'Compare Monthly Plans' },
+        { to: '/blog/digital-marketing-for-hospitals-real-estate-hyderabad', label: 'Hyderabad Vertical Playbook' },
+      ],
+    },
     faqs: [
-      { q: 'Can you target specific demographics of parents?', a: 'Yes. We use advanced Meta data to target based on income brackets, geography, and online behavior to ensure we only attract qualified leads.' },
-      { q: 'What happens to the leads?', a: 'We plug leads directly into an automated CRM that instantly WhatsApps the parent, drastically increasing the contact rate and visit-to-enrollment ratio.' },
+      { q: 'What makes a specialized admission marketing agency different from general ad agencies?', a: 'General agencies stop at cheap lead counts. We optimize the entire enrollment chain: CBSE/IB or degree-program search intent, instant WhatsApp prospectus delivery, counselor follow-up SLA workflows, and tracked campus tour show-up rates.' },
+      { q: 'Can you target specific demographics of parents?', a: 'Yes. We use advanced Meta and Google data to target based on geography, campus radius, academic stream, and active parent search intent.' },
+      { q: 'Can you integrate lead generation campaigns with Meritto (NoPaperForms) or Zoho CRM?', a: 'Yes. We connect Meta Lead Ads, Google search forms, and website WhatsApp triggers directly into Zoho, Meritto, or HubSpot with full UTM source tagging and instant counselor alerts.' },
+      { q: 'When should schools and colleges start admission marketing campaigns?', a: 'Technical SEO, course-page architecture, and local Maps foundations should start 4–6 months ahead of peak intake, paired with performance ads 60–90 days prior.' },
+      { q: 'Do you work with both local schools and EdTech brands across India?', a: 'Yes — from Hyderabad K-12 campuses and degree colleges to nationwide coaching institutes and online certification portals.' },
     ],
   },
   {
@@ -115,9 +162,35 @@ const industries = [
     ],
     relatedServices: ['local-maps-gbp', 'short-form-content', 'whatsapp-sms-marketing', 'social-media-management'],
     mechanism: 'We use the "FOMO Protocol". Irresistible, high-resolution video of your food paired with local influencers and artificial scarcity (limited weekend tables) forces the local market to act immediately. Local SEO captures high-intent traffic; social captures impulse traffic.',
+    deepDive: {
+      heading: 'Footfall & Margin-First Restaurant Growth System',
+      intro: 'Aggregator apps charge 22% to 30% per order while owning the customer relationship. Our restaurant and cloud kitchen growth architecture drives neighbourhood Maps discovery, short-form dining reels, and repeat WhatsApp/direct web ordering.',
+      blocks: [
+        {
+          title: 'Google Maps & Local Cuisine Search',
+          body: 'Optimize outlet GBP profiles, geo-tagged menu photos, and neighbourhood cuisine queries so high-intent diners pick your tables and outlets first.',
+        },
+        {
+          title: 'Short-Form Craving Reels & Creator Launches',
+          body: 'High-contrast plating shoots, chef reels, and vetted local food creators create immediate weekend table and opening-week demand.',
+        },
+        {
+          title: 'Direct WhatsApp Ordering & Loyalty Flows',
+          body: 'QR table tent incentives and automated WhatsApp VIP broadcast menus turn one-time delivery app buyers into higher-margin repeat direct patrons.',
+        },
+      ],
+      links: [
+        { to: '/services/local-maps-gbp', label: 'Google Maps & Local SEO' },
+        { to: '/services/short-form-content', label: 'Food Reels & Short Video' },
+        { to: '/services/whatsapp-sms-marketing', label: 'Direct WhatsApp Ordering' },
+        { to: '/services/influencer-partnerships', label: 'Local Creator Partnerships' },
+      ],
+    },
     faqs: [
       { q: 'Do you guarantee footfall?', a: 'We guarantee a massive influx of local, targeted attention and inquiries. If your food and service hold up, footfall becomes a mathematical certainty.' },
       { q: 'Can you help us reduce Zomato/Swiggy dependency?', a: 'Absolutely. We build dedicated WhatsApp ordering bots and direct web-order funnels, incentivizing your existing customers to order directly and saving you margin.' },
+      { q: 'How do you handle multi-outlet chains vs single flagship restaurants?', a: 'Multi-outlet brands get outlet-level Google Business optimization and radius-segmented ads, while single flagship spots concentrate budget on weekend dining and signature dish virality.' },
+      { q: 'Do you shoot food photography and reels on site?', a: 'Yes. We plan monthly food and ambience shoots calibrated for both paid social hooks and high-converting menu pages.' },
     ],
   },
   {
@@ -125,8 +198,8 @@ const industries = [
     title: 'E-commerce & D2C Brands',
     accentColor: '#DB2777',
     glowColor: 'rgba(219,39,119,0.35)',
-    metaTitle: 'E-commerce Growth Agency | D2C Scaling Systems | Creativals',
-    metaDesc: 'Scale your D2C brand profitably. We build high-converting stores backed by aggressive performance marketing and retention systems.',
+    metaTitle: 'Ecommerce & D2C Marketing Agency | Creativals',
+    metaDesc: 'Ecommerce & D2C scaling agency growing Shopify and WooCommerce brands globally with SEO, Meta ads, CRO & WhatsApp retention flows.',
     heroHeadline: 'Scale past 100 orders/day\nwithout burning profit.',
     heroSub: 'We build ruthless customer acquisition and retention engines for D2C brands. Higher ROAS, lower CAC, and absolute dominance in your niche.',
     industryProblem: 'Customer Acquisition Costs rise every day. If your website converts terribly and emails go to spam, you pay Facebook premium prices for traffic that leaks out the bottom of the bucket. You can\'t scale a leaky funnel.',
@@ -150,11 +223,31 @@ const industries = [
       { title: 'Retention Ecosystems', desc: 'Advanced Email & WhatsApp automations that generate 30%+ of total revenue on autopilot.' },
     ],
     caseStudies: [], // no verified entries yet — section hidden (CLAUDE.md content policy)
-    relatedServices: ['paid-social-ads', 'ecommerce-stores', 'email-marketing', 'conversion-optimization'],
+    relatedServices: ['paid-social-ads', 'ecommerce-development', 'email-marketing', 'conversion-optimization'],
     mechanism: 'E-commerce is won on creative testing and unit economics. We launch massive volumes of UGC and Direct Response video variations to find winning hooks, then optimize the post-click experience (landing pages, cart) to ensure every click has the highest probability of converting.',
+    deepDive: {
+      heading: 'How Our E-commerce & D2C Growth Engine Scales Profitable Orders',
+      intro: 'Profitable D2C scale depends on store checkout speed, high-converting Meta & Google Shopping creatives, COD RTO reduction, and owned email/WhatsApp repeat purchases rather than rising ad spend alone.',
+      blocks: [
+        { title: 'Shopify Liquid & WooCommerce CRO Speed', body: 'Sub-2-second mobile product pages, sticky add-to-cart clarity, Razorpay/UPI checkout flows, and WhatsApp OTP verification that cut prepaid/COD drop-off.' },
+        { title: 'Structured Creative Testing & ROAS Scaling', body: 'Weekly performance-video hooks and catalog campaigns segmented cleanly by margin tier so winning SKUs scale without burning blended profitability.' },
+        { title: 'Automated Cart Recovery & Post-Purchase LTV', body: 'Klaviyo/Brevo email flows paired with compliant WhatsApp cart reminders at 1-hour and 24-hour marks to capture abandoned checkouts.' },
+        { title: 'Category & Collection Organic SEO', body: 'Product and Offer JSON-LD schema, faceted canonical hygiene, and buyer-guide content that build compounding non-paid collection traffic.' },
+      ],
+      links: [
+        { to: '/services/shopify-development', label: 'Shopify Development Agency' },
+        { to: '/services/woocommerce-development', label: 'WooCommerce Storefronts' },
+        { to: '/services/conversion-optimization', label: 'Checkout CRO Optimization' },
+        { to: '/pricing', label: 'Compare Retainer Plans' },
+        { to: '/blog/shopify-vs-woocommerce-conversion-breakdown', label: 'Shopify vs WooCommerce Guide' },
+      ],
+    },
     faqs: [
+      { q: 'What separates a fast-scaling D2C agency from standard media buyers?', a: 'Raising ad spend alone breaks unit economics. We engineer all three D2C profit levers together: sub-2s Shopify/WooCommerce mobile product pages, weekly UGC/video creative testing aligned to SKU contribution margin, and automated Klaviyo/WhatsApp cart recovery plus reorder flows.' },
       { q: 'We are already spending on ads but not profitable. Can you fix it?', a: 'Yes. This usually means a breakdown in Creative Hook, Offer, or Store Conversion Rate. We audit the exact bottleneck and fix it surgically.' },
       { q: 'How quickly can we see ROAS improvement?', a: 'With creative testing and landing page optimization, most brands see meaningful ROAS improvement within 30–45 days of the engagement.' },
+      { q: 'Do you support both Indian D2C (COD/Razorpay) and international Shopify stores?', a: 'Yes — we architect Indian UPI/COD verification flows alongside multi-currency USD/GBP/AUD Shopify and WooCommerce builds.' },
+      { q: 'Can you help reduce fake or unverified COD returns (RTO)?', a: 'Yes. We pair checkout intent signals with automated WhatsApp COD confirmation workflows before dispatch.' },
     ],
   },
   {
@@ -189,9 +282,35 @@ const industries = [
     caseStudies: [],
     relatedServices: ['search-engine-optimization', 'google-ads-ppc', 'lead-generation-funnels', 'copywriting-scripts'],
     mechanism: 'B2B sales require more trust. We build Educational Funnels — offering massive upfront value (industry data, calculators, audits) to capture the decision-maker\'s contact info, then nurturing them through automated, high-authority email sequences until they are ready to buy.',
+    deepDive: {
+      heading: 'Enterprise B2B Pipeline & Account-Based Demand Systems',
+      intro: 'Complex B2B and SaaS buyers vet multiple stakeholders before booking a discovery call. We combine high-intent technical search capture, LinkedIn account-based targeting, and multi-touch CRM nurture so marketing contributes verifiable pipeline rather than vanity form fills.',
+      blocks: [
+        {
+          title: 'Bottom-Funnel Technical Search & Comparison Pages',
+          body: 'Rank for software evaluation, implementation partner, and enterprise procurement searches backed by security specs and ROI calculators.',
+        },
+        {
+          title: 'LinkedIn ABM & Executive Decision-Maker Reach',
+          body: 'Deliver targeted case proof and problem-led whitepapers strictly to vetted CTO, VP, and founder buying committees.',
+        },
+        {
+          title: 'CRM Attribution & Long-Cycle Nurture',
+          body: 'Sync HubSpot or Salesforce lifecycle stages with Google Offline Conversions and automated email/WhatsApp follow-ups across 60–180 day deals.',
+        },
+      ],
+      links: [
+        { to: '/services/search-engine-optimization', label: 'Technical B2B SEO' },
+        { to: '/services/google-ads-ppc', label: 'High-Intent Search Ads' },
+        { to: '/services/crm-management', label: 'CRM Pipeline & Attribution' },
+        { to: '/services/lead-generation-funnels', label: 'B2B Demo Funnels' },
+      ],
+    },
     faqs: [
       { q: 'How long does B2B SEO take to show ROI?', a: 'For high-ticket B2B, a single closed deal often pays for the entire year of marketing. Traffic compounds over 3–6 months, but revenue ROI is often realized much faster.' },
       { q: 'Do you handle the sales calls?', a: 'No. We architect the pipeline and deliver highly qualified, educated prospects to your calendar. Your closers take it from there.' },
+      { q: 'How do you qualify enterprise leads before they hit our calendar?', a: 'We use company-size routing, budget/timeline steps, work-email verification, and CRM lead scoring so SDRs spend time only on serious buying accounts.' },
+      { q: 'Can you target international B2B markets alongside India?', a: 'Yes. We segment campaigns by timezone, regional search intent, and compliance context across India, US, UK, Canada, and UAE buyers.' },
     ],
   },
   {
@@ -199,10 +318,10 @@ const industries = [
     title: 'Healthcare & Clinics',
     accentColor: '#10B981',
     glowColor: 'rgba(16,185,129,0.35)',
-    metaTitle: 'Healthcare Marketing Agency | Patient Growth | Creativals',
-    metaDesc: 'Scalable patient acquisition systems for clinics, hospitals, and specialists. Dominate local search and build high-trust conversion funnels.',
+    metaTitle: 'Healthcare Digital Marketing Agency | Creativals',
+    metaDesc: 'Trust-first healthcare digital marketing for hospitals, dental practices, and clinics worldwide — combining local Map Pack SEO, speed, and booking funnels.',
     heroHeadline: 'Build a relentless\npatient acquisition engine.',
-    heroSub: 'We build compliant, high-trust digital systems for clinics, dental practices, and hospitals to dominate their local geography.',
+    heroSub: 'We build compliant, high-trust patient acquisition systems for clinics, dental practices, and multi-specialty hospitals across India and global markets.',
     industryProblem: 'Healthcare marketing is broken. Generic agencies run generic ads that attract low-quality leads. Patients choosing a doctor need absolute trust — if your digital presence looks outdated or unverified, they go straight to your competitor.',
     painPoints: [
       'Ranking on page 2 or 3 of Google for key local searches',
@@ -226,9 +345,26 @@ const industries = [
     caseStudies: [],
     relatedServices: ['local-maps-gbp', 'search-engine-optimization', 'custom-websites', 'whatsapp-sms-marketing'],
     mechanism: 'Patient decision-making is driven by geographical convenience and perceived authority. We secure the top 3 spots in local search (where 80% of clicks happen) and outclass competitors with premium websites featuring doctor video-bios, eliminating patient anxiety before they even call.',
+    deepDive: {
+      heading: 'Healthcare & Hospital Marketing Systems Built for Patient Trust',
+      intro: 'Patients evaluating hospitals, dental clinics, diagnostic centers, and specialty practices compare Google Maps authority, doctor credentials, and seamless WhatsApp or web appointment booking before calling.',
+      blocks: [
+        { title: 'Google Map Pack & Specialty Service SEO', body: 'Optimize treatment landing pages (dental implants, orthopedics, IVF, dermatology, diagnostics) with compliant schema and high-intent regional search relevance.' },
+        { title: 'Compliant Medical Websites & Speed', body: 'Replace slow clinic templates with clean, accessible web experiences showcasing doctor credentials, accreditations, and instant click-to-book clarity.' },
+        { title: 'WhatsApp Consultation & Reminder Flows', body: 'Cut appointment no-shows with automated WhatsApp booking confirmations, location pins, and follow-up check-in workflows connected to your front desk.' },
+        { title: 'Ethical Healthcare Review Generation', body: 'Turn satisfied patient visits into verified Google reviews steadily without violating medical advertising or platform standards.' },
+      ],
+      links: [
+        { to: '/blog/digital-marketing-for-hospitals-real-estate-hyderabad', label: 'Hospital & Clinic Growth Playbook' },
+        { to: '/services/local-maps-gbp', label: 'Google Maps & Local SEO' },
+        { to: '/services/custom-websites', label: 'Fast Healthcare Websites' },
+      ],
+    },
     faqs: [
       { q: 'Are your campaigns compliant with healthcare regulations?', a: 'Yes. All copywriting, imagery, and ad structures are built in strict compliance with medical advertising guidelines.' },
       { q: 'We don\'t have a big budget. Will this still work?', a: 'Then we focus on Local SEO and Google Business Profile optimization — the highest ROI investment a local clinic can make, with zero ad spend per organic click.' },
+      { q: 'Can you help multi-location clinics rank in different parts of Hyderabad?', a: 'Yes — we build location-specific service architecture and individual GBP optimization across Kondapur, Jubilee Hills, Banjara Hills, Madhapur, and Secunderabad.' },
+      { q: 'How are patient enquiries handled safely?', a: 'Enquiries route directly to your clinic WhatsApp desk or hospital CRM with full GA4 conversion tracking.' },
     ],
   },
   {
@@ -236,10 +372,10 @@ const industries = [
     title: 'Real Estate',
     accentColor: '#EF4444',
     glowColor: 'rgba(239,68,68,0.35)',
-    metaTitle: 'Real Estate Marketing Agency | Site Visits | Creativals',
-    metaDesc: 'Generate qualified buyer and investor leads for your real estate projects. We build high-converting Meta and Google funnels that bring serious buyers.',
+    metaTitle: 'Real Estate Digital Marketing Agency | Creativals',
+    metaDesc: 'Real estate digital marketing generating intent-qualified site visits & NRI buyer bookings via Search SEO, Meta Ads, and WhatsApp funnels.',
     heroHeadline: 'More site visits.\nMore closings.',
-    heroSub: 'We build aggressive, intent-qualified lead generation systems for real estate developers, brokers, and property brands. Stop paying for low-intent tire-kickers.',
+    heroSub: 'We build intent-qualified lead generation systems for real estate developers, luxury projects, and brokers across India and global buyer corridors.',
     industryProblem: 'Real estate marketing is drowning in quantity over quality. Most campaigns generate hundreds of leads that are either non-serious, outside budget, or unreachable. Your sales team wastes 80% of their time on leads that will never close.',
     painPoints: [
       'High cost per lead with very low serious-buyer conversion',
@@ -263,9 +399,30 @@ const industries = [
     caseStudies: [],
     relatedServices: ['paid-social-ads', 'lead-generation-funnels', 'whatsapp-sms-marketing', 'direct-response-video'],
     mechanism: 'Real estate leads fail because they\'re unqualified. We insert qualification layers directly into the ad funnel — budget, timeline, location preference — so only serious buyers reach your CRM. Your sales team closes more because they start with better prospects.',
+    deepDive: {
+      heading: 'How Our Real Estate Digital Marketing Engine Drives Qualified Site Visits',
+      intro: 'Effective real estate digital marketing means replacing low-intent property portal noise with budget-qualified Google Search capture, fast RERA-ready project landing pages, and automated WhatsApp site-visit confirmation across metro India corridors and global NRI hubs.',
+      blocks: [
+        { title: 'RERA-Ready Project Landing Experiences', body: 'Dedicated fast-loading project pages featuring verified floor plans, carpet-area clarity, connectivity highlights, and gated brochure download qualification.' },
+        { title: 'High-Intent Search & NRI Buyer Targeting', body: 'Capture active home and commercial buyers alongside diaspora/NRI investors across the US, UAE, UK, Canada, and Australia via segmented search campaigns.' },
+        { title: 'WhatsApp Qualification & CRM Routing', body: 'Instant WhatsApp flows verify ticket size, configuration preference, and timeline before pushing the prospect cleanly into Salesforce, Zoho, or Sell.Do.' },
+        { title: 'Organic Corridor & Brand Search Equity', body: 'Technical SEO and localized neighborhood guides reduce long-term reliance on expensive portal aggregators.' },
+      ],
+      links: [
+        { to: '/blog/digital-marketing-for-hospitals-real-estate-hyderabad', label: 'Real Estate & Hospital Growth Guide' },
+        { to: '/digital-marketing-agency-hyderabad', label: 'Real Estate Digital Marketing Hyderabad' },
+        { to: '/services/google-ads-ppc', label: 'Real Estate Google Search Ads' },
+        { to: '/services/lead-generation-funnels', label: 'Lead Qualification Funnels' },
+        { to: '/services/crm-management', label: 'Real Estate CRM Setup' },
+        { to: '/pricing', label: 'Compare Monthly Plans' },
+      ],
+    },
     faqs: [
+      { q: 'What delivers the highest ROI in real estate digital marketing today?', a: 'Pairing intent-based Google Search campaigns and SEO for high-intent project keywords with fast RERA-ready landing pages and instant WhatsApp budget qualification — filtering out window-shoppers before leads reach your sales desk.' },
       { q: 'Can you help us sell inventory that has been stuck for months?', a: 'Yes. We reframe the offer, create fresh creative angles, and deploy targeted campaigns to reach new audiences who haven\'t seen your project yet.' },
       { q: 'How do you ensure lead quality?', a: 'We use multi-step landing pages and WhatsApp bots that ask qualifying questions before registering the lead, pre-filtering for budget, timeline, and seriousness.' },
+      { q: 'Can you target NRI property buyers in the USA, UAE, and UK?', a: 'Yes. We structure dedicated international geo-targeted search and Meta campaigns with timezone-aware WhatsApp consultation handoffs.' },
+      { q: 'Do you integrate directly with real estate CRMs?', a: 'Yes — Zoho CRM, HubSpot, Salesforce, and custom webhooks are supported cleanly out of the box.' },
     ],
   },
   {
@@ -300,9 +457,35 @@ const industries = [
     caseStudies: [],
     relatedServices: ['social-media-management', 'whatsapp-sms-marketing', 'local-maps-gbp', 'short-form-content'],
     mechanism: 'Fitness is an emotional purchase, not a logical one. We engineer content that makes your gym or studio feel like a community worth belonging to, not just a place to work out. When members feel belonging, they stay. When they stay, they refer. Retention is the growth engine.',
+    deepDive: {
+      heading: 'Local Member Acquisition & WhatsApp Retention for Gyms & Wellness Studios',
+      intro: 'Fitness studios bleed revenue through steep seasonal churn and generic discounted membership blasts that attract non-renewing signups. We pair hyper-local trial offer funnels within 5 km of your facility with structured WhatsApp check-ins and referral loops.',
+      blocks: [
+        {
+          title: 'Geo-Fenced Paid Trial & Transformation Funnels',
+          body: 'Run radius-targeted Instagram Reels and Google Search campaigns built around guided facility tours, 7-day passes, and coach consultations.',
+        },
+        {
+          title: 'Google Maps Local Pack Dominance',
+          body: 'Capture neighbourhood searches for strength training, pilates, yoga, and personal coaching via verified reviews and facility walkthrough photos.',
+        },
+        {
+          title: 'Automated Renewal & Member Referral Flows',
+          body: 'Trigger WhatsApp milestone check-ins at day 14, day 30, and renewal windows while rewarding members who invite workout partners.',
+        },
+      ],
+      links: [
+        { to: '/services/local-maps-gbp', label: 'Local Maps & Studio SEO' },
+        { to: '/services/short-form-content', label: 'Studio Reels Production' },
+        { to: '/services/whatsapp-sms-marketing', label: 'WhatsApp Retention Flows' },
+        { to: '/services/paid-social-ads', label: 'Local Meta Lead Campaigns' },
+      ],
+    },
     faqs: [
       { q: 'Can you help us during off-peak months?', a: 'Yes. We build seasonal offer campaigns and challenge-based programs (e.g., "30-Day Transformation") specifically designed to drive membership spikes in slow months.' },
       { q: 'How do you build a referral system?', a: 'We create a structured WhatsApp and in-person referral program with rewards for members who bring friends — turning your existing base into your most effective sales team.' },
+      { q: 'Do trial passes attract low-commitment leads?', a: 'We structure paid trial deposits, goal-qualification forms, and automated WhatsApp slot confirmation so only serious neighbourhood prospects book walk-ins.' },
+      { q: 'How do you market boutique yoga or pilates vs high-volume gyms?', a: 'Boutique studios focus on coach credentials, small-batch transformation stories, and high LTV packages, whereas multi-branch gyms optimize walk-in velocity and annual plan upgrades.' },
     ],
   },
 ];

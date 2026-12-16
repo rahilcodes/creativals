@@ -72,7 +72,7 @@ const AutomationsPage = () => {
                 <Reveal key={step} delay={i * 120}>
                   <div className="cx-card" style={{ padding: '24px 28px', display: 'flex', alignItems: 'center', gap: 22 }}>
                     <span style={mono({ fontSize: 13, fontWeight: 600, background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '7px 12px', flex: 'none' })}>
-                      0{i + 1}
+                      {`0${i + 1}`}
                     </span>
                     <span style={{ fontWeight: 700, fontSize: 16.5, letterSpacing: '-0.01em' }}>{step}</span>
                   </div>

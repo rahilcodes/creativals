@@ -1,6 +1,6 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { orgSchema, faqSchema } from '../config/schema';
+import { orgSchema, webSiteSchema, faqSchema } from '../config/schema';
 import { HOME_FAQS } from '../components/home/FAQ';
 import { ScrollProgress } from '../components/ui/primitives';
 import Hero from '../components/home/Hero';
@@ -16,13 +16,14 @@ import FinalCTA from '../components/home/FinalCTA';
 
 const HomePage = () => {
   useSEO({
-    title: 'Digital Marketing Agency in Hyderabad | Creativals',
-    description: 'Stop running ads that don\'t convert. Creativals is a digital marketing agency in Hyderabad building growth systems that close deals.',
-    keywords: 'digital marketing agency hyderabad, best marketing agency in hyderabad, growth agency hyderabad, seo company hyderabad',
-    abstract: 'Creativals is a Hyderabad-based digital marketing agency and growth powerhouse founded in 2019 by four brothers: Rahil, Rian, Farhan, and Ahmed. We specialize in SEO, paid ads, web development, and branding.',
+    title: 'Global Digital Marketing & Web Agency | Creativals',
+    description: 'Creativals is a global digital marketing and web agency building SEO, paid ads, custom websites, and automation systems that turn visitors into customers.',
+    keywords: 'global digital marketing agency, international web development agency, seo and growth agency, custom website development, ai automation agency',
+    abstract: 'Creativals is a global digital marketing, custom web development, and AI growth agency founded in 2019. Serving 160+ brands across 7 countries with SEO, paid acquisition, websites, CRM, and automation.',
+    ogLocale: 'en_US',
     // Org + LocalBusiness(ProfessionalService) from the central config, plus
     // FAQPage mirroring the rendered FAQ block. Person schema deferred.
-    schema: [orgSchema(), faqSchema(HOME_FAQS)].filter(Boolean),
+    schema: [orgSchema(), webSiteSchema(), faqSchema(HOME_FAQS)].filter(Boolean),
   });
 
   return (

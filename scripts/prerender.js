@@ -84,6 +84,32 @@ const crawl = async () => {
     const page = await browser.newPage();
     try {
       await page.setViewport({ width: 1280, height: 800 });
+      const loadedChunks = new Set();
+      page.on('response', (res) => {
+        try {
+          const u = new URL(res.url());
+          if (u.origin === `http://localhost:${PORT}` && u.pathname.startsWith('/assets/') && u.pathname.endsWith('.js') && res.status() === 200) {
+            loadedChunks.add(u.pathname);
+          }
+        } catch {
+          // ignore invalid URL
+        }
+      });
+      // Stub external Google tag / analytics requests during prerender so builds
+      // work offline, never emit localhost hits to live GA4, and snapshot clean HTML.
+      await page.setRequestInterception(true);
+      page.on('request', (req) => {
+        const url = req.url();
+        if (
+          url.startsWith('https://www.googletagmanager.com/') ||
+          url.startsWith('https://www.google-analytics.com/') ||
+          url.startsWith('https://analytics.google.com/')
+        ) {
+          req.respond({ status: 200, contentType: 'application/javascript', body: '' });
+        } else {
+          req.continue();
+        }
+      });
       // Reveal-on-scroll components render visible immediately under reduced
       // motion, so snapshots contain visible content, not opacity-0 blocks.
       await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
@@ -102,7 +128,13 @@ const crawl = async () => {
         { timeout: 15000 }
       );
       await new Promise((r) => setTimeout(r, 250));
-      const html = await page.content();
+      const rawHtml = await page.content();
+      const preloads = [...loadedChunks]
+        .filter((p) => !rawHtml.includes(`href="${p}"`) && !rawHtml.includes(`src="${p}"`))
+        .sort()
+        .map((p) => `    <link rel="modulepreload" crossorigin="" href="${p}">`)
+        .join('\n');
+      const html = preloads ? rawHtml.replace('</head>', `${preloads}\n  </head>`) : rawHtml;
       results.set(route, { html, status: resp.status() });
       console.log(`  ✓ ${route}`);
     } catch (e) {
@@ -133,16 +165,33 @@ const crawl = async () => {
   }
 
   // ── Write snapshots (all-or-nothing; '/' overwrites the shell last) ────────
+  const cssCache = new Map();
+  const finalizeHtml = (rawHtml) => {
+    let out = '<!doctype html>\n' + rawHtml.replace(/^<!doctype html>/i, '').trim();
+    out = out.replace(
+      /<link\b(?=[^>]*\brel=["']stylesheet["'])(?=[^>]*\bhref=["'](\/assets\/[^"']+\.css)["'])[^>]*>/i,
+      (full, href) => {
+        if (!cssCache.has(href)) {
+          const cssFile = path.join(DIST, href.slice(1));
+          cssCache.set(href, fs.existsSync(cssFile) ? fs.readFileSync(cssFile, 'utf8') : null);
+        }
+        const css = cssCache.get(href);
+        return css ? `<style data-inlined-css="1">${css}</style>` : full;
+      }
+    );
+    return out;
+  };
+
   for (const route of routes.filter((r) => r !== '/')) {
     const file = snapshotPath(route);
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, '<!doctype html>\n' + results.get(route).html.replace(/^<!doctype html>/i, '').trim());
+    fs.writeFileSync(file, finalizeHtml(results.get(route).html));
   }
-  fs.writeFileSync(snapshotPath('/'), '<!doctype html>\n' + results.get('/').html.replace(/^<!doctype html>/i, '').trim());
+  fs.writeFileSync(snapshotPath('/'), finalizeHtml(results.get('/').html));
 
   // 404 page: no canonical, no breadcrumb (the URL is junk by definition),
   // noindex for safety. Served with a real 404 status via ErrorDocument.
-  const notFoundHtml = ('<!doctype html>\n' + results.get(NOT_FOUND_ROUTE).html.replace(/^<!doctype html>/i, '').trim())
+  const notFoundHtml = finalizeHtml(results.get(NOT_FOUND_ROUTE).html)
     .replace(/<link[^>]*rel="canonical"[^>]*>/, '')
     .replace(/<script id="breadcrumb-schema"[^>]*>[\s\S]*?<\/script>/, '')
     .replace('</head>', '<meta name="robots" content="noindex"></head>');

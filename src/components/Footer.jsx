@@ -1,9 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Marquee, WA_INDIA, WA_USA } from './ui/primitives';
+import { Marquee, WA_INDIA, WA_USA, mono } from './ui/primitives';
 import { ORG, FULL_ADDRESS, MAPS_DIRECTIONS_URL } from '../config/organization';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
 
 const WORDMARK_ROT = [-6, 5, -4, 6, -5, 4, -6, 5, -4, 6];
 
@@ -27,21 +25,21 @@ const Footer = () => {
               Let's make your<br />competitors <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>nervous.</span>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
-              <a href={WA_INDIA} target="_blank" rel="noreferrer" className="cx-btn cx-btn-yellow" style={{ padding: '16px 26px', fontSize: 13 }}>WhatsApp us →</a>
-              <span style={mono({ fontSize: 11.5, letterSpacing: '.1em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 8, opacity: .7 })}>
+              <a href={WA_INDIA} target="_blank" rel="noreferrer" data-track-location="footer_top" className="cx-btn cx-btn-yellow" style={{ padding: '16px 26px', fontSize: 13 }}>WhatsApp us →</a>
+              <span style={mono({ fontSize: 11.5, letterSpacing: '.1em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 8, opacity: .82 })}>
                 <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#3DDC84', animation: 'cxBlink 1.3s infinite' }} />
                 Systems online · leads flowing
               </span>
             </div>
           </div>
           <div className="cx-foot-offices" style={{ display: 'flex', flexDirection: 'column', gap: 10, alignItems: 'flex-end', flex: 'none' }}>
-            <div style={mono({ fontSize: 10.5, letterSpacing: '.16em', textTransform: 'uppercase', opacity: .5 })}>6 offices, always awake</div>
-            <div style={{ display: 'flex', gap: 8 }}>
-              {['IN', 'US', 'CA', 'AE', 'MY', 'AU'].map((cc) => (
-                <span key={cc} className="cx-office-pill" style={mono({ fontSize: 11, fontWeight: 600, border: '1px solid rgba(244,242,236,.3)', borderRadius: 999, padding: '6px 12px' })}>{cc}</span>
+            <div style={mono({ fontSize: 12, letterSpacing: '.14em', textTransform: 'uppercase', color: 'rgba(244,242,236,.8)' })}>1 HQ · 7 global markets served</div>
+            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', justifyContent: 'flex-end' }}>
+              {['IN', 'US', 'UK', 'CA', 'AE', 'MY', 'AU'].map((cc) => (
+                <span key={cc} className="cx-office-pill" style={mono({ fontSize: 11, fontWeight: 600, border: '1px solid rgba(244,242,236,.35)', borderRadius: 999, padding: '6px 12px' })}>{cc}</span>
               ))}
             </div>
-            <div style={mono({ fontSize: 10.5, letterSpacing: '.1em', opacity: .4 })}>HYD · FLORIDA · VANCOUVER · DUBAI · KL · SYDNEY</div>
+            <div style={mono({ fontSize: 11.5, letterSpacing: '.1em', color: 'rgba(244,242,236,.8)' })}>HYD HQ · SERVING IN · US · UK · CA · AE · MY · AU</div>
           </div>
         </div>
 
@@ -54,56 +52,91 @@ const Footer = () => {
           }}
         >
           <div>
-            <div style={mono({ fontSize: 11, letterSpacing: '.16em', textTransform: 'uppercase', opacity: .5, marginBottom: 20 })}>The honest pitch</div>
-            <p style={{ margin: '0 0 22px', fontSize: 15, lineHeight: 1.6, color: 'rgba(244,242,236,.65)', maxWidth: 300 }}>
+            <div style={mono({ fontSize: 11.5, letterSpacing: '.16em', textTransform: 'uppercase', color: 'rgba(244,242,236,.8)', marginBottom: 20 })}>The honest pitch</div>
+            <p style={{ margin: '0 0 22px', fontSize: 15, lineHeight: 1.6, color: 'rgba(244,242,236,.84)', maxWidth: 300 }}>
               We build systems that scale businesses — not just run ads. Strategy, tech, and creative, unified.
               Yes, we built this website too. <span style={{ color: '#FFD84D' }}>Notice how you're still reading?</span>
             </p>
-            <div style={mono({ fontSize: 12, letterSpacing: '.1em', textTransform: 'uppercase', color: '#FFD84D' })}>160+ clients · 6 countries</div>
+            <div style={mono({ fontSize: 12, letterSpacing: '.1em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 14 })}>160+ clients · 7 countries</div>
+            <Link to="/mohammed-rahil-azeez" className="cx-flink" style={mono({ fontSize: 11.5, letterSpacing: '.08em', textTransform: 'uppercase' })}>
+              Led by Mohammed Rahil Azeez →
+            </Link>
+            {ORG.sameAs?.length > 0 && (
+              <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap', marginTop: 18 }}>
+                {ORG.sameAs.map((url) => {
+                  const label = url.includes('instagram') ? 'Instagram'
+                    : url.includes('linkedin') ? 'LinkedIn'
+                    : url.includes('facebook') ? 'Facebook'
+                    : url.includes('youtube') ? 'YouTube'
+                    : url.includes('twitter') || url.includes('x.com') ? 'X'
+                    : 'Social';
+                  return (
+                    <a key={url} href={url} target="_blank" rel="noreferrer" className="cx-flink" style={mono({ fontSize: 11.5, color: 'rgba(244,242,236,.82)', textDecoration: 'underline', textUnderlineOffset: 3 })}>
+                      {label}
+                    </a>
+                  );
+                })}
+              </div>
+            )}
           </div>
           <div>
-            <div style={mono({ fontSize: 11, letterSpacing: '.16em', textTransform: 'uppercase', opacity: .5, marginBottom: 20 })}>Services</div>
+            <div style={mono({ fontSize: 11.5, letterSpacing: '.16em', textTransform: 'uppercase', color: 'rgba(244,242,236,.8)', marginBottom: 20 })}>Services &amp; Locations</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12, fontSize: 15 }}>
-              <Link to="/services/paid-social-ads" className="cx-flink">Paid Social Ads</Link>
+              <Link to="/services/search-engine-optimization" className="cx-flink">Search Engine Optimization</Link>
               <Link to="/services/google-ads-ppc" className="cx-flink">Google Ads &amp; PPC</Link>
-              <Link to="/services/custom-websites" className="cx-flink">Custom Websites</Link>
-              <Link to="/services/brand-identity" className="cx-flink">Brand Identity</Link>
-              <Link to="/services/ai-chatbots" className="cx-flink">AI Chatbots</Link>
-              <Link to="/services" className="cx-flink" style={{ color: '#FFD84D' }}>All 30 services →</Link>
+              <Link to="/services/paid-social-ads" className="cx-flink">Paid Social Ads</Link>
+              <Link to="/services/custom-websites" className="cx-flink">Custom Web Development</Link>
+              <Link to="/services/wordpress-development" className="cx-flink">WordPress Development</Link>
+              <Link to="/services/shopify-development" className="cx-flink">Shopify Development</Link>
+              <Link to="/services/workflow-automations" className="cx-flink">AI &amp; Workflow Automations</Link>
+              <Link to="/digital-marketing-agency-hyderabad" className="cx-flink">Digital Marketing Hyderabad</Link>
+              <Link to="/seo-company-hyderabad" className="cx-flink">SEO Company Hyderabad</Link>
+              <Link to="/website-development-company-hyderabad" className="cx-flink">Web Development Hyderabad</Link>
+              <Link to="/services" className="cx-flink" style={{ color: '#FFD84D' }}>All 34 services →</Link>
             </div>
           </div>
           <div>
-            <div style={mono({ fontSize: 11, letterSpacing: '.16em', textTransform: 'uppercase', opacity: .5, marginBottom: 20 })}>Company</div>
+            <div style={mono({ fontSize: 11.5, letterSpacing: '.16em', textTransform: 'uppercase', color: 'rgba(244,242,236,.8)', marginBottom: 20 })}>Company &amp; Industries</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12, fontSize: 15 }}>
               <Link to="/about-us" className="cx-flink">About Us</Link>
+              <Link to="/approach" className="cx-flink">Our Approach</Link>
               <Link to="/blog" className="cx-flink">Blog &amp; Insights</Link>
               <Link to="/case-studies" className="cx-flink">Case Studies</Link>
-              <Link to="/industries" className="cx-flink">Industries</Link>
+              <Link to="/industries/healthcare" className="cx-flink">Healthcare Marketing</Link>
+              <Link to="/industries/real-estate" className="cx-flink">Real Estate Marketing</Link>
+              <Link to="/industries/schools-colleges" className="cx-flink">Education Marketing</Link>
+              <Link to="/industries/ecommerce-brands" className="cx-flink">E-commerce Growth</Link>
               <Link to="/pricing" className="cx-flink">Pricing</Link>
               <Link to="/join-us" className="cx-flink">Careers</Link>
             </div>
           </div>
           <div>
-            <div style={mono({ fontSize: 11, letterSpacing: '.16em', textTransform: 'uppercase', opacity: .5, marginBottom: 20 })}>Get in touch</div>
+            <div style={mono({ fontSize: 11.5, letterSpacing: '.16em', textTransform: 'uppercase', color: 'rgba(244,242,236,.8)', marginBottom: 20 })}>Get in touch</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 16, fontSize: 15 }}>
               <div>
-                <div style={mono({ fontSize: 11, opacity: .5, marginBottom: 4 })}>WHATSAPP INDIA</div>
-                <a href={WA_INDIA} target="_blank" rel="noreferrer" className="cx-flink" style={{ fontWeight: 700 }}>+91 799 700 1700</a>
+                <div style={mono({ fontSize: 11, color: 'rgba(244,242,236,.8)', marginBottom: 4 })}>INDIA DESK (CALL / WHATSAPP)</div>
+                <div style={{ display: 'flex', gap: 10, alignItems: 'center', flexWrap: 'wrap' }}>
+                  <a href="tel:+917997001700" className="cx-flink" style={{ fontWeight: 700 }}>+91 799 700 1700</a>
+                  <a href={WA_INDIA} target="_blank" rel="noreferrer" className="cx-flink" style={mono({ fontSize: 11, color: '#FFD84D' })}>[WA]</a>
+                </div>
               </div>
               <div>
-                <div style={mono({ fontSize: 11, opacity: .5, marginBottom: 4 })}>WHATSAPP USA</div>
-                <a href={WA_USA} target="_blank" rel="noreferrer" className="cx-flink" style={{ fontWeight: 700 }}>+1 628 628 4743</a>
+                <div style={mono({ fontSize: 11, color: 'rgba(244,242,236,.8)', marginBottom: 4 })}>USA DESK (CALL / WHATSAPP)</div>
+                <div style={{ display: 'flex', gap: 10, alignItems: 'center', flexWrap: 'wrap' }}>
+                  <a href="tel:+16286284743" className="cx-flink" style={{ fontWeight: 700 }}>+1 628 628 4743</a>
+                  <a href={WA_USA} target="_blank" rel="noreferrer" className="cx-flink" style={mono({ fontSize: 11, color: '#FFD84D' })}>[WA]</a>
+                </div>
               </div>
               <div>
-                <div style={mono({ fontSize: 11, opacity: .5, marginBottom: 4 })}>EMAIL</div>
+                <div style={mono({ fontSize: 11, color: 'rgba(244,242,236,.8)', marginBottom: 4 })}>EMAIL</div>
                 <a href="mailto:hello@creativals.com" className="cx-flink" style={{ fontWeight: 700 }}>hello@creativals.com</a>
               </div>
               <div>
-                <div style={mono({ fontSize: 11, opacity: .5, marginBottom: 4 })}>HQ — HYDERABAD</div>
+                <div style={mono({ fontSize: 11, color: 'rgba(244,242,236,.8)', marginBottom: 4 })}>HQ — HYDERABAD</div>
                 {/* Visible NAP (audit item 8) — address text comes from the central
                     org config only, never inline. */}
-                <address style={{ fontStyle: 'normal', fontSize: 13.5, lineHeight: 1.55, color: 'rgba(244,242,236,.65)', maxWidth: 280 }}>
-                  {ORG.name}, {FULL_ADDRESS}
+                <address style={{ fontStyle: 'normal', fontSize: 13.5, lineHeight: 1.55, color: 'rgba(244,242,236,.82)', maxWidth: 280 }}>
+                  {`${ORG.name}, ${FULL_ADDRESS}`}
                 </address>
                 <a href={MAPS_DIRECTIONS_URL} target="_blank" rel="noreferrer" className="cx-flink" style={mono({ fontSize: 11, letterSpacing: '.08em', color: '#FFD84D' })}>
                   GET DIRECTIONS →
@@ -114,22 +147,21 @@ const Footer = () => {
         </div>
 
         {/* giant playable wordmark */}
-        <div className="cx-wordmark" aria-hidden="true">
+        <div className="cx-wordmark" aria-hidden="true" style={{ paddingBottom: 28 }}>
           {'CREATIVALS'.split('').map((ch, i) => (
             <span key={i} style={{ '--r': `${WORDMARK_ROT[i]}deg` }}>{ch}</span>
           ))}
           <span style={{ color: '#FFD84D', '--r': '0deg' }}>.</span>
         </div>
-        <div style={mono({ textAlign: 'center', fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', opacity: .4, paddingBottom: 28 })}>
-          ← Pet the letters. They like it.
-        </div>
 
         {/* bottom bar */}
-        <div className="cx-foot-bottom" style={mono({ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderTop: '1px solid rgba(244,242,236,.15)', fontSize: 12, letterSpacing: '.08em', color: 'rgba(244,242,236,.5)', flexWrap: 'wrap', gap: 12 })}>
-          <span>© 2026 CREATIVALS — MADE WITH ☕ AND A MONEY-BACK GUARANTEE</span>
-          <div style={{ display: 'flex', gap: 26 }}>
-            <Link to="/contact" className="cx-flink" style={{ color: 'rgba(244,242,236,.5)' }}>SUPPORT</Link>
-            <a href="#top" className="cx-flink" style={{ color: 'rgba(244,242,236,.5)' }} onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>BACK TO TOP ↑</a>
+        <div className="cx-foot-bottom" style={mono({ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderTop: '1px solid rgba(244,242,236,.2)', fontSize: 12, letterSpacing: '.08em', color: 'rgba(244,242,236,.82)', flexWrap: 'wrap', gap: 14 })}>
+          <span>© 2026 CREATIVALS — PERFORMANCE-DRIVEN DIGITAL GROWTH</span>
+          <div style={{ display: 'flex', gap: 22, flexWrap: 'wrap' }}>
+            <Link to="/privacy-policy" className="cx-flink" style={{ color: 'rgba(244,242,236,.82)' }}>PRIVACY</Link>
+            <Link to="/terms-of-service" className="cx-flink" style={{ color: 'rgba(244,242,236,.82)' }}>TERMS</Link>
+            <Link to="/contact" className="cx-flink" style={{ color: 'rgba(244,242,236,.82)' }}>SUPPORT</Link>
+            <a href="#top" className="cx-flink" style={{ color: 'rgba(244,242,236,.82)' }} onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>BACK TO TOP ↑</a>
           </div>
         </div>
       </div>

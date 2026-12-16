@@ -14,7 +14,7 @@ export const HOME_FAQS = [
   },
   {
     q: 'Do I need an existing website?',
-    a: "No. A high-converting landing page is part of the system we build — copy, design, tracking, and WhatsApp integration included. If you already have a website, we audit it first: sometimes it only needs conversion fixes, sometimes it's smarter to run campaigns to a dedicated landing page while your main site stays as-is. The audit tells you which route makes sense before you spend anything on ads. Either way, you're never blocked waiting on a web project before marketing can start, and everything we build for you remains yours.",
+    a: "No. Our engineering team builds conversion-ready landing pages as well as full custom React, Next.js, Shopify, and WordPress websites (with 300+ custom WordPress builds delivered). If you already have a website, we audit Core Web Vitals, technical SEO, and mobile conversion bottlenecks first so you only rebuild what will actually increase enquiries.",
   },
   {
     q: 'Am I locked into a long contract?',
@@ -28,13 +28,17 @@ export const HOME_FAQS = [
     q: 'Who will actually run my campaigns?',
     a: "A dedicated senior team: a strategist who owns the plan, a media buyer who manages spend daily, and a designer who produces the creative — with a direct WhatsApp group connecting you to all of them. There's no account-manager relay where questions take three days to bounce through, and no juniors learning on your budget. The people in the room when your campaign is planned are the same people you talk to. Fewer handoffs means faster changes, clearer accountability, and answers straight from the person doing the work.",
   },
+  {
+    q: 'Where is Creativals based, and which regions do you serve?',
+    a: "Creativals is a global digital marketing, web engineering, and AI automation agency founded in 2019 with headquarters in Kondapur, Hyderabad, India. We work with businesses across India (including dedicated teams for Hyderabad & Telangana, Bengaluru, Mumbai, Delhi, and Chennai) as well as international clients in the USA, UK, Canada, UAE, Malaysia, and Australia.",
+  },
 ];
 
 const FAQ = () => (
   <section id="faq" style={{ background: '#F4F2EC', color: '#17151A' }}>
     <div className="cx-wrap cx-section cx-grid-faq">
       <div>
-        <Reveal><SecNum n="08" label="Clear answers" /></Reveal>
+        <Reveal><SecNum n="07" label="Clear answers" /></Reveal>
         <Reveal delay={60}>
           <h2 className="cx-display cx-h2" style={{ marginBottom: 22, lineHeight: .92 }}>
             No agency<br />

@@ -1,8 +1,6 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
 
 const ROLES = [
   { title: 'Media Buyer', team: 'Marketing', mode: 'Remote / Hybrid', type: 'Full-time', desc: 'Run paid campaigns on Meta & Google. Own ROAS. Think in data.' },
@@ -49,9 +47,9 @@ const PARTNERS = [
 
 const JoinUsPage = () => {
   useSEO({
-    title: 'Digital Marketing Jobs in Hyderabad | Careers at Creativals',
-    description: 'We are hiring top talent in Hyderabad. If you are obsessed with execution and growth, explore our open digital marketing, SEO, and developer roles.',
-    keywords: 'digital marketing jobs hyderabad, seo jobs hyderabad, web developer jobs hyderabad, creativals careers',
+    title: 'Careers at Creativals | Marketing, SEO & Tech Roles',
+    description: 'Join Creativals across performance marketing, technical SEO, React/WordPress engineering & creative. Operating from Hyderabad HQ and remotely.',
+    keywords: 'creativals careers, digital marketing jobs, seo jobs, web developer roles, hyderabad agency careers',
   });
 
   return (
@@ -108,10 +106,10 @@ const JoinUsPage = () => {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
             {ROLES.map((r, i) => (
               <Reveal key={r.title} delay={i * 60}>
-                <div className="cx-card" style={{ padding: '26px 30px', display: 'flex', alignItems: 'center', gap: '18px 28px', flexWrap: 'wrap', boxSizing: 'border-box' }}>
+                <article className="cx-card" style={{ padding: '26px 30px', display: 'flex', alignItems: 'center', gap: '18px 28px', flexWrap: 'wrap', boxSizing: 'border-box' }}>
                   <div style={{ flex: '1 1 230px', minWidth: 200 }}>
                     <div style={mono({ fontSize: 10.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 7 })}>{r.team}</div>
-                    <div style={{ fontWeight: 900, fontSize: 22, letterSpacing: '-0.01em', lineHeight: 1.1 }}>{r.title}</div>
+                    <h3 style={{ fontWeight: 900, fontSize: 22, letterSpacing: '-0.01em', lineHeight: 1.1, margin: 0 }}>{r.title}</h3>
                   </div>
                   <p style={{ flex: '2 1 300px', margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.68)' }}>{r.desc}</p>
                   <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', flex: 'none' }}>
@@ -127,7 +125,7 @@ const JoinUsPage = () => {
                   >
                     Apply →
                   </a>
-                </div>
+                </article>
               </Reveal>
             ))}
           </div>
@@ -148,11 +146,11 @@ const JoinUsPage = () => {
           <div className="cx-grid3" style={{ gap: '44px 30px', margin: '54px 0 72px' }}>
             {CULTURE.map((c, i) => (
               <Reveal key={c.n} delay={i * 70}>
-                <div>
+                <article>
                   <div style={{ fontWeight: 900, fontSize: 44, fontStretch: '120%', lineHeight: 1, color: '#FFD84D', marginBottom: 14 }}>{c.n}</div>
-                  <div style={{ fontWeight: 800, fontSize: 20, letterSpacing: '-0.01em', marginBottom: 10 }}>{c.title}</div>
+                  <h3 style={{ fontWeight: 800, fontSize: 20, letterSpacing: '-0.01em', margin: '0 0 10px' }}>{c.title}</h3>
                   <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(244,242,236,.65)' }}>{c.desc}</p>
-                </div>
+                </article>
               </Reveal>
             ))}
           </div>
@@ -161,32 +159,32 @@ const JoinUsPage = () => {
           <div className="cx-grid2" style={{ alignItems: 'start' }}>
             <Reveal delay={80}>
               <div style={{ borderTop: '2px solid #3DDC84', paddingTop: 24 }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#3DDC84', marginBottom: 20 })}>
+                <h3 style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#3DDC84', margin: '0 0 20px' })}>
                   This is you
-                </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 13 }}>
+                </h3>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 13 }}>
                   {TRAITS.map((t) => (
-                    <div key={t} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.8)' }}>
-                      <span style={{ color: '#3DDC84', fontWeight: 900, flex: 'none' }}>✓</span>
+                    <li key={t} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.8)' }}>
+                      <span aria-hidden="true" style={{ color: '#3DDC84', fontWeight: 900, flex: 'none' }}>✓</span>
                       {t}
-                    </div>
+                    </li>
                   ))}
-                </div>
+                </ul>
               </div>
             </Reveal>
             <Reveal delay={140}>
               <div style={{ borderTop: '2px solid #FF5F57', paddingTop: 24 }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#FF5F57', marginBottom: 20 })}>
+                <h3 style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#FF5F57', margin: '0 0 20px' })}>
                   This is not you
-                </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 13 }}>
+                </h3>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 13 }}>
                   {NOT_FOR_YOU.map((t) => (
-                    <div key={t} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.7)' }}>
-                      <span style={mono({ color: '#FF5F57', fontWeight: 600, flex: 'none' })}>✗</span>
+                    <li key={t} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.7)' }}>
+                      <span aria-hidden="true" style={mono({ color: '#FF5F57', fontWeight: 600, flex: 'none' })}>✗</span>
                       {t}
-                    </div>
+                    </li>
                   ))}
-                </div>
+                </ul>
               </div>
             </Reveal>
           </div>
@@ -213,10 +211,10 @@ const JoinUsPage = () => {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: 22, marginBottom: 48 }}>
             {PARTNERS.map((p, i) => (
               <Reveal key={p.type} delay={i * 90}>
-                <div className={`cx-card ${i % 2 ? 'tilt-r' : 'tilt-l'}`} style={{ height: '100%', boxSizing: 'border-box', padding: '28px 26px' }}>
-                  <div style={{ fontWeight: 800, fontSize: 18, letterSpacing: '-0.01em', marginBottom: 10 }}>{p.type}</div>
+                <article className={`cx-card ${i % 2 ? 'tilt-r' : 'tilt-l'}`} style={{ height: '100%', boxSizing: 'border-box', padding: '28px 26px' }}>
+                  <h3 style={{ fontWeight: 800, fontSize: 18, letterSpacing: '-0.01em', margin: '0 0 10px' }}>{p.type}</h3>
                   <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: 'rgba(23,21,26,.68)' }}>{p.desc}</p>
-                </div>
+                </article>
               </Reveal>
             ))}
           </div>
