@@ -4,7 +4,7 @@ import { useSEO } from '../hooks/useSEO';
 import { contactPageSchema } from '../config/schema';
 import { ORG, DESKS, CHANNELS, FULL_ADDRESS, MAPS_DIRECTIONS_URL, MAPS_EMBED_URL } from '../config/organization';
 import { Reveal, SecNum, WA_INDIA, WA_USA, CALENDLY_URL, CONTACT_EMAIL, waLink, trackEvent, mono } from '../components/ui/primitives';
-import { buildBriefMailto, submitLeadToPipeline } from '../utils/leadPipeline';
+import { buildBriefMailto, getSubmissionUiState, submitLeadToPipeline } from '../utils/leadPipeline';
 
 const CONTACT_SCHEMA = contactPageSchema();
 
@@ -149,6 +149,8 @@ const ContactPage = () => {
 
   const errStyle = mono({ display: 'block', fontSize: 11, letterSpacing: '.06em', color: '#B91C1C', fontWeight: 600, marginTop: 7 });
   const targetWa = DESKS[market]?.whatsappUrl || WA_INDIA;
+  const uiState = getSubmissionUiState(submission);
+  const emailSentOk = uiState === 'sent';
 
   return (
     <div>
@@ -201,7 +203,7 @@ const ContactPage = () => {
 
           <div className="cx-grid2" style={{ alignItems: 'start' }}>
             {/* LEFT — 2-Step CRM-Safe Lead Form */}
-            <form id="audit-form" onSubmit={handleSubmit} noValidate className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 18, scrollMarginTop: 90 }}>
+            <form id="audit-form" data-qa="contact-audit-form" data-qa-state={uiState} onSubmit={handleSubmit} noValidate className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 18, scrollMarginTop: 90 }}>
               {prefillTopic && (
                 <div style={{ background: '#FFF8E0', border: '2px solid #17151A', borderRadius: 10, padding: '10px 14px' }}>
                   <span style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: '#4F46E5' })}>
@@ -286,27 +288,27 @@ const ContactPage = () => {
                 </>
               ) : (
                 <div
-                  role={submission.serverDelivered ? 'status' : 'alert'}
+                  role={emailSentOk ? 'status' : 'alert'}
                   style={{ display: 'flex', flexDirection: 'column', gap: 14, background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '22px' }}
                 >
                   <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                    <span style={{ width: 10, height: 10, borderRadius: '50%', background: submission.serverDelivered ? '#3DDC84' : '#FFD84D', flex: 'none' }} />
-                    <span style={mono({ fontSize: 12, letterSpacing: '.06em', color: submission.serverDelivered ? '#3DDC84' : '#FFD84D' })}>
-                      {submission.emailDispatched
-                        ? `STEP 2 / 2 · ENQUIRY SENT TO HELLO@CREATIVALS.COM (${submission.payload.id.toUpperCase()})`
-                        : submission.serverDelivered
-                          ? `STEP 2 / 2 · ENQUIRY LOGGED ON SERVER (${submission.payload.id.toUpperCase()})`
+                    <span style={{ width: 10, height: 10, borderRadius: '50%', background: emailSentOk ? '#3DDC84' : '#FFD84D', flex: 'none' }} />
+                    <span style={mono({ fontSize: 12, letterSpacing: '.06em', color: emailSentOk ? '#3DDC84' : '#FFD84D' })}>
+                      {emailSentOk
+                        ? `STEP 2 / 2 · ENQUIRY SENT SUCCESSFULLY (${submission.payload.id.toUpperCase()})`
+                        : submission.storedOnServer
+                          ? `SAVED IN SERVER BACKUP · COMPLETE VIA WHATSAPP OR EMAIL (${submission.payload.id.toUpperCase()})`
                           : `ACTION NEEDED · SEND VIA WHATSAPP OR EMAIL (${submission.payload.id.toUpperCase()})`}
                     </span>
                   </div>
                   <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: 'rgba(244,242,236,.88)' }}>
-                    {submission.emailDispatched
-                      ? <>We received your enquiry for <strong style={{ color: '#FFD84D' }}>{form.business}</strong> directly at <strong style={{ color: '#FFD84D' }}>{CONTACT_EMAIL}</strong>. Need an immediate slot? Pick an instant option below:</>
-                      : submission.serverDelivered
-                        ? <>Your brief for <strong style={{ color: '#FFD84D' }}>{form.business}</strong> is recorded securely on our server desk. For priority scheduling, continue below:</>
-                        : <>Automatic email delivery is unavailable from this connection right now (your draft for <strong style={{ color: '#FFD84D' }}>{form.business}</strong> is saved on this device). Click <strong>Send on Regional WhatsApp</strong> or <strong>Send Copy via Email</strong> below so our team receives it immediately.</>}
+                    {emailSentOk
+                      ? <>Enquiry sent successfully to <strong style={{ color: '#FFD84D' }}>{CONTACT_EMAIL}</strong> for <strong style={{ color: '#FFD84D' }}>{form.business}</strong>. Need an immediate slot? Pick an instant option below:</>
+                      : submission.storedOnServer
+                        ? <>Your brief for <strong style={{ color: '#FFD84D' }}>{form.business}</strong> is saved safely in our server backup, but automatic email delivery could not confirm right now. Click <strong>Send Now on Regional WhatsApp</strong> or <strong>Send Copy via Email</strong> below so our desk sees it immediately:</>
+                        : <>Automatic email delivery is unavailable from this connection right now (your draft for <strong style={{ color: '#FFD84D' }}>{form.business}</strong> is saved on this device). Click <strong>Send Now on Regional WhatsApp</strong> or <strong>Send Copy via Email</strong> below so our team receives it immediately:</>}
                   </p>
-                  {submission.serverDelivered ? (
+                  {emailSentOk ? (
                     <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="contact_step2_calendly" className="cx-btn cx-btn-lg cx-btn-yellow" style={{ width: '100%' }}>
                       Book Instant 30-Min Strategy Call →
                     </a>
@@ -316,7 +318,7 @@ const ContactPage = () => {
                     </a>
                   )}
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
-                    {submission.serverDelivered ? (
+                    {emailSentOk ? (
                       <a href={waLink(`Hi Creativals! Ref ${submission.payload.id}\nName: ${form.name}\nBusiness: ${form.business}\nEmail: ${form.email}\n${displayMsg}`, targetWa)} target="_blank" rel="noreferrer" data-track-location="contact_step2_wa" className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '12px 10px', fontSize: 11 }}>
                         Chat on Regional WhatsApp →
                       </a>
@@ -333,7 +335,7 @@ const ContactPage = () => {
                     <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
                       ← Edit details or submit another site
                     </button>
-                    {!submission.serverDelivered && (
+                    {!emailSentOk && (
                       <button type="submit" disabled={submitting} style={{ background: 'none', border: 'none', color: '#3DDC84', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
                         Retry Auto-Send ↻
                       </button>

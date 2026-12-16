@@ -40,7 +40,18 @@ export function getAttribution() {
 }
 
 /**
- * Submit lead reliably to the first-party Hostinger PHP email & server-backup endpoint (/api/enquiry.php),
+ * Map API submission outcome onto a single unambiguous UI state.
+ * Only `sent` authorizes showing "Enquiry sent successfully".
+ */
+export function getSubmissionUiState(submission) {
+  if (!submission) return 'editing';
+  if (submission.emailDispatched) return 'sent';
+  if (submission.storedOnServer) return 'backup-only';
+  return 'fallback';
+}
+
+/**
+ * Submit lead reliably to the first-party Hostinger authenticated SMTP & server-backup endpoint (/api/enquiry.php),
  * while also saving a local browser backup copy (and forwarding to an optional future CRM webhook if configured).
  */
 export async function submitLeadToPipeline({
@@ -74,16 +85,18 @@ export async function submitLeadToPipeline({
     submitted_at: new Date().toISOString(),
   };
 
-  // Primary direct server delivery (/api/enquiry.php -> hello@creativals.com + private server backup)
+  // Primary direct server delivery (/api/enquiry.php -> Hostinger authenticated SMTP + private server backup)
   let serverDelivered = false;
   let emailDispatched = false;
   let storedOnServer = false;
+  let deliveryStatus = 'network_unavailable';
+  let errorCode = '';
   let serverError = '';
 
   const endpoint = CHANNELS.enquiryEndpoint || '/api/enquiry.php';
   if (typeof fetch !== 'undefined') {
     const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
-    const tid = controller ? setTimeout(() => controller.abort(), 8000) : null;
+    const tid = controller ? setTimeout(() => controller.abort(), 14000) : null;
     try {
       const res = await fetch(endpoint, {
         method: 'POST',
@@ -98,14 +111,21 @@ export async function submitLeadToPipeline({
       } catch {
         data = null;
       }
-      if (res.ok && data?.ok) {
-        serverDelivered = true;
-        emailDispatched = Boolean(data.emailDispatched);
+      if (data) {
+        emailDispatched = Boolean(res.ok && data.ok && data.emailDispatched);
         storedOnServer = Boolean(data.storedOnServer);
-      } else {
-        serverError = data?.message || `Server returned status ${res.status}.`;
+        serverDelivered = emailDispatched || storedOnServer;
+        deliveryStatus = data.deliveryStatus || (emailDispatched ? 'smtp_sent' : storedOnServer ? 'smtp_failed' : 'unavailable');
+        errorCode = data.error || '';
+        if (!emailDispatched) {
+          serverError = data.message || `Email delivery could not be confirmed (${data.error || res.status}).`;
+        }
+      } else if (!res.ok) {
+        deliveryStatus = 'http_error';
+        serverError = `Server returned status ${res.status}.`;
       }
     } catch {
+      deliveryStatus = 'network_unavailable';
       serverError = 'Could not reach server email endpoint.';
     } finally {
       if (tid) clearTimeout(tid);
@@ -129,7 +149,7 @@ export async function submitLeadToPipeline({
 
   if (typeof window !== 'undefined') {
     try {
-      const record = { ...payload, serverDelivered, emailDispatched, storedOnServer };
+      const record = { ...payload, serverDelivered, emailDispatched, storedOnServer, deliveryStatus };
       const queue = JSON.parse(localStorage.getItem(LEAD_QUEUE_KEY) || '[]');
       queue.unshift(record);
       localStorage.setItem(LEAD_QUEUE_KEY, JSON.stringify(queue.slice(0, 20)));
@@ -143,6 +163,8 @@ export async function submitLeadToPipeline({
     serverDelivered,
     emailDispatched,
     storedOnServer,
+    deliveryStatus,
+    errorCode,
     serverError,
     webhookConfigured: Boolean(CHANNELS.crmWebhookUrl),
     webhookDelivered,

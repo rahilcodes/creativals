@@ -16,6 +16,10 @@
   RewriteCond %{THE_REQUEST} \s/+404(?:\.html)?[\s?] [NC]
   RewriteRule ^ - [R=404,L]
 
+  # 0c. Block direct HTTP access to internal API libraries, private logs, or SMTP config.
+  RewriteRule ^api/(?:phpmailer|\.leads|private_leads|private_config)(?:/|$) - [F,L]
+  RewriteRule \.(?:jsonl|log)$ - [F,L]
+
   # 1. Real files (assets, images, fonts, verification files, snapshots
   #    addressed directly) are served as-is.
   RewriteCond %{REQUEST_FILENAME} -f

@@ -31,4 +31,10 @@ google-service-account.json
 *.key.json
 *.zip
 
+# Server / SMTP credentials (never commit or package)
+private_config/
+*smtp*.json
+*smtp*.php
+!public/api/phpmailer/SMTP.php
+
 

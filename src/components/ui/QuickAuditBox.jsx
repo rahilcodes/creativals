@@ -9,7 +9,7 @@ import {
   mono,
 } from './primitives';
 import { DESKS } from '../../config/organization';
-import { buildBriefMailto, submitLeadToPipeline } from '../../utils/leadPipeline';
+import { buildBriefMailto, getSubmissionUiState, submitLeadToPipeline } from '../../utils/leadPipeline';
 
 const DEFAULT_GOALS = [
   'Custom Website / Web App Build',
@@ -106,9 +106,13 @@ const QuickAuditBox = ({
 
   const errStyle = mono({ display: 'block', fontSize: 11, letterSpacing: '.06em', color: '#B91C1C', marginTop: 6, fontWeight: 600 });
   const deskWaUrl = MARKET_DESKS.find((m) => m.id === market)?.wa || WA_INDIA;
+  const uiState = getSubmissionUiState(submission);
+  const emailSentOk = uiState === 'sent';
 
   return (
     <form
+      data-qa="quick-audit-form"
+      data-qa-state={uiState}
       onSubmit={handleSubmit}
       noValidate
       className="cx-card"
@@ -199,25 +203,25 @@ const QuickAuditBox = ({
           </button>
         </>
       ) : (
-        <div role={submission.serverDelivered ? 'status' : 'alert'} style={{ display: 'flex', flexDirection: 'column', gap: 12, background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '18px' }}>
+        <div role={emailSentOk ? 'status' : 'alert'} style={{ display: 'flex', flexDirection: 'column', gap: 12, background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '18px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <span style={{ width: 9, height: 9, borderRadius: '50%', background: submission.serverDelivered ? '#3DDC84' : '#FFD84D', flex: 'none' }} />
-            <span style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: submission.serverDelivered ? '#3DDC84' : '#FFD84D' })}>
-              {submission.emailDispatched
-                ? `SENT TO HELLO@CREATIVALS.COM (${submission.payload.id.toUpperCase()})`
-                : submission.serverDelivered
-                  ? `ENQUIRY RECEIVED ON SERVER (${submission.payload.id.toUpperCase()})`
+            <span style={{ width: 9, height: 9, borderRadius: '50%', background: emailSentOk ? '#3DDC84' : '#FFD84D', flex: 'none' }} />
+            <span style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: emailSentOk ? '#3DDC84' : '#FFD84D' })}>
+              {emailSentOk
+                ? `ENQUIRY SENT SUCCESSFULLY (${submission.payload.id.toUpperCase()})`
+                : submission.storedOnServer
+                  ? `SAVED IN SERVER BACKUP · SEND VIA WHATSAPP OR EMAIL (${submission.payload.id.toUpperCase()})`
                   : `SEND VIA WHATSAPP OR EMAIL (${submission.payload.id.toUpperCase()})`}
             </span>
           </div>
           <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55, color: 'rgba(244,242,236,.85)' }}>
-            {submission.emailDispatched
-              ? `We received your ${form.goal} brief at ${CONTACT_EMAIL}. Book a live call or ping our desk on WhatsApp anytime:`
-              : submission.serverDelivered
-                ? `Your ${form.goal} request is recorded cleanly on our server desk. Pick an option below for faster scheduling:`
+            {emailSentOk
+              ? `Enquiry sent successfully to ${CONTACT_EMAIL} for your ${form.goal} brief. Book a live call or ping our desk on WhatsApp anytime:`
+              : submission.storedOnServer
+                ? `Your ${form.goal} request is saved in our server backup, but automatic email delivery could not confirm yet. Tap Send on WhatsApp or Email below so our team sees it immediately:`
                 : 'Automatic server email could not be reached from this connection (your brief is saved on this device). Tap Send via WhatsApp or Email below so our team receives it right away:'}
           </p>
-          {submission.serverDelivered ? (
+          {emailSentOk ? (
             <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_calendly`} className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
               Book 30-Min Strategy Call Now →
             </a>
@@ -227,7 +231,7 @@ const QuickAuditBox = ({
             </a>
           )}
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
-            {submission.serverDelivered ? (
+            {emailSentOk ? (
               <a href={waLink(summaryLines.filter(Boolean).join('\n'), deskWaUrl)} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_wa`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 11 }}>
                 WhatsApp Desk →
               </a>
@@ -244,7 +248,7 @@ const QuickAuditBox = ({
             <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
               Edit brief details
             </button>
-            {!submission.serverDelivered && (
+            {!emailSentOk && (
               <button type="submit" disabled={submitting} style={{ background: 'none', border: 'none', color: '#3DDC84', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
                 Retry Auto-Send ↻
               </button>

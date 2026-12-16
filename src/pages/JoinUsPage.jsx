@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { Reveal, SecNum, CAREERS_EMAIL, trackEvent, mono } from '../components/ui/primitives';
-import { buildBriefMailto, submitLeadToPipeline } from '../utils/leadPipeline';
+import { buildBriefMailto, getSubmissionUiState, submitLeadToPipeline } from '../utils/leadPipeline';
 
 const ROLES = [
   { title: 'Performance Media Buyer', team: 'Growth', mode: 'Remote / Hybrid', type: 'Full-time', desc: 'Manage Google & Meta campaigns engineered around qualified pipeline and ROAS — not vanity clicks.' },
@@ -94,6 +94,8 @@ const JoinUsPage = () => {
   });
 
   const errStyle = mono({ display: 'block', fontSize: 11, color: '#B91C1C', marginTop: 6, fontWeight: 600 });
+  const uiState = getSubmissionUiState(submission);
+  const emailSentOk = uiState === 'sent';
 
   return (
     <div>
@@ -174,6 +176,8 @@ const JoinUsPage = () => {
           {/* ── DEDICATED HR APPLICATION FORM (NEVER FIRES SALES WA KEY EVENT) ── */}
           <form
             id="careers-apply"
+            data-qa="careers-apply-form"
+            data-qa-state={uiState}
             onSubmit={handleSubmit}
             noValidate
             className="cx-card"
@@ -220,18 +224,18 @@ const JoinUsPage = () => {
             </button>
 
             {submission && (
-              <div role={submission.serverDelivered ? 'status' : 'alert'} style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 12, padding: '16px 18px', display: 'flex', flexDirection: 'column', gap: 10 }}>
-                <div style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: submission.serverDelivered ? '#3DDC84' : '#FFD84D' })}>
-                  {submission.emailDispatched
-                    ? `APPLICATION SENT TO ${CAREERS_EMAIL.toUpperCase()} (${submission.payload.id.toUpperCase()})`
-                    : submission.serverDelivered
-                      ? `APPLICATION LOGGED ON TALENT SERVER (${submission.payload.id.toUpperCase()})`
+              <div role={emailSentOk ? 'status' : 'alert'} style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 12, padding: '16px 18px', display: 'flex', flexDirection: 'column', gap: 10 }}>
+                <div style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: emailSentOk ? '#3DDC84' : '#FFD84D' })}>
+                  {emailSentOk
+                    ? `ENQUIRY SENT SUCCESSFULLY TO ${CAREERS_EMAIL.toUpperCase()} (${submission.payload.id.toUpperCase()})`
+                    : submission.storedOnServer
+                      ? `SAVED IN TALENT BACKUP · SEND COPY TO ${CAREERS_EMAIL.toUpperCase()} (${submission.payload.id.toUpperCase()})`
                       : `COMPLETE EMAIL SEND TO ${CAREERS_EMAIL.toUpperCase()} (${submission.payload.id.toUpperCase()})`}
                 </div>
                 <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.5, color: 'rgba(244,242,236,.82)' }}>
-                  {submission.emailDispatched
-                    ? 'Your application was sent directly to our talent desk. Keep the email button below as an optional confirmation copy:'
-                    : 'Your application draft is logged cleanly. Click below to transmit a direct email copy straight to our hiring mailbox:'}
+                  {emailSentOk
+                    ? 'Enquiry sent successfully to our talent desk. Keep the email button below as an optional confirmation copy:'
+                    : 'Your application draft is saved cleanly. Click below to transmit a direct email copy straight to our hiring mailbox:'}
                 </p>
                 <div style={{ display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' }}>
                   <a
@@ -242,7 +246,7 @@ const JoinUsPage = () => {
                   >
                     {`Send Copy to ${CAREERS_EMAIL} →`}
                   </a>
-                  {!submission.serverDelivered && (
+                  {!emailSentOk && (
                     <button type="submit" disabled={submitting} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
                       Retry Auto-Send ↻
                     </button>

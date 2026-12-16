@@ -97,8 +97,8 @@ RewriteCond %{THE_REQUEST} %CE%B5%CE%BC%CF%80%CE%B5%CE%B9%CF%81 [NC]
 RewriteRule ^ - [G,L]
 RewriteRule (?:casino|kazino|kasiino|kasyno|pin-?up|pin-?ap|pinco|pinko|1win|mostbet|vavada|casibom|fixbet|grandpashabet|pokerdom|bookmakers|dragonia|epicstar|volna|gama-|upx-) - [NC,G,L]
 
-# ── Block direct access to private lead storage directories if present ─────
-RewriteRule (?:^|/)(?:\.leads|private_leads)(?:/|$) - [F,L]
+# ── Block direct access to private lead storage or SMTP config directories if present ──
+RewriteRule (?:^|/)(?:\.leads|private_leads|private_config)(?:/|$) - [F,L]
 
 # ── Trailing slash -> clean URL (canonical form, except root) ───────────────
 RewriteCond %{REQUEST_URI} !^/dist/
