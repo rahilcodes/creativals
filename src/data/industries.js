@@ -488,6 +488,70 @@ const industries = [
       { q: 'How do you market boutique yoga or pilates vs high-volume gyms?', a: 'Boutique studios focus on coach credentials, small-batch transformation stories, and high LTV packages, whereas multi-branch gyms optimize walk-in velocity and annual plan upgrades.' },
     ],
   },
+  {
+    slug: 'saas-tech',
+    title: 'B2B SaaS, AI & Tech Startups',
+    problemHeadingNoun: 'B2B SaaS & technology teams',
+    faqSubject: 'SaaS Founders, VP Marketing & Heads of Growth',
+    accentColor: '#4F46E5',
+    glowColor: 'rgba(79,70,229,0.35)',
+    metaTitle: 'B2B SaaS Web, SEO & Growth Agency | Creativals',
+    metaDesc: 'Custom React/Next.js marketing websites, Technical SEO & AI Search (GEO), demo CRO, and HubSpot pipeline automation for scaling B2B SaaS teams.',
+    heroHeadline: 'Turn complex software\ninto predictable pipeline.',
+    heroSub: 'We partner with Seed to Series B SaaS and AI startups across the US, UK, UAE, and India to rebuild slow websites, capture high-intent search & ChatGPT comparisons, and automate demo routing.',
+    industryProblem: 'B2B software buyers evaluate five alternatives across Google, AI search assistants, and G2/Clutch before ever booking a demo. If your website fails to show real product value in 5 seconds or takes 4 seconds to load on mobile, paid LinkedIn and Search spend burns fast.',
+    painPoints: [
+      'Website reads like vague buzzwords instead of showing real product UI & ROI',
+      'Invisible on "best [category] software" queries inside Google and ChatGPT/Perplexity',
+      'Paid LinkedIn & Search traffic bouncing off generic homepages instead of solution pages',
+      'Slow demo-to-calendar handoff losing high-intent founders across time zones',
+      'Disconnected HubSpot / Zoho / analytics tracking hiding true SQL cost',
+    ],
+    systemApproach: 'We align product-led visual storytelling, technical & GEO SEO clusters, fast conversion landing pages, and automated CRM/Calendly routing into one repeatable SaaS pipeline engine.',
+    systemSteps: ['ICP & Funnel Audit', 'UI-Led Website Redesign', 'BOFU SEO + GEO Clusters', 'High-Intent Paid & Retargeting', 'HubSpot / n8n RevOps'],
+    metrics: [
+      { value: '<1.4s', label: 'Target Mobile LCP' },
+      { value: 'Dual', label: 'Google + AI Search Reach' },
+      { value: '100%', label: 'CRM & UTM Attribution' },
+    ],
+    useCases: [
+      { title: 'Post-Funding Website Relaunch', desc: 'Upgrade from an early startup template to an enterprise-credible React/Vite marketing site with interactive product previews.' },
+      { title: 'Alternative & Comparison SEO/GEO', desc: 'Capture late-stage buyers searching competitor alternatives and AI shortlist prompts.' },
+      { title: 'Instant Demo & Trial Routing', desc: 'Connect interactive audit/demo forms directly into HubSpot, Calendly, and automated qualification flows.' },
+    ],
+    caseStudies: [],
+    relatedServices: ['custom-websites', 'technical-seo', 'ai-seo-geo', 'workflow-automations', 'conversion-optimization'],
+    mechanism: 'Enterprise and SMB software buyers convert when your site removes cognitive friction: clear above-the-fold UI proof, fast static-rendered pages for crawlers, comparison clarity, and zero-lag calendar booking.',
+    deepDive: {
+      heading: 'Full-Funnel Demand & Engineering Architecture for B2B SaaS',
+      intro: 'With 15+ technology and SaaS accounts supported out of Hyderabad across India and international time zones, Creativals combines modern frontend engineering, Technical SEO/GEO, and RevOps automation tailored specifically to software buying cycles.',
+      blocks: [
+        {
+          title: 'Product-First Visual Positioning',
+          body: 'Replace abstract geometric templates with clean interactive interface mockups, integration strips, and role-specific solution pages.',
+        },
+        {
+          title: 'High-Intent BOFU & AI Search Visibility',
+          body: 'Target high-intent comparison, pricing, and integration terms alongside structured entity schema and authoritative citations for LLM visibility.',
+        },
+        {
+          title: 'Zero-Leak Demo & CRM Ops',
+          body: 'Route every sign-up, pricing request, or sandbox form straight into HubSpot/Zoho/Slack with UTM/gclid attribution and automatic timezone-aware calendar booking.',
+        },
+      ],
+      links: [
+        { to: '/services/custom-websites', label: 'Custom React Web Engineering' },
+        { to: '/services/technical-seo', label: 'SaaS Technical SEO' },
+        { to: '/services/ai-seo-geo', label: 'AI Search & GEO Strategy' },
+        { to: '/us', label: 'USA Delivery Desk' },
+      ],
+    },
+    faqs: [
+      { q: 'Can you collaborate directly in EST, PST, or GMT hours?', a: 'Yes. We maintain dedicated overlapping morning EST/GMT sync windows alongside async Slack, Notion, Linear, and GitHub workflows.' },
+      { q: 'Can you redesign our React/Next.js site without hurting existing rankings?', a: 'Yes. Every migration follows a strict 301 redirect, canonical, and prerendering verification checklist before deployment.' },
+      { q: 'How do you help SaaS teams appear in ChatGPT or Perplexity?', a: 'Through unblocked AI crawlers, clean comparison pages, structured schema, and third-party ecosystem consensus across software directories.' },
+    ],
+  },
 ];
 
 export const getIndustryBySlug = (slug) => industries.find(s => s.slug === slug);

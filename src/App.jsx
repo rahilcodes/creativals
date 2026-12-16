@@ -31,6 +31,8 @@ const {
   ServicePage,
   IndustryPage,
   CaseStudiesPage,
+  CaseStudyDetailPage,
+  CountryHubPage,
   RianProfilePage,
   RahilProfilePage,
   AhmedProfilePage,
@@ -73,9 +75,11 @@ function App() {
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
             <Route path="/terms-of-service" element={<TermsPage />} />
-            {/* /success-stories and /client-reviews removed until verified
-                content exists (CLAUDE.md content policy) */}
             <Route path="/case-studies" element={<CaseStudiesPage />} />
+            <Route path="/case-studies/:slug" element={<CaseStudyDetailPage />} />
+            <Route path="/in" element={<CountryHubPage marketCode="in" />} />
+            <Route path="/us" element={<CountryHubPage marketCode="us" />} />
+            <Route path="/ae" element={<CountryHubPage marketCode="ae" />} />
             <Route path="/industries/:slug" element={<IndustryPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>

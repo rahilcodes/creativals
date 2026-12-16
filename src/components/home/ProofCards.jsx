@@ -1,109 +1,148 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { Reveal, SecNum } from '../ui/primitives';
+import { Reveal, SecNum, mono } from '../ui/primitives';
+import { CasePreviewFrame } from '../visuals/ArchitectureVisuals';
 
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
-
-const CASES = [
+const FEATURED_CASES = [
   {
+    slug: 'glampinn-valley',
     theme: 'indigo',
-    meta: ['Hospitality · India', '12 months'],
-    front: { big: '30M', plus: true, label: 'Views in one year', name: 'Glampinn Valley', body: 'From a scenic resort with zero digital presence to a movement in one year. 30M+ views. 30K followers. End-to-end ecosystem.', pills: ['30M+ VIEWS', '30K FOLLOWERS'] },
-    back: { big: '0', label: 'Online bookings, before', name: 'Completely invisible', body: 'A scenic resort with zero digital presence, no social strategy, and zero online bookings. Beautiful place — nobody knew it existed.', pills: ['NO WEBSITE', 'NO STRATEGY'] },
+    categoryTag: 'HOSPITALITY · 12 MONTHS',
+    highlightStat: '30M+ Views · 30K Followers',
+    clientName: 'Glampinn Valley',
+    summary: 'Built end-to-end digital brand ecosystem and direct discovery engine for a destination resort starting from zero online presence.',
+    pills: ['Content Engine', 'Direct Bookings'],
+    screenshotUrl: null, // [PENDING FOUNDER ASSET] Add /work/glampinn-valley.webp once provided
   },
   {
-    theme: 'ink',
-    meta: ['Furniture · India', '12 months'],
-    front: { big: '10x', label: 'Lead growth in 12 months', name: 'Teak Studio', body: 'Beautiful products, zero digital reach, everything riding on walk-ins. We built the funnel — qualified leads now convert to high-ticket sales.', pills: ['10X LEADS', '100% DIGITAL'] },
-    back: { big: '0', label: 'Digital leads, before', name: 'Walk-ins only', body: 'A premium furniture studio with beautiful products but no digital reach — relying entirely on walk-ins and word-of-mouth to survive.', pills: ['NO REACH', 'WORD OF MOUTH'] },
-  },
-  {
+    slug: 'hotel-sky-international',
     theme: 'white',
-    meta: ['Hotels · Hyderabad', '6 months'],
-    front: { big: '92%', label: 'Revenue growth in 6 months', name: 'Hotel Sky International', body: 'Flat revenue, hostage to OTA commissions. Direct booking campaigns + WhatsApp automation nearly doubled revenue — without raising ad spend.', pills: ['+92% REVENUE', '+0% AD SPEND'] },
-    back: { big: '0', label: 'Direct bookings, before', name: 'OTA-hostage', body: 'A mid-range hotel with flat revenue for months. High OTA dependency, no direct booking system, zero brand identity online.', pills: ['OTA FEES', 'NO DIRECT'] },
+    categoryTag: 'HOTELS · HYDERABAD',
+    highlightStat: '+92% Direct Revenue (Same Ad Spend)',
+    clientName: 'Hotel Sky International',
+    summary: 'Reduced OTA commission dependency by connecting high-intent search funnels to direct WhatsApp & booking workflows.',
+    pills: ['Direct Search Funnel', 'WhatsApp Concierge'],
+    screenshotUrl: null,
+  },
+  {
+    slug: 'teak-studio',
+    theme: 'ink',
+    categoryTag: 'HIGH-TICKET RETAIL · INDIA',
+    highlightStat: '10x Inbound Lead Volume',
+    clientName: 'Teak Studio',
+    summary: 'Transformed a showroom-only premium furniture studio into a repeatable digital enquiry machine.',
+    pills: ['Performance Ads', 'Lead Capture UX'],
+    screenshotUrl: null,
   },
 ];
 
+const LEADERS = [
+  { name: 'Mohammed Rahil Azeez', role: 'Founder & CEO', img: '/rahil.webp', to: '/mohammed-rahil-azeez' },
+  { name: 'Mohammed Rian Azeez', role: 'Head of Engineering', img: '/rian.webp', to: '/mohammed-rian-azeez' },
+  { name: 'Syed Ahmed', role: 'Head of Growth', img: '/ahmed.webp', to: '/syed-ahmed' },
+  { name: 'Mohammed Farhan Azeez', role: 'Creative Director', img: '/farhan.webp', to: '/mohammed-farhan-azeez' },
+  { name: 'Syed Ahmed Ali Shadab', role: 'Chief Marketing Officer', img: '/shadab.webp', to: '/syed-ahmed-ali-shadab' },
+];
+
 const THEMES = {
-  indigo: { bg: '#4F46E5', fg: '#F4F2EC', big: '#FFD84D', bigDim: 'rgba(244,242,236,.45)', body: 'rgba(244,242,236,.8)', pill: 'rgba(244,242,236,.4)', border: 'none', btnFg: '#F4F2EC', btnBorder: 'rgba(244,242,236,.45)', hoverShadow: '0 22px 44px rgba(79,70,229,.4)' },
-  ink: { bg: '#17151A', fg: '#F4F2EC', big: '#FFD84D', bigDim: 'rgba(244,242,236,.45)', body: 'rgba(244,242,236,.8)', pill: 'rgba(244,242,236,.4)', border: 'none', btnFg: '#F4F2EC', btnBorder: 'rgba(244,242,236,.45)', hoverShadow: '0 22px 44px rgba(23,21,26,.4)' },
-  white: { bg: '#FFFFFF', fg: '#17151A', big: '#4F46E5', bigDim: 'rgba(23,21,26,.35)', body: 'rgba(23,21,26,.7)', pill: 'rgba(23,21,26,.4)', border: '2px solid #17151A', btnFg: '#17151A', btnBorder: 'rgba(23,21,26,.45)', hoverShadow: '8px 8px 0 #FFD84D' },
+  indigo: { bg: '#4F46E5', fg: '#F4F2EC', muted: 'rgba(244,242,236,.85)', pillBorder: 'rgba(244,242,236,.35)', border: '2px solid #17151A', ctaCls: 'cx-btn-yellow' },
+  ink: { bg: '#17151A', fg: '#F4F2EC', muted: 'rgba(244,242,236,.82)', pillBorder: 'rgba(244,242,236,.32)', border: '2px solid #17151A', ctaCls: 'cx-btn-yellow' },
+  white: { bg: '#FFFFFF', fg: '#17151A', muted: 'rgba(23,21,26,.76)', pillBorder: 'rgba(23,21,26,.3)', border: '2px solid #17151A', ctaCls: 'cx-btn-ink' },
 };
-
-function CaseCard({ data, delay }) {
-  const [flipped, setFlipped] = useState(false);
-  const t = THEMES[data.theme];
-  const face = flipped ? data.back : data.front;
-
-  return (
-    <Reveal delay={delay}>
-      <article
-        style={{
-          background: t.bg, color: t.fg, border: t.border, borderRadius: 18, padding: '34px 30px',
-          display: 'flex', flexDirection: 'column', height: '100%', boxSizing: 'border-box',
-          transition: 'transform .2s, box-shadow .2s',
-        }}
-        onMouseEnter={(e) => { e.currentTarget.style.transform = 'translateY(-8px)'; e.currentTarget.style.boxShadow = t.hoverShadow; }}
-        onMouseLeave={(e) => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = 'none'; }}
-      >
-        <div style={mono({ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', opacity: .85, marginBottom: 30 })}>
-          <span>{data.meta[0]}</span><span>{data.meta[1]}</span>
-        </div>
-        <div style={{ flex: 1, minHeight: 290, display: 'flex', flexDirection: 'column' }}>
-          <div style={{ fontWeight: 900, fontSize: 58, fontStretch: '120%', lineHeight: 1, color: flipped ? t.bigDim : t.big }}>
-            {face.big}{face.plus && <span style={{ fontSize: 32 }}>+</span>}
-          </div>
-          <div style={mono({ fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', opacity: .7, margin: '8px 0 22px' })}>{face.label}</div>
-          <h3 style={{ fontWeight: 800, fontSize: 23, letterSpacing: '-0.01em', margin: '0 0 12px' }}>{face.name}</h3>
-          <p style={{ margin: '0 0 22px', fontSize: 14.5, lineHeight: 1.6, color: t.body, flex: 1 }}>{face.body}</p>
-          <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-            {face.pills.map((p) => (
-              <li key={p} style={mono({ fontSize: 11, letterSpacing: '.06em', border: `1px solid ${t.pill}`, borderRadius: 999, padding: '6px 12px', opacity: flipped ? .7 : 1 })}>{p}</li>
-            ))}
-          </ul>
-        </div>
-        <button
-          onClick={() => setFlipped(!flipped)}
-          className="cx-flipbtn"
-          style={mono({
-            marginTop: 18, fontSize: 11, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase',
-            background: 'transparent', color: t.btnFg, border: `1px solid ${t.btnBorder}`, borderRadius: 999,
-            padding: '11px 18px', cursor: 'pointer', transition: 'background .15s,color .15s',
-          })}
-        >
-          {flipped ? 'See the after →' : '⟲ See their before'}
-        </button>
-      </article>
-    </Reveal>
-  );
-}
 
 const ProofCards = () => (
   <section id="proof" style={{ background: '#F4F2EC', color: '#17151A' }}>
     <div className="cx-wrap cx-section">
-      <Reveal><SecNum n="04" label="The proof" /></Reveal>
-      <div style={{ marginBottom: 60 }}>
-        <Reveal delay={60}>
-          <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-            They were stuck.<br />
-            <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>We fixed that.</span>
+      <Reveal><SecNum n="04" label="Verified portfolio & leadership" /></Reveal>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 24, flexWrap: 'wrap', marginBottom: 42 }}>
+        <div>
+          <h2 className="cx-display cx-h2" style={{ marginBottom: 14 }}>
+            Commercial outcomes.<br />
+            <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Real leadership.</span>
           </h2>
-        </Reveal>
-        <Reveal delay={140}>
-          <p className="cx-lead" style={{ maxWidth: 620 }}>
-            Not hypotheticals. Real numbers from real businesses across 7 countries that trusted the system.
+          <p className="cx-lead" style={{ maxWidth: 600 }}>
+            Inspect documented engagement structures and meet the senior practitioners running every sprint from Kondapur HQ.
           </p>
-        </Reveal>
-      </div>
-      <div className="cx-grid3">
-        {CASES.map((c, i) => <CaseCard key={c.meta[0]} data={c} delay={i * 120} />)}
-      </div>
-      <Reveal>
-        <div style={{ marginTop: 44, display: 'flex', justifyContent: 'center' }}>
-          <Link to="/results" className="cx-btn cx-btn-outline-ink" style={{ padding: '17px 28px' }}>See all 160+ client results →</Link>
         </div>
-      </Reveal>
+        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+          <Link to="/case-studies" className="cx-btn cx-btn-ink cx-btn-sm">All Case Studies →</Link>
+          <Link to="/results" className="cx-btn cx-btn-outline-ink cx-btn-sm">Filter 160+ Clients</Link>
+        </div>
+      </div>
+
+      {/* 3 Visual-First Case Cards */}
+      <div className="cx-grid3" style={{ gap: 22, marginBottom: 48 }}>
+        {FEATURED_CASES.map((c) => {
+          const t = THEMES[c.theme];
+          return (
+            <article key={c.slug} style={{ background: t.bg, color: t.fg, border: t.border, borderRadius: 18, padding: '22px', display: 'flex', flexDirection: 'column', gap: 16 }}>
+              <CasePreviewFrame
+                screenshotUrl={c.screenshotUrl}
+                clientName={c.clientName}
+                categoryTag={c.categoryTag}
+                highlightStat={c.highlightStat}
+              />
+              <div style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
+                <h3 style={{ fontWeight: 900, fontSize: 21, letterSpacing: '-0.015em', margin: '0 0 8px' }}>{c.clientName}</h3>
+                <p style={{ margin: '0 0 16px', fontSize: 14.5, lineHeight: 1.58, color: t.muted, flex: 1 }}>{c.summary}</p>
+                <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 16 }}>
+                  {c.pills.map((p) => (
+                    <span key={p} style={mono({ fontSize: 10.5, border: `1px solid ${t.pillBorder}`, borderRadius: 999, padding: '4px 10px' })}>{p}</span>
+                  ))}
+                </div>
+                <Link to={`/case-studies/${c.slug}`} className={`cx-btn cx-btn-sm ${t.ctaCls}`} style={{ width: '100%', boxSizing: 'border-box' }}>
+                  Inspect Full Case Study →
+                </Link>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+
+      {/* Leadership & HQ Authority Strip (renders all 5 real WebP photos on Homepage!) */}
+      <div style={{ background: '#FFFFFF', border: '2px solid #17151A', borderRadius: 18, padding: '26px 28px' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 14, marginBottom: 20 }}>
+          <div>
+            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.12em', color: '#4F46E5', textTransform: 'uppercase' })}>
+              Senior Leadership Team · Kondapur, Hyderabad HQ
+            </div>
+            <div style={{ fontWeight: 800, fontSize: 19, marginTop: 4 }}>
+              Zero junior handoffs — senior strategists &amp; engineers directly accountable for delivery
+            </div>
+          </div>
+          <Link to="/about-us" style={mono({ fontSize: 11.5, fontWeight: 700, color: '#4F46E5', textDecoration: 'underline' })}>
+            About Our Agency →
+          </Link>
+        </div>
+
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: 14 }}>
+          {LEADERS.map((l) => (
+            <Link
+              key={l.to}
+              to={l.to}
+              style={{
+                display: 'flex', alignItems: 'center', gap: 12, padding: '10px 12px',
+                border: '1.5px solid rgba(23,21,26,.16)', borderRadius: 12,
+                textDecoration: 'none', color: '#17151A', background: '#F4F2EC',
+              }}
+            >
+              <img
+                src={l.img}
+                alt={`${l.name}, ${l.role} at Creativals`}
+                width={48}
+                height={48}
+                loading="eager"
+                decoding="async"
+                style={{ width: 48, height: 48, borderRadius: 10, objectFit: 'cover', border: '1.5px solid #17151A', flex: 'none' }}
+              />
+              <div style={{ minWidth: 0 }}>
+                <div style={{ fontWeight: 800, fontSize: 13.5, lineHeight: 1.2 }}>{l.name}</div>
+                <div style={mono({ fontSize: 10, opacity: .72, marginTop: 3 })}>{l.role}</div>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </div>
     </div>
   </section>
 );

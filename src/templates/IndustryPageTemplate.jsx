@@ -3,52 +3,61 @@ import { Link } from 'react-router-dom';
 import { getRelatedServices } from '../data/allServices';
 import { Reveal, SecNum, waLink, CALENDLY_URL, mono } from '../components/ui/primitives';
 import DeepDiveSection from '../components/ui/DeepDiveSection';
+import { SeoGeoVisual, PaidAndCommerceVisual, AutomationFlowVisual } from '../components/visuals/ArchitectureVisuals';
+
+function pickIndustryVisual(slug) {
+  if (['ecommerce-brands', 'hotels-resorts', 'restaurants'].includes(slug)) return PaidAndCommerceVisual;
+  if (['saas-tech', 'b2b-enterprise', 'real-estate'].includes(slug)) return AutomationFlowVisual;
+  return SeoGeoVisual;
+}
 
 const IndustryPageTemplate = ({ industry }) => {
   const waMsg = `Hi! I run a business in the ${industry.title} industry. I want a free growth audit.`;
   const [headLine1, headLine2] = industry.heroHeadline.split('\n');
-  // Topical per-industry service set (audit: cross-links were one fixed
-  // 5-service list sitewide) — curated slugs live in industries.js.
   const relatedServices = getRelatedServices(industry.relatedServices || []);
   const hasDeepDive = Boolean(industry.deepDive);
   const faqSec = hasDeepDive ? '05' : '04';
   const relSec = hasDeepDive ? '06' : '05';
   const ctaSec = hasDeepDive ? (relatedServices.length > 0 ? '07' : '06') : (relatedServices.length > 0 ? '06' : '05');
+  const HeroVisual = pickIndustryVisual(industry.slug);
 
   return (
     <div>
-      {/* ── HERO (indigo) ──────────────────────────────────────── */}
+      {/* ── SPLIT HERO (indigo) ────────────────────────────────── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
-        <div className="cx-wrap" style={{ paddingTop: 140, paddingBottom: 96 }}>
-          <Reveal immediate>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 34 })}>
-              <span className="cx-dot" />
-              {`Industry growth system · ${industry.title}`}
+        <div className="cx-wrap" style={{ paddingTop: 'clamp(42px, 5vw, 68px)', paddingBottom: 'clamp(48px, 6vw, 76px)' }}>
+          <div className="cx-split-hero">
+            <div>
+              <div style={mono({ fontSize: 11.5, letterSpacing: '.14em', textTransform: 'uppercase', display: 'inline-flex', alignItems: 'center', gap: 10, background: 'rgba(23,21,26,.28)', border: '1px solid rgba(244,242,236,.25)', borderRadius: 999, padding: '7px 14px', marginBottom: 22 })}>
+                <span className="cx-dot" />
+                {`Vertical Playbook · ${industry.title}`}
+              </div>
+              <h1 className="cx-display cx-h1" style={{ fontSize: 'clamp(32px, 4.5vw, 60px)', marginBottom: 20 }}>
+                {headLine1}<br />
+                <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>{headLine2}</span>
+              </h1>
+              <p className="cx-lead cx-lead-light" style={{ maxWidth: 580, marginBottom: 28 }}>{industry.heroSub}</p>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
+                <Link
+                  to={`/contact#industry=${encodeURIComponent(industry.title)}`}
+                  data-track-location={`industry_hero_scope:${industry.slug}`}
+                  className="cx-btn cx-btn-lg cx-btn-yellow"
+                >
+                  Request Industry Audit →
+                </Link>
+                <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`industry_hero_calendly:${industry.slug}`} className="cx-btn cx-btn-lg cx-btn-outline-cream">
+                  Book 30-Min Call
+                </a>
+                <a href={waLink(waMsg)} target="_blank" rel="noreferrer" data-track-location={`industry_hero:${industry.slug}`} style={mono({ fontSize: 11.5, color: '#FFD84D', textDecoration: 'underline', padding: '6px 4px' })}>
+                  OR WHATSAPP →
+                </a>
+              </div>
             </div>
-          </Reveal>
-          <Reveal immediate>
-            <h1 className="cx-display cx-h1" style={{ maxWidth: 1050 }}>
-              {headLine1}<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>{headLine2}</span>
-            </h1>
-          </Reveal>
-          <Reveal immediate>
-            <p className="cx-lead cx-lead-light" style={{ maxWidth: 620, marginTop: 30 }}>{industry.heroSub}</p>
-          </Reveal>
-          <Reveal immediate>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 16, marginTop: 38, flexWrap: 'wrap' }}>
-              <a href={waLink(waMsg)} target="_blank" rel="noreferrer" data-track-location={`industry_hero:${industry.slug}`} className="cx-btn cx-btn-lg cx-btn-yellow">
-                Get my free audit →
-              </a>
-              <Link
-                to={`/contact#industry=${encodeURIComponent(industry.title)}`}
-                data-track-location={`industry_hero_scope:${industry.slug}`}
-                className="cx-btn cx-btn-lg cx-btn-outline-cream"
-              >
-                Request Audit Brief →
-              </Link>
+
+            <div>
+              <HeroVisual compact />
             </div>
-          </Reveal>
+          </div>
         </div>
       </section>
 
@@ -70,7 +79,7 @@ const IndustryPageTemplate = ({ industry }) => {
             {industry.painPoints.map((p, i) => (
               <Reveal key={p} delay={(i % 3) * 60}>
                 <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box', padding: '30px 28px' }}>
-                  <div style={mono({ fontSize: 12, fontWeight: 600, letterSpacing: '.12em', color: '#FF5F57', marginBottom: 14 })}>
+                  <div style={mono({ fontSize: 12, fontWeight: 700, letterSpacing: '.12em', color: '#B91C1C', marginBottom: 14 })}>
                     {`✕ LEAK ${String(i + 1).padStart(2, '0')}`}
                   </div>
                   <div style={{ fontWeight: 700, fontSize: 16.5, lineHeight: 1.45 }}>{p}</div>

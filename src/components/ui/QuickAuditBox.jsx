@@ -8,250 +8,226 @@ import {
   trackEvent,
   mono,
 } from './primitives';
+import { DESKS } from '../../config/organization';
+import { buildBriefMailto, submitLeadToPipeline } from '../../utils/leadPipeline';
 
 const DEFAULT_GOALS = [
-  'Starter System (₹25,000/mo)',
-  'Growth Engine (₹55,000/mo)',
-  'Full Stack Custom Scope',
-  'Technical & Local SEO Audit',
-  'Website / WordPress / Shopify Build',
-  'Paid Ads & Lead Funnel Audit',
+  'Custom Website / Web App Build',
+  'SEO & AI Search Visibility (GEO)',
+  'Shopify / E-Commerce Growth',
+  'WordPress Engineering & Speed',
+  'Google & Meta Performance Ads',
+  'AI / WhatsApp / CRM Automation',
+  'Full-Stack Growth Retainer',
+];
+
+const MARKET_DESKS = [
+  { id: 'india', label: 'India / HQ (+91)', wa: WA_INDIA },
+  { id: 'global', label: 'USA / UK / Global', wa: WA_USA },
+  { id: 'uae', label: 'UAE / Dubai Desk', wa: DESKS.uae.whatsappUrl },
 ];
 
 const QuickAuditBox = ({
   source = 'inline_audit',
-  defaultGoal = 'Growth Engine (₹55,000/mo)',
+  defaultGoal = 'SEO & AI Search Visibility (GEO)',
   goalOptions = DEFAULT_GOALS,
-  heading = 'Request a Custom Scope & Free Audit',
-  subtitle = 'Share your website and priority. Send cleanly via WhatsApp (India or Global), Email brief, or book a 30-min call directly.',
+  heading = 'Request a Custom Scope & Audit',
+  subtitle = 'Step 1 logs your audit brief securely to our desk (no dropped leads). Step 2 unlocks direct Calendar booking & Regional WhatsApp.',
 }) => {
   const uid = useId();
   const initialGoal = goalOptions.includes(defaultGoal) ? defaultGoal : goalOptions[0];
-  const [market, setMarket] = useState('india');
+  const [market, setMarket] = useState('global');
   const [form, setForm] = useState({
     name: '',
     siteOrBrand: '',
-    contact: '',
+    email: '',
+    phone: '',
     goal: initialGoal,
   });
   const [errors, setErrors] = useState({});
-  const [sent, setSent] = useState(false);
+  const [submission, setSubmission] = useState(null);
+  const [submitting, setSubmitting] = useState(false);
 
   const setField = (key) => (e) => {
     setForm((prev) => ({ ...prev, [key]: e.target.value }));
     setErrors((prev) => ({ ...prev, [key]: undefined }));
-    if (sent) setSent(false);
   };
 
-  const buildSummaryText = () =>
-    [
-      `Hi Creativals! I'd like a free growth audit & scope for: ${form.goal}.`,
-      form.name.trim() ? `Name: ${form.name.trim()}` : null,
-      form.siteOrBrand.trim() ? `Website / Brand: ${form.siteOrBrand.trim()}` : null,
-      form.contact.trim() ? `Reply Contact: ${form.contact.trim()}` : null,
-      `Market: ${market === 'global' ? 'Global / International' : 'India / Hyderabad'}`,
-    ]
-      .filter(Boolean)
-      .join('\n');
+  const summaryLines = [
+    `Audit / Growth Scope Request: ${form.goal}`,
+    form.name.trim() ? `Name: ${form.name.trim()}` : null,
+    form.siteOrBrand.trim() ? `Brand / URL: ${form.siteOrBrand.trim()}` : null,
+    form.email.trim() ? `Work Email: ${form.email.trim()}` : null,
+    form.phone.trim() ? `Phone / WhatsApp: ${form.phone.trim()}` : null,
+    `Target Market Desk: ${MARKET_DESKS.find((m) => m.id === market)?.label || market}`,
+  ];
 
-  const mailtoHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-    `[Audit Request] ${form.goal}${form.siteOrBrand.trim() ? ` — ${form.siteOrBrand.trim()}` : ''}`
-  )}&body=${encodeURIComponent(buildSummaryText())}`;
+  const mailtoHref = buildBriefMailto({
+    to: CONTACT_EMAIL,
+    subject: `[Growth Scope] ${form.goal}${form.siteOrBrand.trim() ? ` — ${form.siteOrBrand.trim()}` : ''}`,
+    lines: summaryLines,
+  });
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     const nextErrors = {};
     if (!form.name.trim()) nextErrors.name = 'Please enter your name.';
     if (!form.siteOrBrand.trim()) nextErrors.siteOrBrand = 'Enter your business name or website URL.';
-    if (!form.contact.trim()) nextErrors.contact = 'Enter your WhatsApp number or work email.';
+    if (!form.email.trim() || !form.email.includes('@')) nextErrors.email = 'Enter a valid work email.';
     setErrors(nextErrors);
-    if (Object.keys(nextErrors).length > 0) {
-      setSent(false);
-      return;
-    }
+    if (Object.keys(nextErrors).length > 0) return;
 
-    const msg = buildSummaryText();
-    const targetWa = market === 'global' ? WA_USA : WA_INDIA;
-    trackEvent('lead_form_submit', {
+    setSubmitting(true);
+    const result = await submitLeadToPipeline({
+      source,
+      leadType: 'commercial_audit',
+      name: form.name,
+      email: form.email,
+      phone: form.phone,
+      website: form.siteOrBrand,
+      market,
+      scope: form.goal,
+    });
+    trackEvent('generate_lead', {
       location: source,
       goal: form.goal,
       market,
+      webhook_delivered: result.webhookDelivered,
       page_path: typeof window !== 'undefined' ? window.location.pathname : '/',
     });
-    window.open(waLink(msg, targetWa), '_blank', 'noopener');
-    setSent(true);
+    trackEvent('lead_form_submit', { location: source, goal: form.goal, market });
+    setSubmitting(false);
+    setSubmission(result);
   };
 
-  const errStyle = mono({ display: 'block', fontSize: 11, letterSpacing: '.06em', color: '#D9382E', marginTop: 6, fontWeight: 600 });
+  const errStyle = mono({ display: 'block', fontSize: 11, letterSpacing: '.06em', color: '#B91C1C', marginTop: 6, fontWeight: 600 });
+  const deskWaUrl = MARKET_DESKS.find((m) => m.id === market)?.wa || WA_INDIA;
 
   return (
     <form
       onSubmit={handleSubmit}
       noValidate
       className="cx-card"
-      style={{
-        display: 'flex',
-        flexDirection: 'column',
-        gap: 16,
-        color: '#17151A',
-        padding: '28px 26px',
-      }}
+      style={{ display: 'flex', flexDirection: 'column', gap: 15, color: '#17151A', padding: '28px 26px' }}
     >
       <div>
         <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 8 })}>
-          Free Audit · Zero Lock-In
+          {submission ? 'Step 2 / 2 · Choose Next Step' : 'Step 1 / 2 · Diagnostic Brief'}
         </div>
         <h3 style={{ margin: '0 0 8px', fontSize: 22, fontWeight: 800, letterSpacing: '-0.015em', lineHeight: 1.2 }}>
           {heading}
         </h3>
-        <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55, color: 'rgba(23,21,26,.72)' }}>
+        <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55, color: 'rgba(23,21,26,.76)' }}>
           {subtitle}
         </p>
       </div>
 
-      {/* Market Selector */}
-      <div>
-        <span className="cx-label" style={{ marginBottom: 8 }}>Target Market</span>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
-          {[
-            { id: 'india', label: 'India / Hyderabad (+91)' },
-            { id: 'global', label: 'Global / US / UK (+1)' },
-          ].map((opt) => {
-            const active = market === opt.id;
-            return (
-              <button
-                key={opt.id}
-                type="button"
-                onClick={() => setMarket(opt.id)}
-                aria-pressed={active}
-                style={{
-                  ...mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase' }),
-                  padding: '10px 12px',
-                  borderRadius: 10,
-                  border: '2px solid #17151A',
-                  cursor: 'pointer',
-                  background: active ? '#FFD84D' : '#F4F2EC',
-                  color: '#17151A',
-                }}
-              >
-                {opt.label}
-              </button>
-            );
-          })}
-        </div>
-      </div>
+      {!submission ? (
+        <>
+          <div>
+            <span className="cx-label" style={{ marginBottom: 8 }}>Region / Currency Desk</span>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 8 }}>
+              {MARKET_DESKS.map((opt) => {
+                const active = market === opt.id;
+                return (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    onClick={() => setMarket(opt.id)}
+                    aria-pressed={active}
+                    style={{
+                      ...mono({ fontSize: 10.5, fontWeight: 700, letterSpacing: '.05em', textTransform: 'uppercase' }),
+                      padding: '10px 8px',
+                      borderRadius: 10,
+                      border: '2px solid #17151A',
+                      cursor: 'pointer',
+                      background: active ? '#FFD84D' : '#F4F2EC',
+                      color: '#17151A',
+                    }}
+                  >
+                    {opt.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
 
-      <div>
-        <label className="cx-label" htmlFor={`${uid}-goal`}>Focus / Scope</label>
-        <select
-          id={`${uid}-goal`}
-          className="cx-input"
-          value={form.goal}
-          onChange={setField('goal')}
-          style={{ cursor: 'pointer' }}
-        >
-          {goalOptions.map((g) => (
-            <option key={g} value={g}>{g}</option>
-          ))}
-        </select>
-      </div>
+          <div>
+            <label className="cx-label" htmlFor={`${uid}-goal`}>Primary Priority *</label>
+            <select id={`${uid}-goal`} className="cx-input" value={form.goal} onChange={setField('goal')} style={{ cursor: 'pointer' }}>
+              {goalOptions.map((g) => (
+                <option key={g} value={g}>{g}</option>
+              ))}
+            </select>
+          </div>
 
-      <div className="cx-grid2" style={{ gap: 14 }}>
-        <div>
-          <label className="cx-label" htmlFor={`${uid}-name`}>Your Name *</label>
-          <input
-            id={`${uid}-name`}
-            className="cx-input"
-            type="text"
-            value={form.name}
-            onChange={setField('name')}
-            placeholder="e.g. Suresh Kumar"
-            aria-invalid={!!errors.name}
-          />
-          {errors.name && <span style={errStyle}>{errors.name}</span>}
-        </div>
-        <div>
-          <label className="cx-label" htmlFor={`${uid}-contact`}>WhatsApp or Email *</label>
-          <input
-            id={`${uid}-contact`}
-            className="cx-input"
-            type="text"
-            value={form.contact}
-            onChange={setField('contact')}
-            placeholder="+91 98xxx / you@company.com"
-            aria-invalid={!!errors.contact}
-          />
-          {errors.contact && <span style={errStyle}>{errors.contact}</span>}
-        </div>
-      </div>
+          <div className="cx-grid2" style={{ gap: 14 }}>
+            <div>
+              <label className="cx-label" htmlFor={`${uid}-name`}>Your Name *</label>
+              <input id={`${uid}-name`} className="cx-input" type="text" value={form.name} onChange={setField('name')} placeholder="Full name" aria-invalid={!!errors.name} />
+              {errors.name && <span style={errStyle}>{errors.name}</span>}
+            </div>
+            <div>
+              <label className="cx-label" htmlFor={`${uid}-email`}>Work Email *</label>
+              <input id={`${uid}-email`} className="cx-input" type="email" value={form.email} onChange={setField('email')} placeholder="you@company.com" aria-invalid={!!errors.email} />
+              {errors.email && <span style={errStyle}>{errors.email}</span>}
+            </div>
+          </div>
 
-      <div>
-        <label className="cx-label" htmlFor={`${uid}-brand`}>Website URL or Brand Name *</label>
-        <input
-          id={`${uid}-brand`}
-          className="cx-input"
-          type="text"
-          value={form.siteOrBrand}
-          onChange={setField('siteOrBrand')}
-          placeholder="e.g. https://yourbrand.com — Healthcare / D2C / EdTech"
-          aria-invalid={!!errors.siteOrBrand}
-        />
-        {errors.siteOrBrand && <span style={errStyle}>{errors.siteOrBrand}</span>}
-      </div>
+          <div className="cx-grid2" style={{ gap: 14 }}>
+            <div>
+              <label className="cx-label" htmlFor={`${uid}-brand`}>Website URL or Brand *</label>
+              <input id={`${uid}-brand`} className="cx-input" type="text" value={form.siteOrBrand} onChange={setField('siteOrBrand')} placeholder="https://yourbrand.com" aria-invalid={!!errors.siteOrBrand} />
+              {errors.siteOrBrand && <span style={errStyle}>{errors.siteOrBrand}</span>}
+            </div>
+            <div>
+              <label className="cx-label" htmlFor={`${uid}-phone`}>Phone / WhatsApp (Optional)</label>
+              <input id={`${uid}-phone`} className="cx-input" type="tel" value={form.phone} onChange={setField('phone')} placeholder="+1 / +971 / +91..." />
+            </div>
+          </div>
 
-      <button type="submit" className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
-        Open Audit Brief on WhatsApp →
-      </button>
-
-      {sent && (
-        <div
-          role="status"
-          style={{
-            display: 'flex',
-            flexDirection: 'column',
-            gap: 8,
-            background: '#17151A',
-            color: '#F4F2EC',
-            borderRadius: 12,
-            padding: '14px 16px',
-          }}
-        >
+          <button type="submit" disabled={submitting} className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
+            {submitting ? 'Saving Audit Brief…' : 'Save Scope & Unlock Calendar →'}
+          </button>
+        </>
+      ) : (
+        <div role="status" style={{ display: 'flex', flexDirection: 'column', gap: 12, background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '18px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <span style={{ width: 8, height: 8, borderRadius: '50%', background: '#3DDC84', flex: 'none' }} />
-            <span style={mono({ fontSize: 11.5, letterSpacing: '.06em' })}>
-              WHATSAPP BRIEF READY — HIT SEND OR USE EMAIL BELOW.
+            <span style={{ width: 9, height: 9, borderRadius: '50%', background: '#3DDC84', flex: 'none' }} />
+            <span style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: '#3DDC84' })}>
+              {`BRIEF LOGGED (${submission.payload.id.toUpperCase()})`}
             </span>
           </div>
-          <a
-            href={mailtoHref}
-            data-track-location={`${source}:post_submit_email`}
-            style={mono({ fontSize: 11.5, color: '#FFD84D', textDecoration: 'underline', letterSpacing: '.05em' })}
-          >
-            {`Prefer Email? Send pre-filled brief to ${CONTACT_EMAIL} →`}
+          <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55, color: 'rgba(244,242,236,.85)' }}>
+            Choose how you prefer to connect next — book your 30-min call directly, send via email, or launch WhatsApp:
+          </p>
+          <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_calendly`} className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
+            Book 30-Min Strategy Call Now →
           </a>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+            <a href={waLink(summaryLines.filter(Boolean).join('\n'), deskWaUrl)} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_wa`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 11 }}>
+              WhatsApp Desk →
+            </a>
+            <a href={mailtoHref} data-track-location={`${source}:step2_email`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 11 }}>
+              Send Email Brief →
+            </a>
+          </div>
+          <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12, alignSelf: 'flex-start' }}>
+            Edit brief details
+          </button>
         </div>
       )}
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, paddingTop: 4 }}>
-        <a
-          href={CALENDLY_URL}
-          target="_blank"
-          rel="noreferrer"
-          data-track-location={`${source}:calendly`}
-          className="cx-btn cx-btn-sm cx-btn-outline-ink"
-          style={{ padding: '11px 12px', fontSize: 11 }}
-        >
-          Book 30-Min Call →
-        </a>
-        <a
-          href={mailtoHref}
-          data-track-location={`${source}:email`}
-          className="cx-btn cx-btn-sm cx-btn-outline-ink"
-          style={{ padding: '11px 12px', fontSize: 11 }}
-        >
-          Email Audit Brief →
-        </a>
-      </div>
+      {!submission && (
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, paddingTop: 2 }}>
+          <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`${source}:calendly`} className="cx-btn cx-btn-sm cx-btn-outline-ink" style={{ padding: '11px 12px', fontSize: 11 }}>
+            Book 30-Min Call →
+          </a>
+          <a href={mailtoHref} data-track-location={`${source}:email`} className="cx-btn cx-btn-sm cx-btn-outline-ink" style={{ padding: '11px 12px', fontSize: 11 }}>
+            Email Audit Brief →
+          </a>
+        </div>
+      )}
     </form>
   );
 };

@@ -59,7 +59,7 @@ const IndustriesPage = () => {
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 34 })}>
               <span className="cx-dot" />
-              8 industries · 160+ brands grown
+              {`${industries.length} industries · 160+ brands grown`}
             </div>
           </Reveal>
           <Reveal delay={60}>

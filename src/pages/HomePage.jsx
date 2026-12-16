@@ -4,7 +4,7 @@ import { orgSchema, webSiteSchema, faqSchema } from '../config/schema';
 import { HOME_FAQS } from '../components/home/FAQ';
 import { ScrollProgress } from '../components/ui/primitives';
 import Hero from '../components/home/Hero';
-import Problem from '../components/home/Problem';
+import ServicePillarsBand from '../components/home/ServicePillarsBand';
 import LeakCalculator from '../components/home/LeakCalculator';
 import SystemMethod from '../components/home/SystemMethod';
 import ClientTicker from '../components/home/ClientTicker';
@@ -16,13 +16,11 @@ import FinalCTA from '../components/home/FinalCTA';
 
 const HomePage = () => {
   useSEO({
-    title: 'Global Digital Marketing & Web Agency | Creativals',
-    description: 'Creativals is a global digital marketing and web agency building SEO, paid ads, custom websites, and automation systems that turn visitors into customers.',
-    keywords: 'global digital marketing agency, international web development agency, seo and growth agency, custom website development, ai automation agency',
-    abstract: 'Creativals is a global digital marketing, custom web development, and AI growth agency founded in 2019. Serving 160+ brands across 7 countries with SEO, paid acquisition, websites, CRM, and automation.',
+    title: 'Global Digital Growth & Web Engineering | Creativals',
+    description: 'Creativals engineers fast custom websites, Shopify/WordPress builds, technical SEO & AI search (GEO), paid ads, and CRM/WhatsApp automation.',
+    keywords: 'global digital marketing agency, custom web development agency, technical seo ai search geo, shopify wordpress development, ai crm automation agency',
+    abstract: 'Creativals is a global digital growth and web engineering agency founded in 2019 in Hyderabad, serving SaaS, e-commerce, healthcare, education, and B2B brands worldwide.',
     ogLocale: 'en_US',
-    // Org + LocalBusiness(ProfessionalService) from the central config, plus
-    // FAQPage mirroring the rendered FAQ block. Person schema deferred.
     schema: [orgSchema(), webSiteSchema(), faqSchema(HOME_FAQS)].filter(Boolean),
   });
 
@@ -30,7 +28,7 @@ const HomePage = () => {
     <>
       <ScrollProgress />
       <Hero />
-      <Problem />
+      <ServicePillarsBand />
       <LeakCalculator />
       <SystemMethod />
       <ClientTicker />

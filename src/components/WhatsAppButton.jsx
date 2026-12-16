@@ -1,32 +1,47 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useEffect, useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { X, ArrowRight, MessageCircle, Calendar, FileText } from 'lucide-react';
 import { CALENDLY_URL, WA_INDIA, WA_USA, waLink, mono } from './ui/primitives';
+import { DESKS } from '../config/organization';
 
 const DOCK_WA_MSG = 'Hi! I want a free Growth Audit for my business.';
 const ACTIONS = [
-  { id: 'wa-in', Icon: MessageCircle, label: 'WhatsApp India', sub: '+91 799 700 1700', href: waLink(DOCK_WA_MSG, WA_INDIA) },
-  { id: 'wa-us', Icon: MessageCircle, label: 'WhatsApp USA / Global', sub: '+1 628 628 4743', href: waLink(DOCK_WA_MSG, WA_USA) },
-  { id: 'book', Icon: Calendar, label: 'Book a Strategy Call', sub: '30-min free · No pressure', href: CALENDLY_URL },
-  { id: 'brief', Icon: FileText, label: 'Written Audit Scope', sub: 'Submit site URL & goal', to: '/contact#audit-form' },
+  { id: 'book', Icon: Calendar, label: 'Book a 30-Min Strategy Call', sub: 'Instant US/Global & IN calendar', href: CALENDLY_URL },
+  { id: 'brief', Icon: FileText, label: 'Request Written Audit Scope', sub: '2-step brief · Save to CRM', to: '/contact#audit-form' },
+  { id: 'wa-us', Icon: MessageCircle, label: 'WhatsApp USA / Global Desk', sub: DESKS.usa.phoneDisplay, href: waLink(DOCK_WA_MSG, WA_USA) },
+  { id: 'wa-in', Icon: MessageCircle, label: 'WhatsApp India HQ Desk', sub: DESKS.india.phoneDisplay, href: waLink(DOCK_WA_MSG, WA_INDIA) },
 ];
 
 const ContactDock = () => {
   const [open, setOpen] = useState(false);
+  const [pastHero, setPastHero] = useState(false);
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    const onScroll = () => setPastHero(window.scrollY > 180);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  // Exclude careers/hiring page completely so job applicants never hit sales WhatsApp
+  if (pathname.startsWith('/join-us')) return null;
+
+  const hideMobileAtHero = !open && !pastHero;
 
   return (
-    <div className="cx-dock">
+    <div className={`cx-dock${hideMobileAtHero ? ' is-hero-hidden' : ''}`}>
       {open && (
-        <div style={{ width: 268, background: '#17151A', color: '#F4F2EC', border: '2px solid #17151A', borderRadius: 18, overflow: 'hidden', boxShadow: '8px 8px 0 #FFD84D' }}>
+        <div style={{ width: 278, background: '#17151A', color: '#F4F2EC', border: '2px solid #17151A', borderRadius: 18, overflow: 'hidden', boxShadow: '8px 8px 0 #FFD84D' }}>
           <div style={{ padding: '0.9rem 1rem', borderBottom: '1px solid rgba(244,242,236,.12)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
             <div>
               <div style={{ fontWeight: 800, fontSize: '0.9rem' }}>Talk to Creativals</div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', marginTop: '0.2rem' }}>
                 <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#3DDC84', display: 'inline-block' }} />
-                <span style={mono({ fontSize: '0.58rem', letterSpacing: '.08em', textTransform: 'uppercase', opacity: .55 })}>Online · Fast responses</span>
+                <span style={mono({ fontSize: '0.58rem', letterSpacing: '.08em', textTransform: 'uppercase', opacity: .68 })}>Global &amp; India Desks Ready</span>
               </div>
             </div>
-            <button onClick={() => setOpen(false)} aria-label="Close" style={{ background: 'rgba(244,242,236,.08)', border: 'none', borderRadius: '50%', width: 26, height: 26, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#F4F2EC', padding: 0 }}>
+            <button onClick={() => setOpen(false)} aria-label="Close contact options" style={{ background: 'rgba(244,242,236,.08)', border: 'none', borderRadius: '50%', width: 26, height: 26, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#F4F2EC', padding: 0 }}>
               <X size={13} />
             </button>
           </div>
@@ -39,7 +54,7 @@ const ContactDock = () => {
                   </div>
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <div style={{ fontSize: '0.8rem', fontWeight: 700, lineHeight: 1.2 }}>{label}</div>
-                    <div style={mono({ fontSize: '0.58rem', opacity: .5, marginTop: '0.1rem' })}>{sub}</div>
+                    <div style={mono({ fontSize: '0.58rem', opacity: .64, marginTop: '0.1rem' })}>{sub}</div>
                   </div>
                   <ArrowRight size={12} color="#FFD84D" style={{ flexShrink: 0 }} />
                 </>
@@ -78,7 +93,7 @@ const ContactDock = () => {
         onMouseEnter={(e) => { e.currentTarget.style.transform = 'scale(1.08)'; }}
         onMouseLeave={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
       >
-        {open ? <X size={20} /> : <MessageCircle size={22} />}
+        {open ? <X size={20} /> : <MessageCircle size={20} />}
       </button>
     </div>
   );

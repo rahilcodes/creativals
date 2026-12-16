@@ -25,6 +25,8 @@ export const loadContactPage = () => import('./pages/ContactPage');
 export const loadServicePage = () => import('./pages/ServicePage');
 export const loadIndustryPage = () => import('./pages/IndustryPage');
 export const loadCaseStudiesPage = () => import('./pages/CaseStudiesPage');
+export const loadCaseStudyDetailPage = () => import('./pages/CaseStudyDetailPage');
+export const loadCountryHubPage = () => import('./pages/CountryHubPage');
 export const loadRianProfilePage = () => import('./pages/RianProfilePage');
 export const loadRahilProfilePage = () => import('./pages/RahilProfilePage');
 export const loadAhmedProfilePage = () => import('./pages/AhmedProfilePage');
@@ -55,6 +57,8 @@ const LOADERS = {
   ServicePage: loadServicePage,
   IndustryPage: loadIndustryPage,
   CaseStudiesPage: loadCaseStudiesPage,
+  CaseStudyDetailPage: loadCaseStudyDetailPage,
+  CountryHubPage: loadCountryHubPage,
   RianProfilePage: loadRianProfilePage,
   RahilProfilePage: loadRahilProfilePage,
   AhmedProfilePage: loadAhmedProfilePage,
@@ -108,6 +112,9 @@ const EXACT_KEYS = {
   '/blog': 'BlogPage',
   '/contact': 'ContactPage',
   '/case-studies': 'CaseStudiesPage',
+  '/in': 'CountryHubPage',
+  '/us': 'CountryHubPage',
+  '/ae': 'CountryHubPage',
   '/privacy-policy': 'PrivacyPolicyPage',
   '/terms-of-service': 'TermsPage',
   '/mohammed-rahil-azeez': 'RahilProfilePage',
@@ -125,6 +132,7 @@ export async function preloadActiveRouteChunk(pathname) {
     if (clean.startsWith('/services/')) key = 'ServicePage';
     else if (clean.startsWith('/industries/')) key = 'IndustryPage';
     else if (clean.startsWith('/blog/')) key = 'BlogArticlePage';
+    else if (clean.startsWith('/case-studies/')) key = 'CaseStudyDetailPage';
     else key = 'NotFoundPage';
   }
   const loader = LOADERS[key];

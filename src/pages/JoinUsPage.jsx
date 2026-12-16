@@ -1,134 +1,233 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import { Reveal, SecNum, CAREERS_EMAIL, trackEvent, mono } from '../components/ui/primitives';
+import { buildBriefMailto, submitLeadToPipeline } from '../utils/leadPipeline';
 
 const ROLES = [
-  { title: 'Media Buyer', team: 'Marketing', mode: 'Remote / Hybrid', type: 'Full-time', desc: 'Run paid campaigns on Meta & Google. Own ROAS. Think in data.' },
-  { title: 'Graphic Designer', team: 'Creative', mode: 'Remote', type: 'Full-time', desc: 'Design that converts. Ads, social assets, landing pages, brand systems.' },
-  { title: 'Video Editor', team: 'Creative', mode: 'Remote', type: 'Full-time / Freelance', desc: 'Short-form content that stops scrolls. Reels, ads, brand videos.' },
-  { title: 'Web Developer', team: 'Tech', mode: 'Remote / Hybrid', type: 'Full-time', desc: 'WordPress, React, or both. Landing pages to full platforms.' },
-  { title: 'SEO Executive', team: 'Marketing', mode: 'Remote', type: 'Full-time', desc: 'Technical SEO, content strategy, local ranking. No vanity rankings.' },
-  { title: 'Client Success Manager', team: 'Operations', mode: 'Hybrid', type: 'Full-time', desc: 'Own client relationships. Translate strategy into satisfaction.' },
-  { title: 'Automation / AI Ops', team: 'Tech', mode: 'Remote', type: 'Full-time', desc: 'Build intelligent workflows. Zapier, Make, n8n, AI tools.' },
+  { title: 'Performance Media Buyer', team: 'Growth', mode: 'Remote / Hybrid', type: 'Full-time', desc: 'Manage Google & Meta campaigns engineered around qualified pipeline and ROAS — not vanity clicks.' },
+  { title: 'Senior UI / UX & Web Designer', team: 'Creative', mode: 'Remote / Hyderabad', type: 'Full-time', desc: 'Design modern high-converting web experiences, Figma design systems, and B2B visual case showcases.' },
+  { title: 'Video Editor & Motion Lead', team: 'Creative', mode: 'Remote / Hyderabad', type: 'Full-time / Contract', desc: 'Produce direct-response video creative, product walkthrough reels, and crisp UI motion snippets.' },
+  { title: 'Full-Stack Web Developer (React / WP / Shopify)', team: 'Engineering', mode: 'Remote / Hybrid', type: 'Full-time', desc: 'Build sub-2s websites, React/Vite frontends, clean WordPress/Shopify themes, and API integrations.' },
+  { title: 'Technical SEO & AI Search Specialist', team: 'Search', mode: 'Remote / Hybrid', type: 'Full-time', desc: 'Execute technical site audits, schema architecture, content clustering, and AI visibility tracking.' },
+  { title: 'Client Growth & Delivery Lead', team: 'Operations', mode: 'Hybrid (Hyderabad HQ)', type: 'Full-time', desc: 'Own client communications across India and global time zones with crisp weekly sprint reporting.' },
+  { title: 'AI Workflow & CRM Engineer', team: 'Automation', mode: 'Remote', type: 'Full-time', desc: 'Build production n8n, Make, WhatsApp API, and HubSpot/Zoho/GoHighLevel automation pipelines.' },
 ];
 
 const CULTURE = [
-  { n: '01', title: 'Real Exposure', desc: 'You\'ll work directly on campaigns for real businesses across hotels, education, F&B, real estate, and more — not internal mock projects.' },
-  { n: '02', title: 'Direct Founder Access', desc: 'No corporate ladder. You learn directly from the people who built the systems. Fast feedback, direct mentorship.' },
-  { n: '03', title: 'Growth-Based Progression', desc: 'We promote on output, not tenure. If you deliver results, you grow. It\'s that simple.' },
-  { n: '04', title: 'Diverse Projects', desc: 'No two months are the same. Different industries, different challenges, different growth goals.' },
-  { n: '05', title: 'AI-Forward Culture', desc: 'We build with AI tools, not against them. You\'ll learn how to be 10x more effective using modern tooling.' },
-  { n: '06', title: 'Ownership Culture', desc: 'You own your work end-to-end. No hand-holding, no micromanagement. Freedom with full accountability.' },
+  { n: '01', title: 'Direct Commercial Impact', desc: 'Work directly on real revenue systems across SaaS, e-commerce, healthcare, education, and B2B services.' },
+  { n: '02', title: 'Senior Mentorship', desc: 'Flat structure with direct code reviews, design critiques, and strategy sessions alongside leadership.' },
+  { n: '03', title: 'Output-Based Growth', desc: 'Progression follows execution quality and client outcomes, not arbitrary tenure or bureaucracy.' },
+  { n: '04', title: 'Global Client Exposure', desc: 'Ship engineering and growth campaigns across India, the US, UAE, Canada, Australia, and emerging hubs.' },
+  { n: '05', title: 'AI-First Engineering', desc: 'Automate repetitive tasks with modern LLM and workflow tooling so teams focus on high-leverage strategy.' },
+  { n: '06', title: 'End-to-End Ownership', desc: 'You own deliverables cleanly from scoping through QA and measurement — zero hand-off chaos.' },
 ];
 
 const TRAITS = [
-  'Ownership mindset — you treat it like your own',
-  'Fast learner — you adapt faster than you hesitate',
-  'Reliable executor — deadlines are sacred',
-  'Problem solver — you bring solutions, not problems',
-  'Honest communicator — transparent, even when it\'s hard',
-  'Hungry to grow — you\'re never satisfied with average',
-  'AI-comfortable — you use tools, not excuses',
+  'Ownership mindset — you inspect the details yourself before shipping',
+  'Fast structured learner — comfortable adapting across stacks and vertical briefs',
+  'Reliable executor — deadlines and QA benchmarks stay sacred',
+  'Clear communicator — transparent in writing across time zones',
+  'Metrics-focused — you care whether the client wins customers',
 ];
 
 const NOT_FOR_YOU = [
-  'You need someone to tell you what to do every day',
-  'You\'re looking for a 9–5 that stays at 5',
-  'You prioritize job title over actual impact',
-  'You think social media means posting pretty pictures',
-];
-
-const PARTNERS = [
-  { type: 'Freelancers', desc: 'Specialist talent we engage per project. Designers, developers, editors.' },
-  { type: 'White-Label Collaborators', desc: 'Agencies that want to extend capacity with our execution team.' },
-  { type: 'Sales Partners', desc: 'Earn referral commissions by connecting us with businesses that need growth.' },
-  { type: 'Specialist Consultants', desc: 'Niche experts — legal, finance, specific industry knowledge — we bring in when needed.' },
+  'Need constant daily micromanagement to move a ticket forward',
+  'Prefer producing generic templates without measuring conversion',
+  'Prioritize job titles over demonstrable engineering or campaign craft',
 ];
 
 const JoinUsPage = () => {
+  const [selectedRole, setSelectedRole] = useState(ROLES[0].title);
+  const [form, setForm] = useState({ name: '', email: '', portfolioUrl: '', note: '' });
+  const [errors, setErrors] = useState({});
+  const [submitted, setSubmitted] = useState(false);
+
   useSEO({
-    title: 'Careers at Creativals | Marketing, SEO & Tech Roles',
-    description: 'Join Creativals across performance marketing, technical SEO, React/WordPress engineering & creative. Operating from Hyderabad HQ and remotely.',
-    keywords: 'creativals careers, digital marketing jobs, seo jobs, web developer roles, hyderabad agency careers',
+    title: 'Careers at Creativals | Engineering, SEO & Growth Roles',
+    description: 'Join Creativals across full-stack React/Shopify/WordPress engineering, UI/UX design, technical SEO, performance media, and AI automation.',
+    keywords: 'creativals careers, digital marketing jobs hyderabad, react developer jobs, technical seo roles, agency careers',
   });
+
+  const handleRolePick = (roleTitle) => {
+    setSelectedRole(roleTitle);
+    setSubmitted(false);
+    document.getElementById('careers-apply')?.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    const nextErr = {};
+    if (!form.name.trim()) nextErr.name = 'Full name is required.';
+    if (!form.email.trim() || !form.email.includes('@')) nextErr.email = 'Valid email address is required.';
+    if (!form.portfolioUrl.trim()) nextErr.portfolioUrl = 'Include a portfolio, LinkedIn, GitHub, or work sample URL.';
+    setErrors(nextErr);
+    if (Object.keys(nextErr).length > 0) return;
+
+    trackEvent('career_apply_submit', { role: selectedRole, funnel_type: 'careers' });
+    await submitLeadToPipeline({
+      source: 'join_us_hr_form',
+      leadType: 'careers_application',
+      name: form.name,
+      email: form.email,
+      website: form.portfolioUrl,
+      scope: selectedRole,
+      notes: form.note,
+    });
+    setSubmitted(true);
+  };
+
+  const hrMailto = buildBriefMailto({
+    to: CAREERS_EMAIL,
+    subject: `[Career Application] ${selectedRole} — ${form.name || 'Candidate'}`,
+    lines: [
+      `Role Applied For: ${selectedRole}`,
+      `Candidate Name: ${form.name}`,
+      `Email: ${form.email}`,
+      `Portfolio / LinkedIn / GitHub: ${form.portfolioUrl}`,
+      form.note ? `Pitch / Experience Summary: ${form.note}` : null,
+    ],
+  });
+
+  const errStyle = mono({ display: 'block', fontSize: 11, color: '#B91C1C', marginTop: 6, fontWeight: 600 });
 
   return (
     <div>
       {/* ── HERO — indigo ── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
-        <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
+        <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 84 }}>
           <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
+            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 28 })}>
               <span className="cx-dot" />
-              We're hiring · Remote-first · India-based operations
+              Careers · Engineering, Growth &amp; Creative · Hyderabad HQ &amp; Remote
             </div>
           </Reveal>
-          <Reveal delay={60}>
-            <h1 className="cx-display cx-h1" style={{ marginBottom: 30 }}>
-              Don't join an agency.<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>Join the movement.</span>
+          <Reveal>
+            <h1 className="cx-display cx-h1" style={{ marginBottom: 26 }}>
+              Build systems that<br />
+              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>actually convert.</span>
             </h1>
           </Reveal>
-          <Reveal delay={140}>
-            <p style={{ margin: '0 0 38px', maxWidth: 560, fontSize: 18, lineHeight: 1.55, color: 'rgba(244,242,236,.85)', textWrap: 'pretty' }}>
-              We're building India's most execution-focused growth team. If you're the kind of person who moves fast,
-              thinks clearly, and takes full ownership — we want you.
+          <Reveal>
+            <p className="cx-lead cx-lead-light" style={{ maxWidth: 580, marginBottom: 34 }}>
+              We're assembling high-ownership engineers, performance marketers, designers, and AI workflow builders.
+              Apply directly via our HR intake form below.
             </p>
           </Reveal>
-          <Reveal delay={200}>
+          <Reveal>
             <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
-              <a href={waLink('Hi! I want to explore joining the Creativals team.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
-                Reach Out on WhatsApp →
+              <a href="#careers-apply" data-track-funnel="careers" className="cx-btn cx-btn-lg cx-btn-yellow">
+                Apply for a Role →
               </a>
-              <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .7 })}>PERFORMANCE-LED PROGRESSION</span>
+              <Link to="/contact#service=Agency+Partnerships" className="cx-btn cx-btn-lg cx-btn-outline-cream">
+                White-Label / B2B Partner Inquiry
+              </Link>
             </div>
           </Reveal>
         </div>
       </section>
 
-      {/* ── 01 OPEN ROLES — cream ── */}
+      {/* ── 01 OPEN ROLES + ISOLATED HR APPLICATION — cream ── */}
       <section style={{ background: '#F4F2EC', color: '#17151A' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="01" label="Open positions" /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-              Who we're looking for<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>right now.</span>
+          <Reveal>
+            <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
+              Open roles<br />
+              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>across our pods.</span>
             </h2>
           </Reveal>
-          <Reveal delay={120}>
-            <p className="cx-lead" style={{ maxWidth: 560, marginBottom: 48 }}>
-              Pick a role, tap apply, and tell us why you're the one. Every application lands directly with the
-              founders — no ATS black hole.
+          <Reveal>
+            <p className="cx-lead" style={{ maxWidth: 620, marginBottom: 44 }}>
+              Select a role below to pre-fill our structured application form. All hiring reviews route to our talent desk—kept separate from client enquiries.
             </p>
           </Reveal>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
-            {ROLES.map((r, i) => (
-              <Reveal key={r.title} delay={i * 60}>
-                <article className="cx-card" style={{ padding: '26px 30px', display: 'flex', alignItems: 'center', gap: '18px 28px', flexWrap: 'wrap', boxSizing: 'border-box' }}>
-                  <div style={{ flex: '1 1 230px', minWidth: 200 }}>
-                    <div style={mono({ fontSize: 10.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 7 })}>{r.team}</div>
-                    <h3 style={{ fontWeight: 900, fontSize: 22, letterSpacing: '-0.01em', lineHeight: 1.1, margin: 0 }}>{r.title}</h3>
-                  </div>
-                  <p style={{ flex: '2 1 300px', margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.68)' }}>{r.desc}</p>
-                  <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', flex: 'none' }}>
-                    <span className="cx-tag cx-tag-ink">{r.type}</span>
-                    <span className="cx-tag cx-tag-indigo">{r.mode}</span>
-                  </div>
-                  <a
-                    href={waLink(`Hi! I want to apply for the ${r.title} position at Creativals.`)}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="cx-btn cx-btn-sm cx-btn-ink"
-                    style={{ flex: 'none' }}
-                  >
-                    Apply →
-                  </a>
-                </article>
-              </Reveal>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 16, marginBottom: 64 }}>
+            {ROLES.map((r) => (
+              <article key={r.title} className="cx-card" style={{ padding: '24px 28px', display: 'flex', alignItems: 'center', gap: '16px 26px', flexWrap: 'wrap', boxSizing: 'border-box' }}>
+                <div style={{ flex: '1 1 240px', minWidth: 200 }}>
+                  <div style={mono({ fontSize: 10.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 6 })}>{r.team}</div>
+                  <h3 style={{ fontWeight: 900, fontSize: 20, letterSpacing: '-0.01em', lineHeight: 1.15, margin: 0 }}>{r.title}</h3>
+                </div>
+                <p style={{ flex: '2 1 300px', margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.76)' }}>{r.desc}</p>
+                <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', flex: 'none' }}>
+                  <span className="cx-tag cx-tag-ink">{r.type}</span>
+                  <span className="cx-tag cx-tag-indigo">{r.mode}</span>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => handleRolePick(r.title)}
+                  className="cx-btn cx-btn-sm cx-btn-ink"
+                  style={{ flex: 'none' }}
+                >
+                  Apply ↓
+                </button>
+              </article>
             ))}
           </div>
+
+          {/* ── DEDICATED HR APPLICATION FORM (NEVER FIRES SALES WA KEY EVENT) ── */}
+          <form
+            id="careers-apply"
+            onSubmit={handleSubmit}
+            noValidate
+            className="cx-card"
+            style={{ maxWidth: 760, margin: '0 auto', padding: '32px', display: 'flex', flexDirection: 'column', gap: 18, scrollMarginTop: 90 }}
+          >
+            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5' })}>
+              Talent Intake · Isolated HR Channel
+            </div>
+            <h3 style={{ margin: 0, fontSize: 26, fontWeight: 900, letterSpacing: '-0.02em' }}>Submit Your Application</h3>
+            <div>
+              <label className="cx-label" htmlFor="hr-role">Role Applying For *</label>
+              <select id="hr-role" className="cx-input" value={selectedRole} onChange={(e) => setSelectedRole(e.target.value)}>
+                {ROLES.map((r) => <option key={r.title} value={r.title}>{r.title}</option>)}
+                <option value="General Talent / Open Application">Other / General Talent Pitch</option>
+              </select>
+            </div>
+            <div className="cx-grid2" style={{ gap: 16 }}>
+              <div>
+                <label className="cx-label" htmlFor="hr-name">Full Name *</label>
+                <input id="hr-name" className="cx-input" type="text" value={form.name} onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))} placeholder="Your full name" aria-invalid={!!errors.name} />
+                {errors.name && <span style={errStyle}>{errors.name}</span>}
+              </div>
+              <div>
+                <label className="cx-label" htmlFor="hr-email">Email Address *</label>
+                <input id="hr-email" className="cx-input" type="email" value={form.email} onChange={(e) => setForm((f) => ({ ...f, email: e.target.value }))} placeholder="you@domain.com" aria-invalid={!!errors.email} />
+                {errors.email && <span style={errStyle}>{errors.email}</span>}
+              </div>
+            </div>
+            <div>
+              <label className="cx-label" htmlFor="hr-url">Portfolio / LinkedIn / GitHub URL *</label>
+              <input id="hr-url" className="cx-input" type="url" value={form.portfolioUrl} onChange={(e) => setForm((f) => ({ ...f, portfolioUrl: e.target.value }))} placeholder="https://linkedin.com/in/... or portfolio link" aria-invalid={!!errors.portfolioUrl} />
+              {errors.portfolioUrl && <span style={errStyle}>{errors.portfolioUrl}</span>}
+            </div>
+            <div>
+              <label className="cx-label" htmlFor="hr-note">Best Project or Campaign Proof (2–3 sentences)</label>
+              <textarea id="hr-note" className="cx-input" rows={3} value={form.note} onChange={(e) => setForm((f) => ({ ...f, note: e.target.value }))} placeholder="Link metrics, sites shipped, or workflow systems you personally built..." />
+            </div>
+            <button type="submit" className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
+              Prepare HR Application →
+            </button>
+
+            {submitted && (
+              <div role="status" style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 12, padding: '16px 18px', display: 'flex', flexDirection: 'column', gap: 10 }}>
+                <div style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: '#3DDC84' })}>
+                  APPLICATION LOGGED — CLICK BELOW TO EMAIL YOUR PROFILE TO TALENT DESK.
+                </div>
+                <a
+                  href={hrMailto}
+                  data-track-funnel="careers"
+                  data-track-location="join_us_hr_mailto"
+                  className="cx-btn cx-btn-sm cx-btn-yellow"
+                  style={{ alignSelf: 'flex-start' }}
+                >
+                  {`Send Application to ${CAREERS_EMAIL} →`}
+                </a>
+              </div>
+            )}
+          </form>
         </div>
       </section>
 
@@ -136,97 +235,51 @@ const JoinUsPage = () => {
       <section style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="02" label="Life at Creativals" dark /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-              Why people love<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>working here.</span>
-            </h2>
-          </Reveal>
-
-          <div className="cx-grid3" style={{ gap: '44px 30px', margin: '54px 0 72px' }}>
-            {CULTURE.map((c, i) => (
-              <Reveal key={c.n} delay={i * 70}>
-                <article>
-                  <div style={{ fontWeight: 900, fontSize: 44, fontStretch: '120%', lineHeight: 1, color: '#FFD84D', marginBottom: 14 }}>{c.n}</div>
-                  <h3 style={{ fontWeight: 800, fontSize: 20, letterSpacing: '-0.01em', margin: '0 0 10px' }}>{c.title}</h3>
-                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(244,242,236,.65)' }}>{c.desc}</p>
-                </article>
-              </Reveal>
-            ))}
-          </div>
-
-          {/* is this you */}
-          <div className="cx-grid2" style={{ alignItems: 'start' }}>
-            <Reveal delay={80}>
-              <div style={{ borderTop: '2px solid #3DDC84', paddingTop: 24 }}>
-                <h3 style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#3DDC84', margin: '0 0 20px' })}>
-                  This is you
-                </h3>
-                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 13 }}>
-                  {TRAITS.map((t) => (
-                    <li key={t} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.8)' }}>
-                      <span aria-hidden="true" style={{ color: '#3DDC84', fontWeight: 900, flex: 'none' }}>✓</span>
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </Reveal>
-            <Reveal delay={140}>
-              <div style={{ borderTop: '2px solid #FF5F57', paddingTop: 24 }}>
-                <h3 style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#FF5F57', margin: '0 0 20px' })}>
-                  This is not you
-                </h3>
-                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 13 }}>
-                  {NOT_FOR_YOU.map((t) => (
-                    <li key={t} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.7)' }}>
-                      <span aria-hidden="true" style={mono({ color: '#FF5F57', fontWeight: 600, flex: 'none' })}>✗</span>
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </Reveal>
-          </div>
-        </div>
-      </section>
-
-      {/* ── 03 PARTNERS + CTA — yellow band ── */}
-      <section style={{ background: '#FFD84D', color: '#17151A', borderTop: '4px solid #17151A', borderBottom: '4px solid #17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="03" label="Not looking for a job?" yellow /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-              No open role?<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Pitch us anyway.</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={120}>
-            <p className="cx-lead" style={{ maxWidth: 560, marginBottom: 48, color: 'rgba(23,21,26,.75)' }}>
-              We collaborate with freelancers, white-label partners, sales partners, and specialist consultants. If you
-              can execute, there's a seat at the table.
-            </p>
-          </Reveal>
-
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: 22, marginBottom: 48 }}>
-            {PARTNERS.map((p, i) => (
-              <Reveal key={p.type} delay={i * 90}>
-                <article className={`cx-card ${i % 2 ? 'tilt-r' : 'tilt-l'}`} style={{ height: '100%', boxSizing: 'border-box', padding: '28px 26px' }}>
-                  <h3 style={{ fontWeight: 800, fontSize: 18, letterSpacing: '-0.01em', margin: '0 0 10px' }}>{p.type}</h3>
-                  <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: 'rgba(23,21,26,.68)' }}>{p.desc}</p>
-                </article>
-              </Reveal>
-            ))}
-          </div>
-
           <Reveal>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 20, flexWrap: 'wrap' }}>
-              <a href={waLink('Hi! I want to explore a partnership with Creativals.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-ink">
-                No open role? Pitch us anyway →
-              </a>
-              <span style={mono({ fontSize: 12, letterSpacing: '.08em', color: 'rgba(23,21,26,.6)' })}>STRAIGHT TO THE FOUNDERS · REPLY IN 2 HRS</span>
-            </div>
+            <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
+              Why builders stay<br />
+              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>and ship here.</span>
+            </h2>
           </Reveal>
+
+          <div className="cx-grid3" style={{ gap: '40px 28px', margin: '48px 0 64px' }}>
+            {CULTURE.map((c) => (
+              <article key={c.n}>
+                <div style={{ fontWeight: 900, fontSize: 42, fontStretch: '120%', lineHeight: 1, color: '#FFD84D', marginBottom: 14 }}>{c.n}</div>
+                <h3 style={{ fontWeight: 800, fontSize: 20, letterSpacing: '-0.01em', margin: '0 0 10px' }}>{c.title}</h3>
+                <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(244,242,236,.72)' }}>{c.desc}</p>
+              </article>
+            ))}
+          </div>
+
+          <div className="cx-grid2" style={{ alignItems: 'start' }}>
+            <div style={{ borderTop: '2px solid #3DDC84', paddingTop: 24 }}>
+              <h3 style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#3DDC84', margin: '0 0 20px' })}>
+                Strong fit if you have
+              </h3>
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 13 }}>
+                {TRAITS.map((t) => (
+                  <li key={t} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.85)' }}>
+                    <span aria-hidden="true" style={{ color: '#3DDC84', fontWeight: 900, flex: 'none' }}>✓</span>
+                    {t}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div style={{ borderTop: '2px solid #FCA5A5', paddingTop: 24 }}>
+              <h3 style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#FCA5A5', margin: '0 0 20px' })}>
+                Not a fit if you
+              </h3>
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 13 }}>
+                {NOT_FOR_YOU.map((t) => (
+                  <li key={t} style={{ display: 'flex', alignItems: 'flex-start', gap: 12, fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.78)' }}>
+                    <span aria-hidden="true" style={mono({ color: '#FCA5A5', fontWeight: 600, flex: 'none' })}>✗</span>
+                    {t}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
     </div>

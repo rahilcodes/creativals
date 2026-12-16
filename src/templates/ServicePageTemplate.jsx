@@ -4,54 +4,81 @@ import { getRelatedServices } from '../data/allServices';
 import { getAllArticles } from '../data/blogArticles';
 import { Reveal, SecNum, waLink, CALENDLY_URL, mono } from '../components/ui/primitives';
 import DeepDiveSection from '../components/ui/DeepDiveSection';
+import {
+  WebDeviceMockup,
+  SeoGeoVisual,
+  AutomationFlowVisual,
+  PaidAndCommerceVisual,
+} from '../components/visuals/ArchitectureVisuals';
+
+function pickServiceVisual(slug) {
+  if (['search-engine-optimization', 'technical-seo', 'ai-seo-geo', 'local-maps-gbp'].includes(slug)) {
+    return { Visual: SeoGeoVisual, label: 'Search + AI Citation Architecture Preview' };
+  }
+  if (['workflow-automations', 'ai-chatbots', 'crm-management', 'api-integrations'].includes(slug)) {
+    return { Visual: AutomationFlowVisual, label: 'CRM + WhatsApp + AI Orchestration Flow' };
+  }
+  if (['shopify-development', 'woocommerce-development', 'ecommerce-development', 'google-ads-ppc', 'paid-social-ads', 'conversion-optimization', 'lead-generation-funnels'].includes(slug)) {
+    return { Visual: PaidAndCommerceVisual, label: 'Acquisition & Storefront Conversion Funnel' };
+  }
+  return { Visual: WebDeviceMockup, label: 'Web Engineering & UX Performance Architecture' };
+}
 
 const ServicePageTemplate = ({ service }) => {
   const related = getRelatedServices(service.relatedServices || []);
   const relatedGuides = getAllArticles().filter((a) => (a.relatedServices || []).includes(service.slug));
   const wa = waLink(`Hi! I'm interested in ${service.title} for my business.`);
   const [headLine1, ...headRest] = service.heroHeadline.split('\n');
-  const isOrganicSeo = service.slug === 'search-engine-optimization' || service.slug === 'local-maps-gbp';
+  const isOrganicSeo = ['search-engine-optimization', 'technical-seo', 'ai-seo-geo', 'local-maps-gbp'].includes(service.slug);
   const hasDeepDive = Boolean(service.deepDive);
   const faqSecNum = hasDeepDive ? '06' : '05';
   const relSecNum = hasDeepDive ? '07' : '06';
+  const { Visual: CategoryVisual, label: visualCaption } = pickServiceVisual(service.slug);
 
   return (
     <div>
-      {/* ── HERO — indigo ─────────────────────────────────────── */}
+      {/* ── SPLIT HERO — indigo ───────────────────────────────── */}
       <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal immediate>
-            <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '8px 16px', marginBottom: 30 })}>
-              <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />{`${service.category} · ${service.title}`}
+        <div className="cx-wrap" style={{ paddingTop: 'clamp(42px, 5vw, 68px)', paddingBottom: 'clamp(48px, 6vw, 78px)' }}>
+          <div className="cx-split-hero">
+            <div>
+              <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '7px 14px', marginBottom: 24 })}>
+                <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />{`${service.category} · ${service.title}`}
+              </div>
+              <h1 className="cx-display cx-h1" style={{ fontSize: 'clamp(32px, 4.5vw, 62px)', marginBottom: 20 }}>
+                {headLine1}
+                {headRest.length > 0 && (
+                  <>
+                    <br />
+                    <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>{headRest.join(' ')}</span>
+                  </>
+                )}
+              </h1>
+              <p className="cx-lead cx-lead-light" style={{ maxWidth: 580, marginBottom: 28 }}>{service.heroSub}</p>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
+                <Link
+                  to={`/contact#service=${encodeURIComponent(service.title)}`}
+                  data-track-location={`service_hero_scope:${service.slug}`}
+                  className="cx-btn cx-btn-lg cx-btn-yellow"
+                >
+                  Request Scope Brief →
+                </Link>
+                <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`service_hero_calendly:${service.slug}`} className="cx-btn cx-btn-lg cx-btn-outline-cream">
+                  Book 30-Min Call
+                </a>
+                <a href={wa} target="_blank" rel="noreferrer" data-track-location={`service_hero:${service.slug}`} style={mono({ fontSize: 11.5, color: '#FFD84D', textDecoration: 'underline', padding: '6px 4px' })}>
+                  OR WHATSAPP DESK →
+                </a>
+              </div>
             </div>
-          </Reveal>
-          <Reveal immediate>
-            <h1 className="cx-display cx-h1" style={{ marginBottom: 28 }}>
-              {headLine1}
-              {headRest.length > 0 && (
-                <>
-                  <br />
-                  <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>{headRest.join(' ')}</span>
-                </>
-              )}
-            </h1>
-          </Reveal>
-          <Reveal immediate>
-            <p className="cx-lead cx-lead-light" style={{ maxWidth: 640, marginBottom: 38 }}>{service.heroSub}</p>
-          </Reveal>
-          <Reveal immediate>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
-              <a href={wa} target="_blank" rel="noreferrer" data-track-location={`service_hero:${service.slug}`} className="cx-btn cx-btn-lg cx-btn-yellow">Get Free Audit →</a>
-              <Link
-                to={`/contact#service=${encodeURIComponent(service.title)}`}
-                data-track-location={`service_hero_scope:${service.slug}`}
-                className="cx-btn cx-btn-lg cx-btn-outline-cream"
-              >
-                Request Scope Brief →
-              </Link>
-              <span style={mono({ fontSize: 12, letterSpacing: '.08em', textTransform: 'uppercase', opacity: .94 })}>Free audit · No commitment</span>
+
+            <div>
+              <CategoryVisual compact />
+              <div style={mono({ fontSize: 10.5, textAlign: 'center', marginTop: 10, color: 'rgba(244,242,236,.84)' })}>
+                {visualCaption}
+              </div>
             </div>
-          </Reveal>
+          </div>
         </div>
       </section>
 
@@ -62,7 +89,7 @@ const ServicePageTemplate = ({ service }) => {
           <div style={{ marginBottom: 56 }}>
             <Reveal delay={60}>
               <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-                {`Why ${service.title} fails`}<br />
+                {`Why ${service.title} ${service.title.trim().endsWith('s') && !service.title.trim().endsWith('ss') ? 'fail' : 'fails'}`}<br />
                 <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>without a connected system.</span>
               </h2>
             </Reveal>
@@ -76,7 +103,7 @@ const ServicePageTemplate = ({ service }) => {
             {service.failReasons.map((f, i) => (
               <Reveal key={f.title} delay={i * 100}>
                 <div className={`cx-card ${i % 2 === 0 ? 'tilt-l' : 'tilt-r'}`} style={{ height: '100%', boxSizing: 'border-box' }}>
-                  <div style={mono({ display: 'inline-block', fontSize: 10.5, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', background: '#FF5F57', color: '#FFFFFF', borderRadius: 999, padding: '5px 12px', marginBottom: 22 })}>
+                  <div style={mono({ display: 'inline-block', fontSize: 10.5, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', background: '#B91C1C', color: '#FFFFFF', borderRadius: 999, padding: '5px 12px', marginBottom: 22 })}>
                     {`Failure 0${i + 1}`}
                   </div>
                   <h3 style={{ fontWeight: 800, fontSize: 21, letterSpacing: '-0.01em', margin: '0 0 12px' }}>{f.title}</h3>
@@ -209,12 +236,12 @@ const ServicePageTemplate = ({ service }) => {
                 <p style={{ margin: 0, fontSize: 16.5, lineHeight: 1.7, color: 'rgba(244,242,236,.9)', flex: 1 }}>{service.mechanism}</p>
                 <div style={{ marginTop: 28, borderTop: '1px solid rgba(244,242,236,.25)', paddingTop: 20 }}>
                   <div style={{ fontWeight: 800, fontSize: 18, marginBottom: 6 }}>
-                    {isOrganicSeo ? 'Transparent KPI accountability' : '100% money-back guarantee'}
+                    {isOrganicSeo ? 'Transparent KPI accountability' : 'Milestone SLAs & Day-1 Asset Ownership'}
                   </div>
-                  <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: 'rgba(244,242,236,.75)' }}>
+                  <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: 'rgba(244,242,236,.82)' }}>
                     {isOrganicSeo
                       ? 'Weekly execution logs, Google Search Console before-and-after benchmarks, and realistic milestone tracking — zero black-box promises.'
-                      : "If we don't hit the agreed KPIs in the first month, you get your money back. No questions."}
+                      : 'Documented weekly sprint milestones, Core Web Vitals & conversion telemetry verification, full ownership of all code/ad accounts, and no 12-month lock-in.'}
                   </p>
                 </div>
               </div>

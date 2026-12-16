@@ -1,10 +1,13 @@
 /* eslint-disable react-refresh/only-export-components -- shared constants are intentionally colocated */
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
+import { CHANNELS, DESKS } from '../../config/organization';
+import { getAttribution } from '../../utils/leadPipeline';
 
-export const WA_INDIA = 'https://wa.me/917997001700';
-export const WA_USA = 'https://wa.me/16286284743';
-export const CALENDLY_URL = 'https://calendly.com/smmcreativals/30min';
-export const CONTACT_EMAIL = 'hello@creativals.com';
+export const WA_INDIA = DESKS.india.whatsappUrl;
+export const WA_USA = DESKS.usa.whatsappUrl;
+export const CALENDLY_URL = CHANNELS.calendlyUrl;
+export const CONTACT_EMAIL = CHANNELS.salesEmail;
+export const CAREERS_EMAIL = CHANNELS.careersEmail;
 
 export const waLink = (msg, phone = WA_INDIA) => {
   const base = phone.startsWith('http') ? phone : `https://wa.me/${phone.replace(/[^0-9]/g, '')}`;
@@ -14,26 +17,48 @@ export const waLink = (msg, phone = WA_INDIA) => {
 /** Shared monospace style helper inheriting var(--font-mono) metric-matched fallbacks. */
 export const mono = (extra = {}) => ({ fontFamily: 'var(--font-mono)', ...extra });
 
-/* Dispatch GA4 custom conversion events via gtag() so GTM-M6FJ68LD / G-EKLGREG19Y receives them directly. */
+/* Dispatch GA4 custom conversion events via gtag() enriched with attribution context. */
 export const trackEvent = (eventName, params = {}) => {
   if (typeof window === 'undefined') return;
+  const attr = getAttribution();
+  const enriched = {
+    ...(attr.utm_source ? { utm_source: attr.utm_source } : {}),
+    ...(attr.utm_medium ? { utm_medium: attr.utm_medium } : {}),
+    ...(attr.utm_campaign ? { utm_campaign: attr.utm_campaign } : {}),
+    ...(attr.gclid ? { gclid: attr.gclid } : {}),
+    ...params,
+  };
   window.dataLayer = window.dataLayer || [];
   if (typeof window.gtag === 'function') {
-    window.gtag('event', eventName, { transport_type: 'beacon', ...params });
+    window.gtag('event', eventName, { transport_type: 'beacon', ...enriched });
   } else {
-    window.dataLayer.push({ event: eventName, ...params });
+    window.dataLayer.push({ event: eventName, ...enriched });
   }
 };
 
-/** Capture outbound conversion link clicks (WhatsApp, Calendly, email, phone) uniformly across routes. */
+/**
+ * Capture outbound conversion clicks uniformly across commercial routes.
+ * /join-us career links never fire commercial whatsapp_cta_click Key Events.
+ */
 export const trackConversionLinkClick = (event) => {
   const link = event?.target?.closest?.('a[href]');
   if (!link) return;
   const href = link.getAttribute('href') || '';
   const pagePath = typeof window !== 'undefined' ? window.location.pathname : '/';
   const location = link.dataset.trackLocation || pagePath;
+  const isCareerPage = pagePath.startsWith('/join-us') || link.dataset.trackFunnel === 'careers';
+
+  if (isCareerPage) {
+    if (href.startsWith('mailto:') || href.includes('wa.me/')) {
+      trackEvent('career_apply_click', { location, page_path: pagePath });
+    }
+    return;
+  }
+
   if (href.includes('wa.me/')) {
-    trackEvent('whatsapp_cta_click', { location, page_path: pagePath, link_url: href.split('?')[0] });
+    const desk = href.includes('16286284743') ? 'usa' : 'india';
+    trackEvent('whatsapp_cta_click', { location, page_path: pagePath, desk, funnel_type: 'commercial', link_url: href.split('?')[0] });
+    trackEvent('sales_whatsapp_click', { location, page_path: pagePath, desk });
   } else if (href.includes('calendly.com')) {
     trackEvent('calendly_cta_click', { location, page_path: pagePath, link_url: href.split('?')[0] });
   } else if (href.startsWith('mailto:')) {
@@ -43,34 +68,12 @@ export const trackConversionLinkClick = (event) => {
   }
 };
 
-/* Scroll-reveal wrapper — replicates the design's data-reveal behaviour.
-   Set immediate={true} for above-the-fold hero elements so LCP/CLS never stall. */
-export function Reveal({ delay = 0, immediate = false, as: Tag = 'div', className = '', style, children, ...rest }) {
-  const ref = useRef(null);
-  // Keep initial render deterministic between prerender snapshot and hydrateRoot.
-  const [inView, setInView] = useState(immediate);
-
-  useEffect(() => {
-    if (immediate || inView) return;
-    const el = ref.current;
-    if (!el) return;
-    const io = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setInView(true);
-          io.disconnect();
-        }
-      },
-      { rootMargin: '0px 0px -8% 0px' }
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, [immediate, inView]);
-
+/* Content container — always starts visible (opacity: 1) so no section ever renders blank
+   in static HTML, fast scrolls, screenshots, or automated DOM checks. */
+export function Reveal({ delay = 0, as: Tag = 'div', className = '', style, children, immediate: _immediate, ...rest }) {
   return (
     <Tag
-      ref={ref}
-      className={`cx-reveal ${inView ? 'is-in' : ''} ${className}`}
+      className={`cx-reveal is-in ${className}`.trim()}
       style={{ '--d': `${delay}ms`, ...style }}
       {...rest}
     >

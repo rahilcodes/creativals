@@ -18,6 +18,7 @@ export const useSEO = ({
   ogType = 'website',
   noindex = false,
   robotsContent,
+  alternates = null,
 }) => {
   const { pathname } = useLocation();
 
@@ -33,6 +34,21 @@ export const useSEO = ({
       }
       tag.content = content;
     };
+
+    const altLinks = [];
+    document.querySelectorAll('link[data-cx-hreflang="1"]').forEach((n) => n.remove());
+    if (Array.isArray(alternates)) {
+      alternates.forEach(({ hreflang, href }) => {
+        if (!hreflang || !href) return;
+        const link = document.createElement('link');
+        link.rel = 'alternate';
+        link.hreflang = hreflang;
+        link.href = href;
+        link.setAttribute('data-cx-hreflang', '1');
+        document.head.appendChild(link);
+        altLinks.push(link);
+      });
+    }
 
     if (title) {
       document.title = title;
@@ -95,12 +111,13 @@ export const useSEO = ({
     }
 
     return () => {
-      // Remove schema and route-level robots directive on unmount
+      // Remove schema, route-level robots, and alternate hreflang directives on unmount
       if (script) script.remove();
+      altLinks.forEach((n) => n.remove());
       if (robotsTag) {
         if (prevRobots !== null) robotsTag.content = prevRobots;
         else robotsTag.remove();
       }
     };
-  }, [title, description, keywords, schema, abstract, image, ogLocale, ogAlt, ogType, noindex, robotsContent, pathname]);
+  }, [title, description, keywords, schema, abstract, image, ogLocale, ogAlt, ogType, noindex, robotsContent, alternates, pathname]);
 };

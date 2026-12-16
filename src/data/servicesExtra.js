@@ -240,6 +240,88 @@ const extraServices = [
         ],
       },
     }),
+
+  s('technical-seo', 'Technical SEO', 'Marketing & Growth',
+    'Crawlable architecture.\nZero CWV drag.',
+    'Engineering-grade technical SEO: fix JavaScript rendering gaps, Core Web Vitals (LCP/CLS/INP), canonical hygiene, CDN bot blocks, and structured data across global & Indian domains.',
+    [{ value: '<1.5s', label: 'Mobile LCP Target' }, { value: '100%', label: 'Canonical & Schema Hygiene' }, { value: '0', label: 'Crawl & Render Traps' }],
+    [
+      { title: 'Wasted Crawl Budget & JS Render Gaps', desc: 'Unrendered client-side routes, CDN bot blocks, or duplicate parameter URLs hiding commercial pages from Googlebot.' },
+      { title: 'Failing Core Web Vitals', desc: 'Uncached HTML responses (`DYNAMIC` misses), bloated page builders, and shifting fonts pushing mobile LCP over 2.5s.' },
+      { title: 'Broken Migrations & Cannibalization', desc: 'Site redesigns dropping 301 equity or competing city/service URLs splitting domain authority.' },
+    ],
+    'Deep crawl & log audit → CWV & edge caching remediation → canonical/schema refactor → ongoing GSC telemetry monitoring.',
+    [
+      { step: 'Infrastructure & Crawl Audit', desc: 'Inspect server headers, CDN WAF blocks, robots.txt, XML sitemaps, and prerendered vs hydrated DOM parity.' },
+      { step: 'Core Web Vitals Engineering', desc: 'Fix HTML edge caching, hero media preloading, script splitting, and explicit media dimensions.' },
+      { step: 'Entity Schema & Internal Links', desc: 'Deploy valid Organization, Service, FAQPage, and Breadcrumb JSON-LD paired with clean hub-and-spoke link equity.' },
+      { step: 'Ongoing Index & Regression Alerts', desc: 'Monitor GSC indexation, canonical drift, and mobile speed after every repository deploy.' },
+    ],
+    [
+      { name: 'B2B SaaS & Tech', result: 'Clean JS prerendering & comparison hubs' },
+      { name: 'E-Commerce / Shopify', result: 'Faceted URL hygiene & collection speed' },
+      { name: 'Multi-Location Education', result: 'Clean multi-campus schema & indexation' },
+    ],
+    [],
+    [
+      'Complete technical SEO & server header audit',
+      'Core Web Vitals (LCP / INP / CLS) optimization plan & code fixes',
+      'Canonical, redirect map & XML sitemap architecture',
+      'Structured JSON-LD schema implementation',
+      'GSC / Bing Webmaster telemetry validation',
+    ],
+    'Content cannot rank if bots hit 403/429 edge blocks, uncached slow HTML, or split canonicals. Creativals fixes technical foundations directly at the codebase, build, and CDN layer.',
+    [
+      { q: 'Do you implement technical SEO fixes directly in React, WordPress, or Shopify code?', a: 'Yes. Unlike advisory-only agencies that hand over spreadsheets, our engineers commit clean prerendering, schema, caching, and template speed fixes directly in Git or staging.' },
+      { q: 'Can you safeguard rankings during a website redesign?', a: 'Yes. Every redesign includes a full URL-by-URL 301 redirect map, canonical audit, and pre-launch Googlebot parity check.' },
+      { q: 'How does Technical SEO support AI Search (ChatGPT & Perplexity)?', a: 'AI crawlers rely heavily on clean static HTML, unblocked WAF rules for GPTBot/OAI-SearchBot/PerplexityBot, and structured entity schema.' },
+    ],
+    ['search-engine-optimization', 'ai-seo-geo', 'custom-websites'],
+    {
+      metaTitle: 'Technical SEO & Core Web Vitals Agency | Creativals',
+      metaDesc: 'Engineering-led Technical SEO: fix React/WordPress/Shopify crawlability, Core Web Vitals, canonicals, schema, and safe site migrations globally.',
+    }),
+
+  s('ai-seo-geo', 'AI Search & GEO Optimization', 'Marketing & Growth',
+    'Get recommended in\nAI answers.',
+    'Generative Engine Optimization (GEO) & AI Search visibility: structure your brand entities, original evidence, schema, and authoritative citations across Google AI Overviews, ChatGPT Search, Perplexity & Gemini.',
+    [{ value: 'Dual', label: 'Google + LLM Surface' }, { value: 'Entity', label: 'Verified Consensus' }, { value: '25+', label: 'Prompt Tracked Panel' }],
+    [
+      { title: 'Zero Third-Party Authority', desc: 'Websites with no consistent external profiles (Clutch, DesignRush, Google Reviews, industry directories) get skipped by AI synthesis models.' },
+      { title: 'AI Crawler Blocks at CDN', desc: 'Default firewall settings returning 429/403 responses to GPTBot, OAI-SearchBot, and PerplexityBot.' },
+      { title: 'Generic Uncitable Fluff', desc: 'Pages lacking verifiable benchmarks, comparison tables, clear entities, and author credentials never get cited.' },
+    ],
+    'AI bot unblocking → entity & schema structuring → comparative BOFU & original research content → off-site authority & panel benchmarking.',
+    [
+      { step: 'Crawler & llms.txt Readiness', desc: 'Ensure clean CDN access for search/AI bots paired with structured llms.txt and prerendered HTML.' },
+      { step: 'Entity Consensus & Directory Alignment', desc: 'Synchronize brand NAP, categories, and verified proof across Clutch, DesignRush, GoodFirms, LinkedIn, and Google Reviews.' },
+      { step: 'Citable Research & Decision Guides', desc: 'Publish evidence-backed comparison tables, pricing clarity, and original benchmarks structured for LLM extraction.' },
+      { step: 'Monthly Prompt Panel Measurement', desc: 'Benchmark brand citation share across core buyer prompts in ChatGPT, Perplexity, Gemini, and AI Overviews without fake guarantees.' },
+    ],
+    [
+      { name: 'B2B SaaS & Tech', result: 'High-intent software comparison visibility' },
+      { name: 'Professional Services', result: 'Shortlisted in regional agency/advisor queries' },
+      { name: 'D2C Brands', result: 'Cited across buyer comparison prompts' },
+    ],
+    [],
+    [
+      'AI crawler & CDN bot accessibility audit',
+      'Structured llms.txt & Organization/Service schema alignment',
+      'Citation gap analysis vs top-ranked competitors',
+      'Decision-stage comparison & benchmark content briefs',
+      'Monthly 25-prompt AI visibility tracking report',
+    ],
+    'AI search assistants synthesize consensus from clean technical pages plus trusted third-party citations. Creativals aligns on-site structure with off-site brand proof rather than relying on tricks.',
+    [
+      { q: 'Can anyone guarantee #1 placement inside ChatGPT or AI Overviews?', a: 'No credible team can guarantee deterministic LLM outputs. We build the verified technical, schema, content, and third-party authority signals that earn measurable citation lift.' },
+      { q: 'Is llms.txt alone enough for AI search visibility?', a: 'No. llms.txt and clean HTML help crawlers parse your offerings, while third-party reviews, PR mentions, and original data drive actual model citations.' },
+      { q: 'How do you measure GEO progress?', a: 'We track a repeatable commercial prompt panel across AI assistants alongside GA4 referral sessions (`chatgpt.com`, `perplexity.ai`) and GSC non-branded impressions.' },
+    ],
+    ['technical-seo', 'search-engine-optimization', 'local-maps-gbp'],
+    {
+      metaTitle: 'AI Search & GEO Optimization Agency | Creativals',
+      metaDesc: 'Generative Engine Optimization (GEO) for ChatGPT Search, Perplexity & Google AI Overviews. Build entity authority, schema & verified citations.',
+    }),
 ];
 
 export default extraServices;

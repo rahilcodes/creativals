@@ -33,13 +33,20 @@ const Footer = () => {
             </div>
           </div>
           <div className="cx-foot-offices" style={{ display: 'flex', flexDirection: 'column', gap: 10, alignItems: 'flex-end', flex: 'none' }}>
-            <div style={mono({ fontSize: 12, letterSpacing: '.14em', textTransform: 'uppercase', color: 'rgba(244,242,236,.8)' })}>1 HQ · 7 global markets served</div>
+            <div style={mono({ fontSize: 12, letterSpacing: '.14em', textTransform: 'uppercase', color: 'rgba(244,242,236,.82)' })}>1 HQ · Global Delivery Across Time Zones</div>
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', justifyContent: 'flex-end' }}>
-              {['IN', 'US', 'UK', 'CA', 'AE', 'MY', 'AU'].map((cc) => (
-                <span key={cc} className="cx-office-pill" style={mono({ fontSize: 11, fontWeight: 600, border: '1px solid rgba(244,242,236,.35)', borderRadius: 999, padding: '6px 12px' })}>{cc}</span>
+              {[
+                { cc: 'IN', to: '/in' },
+                { cc: 'US', to: '/us' },
+                { cc: 'AE', to: '/ae' },
+                { cc: 'UK', to: '/contact?market=global' },
+                { cc: 'CA', to: '/contact?market=global' },
+                { cc: 'AU', to: '/contact?market=global' },
+              ].map((m) => (
+                <Link key={m.cc} to={m.to} className="cx-office-pill cx-flink" style={mono({ fontSize: 11, fontWeight: 600, border: '1px solid rgba(244,242,236,.35)', borderRadius: 999, padding: '6px 12px', textDecoration: 'none' })}>{m.cc}</Link>
               ))}
             </div>
-            <div style={mono({ fontSize: 11.5, letterSpacing: '.1em', color: 'rgba(244,242,236,.8)' })}>HYD HQ · SERVING IN · US · UK · CA · AE · MY · AU</div>
+            <div style={mono({ fontSize: 11.5, letterSpacing: '.1em', color: 'rgba(244,242,236,.8)' })}>HYD HQ · CLIENT ROSTER ACROSS 7 COUNTRIES · UK READY</div>
           </div>
         </div>
 
@@ -92,7 +99,7 @@ const Footer = () => {
               <Link to="/digital-marketing-agency-hyderabad" className="cx-flink">Digital Marketing Hyderabad</Link>
               <Link to="/seo-company-hyderabad" className="cx-flink">SEO Company Hyderabad</Link>
               <Link to="/website-development-company-hyderabad" className="cx-flink">Web Development Hyderabad</Link>
-              <Link to="/services" className="cx-flink" style={{ color: '#FFD84D' }}>All 34 services →</Link>
+              <Link to="/services" className="cx-flink" style={{ color: '#FFD84D' }}>All 36 services →</Link>
             </div>
           </div>
           <div>
