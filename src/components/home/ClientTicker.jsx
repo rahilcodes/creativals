@@ -2,7 +2,7 @@ import React from 'react';
 import { Marquee } from '../ui/primitives';
 
 const WINS = [
-  'Glampinn Valley — Hospitality Web + 30M+ Views',
+  'Glampinn Valley — Custom Hospitality Web Build',
   'CMR Group — 6+ Campus Portals',
   'Shield Lock & Key — Perth, Australia',
   'Gore-Rabell — Florida MLS Portal',

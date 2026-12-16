@@ -62,8 +62,8 @@ const Hero = () => {
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 14, borderTop: '1px solid rgba(244,242,236,.24)', paddingTop: 18, maxWidth: 520 }}>
               {[
-                { v: '160+', l: 'Brands Served' },
-                { v: '300+', l: 'Web Builds' },
+                { v: '192+', l: 'Brands Reconciled' },
+                { v: '100+', l: 'Audited Web Builds' },
                 { v: 'Est. 2019', l: 'Senior Pods' },
               ].map((s) => (
                 <div key={s.l}>

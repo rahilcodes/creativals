@@ -95,11 +95,11 @@ const IndustryPageTemplate = ({ industry }) => {
       {/* ── 02 · STATS BAND (yellow) ───────────────────────────── */}
       <section style={{ background: '#FFD84D', color: '#17151A', borderTop: '4px solid #17151A', borderBottom: '4px solid #17151A' }}>
         <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="The numbers" yellow /></Reveal>
+          <Reveal><SecNum n="02" label="Architecture benchmarks" yellow /></Reveal>
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 56 }}>
-              {`${industry.title} metrics`}<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>and growth benchmarks.</span>
+              {`${industry.title} system`}<br />
+              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>deliverables &amp; targets.</span>
             </h2>
           </Reveal>
 
@@ -120,7 +120,7 @@ const IndustryPageTemplate = ({ industry }) => {
             {industry.caseStudies.map((cs, i) => (
               <Reveal key={cs.client} delay={i * 80}>
                 <div className="cx-card-ink" style={{ height: '100%', boxSizing: 'border-box' }}>
-                  <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 14 })}>Case study</div>
+                  <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 14 })}>Engagement scope</div>
                   <div style={{ fontWeight: 800, fontSize: 21, marginBottom: 18 }}>{cs.client}</div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap', marginBottom: 18 }}>
                     <span style={mono({ fontSize: 12.5, padding: '6px 12px', borderRadius: 999, border: '1px solid rgba(244,242,236,.35)', color: 'rgba(244,242,236,.7)' })}>{cs.before}</span>

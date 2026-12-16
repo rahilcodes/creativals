@@ -19,19 +19,18 @@ const industries = [
     systemApproach: 'We don\'t just "run ads" for properties. We build a closed-loop booking engine — capturing attention through high-production visual ads, converting through landing pages, and closing via WhatsApp automation.',
     systemSteps: ['Property Audit', 'Visual Asset Build', 'Paid Campaigns', 'WhatsApp Retargeting', 'Direct Booking Scale'],
     metrics: [
-      { value: '+45%', label: 'Direct Booking Volume' },
-      { value: '3.8x', label: 'Average ROAS' },
-      { value: '-22%', label: 'Customer Acquisition Cost' },
+      { value: 'Direct', label: 'OTA-Free Web Architecture' },
+      { value: '100%', label: 'First-Party Guest Ownership' },
+      { value: '24/7', label: 'WhatsApp Booking Concierge' },
     ],
     useCases: [
       { title: 'Off-Season Occupancy', desc: 'Predictable systems to flood the property with bookings during traditionally dead months.' },
       { title: 'Luxury Suite Sales', desc: 'Targeting ultra-high-net-worth individuals for premium, high-margin inventory.' },
       { title: 'Wedding & MICE Leads', desc: 'Capturing high-ticket event bookings through targeted B2B and consumer funnels.' },
     ],
-    // Verified clients only; % / traffic / lead results only (CLAUDE.md content policy)
     caseStudies: [
-      { client: 'Glampinn Valley', before: 'Zero digital presence', after: '30M+ views · 30K followers', system: 'Meta Ads + Brand Build' },
-      { client: 'Hotel Sky International', before: 'OTA-dependent bookings', after: '92% revenue growth in 6 months', system: 'Google Ads + Direct Booking Funnel' },
+      { client: 'Glampinn Valley', before: 'Zero direct digital visibility', after: 'Luxury retreat web build & direct inquiry UX (live credit)', system: 'Custom Hospitality Web + Meta Funnel' },
+      { client: 'Hotel Sky International', before: 'OTA-dependent airport stays', after: 'OTA-free direct hotel website & WhatsApp flow', system: 'Hospitality Web + Local Search & WhatsApp' },
     ],
     relatedServices: ['local-maps-gbp', 'photography', 'direct-response-video', 'social-media-management'],
     mechanism: 'By mathematically testing thousands of visual hooks (drone shots, luxury close-ups, experiences) against targeted audiences, we discover exactly what makes a traveler book. We then push that winning creative through aggressive retargeting until the user converts on your direct ecosystem.',
@@ -88,9 +87,9 @@ const industries = [
     systemApproach: 'We dominate the local search radius. When a parent searches "best school near me", you are #1. We then retarget those parents across Instagram and Facebook with trust-building video content, driving them straight into a WhatsApp consultation or campus tour.',
     systemSteps: ['Competitor Analysis', 'Local SEO Domination', 'Lead Ad Campaigns', 'WhatsApp Nurture', 'Admission Conversion'],
     metrics: [
-      { value: '300+', label: 'Enrollments Generated' },
-      { value: '4x', label: 'Increase in Tour Requests' },
-      { value: '#1', label: 'Local Map Pack Dominance' },
+      { value: 'Local', label: '15km Radius Parent Capture' },
+      { value: '<60s', label: 'Counselor WhatsApp Alerts' },
+      { value: '100%', label: 'Admissions Source Attribution' },
     ],
     useCases: [
       { title: 'K-12 School Admissions', desc: 'Hyper-local targeting within a 15km radius focusing on parents\' pain points and aspirations.' },
@@ -98,8 +97,8 @@ const industries = [
       { title: 'Coaching Institute Scaling', desc: 'Aggressive lead funnels for competitive exam batches using webinars and free tests.' },
     ],
     caseStudies: [
-      { client: 'Aakash Institute (Regional)', before: 'Underperforming branch admissions', after: '200+ Recorded Admissions', system: 'Geo-Targeted Meta Ads + Landing Pages' },
-      { client: 'CMR Group of Institutions', before: 'Fragmented multi-campus portals', after: '6+ Unified Campus Sites', system: 'Multi-Campus Web & SEO Ecosystem' },
+      { client: 'Aakash Institute (Regional)', before: 'Fragmented branch inquiry routing', after: 'Geo-targeted Search/Meta & WhatsApp intake flows', system: 'Geo-Targeted Ads + Course Pages' },
+      { client: 'CMR Group of Institutions', before: 'Disconnected multi-campus portals', after: '6+ Unified Campus Sites', system: 'Multi-Campus Web & SEO Ecosystem' },
     ],
     relatedServices: ['local-maps-gbp', 'search-engine-optimization', 'lead-generation-funnels', 'crm-management'],
     mechanism: 'Trust is the only currency in education. We use Direct Response Video to put your best faculty and campus on display, mixed with undeniable social proof (parent testimonials). This instantly creates an emotional desire to enroll before parents even visit.',
@@ -148,9 +147,9 @@ const industries = [
     systemApproach: 'We turn attention into physical bodies in seats. We engineer viral short-form content to dominate local Instagram feeds, paired with aggressive local SEO so you rank first when people search "best food near me".',
     systemSteps: ['Content Production', 'Local SEO Setup', 'Instagram Ads', 'Offer Funnels', 'WhatsApp Loyalty'],
     metrics: [
-      { value: '2.5x', label: 'Weekend Footfall' },
-      { value: '40%', label: 'Direct Order Increase' },
-      { value: '1M+', label: 'Local Video Views' },
+      { value: '5km', label: 'Local Map Pack Radius Focus' },
+      { value: '0%', label: 'Direct Web Order Commission' },
+      { value: 'Reels', label: 'Short-Form Craving Creative' },
     ],
     useCases: [
       { title: 'Dine-In Footfall', desc: 'Location-based social ads designed to drive immediate dinner and weekend reservations.' },
@@ -158,7 +157,7 @@ const industries = [
       { title: 'New Outlet Launches', desc: 'Hype-building campaigns to ensure a packed house on opening week and beyond.' },
     ],
     caseStudies: [
-      { client: 'Pista House', before: 'Limited online orders', after: '200% Order Growth', system: 'Social Ads + Content Strategy' },
+      { client: 'Pista House (Seasonal)', before: 'Peak offline ordering reliance', after: '45-day Ramadan mobile & social demand surge', system: 'Social Ads + Short-Form Video' },
     ],
     relatedServices: ['local-maps-gbp', 'short-form-content', 'whatsapp-sms-marketing', 'social-media-management'],
     mechanism: 'We use the "FOMO Protocol". Irresistible, high-resolution video of your food paired with local influencers and artificial scarcity (limited weekend tables) forces the local market to act immediately. Local SEO captures high-intent traffic; social captures impulse traffic.',
@@ -200,7 +199,7 @@ const industries = [
     glowColor: 'rgba(219,39,119,0.35)',
     metaTitle: 'Ecommerce & D2C Marketing Agency | Creativals',
     metaDesc: 'Ecommerce & D2C scaling agency growing Shopify and WooCommerce brands globally with SEO, Meta ads, CRO & WhatsApp retention flows.',
-    heroHeadline: 'Scale past 100 orders/day\nwithout burning profit.',
+    heroHeadline: 'Scale D2C order velocity\nwithout margin leaks.',
     heroSub: 'We build ruthless customer acquisition and retention engines for D2C brands. Higher ROAS, lower CAC, and absolute dominance in your niche.',
     industryProblem: 'Customer Acquisition Costs rise every day. If your website converts terribly and emails go to spam, you pay Facebook premium prices for traffic that leaks out the bottom of the bucket. You can\'t scale a leaky funnel.',
     painPoints: [
@@ -213,9 +212,9 @@ const industries = [
     systemApproach: 'We solve the fundamental math of e-commerce: Traffic × Conversion Rate × LTV. We rebuild your store for maximum conversion, aggressively scale paid ads, and implement automated retention flows to extract maximum lifetime value.',
     systemSteps: ['Store CRO Audit', 'Creative Production', 'Paid Ads Scale', 'Email & SMS Flows', 'LTV Optimization'],
     metrics: [
-      { value: '4.2x', label: 'Average ROAS' },
-      { value: '+65%', label: 'Revenue Growth' },
-      { value: '3x', label: 'Customer LTV' },
+      { value: '<1.8s', label: 'Mobile PDP Speed Target' },
+      { value: 'UPI/COD', label: 'Checkout Verification Flows' },
+      { value: 'Weekly', label: 'Creative & SKU Testing' },
     ],
     useCases: [
       { title: 'Scaling Paid Ads', desc: 'Scaling ad spend aggressively while maintaining profitable ROAS at every step.' },
@@ -270,9 +269,9 @@ const industries = [
     systemApproach: 'We build authority-driven acquisition systems. Deep technical SEO captures high-intent enterprise search queries, while targeted LinkedIn ABM puts your offer directly in front of the C-Suite decision-makers.',
     systemSteps: ['ICP Definition', 'Authority Content', 'LinkedIn ABM', 'SEO & Inbound', 'Pipeline Nurture'],
     metrics: [
-      { value: '5x', label: 'Pipeline Value' },
-      { value: '+40%', label: 'Sales Close Rate' },
-      { value: '30+', label: 'Qualified Demos/Mo' },
+      { value: 'BOFU', label: 'Comparison & Search SEO' },
+      { value: 'ABM', label: 'LinkedIn Executive Reach' },
+      { value: '100%', label: 'CRM Lifecycle Attribution' },
     ],
     useCases: [
       { title: 'Enterprise Lead Gen', desc: 'Multi-touchpoint funnels designed to educate and book calls with VPs and Directors.' },
@@ -333,9 +332,9 @@ const industries = [
     systemApproach: 'We build the "Trust Matrix." Dominate Google Maps as the obvious #1 choice in your city. Back it with a highly professional, lightning-fast website that instantly answers patient anxieties and funnels them into a WhatsApp booking.',
     systemSteps: ['Local SEO Audit', 'GBP Optimization', 'Website Trust Build', 'Google Ads Launch', 'Appointment Funnel'],
     metrics: [
-      { value: '3x', label: 'Patient Inquiries' },
-      { value: '#1', label: 'Local Search Market Share' },
-      { value: '-40%', label: 'Cost Per Acquisition' },
+      { value: 'Local', label: 'Specialty Map Pack SEO' },
+      { value: 'HIPAA', label: 'Privacy-Aware Lead Routing' },
+      { value: '24/7', label: 'WhatsApp Appointment UX' },
     ],
     useCases: [
       { title: 'Specialist Practices', desc: 'Targeted funnels for high-ticket procedures — dental implants, IVF, aesthetics, and more.' },
@@ -387,9 +386,9 @@ const industries = [
     systemApproach: 'We build intent-qualification systems that pre-filter leads before they reach your sales team. By asking the right questions in the funnel and using retargeting to warm up prospects, we deliver serious buyers — not just phone numbers.',
     systemSteps: ['Project Positioning', 'Visual Content Build', 'Meta & Google Ads', 'WhatsApp Qualifier Bot', 'Site Visit Conversion'],
     metrics: [
-      { value: '3x', label: 'Site Visit Bookings' },
-      { value: '-50%', label: 'Cost Per Qualified Lead' },
-      { value: '40%', label: 'Lead-to-Visit Rate' },
+      { value: 'RERA', label: 'Compliant Project Microsites' },
+      { value: 'Pre-Qual', label: 'Budget & Corridor Filtering' },
+      { value: 'NRI+IN', label: 'Multi-Market Ad Segmentation' },
     ],
     useCases: [
       { title: 'New Project Launches', desc: 'Pre-launch hype campaigns and waitlists that create urgency before possession.' },
@@ -445,9 +444,9 @@ const industries = [
     systemApproach: 'We run two engines simultaneously — a new member acquisition engine through local ads and referral systems, and a retention engine through WhatsApp check-ins, milestone rewards, and community content that keeps members emotionally invested.',
     systemSteps: ['Local Ads Launch', 'Referral System Build', 'WhatsApp Retention', 'Content Strategy', 'Membership Growth'],
     metrics: [
-      { value: '70%', label: 'Membership Growth' },
-      { value: '-45%', label: 'Monthly Churn Rate' },
-      { value: '3x', label: 'Referral Sign-Ups' },
+      { value: '5km', label: 'Hyper-Local Trial Targeting' },
+      { value: '30-Day', label: 'WhatsApp Member Check-Ins' },
+      { value: 'Loop', label: 'Structured Referral Workflows' },
     ],
     useCases: [
       { title: 'Gym Membership Drives', desc: 'Aggressive local Meta campaigns with trial offers that convert strangers into paying members.' },

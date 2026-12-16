@@ -63,10 +63,10 @@ const VALUES = [
 
 const STATS = [
   { v: '2019', l: 'Founded' },
-  { v: '160+', l: 'Clients Scaled' },
+  { v: '192+', l: 'Client Accounts' },
   { v: '7', l: 'Countries' },
-  { v: '500M+', l: 'Views Created' },
-  { v: '92%', l: 'Retention Rate' },
+  { v: '100+', l: 'Live Sites Audited' },
+  { v: '22+', l: 'Industries' },
   { v: '6+', l: 'Years Running' },
 ];
 
@@ -97,7 +97,7 @@ const LETTER = [
 const AboutPage = () => {
   useSEO({
     title: 'About Creativals | Global Digital Marketing & Web Agency',
-    description: 'Meet the team behind Creativals — a global digital growth and web engineering agency headquartered in Hyderabad, scaling 160+ brands worldwide.',
+    description: 'Meet the team behind Creativals — a global digital growth and web engineering agency headquartered in Hyderabad, partnering with 192+ brands worldwide.',
     keywords: 'about creativals, global digital marketing agency, web engineering agency, growth agency india, hyderabad headquarters',
     schema: aboutPageSchema(),
   });

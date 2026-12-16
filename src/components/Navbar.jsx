@@ -209,10 +209,10 @@ const Navbar = () => {
             <div style={{ background: '#4F46E5', color: '#F4F2EC', borderRadius: 16, padding: 24, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
               <div>
                 <div style={mono({ fontSize: 10.5, fontWeight: 700, color: '#FFD84D', marginBottom: 10 })}>FEATURED CASE FILE</div>
-                <div style={{ fontWeight: 900, fontSize: 40, color: '#FFD84D', lineHeight: 1 }}>+92% Revenue</div>
-                <p style={{ margin: '10px 0 16px', fontSize: 14, lineHeight: 1.55, color: 'rgba(244,242,236,.88)' }}>Hotel Sky International cut OTA dependency via direct-booking search funnels &amp; WhatsApp automation.</p>
+                <div style={{ fontWeight: 900, fontSize: 32, color: '#FFD84D', lineHeight: 1.05 }}>Glampinn Valley</div>
+                <p style={{ margin: '10px 0 16px', fontSize: 14, lineHeight: 1.55, color: 'rgba(244,242,236,.88)' }}>Custom luxury hospitality website and direct availability booking funnel — live Creativals credit verified on glampinnvalley.com.</p>
               </div>
-              <Link to="/case-studies/hotel-sky-international" className="cx-btn cx-btn-sm cx-btn-yellow" style={{ display: 'block' }}>Open Case File →</Link>
+              <Link to="/case-studies/glampinn-valley" className="cx-btn cx-btn-sm cx-btn-yellow" style={{ display: 'block' }}>Open Case File →</Link>
             </div>
             <div>
               <div className="cx-mega-colhead">Regional Delivery Hubs</div>

@@ -71,10 +71,10 @@ const TECH_PILLARS = [
 ];
 
 const IMPACT_METRICS = [
-  { value: '160+', label: 'Client Platforms Scaled' },
-  { value: '99.9%', label: 'Infrastructure Uptime' },
-  { value: '60%', label: 'Average Time Saved on Ops' },
-  { value: '0%', label: 'Templates Used' },
+  { value: '100+', label: 'Live Websites Audited' },
+  { value: 'React/WP', label: 'Full-Stack Delivery' },
+  { value: 'Sub-2s', label: 'LCP Speed Standard' },
+  { value: '0%', label: 'Cookie-Cutter Templates' },
 ];
 
 const TECH_LAWS = [

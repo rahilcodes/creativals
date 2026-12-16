@@ -116,7 +116,7 @@ const ContactPage = () => {
     const er = {};
     if (!form.name.trim()) er.name = 'Your name is required.';
     if (!form.business.trim()) er.business = 'Your business name or website URL is required.';
-    if (!form.email.trim() || !form.email.includes('@')) er.email = 'Valid work email is required (so we never rely on WhatsApp alone).';
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) er.email = 'Please enter a valid work email address.';
     setErrors(er);
     if (Object.keys(er).length > 0) return;
 
@@ -299,9 +299,9 @@ const ContactPage = () => {
                       Send Copy via Email →
                     </a>
                   </div>
-                  {!CHANNELS.crmWebhookUrl && (
-                    <div style={mono({ fontSize: 10.5, color: 'rgba(244,242,236,.6)', borderTop: '1px solid rgba(244,242,236,.15)', paddingTop: 10 })}>
-                      Note: Local browser capture active — connect CRM webhook via VITE_CRM_WEBHOOK_URL for live server sync.
+                  {!submission.webhookDelivered && (
+                    <div style={mono({ fontSize: 10.5, color: 'rgba(244,242,236,.74)', borderTop: '1px solid rgba(244,242,236,.15)', paddingTop: 10, lineHeight: 1.55 })}>
+                      Brief formatted &amp; logged in this session. Select Book Instant 30-Min Strategy Call, Chat on Regional WhatsApp, or Send Copy via Email above so our specialists see your scope right away.
                     </div>
                   )}
                   <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12, alignSelf: 'flex-start' }}>

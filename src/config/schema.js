@@ -55,7 +55,7 @@ export const orgSchema = () => {
     },
   };
   if (ORG.email) schema.email = ORG.email;
-  if (ORG.phone) schema.telephone = ORG.phone; // omitted until TODO_PHONE is set
+  if (ORG.phone) schema.telephone = ORG.phone;
   return schema;
 };
 

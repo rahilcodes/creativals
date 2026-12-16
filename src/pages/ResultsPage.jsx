@@ -24,9 +24,9 @@ const pillStyle = (active) => mono({
 
 const ResultsPage = () => {
   useSEO({
-    title: 'Client Results: 160+ Businesses | Creativals',
-    description: '160+ clients served across 7 countries and 22+ industries spanning web engineering, SEO, performance marketing, and AI automation.',
-    keywords: 'digital marketing results, client portfolio, case outcomes, creativals client roster',
+    title: 'Client Portfolio: 192+ Reconciled Brands | Creativals',
+    description: 'Explore 192+ reconciled client engagements across 7 countries and 22+ industries spanning web engineering, SEO, performance marketing, and AI automation.',
+    keywords: 'creativals clients, client portfolio directory, web development portfolio, creativals client roster',
   });
 
   const [industry, setIndustry] = useState('All');

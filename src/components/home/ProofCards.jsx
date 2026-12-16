@@ -9,7 +9,7 @@ const FEATURED_CASES = [
     theme: 'indigo',
     domain: 'glampinnvalley.com',
     categoryTag: 'HOSPITALITY · INDIA',
-    highlightStat: '30M+ Campaign Views',
+    highlightStat: 'Luxury Direct-Booking UX',
     clientName: 'Glampinn Valley',
     summary: 'Built a luxury geodesic-dome hospitality website, availability flow, and discovery funnel from zero.',
     pills: ['Custom Web UX', 'Live Footer Credit'],

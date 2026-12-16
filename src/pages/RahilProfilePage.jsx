@@ -29,9 +29,9 @@ const RAHIL_PILLARS = [
 
 const RAHIL_METRICS = [
   { value: '2019', label: 'Year Founded' },
-  { value: '160+', label: 'Clients Scaled' },
+  { value: '192+', label: 'Reconciled Clients' },
   { value: '7', label: 'Countries Covered' },
-  { value: '92%', label: 'Client Retention Rate' },
+  { value: '100+', label: 'Live Sites Audited' },
 ];
 
 const RAHIL_LAWS = [
@@ -52,7 +52,7 @@ const RAHIL_GUIDES = [
     to: '/blog/wordpress-vs-custom-website-development-hyderabad',
     tag: 'WEB ENGINEERING',
     title: 'WordPress vs Custom Website Development',
-    desc: 'Lessons from 300+ production builds on speed, Core Web Vitals, and maintainability.',
+    desc: 'Lessons from verified production builds on speed, Core Web Vitals, and maintainability.',
   },
   {
     to: '/blog/ai-automation-workflows-for-smes-hyderabad',
@@ -115,7 +115,7 @@ const RahilProfilePage = () => {
           'Custom Web Engineering',
           'AI Workflow Automation',
         ],
-        description: 'Founder & CEO of Creativals. Leading execution-driven digital marketing, brand strategy, and growth systems for 160+ companies since 2019.',
+        description: 'Founder & CEO of Creativals. Leading execution-driven digital marketing, brand strategy, and web engineering across 192+ client accounts since 2019.',
       },
       faqSchema(RAHIL_FAQS),
     ].filter(Boolean),

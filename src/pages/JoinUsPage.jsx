@@ -59,8 +59,8 @@ const JoinUsPage = () => {
     e.preventDefault();
     const nextErr = {};
     if (!form.name.trim()) nextErr.name = 'Full name is required.';
-    if (!form.email.trim() || !form.email.includes('@')) nextErr.email = 'Valid email address is required.';
-    if (!form.portfolioUrl.trim()) nextErr.portfolioUrl = 'Include a portfolio, LinkedIn, GitHub, or work sample URL.';
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) nextErr.email = 'Please enter a valid email address.';
+    if (!form.portfolioUrl.trim() || !/\./.test(form.portfolioUrl.trim())) nextErr.portfolioUrl = 'Include a valid portfolio, LinkedIn, GitHub, or work sample URL.';
     setErrors(nextErr);
     if (Object.keys(nextErr).length > 0) return;
 
@@ -214,8 +214,11 @@ const JoinUsPage = () => {
             {submitted && (
               <div role="status" style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 12, padding: '16px 18px', display: 'flex', flexDirection: 'column', gap: 10 }}>
                 <div style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: '#3DDC84' })}>
-                  APPLICATION LOGGED — CLICK BELOW TO EMAIL YOUR PROFILE TO TALENT DESK.
+                  APPLICATION LOGGED — CLICK BELOW TO EMAIL YOUR PROFILE TO OUR TALENT DESK.
                 </div>
+                <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.5, color: 'rgba(244,242,236,.8)' }}>
+                  Your application brief is pre-filled and ready. Click below to transmit it directly to our hiring mailbox.
+                </p>
                 <a
                   href={hrMailto}
                   data-track-funnel="careers"

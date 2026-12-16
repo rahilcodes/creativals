@@ -71,10 +71,10 @@ const SHADAB_PILLARS = [
 ];
 
 const SHADAB_METRICS = [
-  { value: '500M+', label: 'Views & Reach Engineered' },
-  { value: '160+', label: 'Brands Scaled Globally' },
+  { value: 'Est. 2019', label: 'Execution Leadership' },
+  { value: '192+', label: 'Client Accounts Supported' },
   { value: '7', label: 'International Markets Reached' },
-  { value: '100%', label: 'Execution-Driven Focus' },
+  { value: '100%', label: 'Asset Ownership Model' },
 ];
 
 const SHADAB_LAWS = [

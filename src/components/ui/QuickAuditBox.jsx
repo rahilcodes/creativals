@@ -73,7 +73,7 @@ const QuickAuditBox = ({
     const nextErrors = {};
     if (!form.name.trim()) nextErrors.name = 'Please enter your name.';
     if (!form.siteOrBrand.trim()) nextErrors.siteOrBrand = 'Enter your business name or website URL.';
-    if (!form.email.trim() || !form.email.includes('@')) nextErrors.email = 'Enter a valid work email.';
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) nextErrors.email = 'Enter a valid work email.';
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
@@ -213,8 +213,8 @@ const QuickAuditBox = ({
             </a>
           </div>
           {!submission.webhookDelivered && (
-            <div style={mono({ fontSize: 10, color: 'rgba(244,242,236,.64)', borderTop: '1px solid rgba(244,242,236,.15)', paddingTop: 8 })}>
-              Saved locally in browser backup queue; connect CRM webhook via VITE_CRM_WEBHOOK_URL for live server sync.
+            <div style={mono({ fontSize: 10.5, color: 'rgba(244,242,236,.72)', borderTop: '1px solid rgba(244,242,236,.15)', paddingTop: 8, lineHeight: 1.5 })}>
+              Brief formatted &amp; saved cleanly. Select Book 30-Min Call, WhatsApp Desk, or Send Email Brief above so our team receives your request directly.
             </div>
           )}
           <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12, alignSelf: 'flex-start' }}>

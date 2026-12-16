@@ -12,9 +12,9 @@ const services = [
     heroHeadline: 'Your ads aren\'t failing.\nYour system is.',
     heroSub: 'We build paid social systems that turn ad spend into qualified leads globally — not vanity likes or empty impressions.',
     metrics: [
-      { value: '3.5x', label: 'Average ROAS' },
-      { value: '₹85', label: 'Avg Cost Per Lead' },
-      { value: '200%', label: 'Lead Growth in 60 Days' },
+      { value: '<1.5s', label: 'Landing Page Load SLA' },
+      { value: 'Weekly', label: 'Creative Hook Refresh' },
+      { value: '100%', label: 'GA4 + WhatsApp Tracking' },
     ],
     failReasons: [
       { title: 'No targeting system', desc: 'Running broad audiences with no segmentation or retargeting funnel.' },
@@ -29,9 +29,9 @@ const services = [
       { step: 'WhatsApp Closing', desc: 'Qualified leads get a pre-filled WhatsApp message. Your team closes — we set up the system.' },
     ],
     industries: [
-      { name: 'Hotels & Resorts', result: '+180% direct bookings' },
-      { name: 'Education', result: '4x more enrolments' },
-      { name: 'E-Commerce', result: '3.5x average ROAS' },
+      { name: 'Hotels & Resorts', result: 'Direct staycation & OTA-free funnels' },
+      { name: 'Education', result: 'Geo-fenced admission lead capture' },
+      { name: 'E-Commerce', result: 'Catalog & UGC retargeting engines' },
     ],
     // Verified client case studies only (CLAUDE.md content policy). Empty = section hidden.
     caseStudies: [],
@@ -42,7 +42,7 @@ const services = [
       'Real-time dashboard with cost-per-lead tracking',
       'Monthly strategy call + performance report',
     ],
-    mechanism: 'Social ads work when they\'re part of a system. Traffic alone is worthless. We connect ad spend → landing page → lead qualification → WhatsApp closing into one automated pipeline. That\'s why our clients consistently see 3x+ ROAS.',
+    mechanism: 'Social ads work when they\'re part of a system. Traffic alone is worthless. We connect ad spend → landing page → lead qualification → WhatsApp closing into one automated pipeline built around verified cost-per-lead telemetry.',
     faqs: [
       { q: 'How much should I spend on social ads?', a: 'We recommend a minimum of ₹30,000/month in ad spend for meaningful data. Our management fee is separate. We\'ll tell you the exact budget during your free audit.' },
       { q: 'Which platforms do you run ads on?', a: 'Primarily Meta (Facebook + Instagram) and LinkedIn. We choose the platform based on where your customers actually are — not trends.' },
@@ -76,9 +76,9 @@ const services = [
     heroHeadline: 'People are searching for you.\nRight now.',
     heroSub: 'High-intent Google Ads management that captures active buyers globally and converts clicks into qualified WhatsApp and CRM enquiries.',
     metrics: [
-      { value: '4.2x', label: 'Average ROAS' },
-      { value: '₹62', label: 'Avg Cost Per Lead' },
-      { value: 'Top 3', label: 'Ad Position Consistently' },
+      { value: 'Exact', label: 'High-Intent Match Focus' },
+      { value: '100%', label: 'Dedicated Landing Pages' },
+      { value: 'Weekly', label: 'Negative Keyword Pruning' },
     ],
     failReasons: [
       { title: 'Broad match chaos', desc: 'Wasting budget on irrelevant searches because no one set up proper negative keywords.' },
@@ -93,9 +93,9 @@ const services = [
       { step: 'Conversion Tracking', desc: 'Every call, form, WhatsApp click tracked and attributed to exact keyword.' },
     ],
     industries: [
-      { name: 'Healthcare', result: '2.8x appointment bookings' },
-      { name: 'Real Estate', result: '3x site visit bookings' },
-      { name: 'Professional Services', result: '5x qualified leads' },
+      { name: 'Healthcare', result: 'Procedure-specific Search & call routing' },
+      { name: 'Real Estate', result: 'Qualified corridor site-visit capture' },
+      { name: 'Professional Services', result: 'Bottom-funnel service evaluation ads' },
     ],
     caseStudies: [],
     outcomes: [

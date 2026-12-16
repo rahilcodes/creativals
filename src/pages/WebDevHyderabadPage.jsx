@@ -10,7 +10,7 @@ import { ORG } from '../config/organization';
 const ENGINEERING_STACKS = [
   {
     to: '/services/wordpress-development',
-    tag: '300+ BUILDS',
+    tag: 'CUSTOM GUTENBERG',
     title: 'Custom Gutenberg WordPress',
     body: 'Zero slow page builders like heavy theme bloat. Custom PHP/Gutenberg block architecture engineered for 95+ PageSpeed, strict plugin hygiene, and effortless internal team publishing.',
   },
@@ -51,7 +51,7 @@ const STACK_FIT = [
 const WEB_HYD_FAQS = [
   {
     q: 'Why choose custom WordPress or React over cheap ₹15,000 Elementor templates?',
-    a: 'Heavy pre-built templates load 30–50 unused scripts and stylesheets on every mobile visit, hurting Core Web Vitals, Google rankings, and ad Quality Scores. Our clean custom Gutenberg WordPress (300+ client sites delivered) and React builds stay lightweight, secure, and conversion-focused.',
+    a: 'Heavy pre-built templates load 30–50 unused scripts and stylesheets on every mobile visit, hurting Core Web Vitals, Google rankings, and ad Quality Scores. Our clean custom Gutenberg WordPress and React builds stay lightweight, secure, and conversion-focused.',
   },
   {
     q: 'How long does a business website take to design, build, and launch in Hyderabad?',
@@ -77,7 +77,7 @@ const WEB_SERVICE_SCHEMA = {
   name: 'Website Development & WordPress Engineering in Hyderabad',
   serviceType: 'Website Design and Development',
   description:
-    'Custom React, Next.js, Gutenberg WordPress (300+ client sites built), Shopify, WooCommerce, and web portal engineering in Hyderabad engineered for speed and conversions.',
+    'Custom React, Next.js, Gutenberg WordPress, Shopify, WooCommerce, and web portal engineering in Hyderabad engineered for speed and conversions.',
   url: `${ORG.url}/website-development-company-hyderabad`,
   provider: { '@id': `${ORG.url}/#organization` },
   areaServed: [
@@ -92,7 +92,7 @@ const SCHEMA = [
     path: '/website-development-company-hyderabad',
     name: `${ORG.name} — Website Development Company in Hyderabad`,
     description:
-      'Custom website development company in Hyderabad delivering fast React, Next.js, custom WordPress (300+ builds), Shopify stores, and enterprise web portals.',
+      'Custom website development company in Hyderabad delivering fast React, Next.js, custom WordPress, Shopify stores, and enterprise web portals.',
   }),
   WEB_SERVICE_SCHEMA,
   faqSchema(WEB_HYD_FAQS),
@@ -102,7 +102,7 @@ const WebDevHyderabadPage = () => {
   useSEO({
     title: 'Website Development Company Hyderabad | Creativals',
     description:
-      'Website design and development services in Hyderabad by Creativals. 300+ WordPress builds, fast React sites, Shopify D2C stores & portals.',
+      'Website design and development services in Hyderabad by Creativals. Custom WordPress engineering, fast React sites, Shopify D2C stores & portals.',
     keywords:
       'website development company in hyderabad, website design and development services, web design company in hyderabad, wordpress development hyderabad, shopify development hyderabad, custom web development hyderabad',
     ogLocale: 'en_IN',
@@ -118,7 +118,7 @@ const WebDevHyderabadPage = () => {
           <Reveal immediate>
             <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '8px 16px', marginBottom: 30 })}>
               <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />
-              300+ WordPress Builds · Custom React &amp; Shopify · Hyderabad HQ
+              100+ Audited Sites · Custom WordPress, React &amp; Shopify · Hyderabad HQ
             </div>
           </Reveal>
           <Reveal immediate>
@@ -129,7 +129,7 @@ const WebDevHyderabadPage = () => {
           </Reveal>
           <Reveal immediate>
             <p className="cx-lead cx-lead-light" style={{ maxWidth: 680, marginBottom: 38 }}>
-              From our Kondapur engineering studio, we provide full-stack website design and development services across India and global markets — combining 300+ lightweight WordPress sites, custom React platforms, Shopify stores, and CRM-connected portals engineered to pass Core Web Vitals out of the box.
+              From our Kondapur engineering studio, we provide full-stack website design and development services across India and global markets — combining lightweight custom WordPress builds, React platforms, Shopify stores, and CRM-connected portals engineered to pass Core Web Vitals out of the box.
             </p>
           </Reveal>
           <Reveal immediate>

@@ -71,10 +71,10 @@ const AHMED_PILLARS = [
 ];
 
 const AHMED_METRICS = [
-  { value: '500M+', label: 'Organic & Ad Views Generated' },
-  { value: '3.5x', label: 'Average Client ROAS' },
-  { value: '80+', label: 'Active Funnels Managed' },
-  { value: 'Top 3', label: 'Local Search Rankings Earned' },
+  { value: '192+', label: 'Client Accounts Served' },
+  { value: 'GA4+CRM', label: 'Full Attribution Stack' },
+  { value: '22+', label: 'Industries Executed' },
+  { value: '7', label: 'Countries Reached' },
 ];
 
 const AHMED_LAWS = [
@@ -87,7 +87,7 @@ const AHMED_LAWS = [
 const AhmedProfilePage = () => {
   useSEO({
     title: 'Syed Ahmed | Head of Marketing & Growth at Creativals',
-    description: 'Meet Syed Ahmed, Head of Marketing & Growth at Creativals. Scaling performance ads, SEO rankings, and revenue acquisition engines for 160+ brands.',
+    description: 'Meet Syed Ahmed, Head of Marketing & Growth at Creativals. Building performance ads, technical SEO, and attribution engines for ambitious brands.',
     keywords: 'Syed Ahmed, Ahmed Creativals, Head of Marketing Creativals, growth marketer hyderabad, performance ads expert, SEO specialist hyderabad',
     schema: [
       {

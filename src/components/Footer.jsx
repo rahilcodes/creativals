@@ -64,7 +64,7 @@ const Footer = () => {
               We build systems that scale businesses — not just run ads. Strategy, tech, and creative, unified.
               Yes, we built this website too. <span style={{ color: '#FFD84D' }}>Notice how you're still reading?</span>
             </p>
-            <div style={mono({ fontSize: 12, letterSpacing: '.1em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 14 })}>160+ clients · 7 countries</div>
+            <div style={mono({ fontSize: 12, letterSpacing: '.1em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 14 })}>192+ clients · 7 countries</div>
             <Link to="/mohammed-rahil-azeez" className="cx-flink" style={mono({ fontSize: 11.5, letterSpacing: '.08em', textTransform: 'uppercase' })}>
               Led by Mohammed Rahil Azeez →
             </Link>

@@ -29,7 +29,7 @@ const HYD_SERVICES = [
   {
     to: '/services/wordpress-development',
     title: 'WordPress & Custom Web Development',
-    tag: '300+ BUILDS',
+    tag: 'CUSTOM WP + REACT',
     body: 'Fast, clean custom React/Next.js websites and page-builder-free Gutenberg WordPress engineering tailored for speed and conversions.',
   },
   {
@@ -70,7 +70,7 @@ const HYD_FAQS = [
   },
   {
     q: 'Can you build both the website and run ads/SEO under one roof?',
-    a: 'Yes. Having built 300+ WordPress sites alongside custom React, Shopify, and web portal systems, we handle design, development, speed hardening, SEO, paid ads, and CRM/WhatsApp automation together so campaigns and landing pages never bottleneck across disconnected vendors.',
+    a: 'Yes. Having engineered clean custom WordPress, React, Shopify, and web portal systems across 100+ audited websites, we handle design, development, speed hardening, SEO, paid ads, and CRM/WhatsApp automation together so campaigns and landing pages never bottleneck across disconnected vendors.',
   },
   {
     q: 'Does Creativals operate as a branding and social media marketing agency in Hyderabad?',
@@ -101,7 +101,7 @@ const HyderabadAgencyPage = () => {
         <div className="cx-wrap cx-section">
           <Reveal immediate>
             <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '8px 16px', marginBottom: 30 })}>
-              <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />Kondapur, Hyderabad HQ · Est. 2019 · 300+ WP Builds
+              <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />Kondapur, Hyderabad HQ · Est. 2019 · 100+ Audited Builds
             </div>
           </Reveal>
           <Reveal immediate>
@@ -199,10 +199,10 @@ const HyderabadAgencyPage = () => {
             </Reveal>
             <Reveal delay={120}>
               <div style={{ border: '2px solid rgba(255,216,77,.45)', borderRadius: 16, padding: '20px 24px', maxWidth: 420 }}>
-                <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: '#FFD84D', marginBottom: 6 })}>VERIFIED HYDERABAD OUTCOME</div>
-                <div style={{ fontWeight: 900, fontSize: 28, color: '#F4F2EC' }}>+92% Revenue Growth</div>
+                <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: '#FFD84D', marginBottom: 6 })}>VERIFIED HYDERABAD PORTFOLIO</div>
+                <div style={{ fontWeight: 900, fontSize: 28, color: '#F4F2EC' }}>Custom Web &amp; Direct Funnels</div>
                 <p style={{ margin: '6px 0 0', fontSize: 14, lineHeight: 1.55, color: 'rgba(244,242,236,.78)' }}>
-                  Hotel Sky International (Hyderabad) nearly doubled revenue in 6 months via direct booking campaigns and WhatsApp automation without raising ad spend.
+                  Engineered live production platforms across Hyderabad including Glampinn Valley, Hotel Sky International, CMR Group of Institutions, CurlVee, and NexHouz.
                 </p>
               </div>
             </Reveal>

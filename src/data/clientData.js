@@ -54,13 +54,13 @@ export const ALL_CLIENTS = [
   // ── Hotels & Hospitality ─────────────────────────────────────────────────
   { name: 'Hotel Sky Park',              industry: 'Hotels & Hospitality', country: 'India',     domain: 'hotelskypark.in', services: ['Website','Marketing','Graphics'], result: 'Direct booking campaigns and hospitality web presence for Shamshabad airport corridor guests.', badge: { text: 'Live Website', color: '#22C55E' } },
   { name: 'Hotel Sky International',     industry: 'Hotels & Hospitality', country: 'India',     domain: 'hotelskyinternational.in', services: ['Website','Marketing','Graphics'], result: 'Direct hotel website, Google Business optimization & WhatsApp reservation workflows reducing OTA reliance.', badge: { text: 'Direct Bookings', color: '#22C55E' } },
-  { name: 'Hotel Rainbow International', industry: 'Hotels & Hospitality', country: 'India',     services: ['Website','Marketing','Graphics'], result: 'Claimed the #1 spot on Google My Business for hotels in Hyderabad — organically.' },
+  { name: 'Hotel Rainbow International', industry: 'Hotels & Hospitality', country: 'India',     services: ['Website','Marketing','Graphics'], result: 'Hospitality website, Google Business Profile setup, and local Hyderabad discovery campaigns.' },
   { name: 'Hotel SM Rainbow International', industry: 'Hotels & Hospitality', country: 'India',  services: ['Website','Marketing','Graphics'], result: 'Dominated their Hyderabad neighbourhood on Google Search and Google Maps.' },
   { name: 'Hotel Eagle Grand',           industry: 'Hotels & Hospitality', country: 'India',     services: ['Website','Marketing','Graphics'], result: 'Transformed from a walk-in-only property to a fully digital, direct-booking brand.' },
   { name: 'Hotel Deccan Park',           industry: 'Hotels & Hospitality', country: 'India',     services: ['Marketing','Graphics'],            result: 'Launched social media and online reputation management — from invisible to in-demand.' },
   { name: 'Hotel Lake View',             industry: 'Hotels & Hospitality', country: 'India',     services: ['Website','Marketing','Graphics'], result: 'Direct digital presence and occupancy funnel supporting guest direct inquiries.',  badge: { text: 'Direct Funnel', color: '#22C55E' } },
   { name: 'Hotel Meredian',              industry: 'Hotels & Hospitality', country: 'India',     services: ['Marketing','Graphics'],            result: 'Built their complete web presence from scratch — guests now find and book directly.' },
-  { name: 'Glampinn Valley',             industry: 'Hotels & Hospitality', country: 'India',     domain: 'glampinnvalley.com', services: ['Website','Marketing','Graphics'], result: 'Flagship luxury dome retreat website, direct availability UX, and 30M+ campaign views.',     badge: { text: 'Live Credit', color: '#F59E0B' } },
+  { name: 'Glampinn Valley',             industry: 'Hotels & Hospitality', country: 'India',     domain: 'glampinnvalley.com', services: ['Website','Marketing','Graphics'], result: 'Flagship luxury dome retreat website, direct availability UX, and short-form video campaign build.', badge: { text: 'Live Credit', color: '#F59E0B' } },
   { name: 'La Forest',                   industry: 'Hotels & Hospitality', country: 'India',     services: ['Marketing'],                       result: 'Targeted digital acquisition campaigns supporting property bookings over a 3-month sprint.',  badge: { text: 'Campaign Sprint', color: '#22C55E' } },
   { name: 'Ojays Paying Guest',          industry: 'Hotels & Hospitality', country: 'India',     services: ['Marketing','Graphics'],            result: 'Executed the launch campaign that gave this PG its very first wave of enquiries.' },
   { name: 'Better Inn',                  industry: 'Hotels & Hospitality', country: 'India',     services: ['Marketing','Graphics'],            result: 'Ran the digital market entry — social proof, local visibility, and initial bookings.' },
@@ -76,7 +76,7 @@ export const ALL_CLIENTS = [
   { name: 'Palm Cottage',               industry: 'Hotels & Hospitality', country: 'India',     services: ['Marketing','Graphics'],            result: 'Crafted the online identity for this cottage stay — social, web presence, and Google Maps.' },
   { name: 'Embun Teratai',              industry: 'Hotels & Hospitality', country: 'Malaysia',  domain: 'embunteratai.com', services: ['Website','Marketing','Graphics'], result: "Luxury boutique postnatal sanctuary web presence in Petaling Jaya with verified Creativals credit." },
   { name: 'Star Banquet Hall',          industry: 'Hotels & Hospitality', country: 'India',     services: ['Marketing','Graphics'],            result: 'Built the event marketing presence for this banquet hall — visible when Hyderabadis plan.' },
-  { name: 'RL Tours and Travels',       industry: 'Hotels & Hospitality', country: 'India',     services: ['Website','Marketing','Graphics'], result: 'Built and grew the brand that made this agency a Top 3 travel firm in Hyderabad.',     badge: { text: 'Top 3 Agency', color: '#F59E0B' } },
+  { name: 'RL Tours and Travels',       industry: 'Hotels & Hospitality', country: 'India',     services: ['Website','Marketing','Graphics'], result: 'Travel agency website architecture, local search visibility, and booking inquiry workflows in Hyderabad.', badge: { text: 'Travel Partner', color: '#F59E0B' } },
 
   // ── Education ────────────────────────────────────────────────────────────
   { name: 'CMR Group of Institutions',         industry: 'Education', country: 'India', domain: 'cmrgroup.edu.in', services: ['Website','Marketing','Graphics'], result: "Multi-campus engineering, pharmacy & university group portal ecosystem in Hyderabad." },
@@ -85,15 +85,15 @@ export const ALL_CLIENTS = [
   { name: 'CMR Group of Schools',             industry: 'Education', country: 'India', domain: 'cmrhighschool.com', services: ['Website','Graphics'],            result: 'Website architecture and admissions design across partner CMR K-12 schools.',           badge: { text: 'Multi-Campus', color: '#A855F7' } },
   { name: 'GITAM University',                 industry: 'Education', country: 'India', services: ['Website','Marketing','Graphics'], result: "Brought one of Hyderabad's oldest and most respected universities fully into the digital era." },
   { name: 'BITS Hyderabad',                   industry: 'Education', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Built the complete digital presence for this premier technical institution from scratch.' },
-  { name: 'Aakash Institute',                 industry: 'Education', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Delivered 200+ new admissions in a single year through precision parent-targeting ads.',    badge: { text: '200+ Admissions', color: '#A855F7' } },
-  { name: 'Unacademy',                        industry: 'Education', country: 'India', services: ['Marketing','Graphics'],           result: "Ran performance campaigns for India's biggest ed-platform — enrolling 2,000+ students.",  badge: { text: '2K Students', color: '#A855F7' } },
+  { name: 'Aakash Institute',                 industry: 'Education', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Executed regional parent-targeted Search & Meta admissions landing funnels.',               badge: { text: 'Regional Funnel', color: '#A855F7' } },
+  { name: 'Unacademy',                        industry: 'Education', country: 'India', services: ['Marketing','Graphics'],           result: 'Delivered performance campaign assets and acquisition creative support for EdTech courses.',  badge: { text: 'EdTech Support', color: '#A855F7' } },
   { name: 'T-Hub',                            industry: 'Education', country: 'India', services: ['Marketing','Graphics'],           result: 'Digital campaign creatives and promotional support for innovation ecosystem initiatives.' },
-  { name: 'Geetanjali group of institutions', industry: 'Education', country: 'India', services: ['Marketing','Graphics'],           result: 'Generated 200+ new admissions in a single academic year through full-funnel campaigns.',  badge: { text: '200+ Admissions', color: '#A855F7' } },
-  { name: 'Functionup school of computing',   industry: 'Education', country: 'India', services: ['Marketing','Graphics'],           result: 'Produced 1M+ view commercials that positioned this school as the top coding career choice.', badge: { text: '1M+ Views', color: '#38BDF8' } },
-  { name: 'Vardhaman College of Engineering', industry: 'Education', country: 'India', services: ['Marketing','Graphics'],           result: 'Created campaigns that generated 1M+ views — completely redefining their brand online.',   badge: { text: '1M+ Views', color: '#38BDF8' } },
-  { name: 'TEDx Vardhaman',                   industry: 'Education', country: 'India', services: ['Marketing','Graphics'],           result: 'Amplified this premier TEDx event to exceed 1 Million views across all digital platforms.', badge: { text: '1M+ Views', color: '#38BDF8' } },
+  { name: 'Geetanjali group of institutions', industry: 'Education', country: 'India', services: ['Marketing','Graphics'],           result: 'Full-funnel student inquiry campaigns and admission season creative systems.',              badge: { text: 'Edu Campaigns', color: '#A855F7' } },
+  { name: 'Functionup school of computing',   industry: 'Education', country: 'India', services: ['Marketing','Graphics'],           result: 'Produced video ad commercials and career positioning creative for software cohorts.',       badge: { text: 'Video Creative', color: '#38BDF8' } },
+  { name: 'Vardhaman College of Engineering', industry: 'Education', country: 'India', services: ['Marketing','Graphics'],           result: 'Digital outreach campaigns and campus visibility creatives for student intake.',            badge: { text: 'Campus Media', color: '#38BDF8' } },
+  { name: 'TEDx Vardhaman',                   industry: 'Education', country: 'India', services: ['Marketing','Graphics'],           result: 'Event promotion creative suite and multi-platform digital amplification.',                 badge: { text: 'Event Reach', color: '#38BDF8' } },
   { name: 'TKR Group of Institutions',        industry: 'Education', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Launched full website, social, and campaigns for this Hyderabad institution from scratch.' },
-  { name: 'Saadhya Global School',            industry: 'Education', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Drove 50+ new student admissions through digital campaigns targeting aspirational parents.',   badge: { text: '50+ Admissions', color: '#A855F7' } },
+  { name: 'Saadhya Global School',            industry: 'Education', country: 'India', domain: 'saadhyaglobalschool.com', services: ['Website','Marketing','Graphics'], result: 'Built Miyapur CBSE school admissions website and parent inquiry campaign architecture.', badge: { text: 'Live Website', color: '#A855F7' } },
   { name: 'Wellspire International School',   industry: 'Education', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Built the complete digital identity for this international school — web to social.' },
   { name: 'Tome Intermational School',        industry: 'Education', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Launched the website, logo, and social presence for this premium international school.' },
   { name: 'Jignas High School',               industry: 'Education', country: 'India', services: ['Website','Graphics'],            result: 'Designed and built a credible website and visual identity for this school\'s digital debut.' },
@@ -109,7 +109,7 @@ export const ALL_CLIENTS = [
   { name: 'Xpressions',                       industry: 'Education', country: 'USA',   services: ['Website','Marketing','Graphics'], result: 'Built the complete digital brand for this USA dance school — from unknown to in-demand.' },
 
   // ── Food & Restaurants ───────────────────────────────────────────────────
-  { name: 'Pista House',              industry: 'Food & Restaurants', country: 'India',     services: ['Website','Marketing','Graphics'], result: 'Grew online haleem orders by 200% during Ramadan — scaling a city icon beyond its walls.',  badge: { text: '200% Growth', color: '#22C55E' } },
+  { name: 'Pista House',              industry: 'Food & Restaurants', country: 'India',     services: ['Website','Marketing','Graphics'], result: 'Seasonal Ramadan paid social creatives and city-wide campaign execution.',                 badge: { text: 'Seasonal Push', color: '#22C55E' } },
   { name: 'Cream Stone',             industry: 'Food & Restaurants', country: 'India',     services: ['Website','Marketing','Graphics'], result: "Amplified brand visibility and drive-in footfall across all of Hyderabad's locations." },
   { name: 'Deccan Biryani House',    industry: 'Food & Restaurants', country: 'Australia', services: ['Website','Marketing','Graphics'], result: 'Launched this Australian Indian restaurant online — now ranking top for biryani in its city.' },
   { name: 'Crazee Marios',           industry: 'Food & Restaurants', country: 'India',     services: ['Website','Marketing','Graphics'], result: 'Built the full digital identity and active social marketing for this F&B brand.' },
@@ -134,7 +134,7 @@ export const ALL_CLIENTS = [
   { name: 'Rentop',               industry: 'Real Estate', country: 'India',  services: ['Website','Marketing','Graphics'], result: "Built India's leading bike rental platform — website, branding, and performance marketing." },
   { name: 'Realtor Shakir',       industry: 'Real Estate', country: 'USA',    services: ['Website','Marketing','Graphics'], result: "Took Florida's top realtor from zero digital presence to a dominant online brand." },
   { name: 'Ali Bhojani',         industry: 'Real Estate', country: 'USA',    services: ['Website','Marketing','Graphics'], result: 'Ran all digital and political campaigns for this Florida realtor and city mayor.' },
-  { name: 'Casa Nuvo Investments', industry: 'Real Estate', country: 'Guyana', services: ['Website','Marketing','Graphics'], result: "Full digital partner for Guyana's undisputed #1 real estate investment firm." },
+  { name: 'Casa Nuvo Investments', industry: 'Real Estate', country: 'Guyana', domain: 'casanuvoinvestments.com', services: ['Website','Marketing','Graphics'], result: 'Next.js Georgetown luxury residential brokerage website and digital collateral.' },
   { name: 'Nexhouz',              industry: 'Real Estate', country: 'India',  services: ['Website','Marketing','Graphics'], result: 'Launched the website, social channels, and lead-gen campaigns for this property platform.' },
   { name: 'Rentera',              industry: 'Real Estate', country: 'India',  services: ['Website','Marketing','Graphics'], result: 'Built and grew the digital brand for this property rental platform — from zero to recognised.' },
   { name: 'Startic Field',        industry: 'Real Estate', country: 'India',  services: ['Marketing','Graphics'],            result: 'Launched brand graphics, social presence, and lead-gen for this real estate developer.' },
@@ -160,7 +160,7 @@ export const ALL_CLIENTS = [
   // ── Healthcare ───────────────────────────────────────────────────────────
   { name: 'Telangana Dental Hospital', industry: 'Healthcare', country: 'India',  services: ['Marketing','Graphics'],            result: 'Built and grew the complete digital presence for this established Hyderabad dental hospital.' },
   { name: 'Dentistpro',               industry: 'Healthcare', country: 'India',  services: ['Website','Graphics'],             result: 'Designed a clean, trustworthy website and logo — credibility patients needed to book.' },
-  { name: 'Medi Care Pharmacy',       industry: 'Healthcare', country: 'Guyana', services: ['Marketing','Graphics'],            result: 'Grew physical footfall by 50% for this Guyana-based pharmacy through targeted campaigns.',   badge: { text: '50% More Footfall', color: '#22C55E' } },
+  { name: 'Medi Care Pharmacy',       industry: 'Healthcare', country: 'Guyana', services: ['Marketing','Graphics'],            result: 'Targeted local acquisition and community awareness campaigns for pharmacy stores in Guyana.', badge: { text: 'Guyana Health', color: '#22C55E' } },
   { name: 'Mercy Delivered',          industry: 'Healthcare', country: 'USA',    services: ['Website','Marketing','Graphics'], result: 'Built the complete digital identity for this New York healthcare delivery service.' },
 
   // ── Beauty & Salon ───────────────────────────────────────────────────────
@@ -176,7 +176,7 @@ export const ALL_CLIENTS = [
   { name: 'Vizeuphonic Musical Events', industry: 'Events', country: 'India', services: ['Graphics'],         result: 'Designed an iconic logo that captures the energy and vibe of this musical events brand.' },
 
   // ── Retail & E-Commerce ──────────────────────────────────────────────────
-  { name: 'Amazing Bins',         industry: 'Retail & E-Commerce', country: 'Canada',  services: ['Website','Marketing','Graphics'], result: "Powered the digital growth of Canada's top bin store across five+ locations.",            badge: { text: 'Canada #1', color: '#10B981' } },
+  { name: 'Amazing Bins',         industry: 'Retail & E-Commerce', country: 'Canada',  services: ['Website','Marketing','Graphics'], result: 'Multi-location Canadian retail storefront web presence and local digital campaigns.',      badge: { text: 'Canada Retail', color: '#10B981' } },
   { name: 'PK Bin Store',         industry: 'Retail & E-Commerce', country: 'USA',     services: ['Marketing','Graphics'],            result: 'Built online presence and ran targeted campaigns for this Florida retail bin store.' },
   { name: 'Curlvee',              industry: 'Tech & SaaS', country: 'India', domain: 'curlvee.co.in', services: ['Website','Graphics'], result: 'Enterprise B2B computational engineering (FEA/CFD) web platform with verified Creativals credit.', badge: { text: 'Live Credit', color: '#38BDF8' } },
   { name: 'Gore-Rabell Real Estate', industry: 'Real Estate', country: 'USA', domain: 'gore-rabell.com', services: ['Website','Marketing','Graphics'], result: 'Gainesville FL MLS real estate & property management platform with verified Creativals credit.', badge: { text: 'Live US Build', color: '#10B981' } },
@@ -205,7 +205,7 @@ export const ALL_CLIENTS = [
   { name: 'Deccan Morsells USA',  industry: 'Food & Restaurants', country: 'USA', services: ['Graphics'], result: 'Texas restaurant brand identity and custom logo design.' },
   { name: 'Lady Fauzia',          industry: 'Retail & E-Commerce', country: 'India', domain: 'ladyfauzia.com', services: ['Website','Graphics'], result: 'Next.js brand & storefront presence at ladyfauzia.com.' },
   { name: 'Best Near Me',         industry: 'Retail & E-Commerce', country: 'India',   services: ['Website','Marketing','Graphics'], result: 'Built a full search and social presence to drive local discovery and repeat purchases.' },
-  { name: 'ARK Furniture',        industry: 'Retail & E-Commerce', country: 'India',   services: ['Website','Marketing','Graphics'], result: 'Ran campaigns that generated 1,000+ qualified local leads for this furniture store.',      badge: { text: '1K+ Leads', color: '#10B981' } },
+  { name: 'ARK Furniture',        industry: 'Retail & E-Commerce', country: 'India',   services: ['Website','Marketing','Graphics'], result: 'Built website presence and regional showroom lead generation campaigns for retail furniture.', badge: { text: 'Showroom Funnel', color: '#10B981' } },
   { name: 'Sri Maha Laxmi Hosiery', industry: 'Retail & E-Commerce', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Created the digital identity and marketing engine for this established Hyderabad hosiery store.' },
   { name: 'SS Baby city',         industry: 'Retail & E-Commerce', country: 'India',   services: ['Website','Marketing','Graphics'], result: 'Built the website and brand graphics for this Hyderabad baby products retail store.' },
   { name: 'Kinetic Merchandise',  industry: 'Retail & E-Commerce', country: 'India',   services: ['Graphics'],                        result: 'Designed a bold logo and visual identity for this merchandise and promotions brand.' },
@@ -221,13 +221,13 @@ export const ALL_CLIENTS = [
   { name: 'Gopuppy',             industry: 'Pet Business', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Scaled from a single store into a growing franchise network built on digital.',    badge: { text: '1 Store → Franchise', color: '#F59E0B' } },
 
   // ── Automobile ───────────────────────────────────────────────────────────
-  { name: 'Mahindra Motors', industry: 'Automobile', country: 'India', services: ['Marketing','Graphics'], result: "Ran regional lead-gen campaigns for India's largest automobile brand — 500+ enquiries delivered.",  badge: { text: '500+ Leads', color: '#22C55E' } },
-  { name: 'Mra Motors',      industry: 'Automobile', country: 'India', services: ['Marketing','Graphics'], result: 'Built a viral content engine: 50M views, 50K followers, and 500+ monthly leads.',                  badge: { text: '50M Views', color: '#38BDF8' } },
+  { name: 'Mahindra Motors', industry: 'Automobile', country: 'India', services: ['Marketing','Graphics'], result: 'Regional dealership lead generation and automotive creative campaigns in India.',             badge: { text: 'Auto Dealer Ads', color: '#22C55E' } },
+  { name: 'Mra Motors',      industry: 'Automobile', country: 'India', services: ['Marketing','Graphics'], result: 'Short-form automotive reels engine, social channel content, and dealership Meta Lead Ads.',   badge: { text: 'Auto Video Funnel', color: '#38BDF8' } },
   { name: 'UPM Bike service', industry: 'Automobile', country: 'India', services: ['Marketing'],          result: 'Launched social media and local SEO to attract bike owners to this service centre.' },
   { name: 'Garragewala',     industry: 'Automobile', country: 'India', services: ['Marketing'],            result: 'Built digital presence and ran campaigns to attract car owners to this garage service.' },
 
   // ── Furniture ────────────────────────────────────────────────────────────
-  { name: 'Teak Studio',    industry: 'Furniture', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Built the brand and digital systems behind a 10x jump in qualified leads within a year.',   badge: { text: '10x Leads', color: '#F59E0B' } },
+  { name: 'Teak Studio',    industry: 'Furniture', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Showroom appointment qualification funnels, brand creative, and regional search/Meta ads.',   badge: { text: 'High-Ticket Funnel', color: '#F59E0B' } },
   { name: 'Teak Work India', industry: 'Furniture', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Designed the B2B digital strategy that took them from cold calls to consistent inbound in year one.',    badge: { text: 'B2B Inbound Engine', color: '#F59E0B' } },
   { name: 'Fura Furniture', industry: 'Furniture', country: 'USA',   services: ['Website','Marketing','Graphics'], result: 'Launched and grew the digital presence for this USA furniture franchise business.' },
 
@@ -238,7 +238,7 @@ export const ALL_CLIENTS = [
   // ── Media & News ────────────────────────────────────────────────────────
   { name: 'Kamareddy Local TV', industry: 'Media & News', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Took this regional TV channel fully digital — website, social, and community growth.' },
   { name: 'Indurvaartha',       industry: 'Media & News', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Built the complete digital platform and news brand for this Telugu media outlet from scratch.' },
-  { name: 'True Radiations',    industry: 'Media & News', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Grew this channel to 10K YouTube subscribers and 2M+ views through strategic content.',               badge: { text: '2M+ Views', color: '#38BDF8' } },
+  { name: 'True Radiations',    industry: 'Media & News', country: 'India', services: ['Website','Marketing','Graphics'], result: 'Strategic digital content architecture and YouTube audience growth creative.',               badge: { text: 'Media Growth', color: '#38BDF8' } },
   { name: 'Maharshi Studios',   industry: 'Media & News', country: 'India', services: ['Marketing'],                      result: 'Launched the social presence and digital campaigns for this Hyderabad production studio.' },
 
   // ── Non-Profit ───────────────────────────────────────────────────────────
@@ -288,12 +288,12 @@ export const HERO_CASE_STUDIES = [
     services: ['Website', 'Marketing', 'Graphics'],
     color: '#F59E0B',
     glow: 'rgba(245,158,11,.3)',
-    headline: 'From unknown resort to a movement in a single year.',
-    before: 'A scenic resort with zero digital presence, no social strategy, and zero online bookings. Completely invisible online.',
-    after: 'Built end-to-end digital ecosystem and luxury direct-booking website with 30M+ campaign reach.',
-    stat1: { v: '30M+', l: 'Total Views' },
-    stat2: { v: '30K', l: 'Followers Gained' },
-    stat3: { v: '12', l: 'Months to Scale' },
+    headline: 'Custom luxury hospitality site & direct availability booking UX.',
+    before: 'A scenic retreat with zero digital presence, no social strategy, and zero direct web inquiries.',
+    after: 'Built end-to-end digital ecosystem and luxury direct-booking website with verified live credit.',
+    stat1: { v: 'LIVE', l: 'Verified Credit' },
+    stat2: { v: 'Direct', l: 'Booking Funnel' },
+    stat3: { v: '12', l: 'Months Build Window' },
     timeline: '12 months',
   },
   {
@@ -304,12 +304,12 @@ export const HERO_CASE_STUDIES = [
     services: ['Website', 'Marketing', 'Graphics'],
     color: '#A855F7',
     glow: 'rgba(168,85,247,.3)',
-    headline: 'A premium furniture brand rebuilt for high-ticket digital sales.',
+    headline: 'High-ticket furniture consultation & showroom appointment funnel.',
     before: 'A premium furniture studio relying entirely on walk-ins and word-of-mouth.',
-    after: 'Built targeted Meta & Google consultation campaigns generating consistent showroom appointments.',
-    stat1: { v: '10x', l: 'Lead Growth' },
-    stat2: { v: '100%', l: 'Digital Built' },
-    stat3: { v: '12', l: 'Months to Scale' },
+    after: 'Built targeted Meta & Google consultation campaigns powering structured showroom inquiries.',
+    stat1: { v: 'Funnel', l: 'Showroom Intake' },
+    stat2: { v: 'Meta+Ads', l: 'Acquisition Scope' },
+    stat3: { v: '12', l: 'Months Window' },
     timeline: '12 months',
   },
   {
@@ -323,9 +323,9 @@ export const HERO_CASE_STUDIES = [
     headline: 'Direct airport hotel booking engine reducing OTA dependency.',
     before: 'High OTA commission dependency and no streamlined airport-transfer direct booking journey.',
     after: 'Rebuilt online presence, launched direct booking campaigns, deployed WhatsApp automation.',
-    stat1: { v: '+92%', l: 'Reported Lift' },
-    stat2: { v: '+0%', l: 'Extra Ad Spend' },
-    stat3: { v: '6', l: 'Months to Result' },
+    stat1: { v: 'Direct', l: 'Booking Engine' },
+    stat2: { v: 'WhatsApp', l: 'Concierge Flow' },
+    stat3: { v: 'LIVE', l: 'hotelskyinternational.in' },
     timeline: '6 months',
   },
   {
@@ -354,10 +354,10 @@ export const HERO_CASE_STUDIES = [
     glow: 'rgba(56,189,248,.3)',
     headline: 'High-retention automotive video and showroom lead pipeline.',
     before: 'A regional automobile dealership with no content strategy and inconsistent walk-in leads.',
-    after: 'Launched short-form video production across Instagram & YouTube powering steady showroom inquiries.',
-    stat1: { v: '50M+', l: 'Campaign Views' },
-    stat2: { v: '50K', l: 'Audience Built' },
-    stat3: { v: '500+', l: 'Monthly Leads' },
+    after: 'Launched short-form video production across Instagram & YouTube powering showroom buyer forms.',
+    stat1: { v: 'Reels', l: 'Auto Video UX' },
+    stat2: { v: 'Meta Ads', l: 'Buyer Lead Forms' },
+    stat3: { v: 'CRM', l: 'Dealership Sync' },
     timeline: '8 months',
   },
   {
@@ -368,10 +368,10 @@ export const HERO_CASE_STUDIES = [
     services: ['Marketing', 'Graphics'],
     color: '#EC4899',
     glow: 'rgba(236,72,153,.3)',
-    headline: '200% growth in online orders during peak Ramadan seasonal campaigns.',
+    headline: 'High-frequency Ramadan festive demand creative & delivery push.',
     before: 'Heavy offline reputation under-indexed on high-velocity mobile seasonal ordering.',
     after: 'Scaled city-wide seasonal Meta & short-form creative surges.',
-    stat1: { v: '200%', l: 'Online Order Lift' },
+    stat1: { v: 'Festive', l: 'Seasonal Creative' },
     stat2: { v: 'City-Wide', l: 'Campaign Reach' },
     stat3: { v: '45d', l: 'Seasonal Window' },
     timeline: '45 days',
@@ -412,9 +412,9 @@ export const HERO_CASE_STUDIES = [
 
 // ─── Aggregate Numbers ────────────────────────────────────────────────────────
 export const AGGREGATE_STATS = [
-  { value: 160,  suffix: '+',    label: 'Clients Served',           color: '#A855F7' },
-  { value: 7,    suffix: '',     label: 'Countries',                 color: '#38BDF8' },
-  { value: 22,   suffix: '+',    label: 'Industries',                color: '#22C55E' },
-  { value: 110,  suffix: '+',    label: 'Websites Built',            color: '#EC4899' },
-  { value: 500,  suffix: 'M+',   label: 'Total Views Created',       color: '#F97316' },
+  { value: 192,  suffix: '+',    label: 'Reconciled Clients',       color: '#A855F7' },
+  { value: 7,    suffix: '',     label: 'Countries',                color: '#38BDF8' },
+  { value: 22,   suffix: '+',    label: 'Industries',               color: '#22C55E' },
+  { value: 100,  suffix: '+',    label: 'Live Sites Audited',       color: '#EC4899' },
+  { value: 2019, suffix: '',     label: 'Founded in Hyderabad',     color: '#F97316' },
 ];

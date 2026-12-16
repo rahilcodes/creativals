@@ -121,11 +121,11 @@ const ServicePageTemplate = ({ service }) => {
       {/* ── 02 METRICS + INDUSTRY PROOF — yellow ──────────────── */}
       <section style={{ background: '#FFD84D', color: '#17151A', borderTop: '4px solid #17151A', borderBottom: '4px solid #17151A' }}>
         <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="The numbers" yellow /></Reveal>
+          <Reveal><SecNum n="02" label="Execution standards" yellow /></Reveal>
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 56 }}>
-              {`${service.title} benchmarks`}<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>and sector impact.</span>
+              {`${service.title} architecture`}<br />
+              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>standards &amp; sector fit.</span>
             </h2>
           </Reveal>
           <div className="cx-grid3" style={{ marginBottom: 64 }}>
@@ -141,7 +141,7 @@ const ServicePageTemplate = ({ service }) => {
           <div className={service.caseStudies.length > 0 ? 'cx-grid2' : undefined} style={{ gap: 26 }}>
             <Reveal>
               <div style={{ border: '2px solid #17151A', borderRadius: 18, padding: '28px 26px', background: '#FFF8E0', height: '100%', boxSizing: 'border-box' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', marginBottom: 20, opacity: .7 })}>Industry proof</div>
+                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', marginBottom: 20, opacity: .7 })}>Sector application</div>
                 {service.industries.map((ind, i) => (
                   <div key={ind.name} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 16, padding: '13px 0', borderTop: i > 0 ? '1px solid rgba(23,21,26,.18)' : 'none' }}>
                     <span style={{ fontWeight: 800, fontSize: 16 }}>{ind.name}</span>
@@ -154,7 +154,7 @@ const ServicePageTemplate = ({ service }) => {
             {service.caseStudies.length > 0 && (
               <Reveal delay={100}>
                 <div style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 18, padding: '28px 26px', height: '100%', boxSizing: 'border-box' }}>
-                  <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', marginBottom: 20, color: '#FFD84D' })}>Real results</div>
+                  <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', marginBottom: 20, color: '#FFD84D' })}>Verified case scope</div>
                   {service.caseStudies.map((cs, i) => (
                     <div key={cs.client} style={{ padding: '14px 0', borderTop: i > 0 ? '1px solid rgba(244,242,236,.2)' : 'none' }}>
                       <div style={{ fontWeight: 800, fontSize: 17, marginBottom: 8 }}>{cs.client}</div>

@@ -14,7 +14,7 @@ export const HOME_FAQS = [
   },
   {
     q: 'Do I need an existing website?',
-    a: "No. Our engineering team builds conversion-ready landing pages as well as full custom React, Next.js, Shopify, and WordPress websites (with 300+ custom WordPress builds delivered). If you already have a website, we audit Core Web Vitals, technical SEO, and mobile conversion bottlenecks first so you only rebuild what will actually increase enquiries.",
+    a: "No. Our engineering team builds conversion-ready landing pages as well as full custom React, Next.js, Shopify, and WordPress websites (with 100+ verified production sites audited across industries). If you already have a website, we audit Core Web Vitals, technical SEO, and mobile conversion bottlenecks first so you only rebuild what will actually increase enquiries.",
   },
   {
     q: 'Am I locked into a long contract?',
