@@ -57,4 +57,8 @@ ErrorDocument 404 /404.html
   <FilesMatch "\.(xml|txt)$">
     Header set Cache-Control "public, max-age=3600"
   </FilesMatch>
+  <FilesMatch "\.php$">
+    Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+    Header set X-Robots-Tag "noindex, nofollow"
+  </FilesMatch>
 </IfModule>

@@ -40,8 +40,8 @@ export function getAttribution() {
 }
 
 /**
- * Persist lead payload reliably in local backup queue + dispatch to CRM webhook when configured.
- * Ensures leads are never silently dropped even if a user closes WhatsApp before clicking send.
+ * Submit lead reliably to the first-party Hostinger PHP email & server-backup endpoint (/api/enquiry.php),
+ * while also saving a local browser backup copy (and forwarding to an optional future CRM webhook if configured).
  */
 export async function submitLeadToPipeline({
   source = 'website_form',
@@ -54,6 +54,7 @@ export async function submitLeadToPipeline({
   scope = '',
   budget = '',
   notes = '',
+  hp_website = '',
 }) {
   const attribution = getAttribution();
   const payload = {
@@ -73,18 +74,46 @@ export async function submitLeadToPipeline({
     submitted_at: new Date().toISOString(),
   };
 
-  if (typeof window !== 'undefined') {
+  // Primary direct server delivery (/api/enquiry.php -> hello@creativals.com + private server backup)
+  let serverDelivered = false;
+  let emailDispatched = false;
+  let storedOnServer = false;
+  let serverError = '';
+
+  const endpoint = CHANNELS.enquiryEndpoint || '/api/enquiry.php';
+  if (typeof fetch !== 'undefined') {
+    const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const tid = controller ? setTimeout(() => controller.abort(), 8000) : null;
     try {
-      const queue = JSON.parse(localStorage.getItem(LEAD_QUEUE_KEY) || '[]');
-      queue.unshift(payload);
-      localStorage.setItem(LEAD_QUEUE_KEY, JSON.stringify(queue.slice(0, 20)));
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...payload, hp_website }),
+        keepalive: true,
+        signal: controller ? controller.signal : undefined,
+      });
+      let data = null;
+      try {
+        data = await res.json();
+      } catch {
+        data = null;
+      }
+      if (res.ok && data?.ok) {
+        serverDelivered = true;
+        emailDispatched = Boolean(data.emailDispatched);
+        storedOnServer = Boolean(data.storedOnServer);
+      } else {
+        serverError = data?.message || `Server returned status ${res.status}.`;
+      }
     } catch {
-      /* storage unavailable */
+      serverError = 'Could not reach server email endpoint.';
+    } finally {
+      if (tid) clearTimeout(tid);
     }
   }
 
   let webhookDelivered = false;
-  if (CHANNELS.crmWebhookUrl) {
+  if (CHANNELS.crmWebhookUrl && typeof fetch !== 'undefined') {
     try {
       const res = await fetch(CHANNELS.crmWebhookUrl, {
         method: 'POST',
@@ -98,8 +127,23 @@ export async function submitLeadToPipeline({
     }
   }
 
+  if (typeof window !== 'undefined') {
+    try {
+      const record = { ...payload, serverDelivered, emailDispatched, storedOnServer };
+      const queue = JSON.parse(localStorage.getItem(LEAD_QUEUE_KEY) || '[]');
+      queue.unshift(record);
+      localStorage.setItem(LEAD_QUEUE_KEY, JSON.stringify(queue.slice(0, 20)));
+    } catch {
+      /* storage unavailable */
+    }
+  }
+
   return {
     payload,
+    serverDelivered,
+    emailDispatched,
+    storedOnServer,
+    serverError,
     webhookConfigured: Boolean(CHANNELS.crmWebhookUrl),
     webhookDelivered,
     desk: DESKS[market] || DESKS.india,

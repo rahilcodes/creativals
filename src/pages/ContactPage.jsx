@@ -48,7 +48,7 @@ const ContactPage = () => {
   const { hash } = useLocation();
   const isHydrated = useSyncExternalStore(subscribeEmpty, getClientTrue, getServerFalse);
   const [marketOverride, setMarketOverride] = useState(null);
-  const [form, setForm] = useState({ name: '', business: '', email: '', phone: '', msg: null });
+  const [form, setForm] = useState({ name: '', business: '', email: '', phone: '', msg: null, hpWebsite: '' });
   const [errors, setErrors] = useState({});
   const [submission, setSubmission] = useState(null);
   const [submitting, setSubmitting] = useState(false);
@@ -131,12 +131,15 @@ const ContactPage = () => {
       market,
       scope: prefillTopic || 'General Growth Diagnostic',
       notes: displayMsg,
+      hp_website: form.hpWebsite,
     });
     trackEvent('generate_lead', {
       location: 'contact_page',
       business: form.business.trim(),
       market,
       topic: prefillTopic || 'general',
+      email_dispatched: result.emailDispatched,
+      server_delivered: result.serverDelivered,
       webhook_delivered: result.webhookDelivered,
     });
     trackEvent('lead_form_submit', { location: 'contact_page', business: form.business.trim(), market, topic: prefillTopic || 'general' });
@@ -265,48 +268,77 @@ const ContactPage = () => {
                     <label className="cx-label" htmlFor="ct-msg">What do you want to achieve? (Optional)</label>
                     <textarea id="ct-msg" className="cx-input" rows={3} value={displayMsg} onChange={setField('msg')} placeholder="Website redesign, technical SEO/GEO, Google Ads, n8n/CRM automation..." style={{ resize: 'vertical' }} />
                   </div>
+                  <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, overflow: 'hidden' }}>
+                    <label htmlFor="ct-hp-web">Company Website Mirror</label>
+                    <input id="ct-hp-web" type="text" name="hp_website" tabIndex={-1} autoComplete="off" value={form.hpWebsite} onChange={setField('hpWebsite')} />
+                  </div>
                   <button type="submit" disabled={submitting} className="cx-btn cx-btn-lg cx-btn-yellow" style={{ width: '100%' }}>
-                    {submitting ? 'Saving Your Request…' : 'Save Scope & Continue to Booking →'}
+                    {submitting ? 'Sending to hello@creativals.com…' : 'Send Scope to Creativals →'}
                   </button>
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
                     <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="contact_form_calendly" className="cx-btn cx-btn-sm cx-btn-outline-ink" style={{ padding: '12px 10px', fontSize: 11 }}>
                       Book 30-Min Call →
                     </a>
-                    <a href={mailtoBrief} data-track-location="contact_form_email" className="cx-btn cx-btn-sm cx-btn-outline-ink" style={{ padding: '12px 10px', fontSize: 11 }}>
-                      Email Brief Directly →
+                    <a href={waLink(`Hi Creativals! Website/Business: ${form.business || '[URL]'}`, targetWa)} target="_blank" rel="noreferrer" data-track-location="contact_form_wa" className="cx-btn cx-btn-sm cx-btn-outline-ink" style={{ padding: '12px 10px', fontSize: 11 }}>
+                      Chat on WhatsApp →
                     </a>
                   </div>
                 </>
               ) : (
-                <div role="status" style={{ display: 'flex', flexDirection: 'column', gap: 14, background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '22px' }}>
+                <div
+                  role={submission.serverDelivered ? 'status' : 'alert'}
+                  style={{ display: 'flex', flexDirection: 'column', gap: 14, background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '22px' }}
+                >
                   <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                    <span style={{ width: 10, height: 10, borderRadius: '50%', background: '#3DDC84', flex: 'none' }} />
-                    <span style={mono({ fontSize: 12, letterSpacing: '.06em', color: '#3DDC84' })}>
-                      {`STEP 2 / 2 · REQUEST LOGGED (${submission.payload.id.toUpperCase()})`}
+                    <span style={{ width: 10, height: 10, borderRadius: '50%', background: submission.serverDelivered ? '#3DDC84' : '#FFD84D', flex: 'none' }} />
+                    <span style={mono({ fontSize: 12, letterSpacing: '.06em', color: submission.serverDelivered ? '#3DDC84' : '#FFD84D' })}>
+                      {submission.emailDispatched
+                        ? `STEP 2 / 2 · ENQUIRY SENT TO HELLO@CREATIVALS.COM (${submission.payload.id.toUpperCase()})`
+                        : submission.serverDelivered
+                          ? `STEP 2 / 2 · ENQUIRY LOGGED ON SERVER (${submission.payload.id.toUpperCase()})`
+                          : `ACTION NEEDED · SEND VIA WHATSAPP OR EMAIL (${submission.payload.id.toUpperCase()})`}
                     </span>
                   </div>
                   <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: 'rgba(244,242,236,.88)' }}>
-                    Your brief for <strong style={{ color: '#FFD84D' }}>{form.business}</strong> is recorded. Pick your preferred next step below:
+                    {submission.emailDispatched
+                      ? <>We received your enquiry for <strong style={{ color: '#FFD84D' }}>{form.business}</strong> directly at <strong style={{ color: '#FFD84D' }}>{CONTACT_EMAIL}</strong>. Need an immediate slot? Pick an instant option below:</>
+                      : submission.serverDelivered
+                        ? <>Your brief for <strong style={{ color: '#FFD84D' }}>{form.business}</strong> is recorded securely on our server desk. For priority scheduling, continue below:</>
+                        : <>Automatic email delivery is unavailable from this connection right now (your draft for <strong style={{ color: '#FFD84D' }}>{form.business}</strong> is saved on this device). Click <strong>Send on Regional WhatsApp</strong> or <strong>Send Copy via Email</strong> below so our team receives it immediately.</>}
                   </p>
-                  <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="contact_step2_calendly" className="cx-btn cx-btn-lg cx-btn-yellow" style={{ width: '100%' }}>
-                    Book Instant 30-Min Strategy Call →
-                  </a>
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
-                    <a href={waLink(`Hi Creativals! Ref ${submission.payload.id}\nBusiness: ${form.business}\nEmail: ${form.email}\n${displayMsg}`, targetWa)} target="_blank" rel="noreferrer" data-track-location="contact_step2_wa" className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '12px 10px', fontSize: 11 }}>
-                      Chat on Regional WhatsApp →
+                  {submission.serverDelivered ? (
+                    <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="contact_step2_calendly" className="cx-btn cx-btn-lg cx-btn-yellow" style={{ width: '100%' }}>
+                      Book Instant 30-Min Strategy Call →
                     </a>
+                  ) : (
+                    <a href={waLink(`Hi Creativals! Ref ${submission.payload.id}\nName: ${form.name}\nBusiness: ${form.business}\nEmail: ${form.email}\nPhone: ${form.phone || 'N/A'}\nGoal: ${displayMsg}`, targetWa)} target="_blank" rel="noreferrer" data-track-location="contact_step2_wa_primary" className="cx-btn cx-btn-lg cx-btn-yellow" style={{ width: '100%' }}>
+                      Send Now on Regional WhatsApp →
+                    </a>
+                  )}
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+                    {submission.serverDelivered ? (
+                      <a href={waLink(`Hi Creativals! Ref ${submission.payload.id}\nName: ${form.name}\nBusiness: ${form.business}\nEmail: ${form.email}\n${displayMsg}`, targetWa)} target="_blank" rel="noreferrer" data-track-location="contact_step2_wa" className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '12px 10px', fontSize: 11 }}>
+                        Chat on Regional WhatsApp →
+                      </a>
+                    ) : (
+                      <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="contact_step2_calendly" className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '12px 10px', fontSize: 11 }}>
+                        Book 30-Min Call →
+                      </a>
+                    )}
                     <a href={mailtoBrief} data-track-location="contact_step2_email" className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '12px 10px', fontSize: 11 }}>
                       Send Copy via Email →
                     </a>
                   </div>
-                  {!submission.webhookDelivered && (
-                    <div style={mono({ fontSize: 10.5, color: 'rgba(244,242,236,.74)', borderTop: '1px solid rgba(244,242,236,.15)', paddingTop: 10, lineHeight: 1.55 })}>
-                      Brief formatted &amp; logged in this session. Select Book Instant 30-Min Strategy Call, Chat on Regional WhatsApp, or Send Copy via Email above so our specialists see your scope right away.
-                    </div>
-                  )}
-                  <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12, alignSelf: 'flex-start' }}>
-                    ← Edit details or submit another site
-                  </button>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
+                    <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
+                      ← Edit details or submit another site
+                    </button>
+                    {!submission.serverDelivered && (
+                      <button type="submit" disabled={submitting} style={{ background: 'none', border: 'none', color: '#3DDC84', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
+                        Retry Auto-Send ↻
+                      </button>
+                    )}
+                  </div>
                 </div>
               )}
             </form>

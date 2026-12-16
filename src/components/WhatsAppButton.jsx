@@ -7,7 +7,7 @@ import { DESKS } from '../config/organization';
 const DOCK_WA_MSG = 'Hi! I want a free Growth Audit for my business.';
 const ACTIONS = [
   { id: 'book', Icon: Calendar, label: 'Book a 30-Min Strategy Call', sub: 'Instant US/Global & IN calendar', href: CALENDLY_URL },
-  { id: 'brief', Icon: FileText, label: 'Request Written Audit Scope', sub: '2-step brief · Save to CRM', to: '/contact#audit-form' },
+  { id: 'brief', Icon: FileText, label: 'Request Written Audit Scope', sub: 'Instant email to hello@creativals.com', to: '/contact#audit-form' },
   { id: 'wa-us', Icon: MessageCircle, label: 'WhatsApp USA / Global Desk', sub: DESKS.usa.phoneDisplay, href: waLink(DOCK_WA_MSG, WA_USA) },
   { id: 'wa-in', Icon: MessageCircle, label: 'WhatsApp India HQ Desk', sub: DESKS.india.phoneDisplay, href: waLink(DOCK_WA_MSG, WA_INDIA) },
 ];

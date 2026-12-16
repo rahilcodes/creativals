@@ -43,6 +43,7 @@ const QuickAuditBox = ({
     email: '',
     phone: '',
     goal: initialGoal,
+    hpWebsite: '',
   });
   const [errors, setErrors] = useState({});
   const [submission, setSubmission] = useState(null);
@@ -87,11 +88,14 @@ const QuickAuditBox = ({
       website: form.siteOrBrand,
       market,
       scope: form.goal,
+      hp_website: form.hpWebsite,
     });
     trackEvent('generate_lead', {
       location: source,
       goal: form.goal,
       market,
+      email_dispatched: result.emailDispatched,
+      server_delivered: result.serverDelivered,
       webhook_delivered: result.webhookDelivered,
       page_path: typeof window !== 'undefined' ? window.location.pathname : '/',
     });
@@ -186,40 +190,66 @@ const QuickAuditBox = ({
             </div>
           </div>
 
+          <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, overflow: 'hidden' }}>
+            <label htmlFor={`${uid}-hp-web`}>Website Mirror</label>
+            <input id={`${uid}-hp-web`} type="text" name="hp_website" tabIndex={-1} autoComplete="off" value={form.hpWebsite} onChange={setField('hpWebsite')} />
+          </div>
           <button type="submit" disabled={submitting} className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
-            {submitting ? 'Saving Audit Brief…' : 'Save Scope & Unlock Calendar →'}
+            {submitting ? 'Sending to hello@creativals.com…' : 'Send Audit Request →'}
           </button>
         </>
       ) : (
-        <div role="status" style={{ display: 'flex', flexDirection: 'column', gap: 12, background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '18px' }}>
+        <div role={submission.serverDelivered ? 'status' : 'alert'} style={{ display: 'flex', flexDirection: 'column', gap: 12, background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '18px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <span style={{ width: 9, height: 9, borderRadius: '50%', background: '#3DDC84', flex: 'none' }} />
-            <span style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: '#3DDC84' })}>
-              {`BRIEF LOGGED (${submission.payload.id.toUpperCase()})`}
+            <span style={{ width: 9, height: 9, borderRadius: '50%', background: submission.serverDelivered ? '#3DDC84' : '#FFD84D', flex: 'none' }} />
+            <span style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: submission.serverDelivered ? '#3DDC84' : '#FFD84D' })}>
+              {submission.emailDispatched
+                ? `SENT TO HELLO@CREATIVALS.COM (${submission.payload.id.toUpperCase()})`
+                : submission.serverDelivered
+                  ? `ENQUIRY RECEIVED ON SERVER (${submission.payload.id.toUpperCase()})`
+                  : `SEND VIA WHATSAPP OR EMAIL (${submission.payload.id.toUpperCase()})`}
             </span>
           </div>
           <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55, color: 'rgba(244,242,236,.85)' }}>
-            Choose how you prefer to connect next — book your 30-min call directly, send via email, or launch WhatsApp:
+            {submission.emailDispatched
+              ? `We received your ${form.goal} brief at ${CONTACT_EMAIL}. Book a live call or ping our desk on WhatsApp anytime:`
+              : submission.serverDelivered
+                ? `Your ${form.goal} request is recorded cleanly on our server desk. Pick an option below for faster scheduling:`
+                : 'Automatic server email could not be reached from this connection (your brief is saved on this device). Tap Send via WhatsApp or Email below so our team receives it right away:'}
           </p>
-          <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_calendly`} className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
-            Book 30-Min Strategy Call Now →
-          </a>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
-            <a href={waLink(summaryLines.filter(Boolean).join('\n'), deskWaUrl)} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_wa`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 11 }}>
-              WhatsApp Desk →
+          {submission.serverDelivered ? (
+            <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_calendly`} className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
+              Book 30-Min Strategy Call Now →
             </a>
+          ) : (
+            <a href={waLink(summaryLines.filter(Boolean).join('\n'), deskWaUrl)} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_wa_primary`} className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
+              Send Audit Request on WhatsApp →
+            </a>
+          )}
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+            {submission.serverDelivered ? (
+              <a href={waLink(summaryLines.filter(Boolean).join('\n'), deskWaUrl)} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_wa`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 11 }}>
+                WhatsApp Desk →
+              </a>
+            ) : (
+              <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_calendly`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 11 }}>
+                Book 30-Min Call →
+              </a>
+            )}
             <a href={mailtoHref} data-track-location={`${source}:step2_email`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 11 }}>
               Send Email Brief →
             </a>
           </div>
-          {!submission.webhookDelivered && (
-            <div style={mono({ fontSize: 10.5, color: 'rgba(244,242,236,.72)', borderTop: '1px solid rgba(244,242,236,.15)', paddingTop: 8, lineHeight: 1.5 })}>
-              Brief formatted &amp; saved cleanly. Select Book 30-Min Call, WhatsApp Desk, or Send Email Brief above so our team receives your request directly.
-            </div>
-          )}
-          <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12, alignSelf: 'flex-start' }}>
-            Edit brief details
-          </button>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+            <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
+              Edit brief details
+            </button>
+            {!submission.serverDelivered && (
+              <button type="submit" disabled={submitting} style={{ background: 'none', border: 'none', color: '#3DDC84', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
+                Retry Auto-Send ↻
+              </button>
+            )}
+          </div>
         </div>
       )}
 

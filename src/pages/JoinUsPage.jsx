@@ -39,9 +39,10 @@ const NOT_FOR_YOU = [
 
 const JoinUsPage = () => {
   const [selectedRole, setSelectedRole] = useState(ROLES[0].title);
-  const [form, setForm] = useState({ name: '', email: '', portfolioUrl: '', note: '' });
+  const [form, setForm] = useState({ name: '', email: '', portfolioUrl: '', note: '', hpWebsite: '' });
   const [errors, setErrors] = useState({});
-  const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submission, setSubmission] = useState(null);
 
   useSEO({
     title: 'Careers at Creativals | Engineering, SEO & Growth Roles',
@@ -51,7 +52,7 @@ const JoinUsPage = () => {
 
   const handleRolePick = (roleTitle) => {
     setSelectedRole(roleTitle);
-    setSubmitted(false);
+    setSubmission(null);
     document.getElementById('careers-apply')?.scrollIntoView({ behavior: 'smooth' });
   };
 
@@ -64,8 +65,9 @@ const JoinUsPage = () => {
     setErrors(nextErr);
     if (Object.keys(nextErr).length > 0) return;
 
+    setSubmitting(true);
     trackEvent('career_apply_submit', { role: selectedRole, funnel_type: 'careers' });
-    await submitLeadToPipeline({
+    const res = await submitLeadToPipeline({
       source: 'join_us_hr_form',
       leadType: 'careers_application',
       name: form.name,
@@ -73,8 +75,10 @@ const JoinUsPage = () => {
       website: form.portfolioUrl,
       scope: selectedRole,
       notes: form.note,
+      hp_website: form.hpWebsite,
     });
-    setSubmitted(true);
+    setSubmitting(false);
+    setSubmission(res);
   };
 
   const hrMailto = buildBriefMailto({
@@ -207,27 +211,43 @@ const JoinUsPage = () => {
               <label className="cx-label" htmlFor="hr-note">Best Project or Campaign Proof (2–3 sentences)</label>
               <textarea id="hr-note" className="cx-input" rows={3} value={form.note} onChange={(e) => setForm((f) => ({ ...f, note: e.target.value }))} placeholder="Link metrics, sites shipped, or workflow systems you personally built..." />
             </div>
-            <button type="submit" className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
-              Prepare HR Application →
+            <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, overflow: 'hidden' }}>
+              <label htmlFor="hr-hp-web">Company Website</label>
+              <input id="hr-hp-web" type="text" name="hp_website" tabIndex={-1} autoComplete="off" value={form.hpWebsite} onChange={(e) => setForm((f) => ({ ...f, hpWebsite: e.target.value }))} />
+            </div>
+            <button type="submit" disabled={submitting} className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
+              {submitting ? 'Sending Application…' : 'Submit HR Application →'}
             </button>
 
-            {submitted && (
-              <div role="status" style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 12, padding: '16px 18px', display: 'flex', flexDirection: 'column', gap: 10 }}>
-                <div style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: '#3DDC84' })}>
-                  APPLICATION LOGGED — CLICK BELOW TO EMAIL YOUR PROFILE TO OUR TALENT DESK.
+            {submission && (
+              <div role={submission.serverDelivered ? 'status' : 'alert'} style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 12, padding: '16px 18px', display: 'flex', flexDirection: 'column', gap: 10 }}>
+                <div style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: submission.serverDelivered ? '#3DDC84' : '#FFD84D' })}>
+                  {submission.emailDispatched
+                    ? `APPLICATION SENT TO ${CAREERS_EMAIL.toUpperCase()} (${submission.payload.id.toUpperCase()})`
+                    : submission.serverDelivered
+                      ? `APPLICATION LOGGED ON TALENT SERVER (${submission.payload.id.toUpperCase()})`
+                      : `COMPLETE EMAIL SEND TO ${CAREERS_EMAIL.toUpperCase()} (${submission.payload.id.toUpperCase()})`}
                 </div>
-                <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.5, color: 'rgba(244,242,236,.8)' }}>
-                  Your application brief is pre-filled and ready. Click below to transmit it directly to our hiring mailbox.
+                <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.5, color: 'rgba(244,242,236,.82)' }}>
+                  {submission.emailDispatched
+                    ? 'Your application was sent directly to our talent desk. Keep the email button below as an optional confirmation copy:'
+                    : 'Your application draft is logged cleanly. Click below to transmit a direct email copy straight to our hiring mailbox:'}
                 </p>
-                <a
-                  href={hrMailto}
-                  data-track-funnel="careers"
-                  data-track-location="join_us_hr_mailto"
-                  className="cx-btn cx-btn-sm cx-btn-yellow"
-                  style={{ alignSelf: 'flex-start' }}
-                >
-                  {`Send Application to ${CAREERS_EMAIL} →`}
-                </a>
+                <div style={{ display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' }}>
+                  <a
+                    href={hrMailto}
+                    data-track-funnel="careers"
+                    data-track-location="join_us_hr_mailto"
+                    className="cx-btn cx-btn-sm cx-btn-yellow"
+                  >
+                    {`Send Copy to ${CAREERS_EMAIL} →`}
+                  </a>
+                  {!submission.serverDelivered && (
+                    <button type="submit" disabled={submitting} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
+                      Retry Auto-Send ↻
+                    </button>
+                  )}
+                </div>
               </div>
             )}
           </form>

@@ -35,6 +35,7 @@ export const CHANNELS = {
   salesEmail: 'hello@creativals.com',
   careersEmail: 'hello@creativals.com',
   calendlyUrl: 'https://calendly.com/smmcreativals/30min',
+  enquiryEndpoint: '/api/enquiry.php',
   crmWebhookUrl: typeof import.meta !== 'undefined' && import.meta.env?.VITE_CRM_WEBHOOK_URL
     ? import.meta.env.VITE_CRM_WEBHOOK_URL
     : '',

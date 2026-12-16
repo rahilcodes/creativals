@@ -106,7 +106,7 @@ fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemapXML);
 // ── 5. Write robots.txt ──────────────────────────────────────────────────────
 fs.writeFileSync(
   path.join(publicDir, 'robots.txt'),
-  `User-agent: *\nAllow: /\n\nSitemap: ${BASE_URL}/sitemap.xml\n`
+  `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${BASE_URL}/sitemap.xml\n`
 );
 
 // ── 6. Report ────────────────────────────────────────────────────────────────
