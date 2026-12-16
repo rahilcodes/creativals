@@ -96,6 +96,32 @@ const Hero = () => {
             <div style={mono({ fontSize: 10.5, letterSpacing: '.08em', textAlign: 'center', marginTop: 10, color: 'rgba(244,242,236,.84)' })}>
               {activeTab.caption}
             </div>
+            <div style={{ display: 'flex', justifyContent: 'center', gap: 8, flexWrap: 'wrap', marginTop: 10 }}>
+              {[
+                { label: 'Glampinn Valley', to: '/case-studies/glampinn-valley' },
+                { label: 'CurlVee Labs', to: '/case-studies/curlvee' },
+                { label: 'Shield AU', to: '/case-studies/shield-lock-and-key' },
+                { label: 'Gore-Rabell US', to: '/case-studies/gore-rabell' },
+              ].map((b) => (
+                <Link
+                  key={b.to}
+                  to={b.to}
+                  style={mono({
+                    fontSize: 9.5,
+                    fontWeight: 700,
+                    letterSpacing: '.06em',
+                    color: '#FFD84D',
+                    background: 'rgba(23,21,26,.34)',
+                    border: '1px solid rgba(255,216,77,.35)',
+                    borderRadius: 999,
+                    padding: '4px 10px',
+                    textDecoration: 'none',
+                  })}
+                >
+                  {`${b.label} ↗`}
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
       </div>

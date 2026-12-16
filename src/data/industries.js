@@ -98,8 +98,8 @@ const industries = [
       { title: 'Coaching Institute Scaling', desc: 'Aggressive lead funnels for competitive exam batches using webinars and free tests.' },
     ],
     caseStudies: [
-      { client: 'Aakash Institute', before: 'Underperforming admissions', after: '200+ New Admissions', system: 'Geo-Targeted Meta Ads + Landing Pages' },
-      { client: 'GMR Group of Institutions', before: 'Fragmented digital presence', after: '3-Year Growth Partner', system: 'Full Digital Ecosystem' },
+      { client: 'Aakash Institute (Regional)', before: 'Underperforming branch admissions', after: '200+ Recorded Admissions', system: 'Geo-Targeted Meta Ads + Landing Pages' },
+      { client: 'CMR Group of Institutions', before: 'Fragmented multi-campus portals', after: '6+ Unified Campus Sites', system: 'Multi-Campus Web & SEO Ecosystem' },
     ],
     relatedServices: ['local-maps-gbp', 'search-engine-optimization', 'lead-generation-funnels', 'crm-management'],
     mechanism: 'Trust is the only currency in education. We use Direct Response Video to put your best faculty and campus on display, mixed with undeniable social proof (parent testimonials). This instantly creates an emotional desire to enroll before parents even visit.',

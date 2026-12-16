@@ -1,9 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { getRelatedServices } from '../data/allServices';
+import { getProjectsForIndustry } from '../data/caseStudies';
 import { Reveal, SecNum, waLink, CALENDLY_URL, mono } from '../components/ui/primitives';
 import DeepDiveSection from '../components/ui/DeepDiveSection';
-import { SeoGeoVisual, PaidAndCommerceVisual, AutomationFlowVisual } from '../components/visuals/ArchitectureVisuals';
+import { SeoGeoVisual, PaidAndCommerceVisual, AutomationFlowVisual, FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
 
 function pickIndustryVisual(slug) {
   if (['ecommerce-brands', 'hotels-resorts', 'restaurants'].includes(slug)) return PaidAndCommerceVisual;
@@ -20,6 +21,7 @@ const IndustryPageTemplate = ({ industry }) => {
   const relSec = hasDeepDive ? '06' : '05';
   const ctaSec = hasDeepDive ? (relatedServices.length > 0 ? '07' : '06') : (relatedServices.length > 0 ? '06' : '05');
   const HeroVisual = pickIndustryVisual(industry.slug);
+  const industryProjects = getProjectsForIndustry(industry.slug, 3);
 
   return (
     <div>
@@ -130,6 +132,15 @@ const IndustryPageTemplate = ({ industry }) => {
               </Reveal>
             ))}
           </div>
+          )}
+
+          {industryProjects.length > 0 && (
+            <div style={{ marginTop: 44 }}>
+              <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 16 })}>
+                {`Verified ${industry.title} Websites & Launches`}
+              </div>
+              <FeaturedProjectGrid items={industryProjects} columns={3} />
+            </div>
           )}
         </div>
       </section>

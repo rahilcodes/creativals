@@ -44,6 +44,8 @@ export const COUNTRY_HUBS = {
     ],
     localProofNote: 'Direct regional pages also active for Hyderabad Digital Marketing, Hyderabad SEO, and Web Development.',
     auditGoalDefault: 'Full-Stack Growth Retainer',
+    projectsHeading: 'Verified Live Indian Production Websites & Platforms',
+    featuredSlugs: ['glampinn-valley', 'cmr-group-institutions', 'learniz', 'curlvee', 'nexhouz', 'karthikeya-books'],
   },
   us: {
     code: 'us',
@@ -77,8 +79,10 @@ export const COUNTRY_HUBS = {
       { v: 'EST / PST', l: 'Daily Overlap Hours' },
       { v: 'USD $', l: 'Day-1 Code Ownership' },
     ],
-    localProofNote: 'Zero off-site WhatsApp friction — US teams book directly via Calendly and collaborate in Slack, Notion, or Linear.',
+    localProofNote: 'Remote global delivery engineered from our India HQ with dedicated EST/PST overlap, Calendly booking, and US client experience spanning real estate, specialty retail, pet services, and custom web apps.',
     auditGoalDefault: 'Custom Website / Web App Build',
+    projectsHeading: 'Verified US & North American Client Builds',
+    featuredSlugs: ['gore-rabell', 'realtor-shakir', 'brewed-roots-coffee', 'dyanas-mobile-pet', 'rawdah-express', 'quick-cell-repairs'],
   },
   ae: {
     code: 'ae',
@@ -112,7 +116,9 @@ export const COUNTRY_HUBS = {
       { v: 'WhatsApp', l: 'Native GCC Automation' },
       { v: 'AED / $', l: 'Flexible Billing' },
     ],
-    localProofNote: 'Designed for fast Dubai execution: WhatsApp Business API native flows paired with enterprise web performance.',
+    localProofNote: 'Engineered from our India HQ only 1.5 hours ahead of Dubai (no fabricated local UAE physical office): combining high-speed hospitality, interior, SaaS (such as Khalijeb campaign support), and native WhatsApp CRM flows.',
     auditGoalDefault: 'AI / WhatsApp / CRM Automation',
+    projectsHeading: 'Cross-Border Hospitality, Sanctuary & Luxury Web Builds',
+    featuredSlugs: ['embun-teratai', 'glampinn-valley', 'amego-home-studio'],
   },
 };

@@ -212,6 +212,11 @@ const QuickAuditBox = ({
               Send Email Brief →
             </a>
           </div>
+          {!submission.webhookDelivered && (
+            <div style={mono({ fontSize: 10, color: 'rgba(244,242,236,.64)', borderTop: '1px solid rgba(244,242,236,.15)', paddingTop: 8 })}>
+              Saved locally in browser backup queue; connect CRM webhook via VITE_CRM_WEBHOOK_URL for live server sync.
+            </div>
+          )}
           <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12, alignSelf: 'flex-start' }}>
             Edit brief details
           </button>

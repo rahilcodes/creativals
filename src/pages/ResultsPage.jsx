@@ -2,11 +2,11 @@ import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { Reveal, Marquee, SecNum, CALENDLY_URL, waLink, mono } from '../components/ui/primitives';
-import { ALL_CLIENTS, INDUSTRIES, COUNTRIES, COUNTRY_FLAGS } from '../data/clientData';
+import { ALL_CLIENTS, INDUSTRIES, COUNTRIES, SERVICES, COUNTRY_CODES } from '../data/clientData';
 
 const HERO_STATS = [
-  { v: '160+', l: 'Clients served' },
-  { v: '500M+', l: 'Views created' },
+  { v: `${ALL_CLIENTS.length}+`, l: 'Client Accounts' },
+  { v: '100+', l: 'Live Websites Audited' },
   { v: '7', l: 'Countries' },
   { v: '22+', l: 'Industries' },
 ];
@@ -31,13 +31,16 @@ const ResultsPage = () => {
 
   const [industry, setIndustry] = useState('All');
   const [country, setCountry] = useState('All');
+  const [serviceFilter, setServiceFilter] = useState('All');
   const [visibleLimit, setVisibleLimit] = useState(PAGE_SIZE);
 
   const filtered = useMemo(
     () => ALL_CLIENTS.filter(
-      (c) => (industry === 'All' || c.industry === industry) && (country === 'All' || c.country === country)
+      (c) => (industry === 'All' || c.industry === industry)
+        && (country === 'All' || c.country === country)
+        && (serviceFilter === 'All' || c.services.includes(serviceFilter))
     ),
-    [industry, country]
+    [industry, country, serviceFilter]
   );
 
   const displayed = filtered.slice(0, visibleLimit);
@@ -45,6 +48,7 @@ const ResultsPage = () => {
 
   const selectIndustry = (val) => { setIndustry(val); setVisibleLimit(PAGE_SIZE); };
   const selectCountry = (val) => { setCountry(val); setVisibleLimit(PAGE_SIZE); };
+  const selectService = (val) => { setServiceFilter(val); setVisibleLimit(PAGE_SIZE); };
 
   return (
     <div>
@@ -58,7 +62,7 @@ const ResultsPage = () => {
           </Reveal>
           <Reveal>
             <h1 className="cx-display cx-h1" style={{ marginBottom: 20, maxWidth: 1050 }}>
-              160+ brands scaled<br />
+              190+ brands scaled<br />
               <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>across 7 countries.</span>
             </h1>
           </Reveal>
@@ -115,10 +119,19 @@ const ResultsPage = () => {
           </div>
 
           <div id="geographic-reach" style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', marginBottom: 12 })}>Filter by country</div>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 32 }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 24 }}>
             {COUNTRIES.map((c) => (
               <button key={c} type="button" onClick={() => selectCountry(c)} style={pillStyle(country === c)}>
-                {c !== 'All' && <span style={{ marginRight: 6 }}>{COUNTRY_FLAGS[c]}</span>}{c}
+                {c !== 'All' ? `${COUNTRY_CODES[c] || ''} · ${c}` : c}
+              </button>
+            ))}
+          </div>
+
+          <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', marginBottom: 12 })}>Filter by capability delivered</div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 32 }}>
+            {SERVICES.map((s) => (
+              <button key={s} type="button" onClick={() => selectService(s)} style={pillStyle(serviceFilter === s)}>
+                {s}
               </button>
             ))}
           </div>
@@ -127,8 +140,8 @@ const ResultsPage = () => {
             <div style={mono({ fontSize: 12, letterSpacing: '.12em', textTransform: 'uppercase', opacity: .76 })}>
               {`Showing ${displayed.length} of ${filtered.length} matching accounts (${ALL_CLIENTS.length} total)`}
             </div>
-            {(industry !== 'All' || country !== 'All') && (
-              <button type="button" onClick={() => { selectIndustry('All'); selectCountry('All'); }} style={mono({ fontSize: 11, fontWeight: 700, textDecoration: 'underline', background: 'none', border: 'none', color: '#4F46E5', cursor: 'pointer', padding: 0 })}>
+            {(industry !== 'All' || country !== 'All' || serviceFilter !== 'All') && (
+              <button type="button" onClick={() => { selectIndustry('All'); selectCountry('All'); selectService('All'); }} style={mono({ fontSize: 11, fontWeight: 700, textDecoration: 'underline', background: 'none', border: 'none', color: '#4F46E5', cursor: 'pointer', padding: 0 })}>
                 Reset filters ×
               </button>
             )}
@@ -139,12 +152,19 @@ const ResultsPage = () => {
               <article key={`${c.name}-${c.industry}`} className="cx-card" style={{ padding: '24px 22px', height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: 10 }}>
                 <div style={mono({ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, fontSize: 10.5, letterSpacing: '.08em', textTransform: 'uppercase', opacity: .72 })}>
                   <span>{c.industry}</span>
-                  <span style={{ flex: 'none' }}>{`${COUNTRY_FLAGS[c.country]} ${c.country}`}</span>
+                  <span style={{ flex: 'none', background: '#F4F2EC', border: '1px solid rgba(23,21,26,.25)', borderRadius: 999, padding: '2px 8px', fontWeight: 700 }}>
+                    {`${COUNTRY_CODES[c.country] || 'GL'} · ${c.country}`}
+                  </span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
                   <h3 style={{ fontWeight: 800, fontSize: 17.5, letterSpacing: '-0.01em', margin: 0 }}>{c.name}</h3>
                   {c.badge && <span className="cx-tag cx-tag-yellow">{c.badge.text}</span>}
                 </div>
+                {c.domain && (
+                  <a href={`https://${c.domain}`} target="_blank" rel="noreferrer" style={mono({ fontSize: 10.5, fontWeight: 700, color: '#4F46E5', textDecoration: 'underline', textUnderlineOffset: 3 })}>
+                    {`${c.domain} ↗`}
+                  </a>
+                )}
                 <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55, color: 'rgba(23,21,26,.76)', flex: 1 }}>{c.result}</p>
                 {c.services.length > 0 && (
                   <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', gap: 6, flexWrap: 'wrap' }}>

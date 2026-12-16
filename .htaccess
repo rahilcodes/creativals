@@ -24,6 +24,8 @@ RewriteRule ^academy/?$ https://learn.creativals.com/ [R=301,L]
 # Pages removed until verified content exists (CLAUDE.md content policy)
 RewriteRule ^success-stories/?$ /results [R=301,L]
 RewriteRule ^client-reviews/?$ /results [R=301,L]
+RewriteRule ^(?:portfolio|work)/?$ /case-studies [R=301,L]
+RewriteRule ^case-studies/gmr-group-institutions/?$ /case-studies/cmr-group-institutions [R=301,L]
 
 # ── Audited GSC legacy 301 redirects (19 approved, Dec 2026) ─────────────────
 RewriteRule ^google-ads-management/?$ /services/google-ads-ppc [R=301,L]

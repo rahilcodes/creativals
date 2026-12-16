@@ -2,12 +2,47 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { COUNTRY_HUBS, HREFLANG_ALTERNATES } from '../data/countryHubs';
+import caseStudies, { FEATURED_PROJECTS } from '../data/caseStudies';
 import { CALENDLY_URL, Reveal, SecNum, mono } from '../components/ui/primitives';
 import QuickAuditBox from '../components/ui/QuickAuditBox';
-import { WebDeviceMockup, PlatformLogoStrip } from '../components/visuals/ArchitectureVisuals';
+import { WebDeviceMockup, PlatformLogoStrip, FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
 
 const CountryHubPage = ({ marketCode = 'us' }) => {
   const hub = COUNTRY_HUBS[marketCode] || COUNTRY_HUBS.us;
+  const hubProjects = (hub.featuredSlugs || []).map((slug) => {
+    const cs = caseStudies.find((c) => c.slug === slug);
+    if (cs) {
+      return {
+        slug: cs.slug,
+        casePath: `/case-studies/${cs.slug}`,
+        client: cs.client,
+        domain: cs.domain,
+        country: cs.country,
+        industry: cs.industry,
+        headline: cs.headline,
+        desktopImg: cs.screenshotUrl,
+        mobileImg: cs.mobileScreenshotUrl,
+        creditVerified: cs.creditVerified,
+      };
+    }
+    const fp = FEATURED_PROJECTS.find((p) => p.slug === slug);
+    if (fp) {
+      return {
+        slug: fp.slug,
+        casePath: null,
+        url: fp.url,
+        client: fp.client,
+        domain: fp.domain,
+        country: fp.country,
+        industry: fp.industry,
+        headline: fp.summary,
+        desktopImg: fp.desktopImg,
+        mobileImg: fp.mobileImg,
+        creditVerified: fp.creditVerified,
+      };
+    }
+    return null;
+  }).filter(Boolean);
 
   useSEO({
     title: hub.metaTitle,
@@ -148,6 +183,16 @@ const CountryHubPage = ({ marketCode = 'us' }) => {
               </Link>
             ))}
           </div>
+
+          {hubProjects.length > 0 && (
+            <div style={{ marginTop: 52 }}>
+              <Reveal><SecNum n="02b" label="Verified project proof" /></Reveal>
+              <h3 className="cx-display" style={{ fontSize: 'clamp(26px, 3vw, 38px)', margin: '0 0 22px' }}>
+                {hub.projectsHeading || `Verified Builds Delivered Across ${hub.countryName} & International Markets`}
+              </h3>
+              <FeaturedProjectGrid items={hubProjects} columns={3} />
+            </div>
+          )}
         </div>
       </section>
 

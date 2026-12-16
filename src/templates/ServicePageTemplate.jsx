@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { getRelatedServices } from '../data/allServices';
 import { getAllArticles } from '../data/blogArticles';
+import { getProjectsForService } from '../data/caseStudies';
 import { Reveal, SecNum, waLink, CALENDLY_URL, mono } from '../components/ui/primitives';
 import DeepDiveSection from '../components/ui/DeepDiveSection';
 import {
@@ -9,6 +10,7 @@ import {
   SeoGeoVisual,
   AutomationFlowVisual,
   PaidAndCommerceVisual,
+  FeaturedProjectGrid,
 } from '../components/visuals/ArchitectureVisuals';
 
 function pickServiceVisual(slug) {
@@ -34,6 +36,7 @@ const ServicePageTemplate = ({ service }) => {
   const faqSecNum = hasDeepDive ? '06' : '05';
   const relSecNum = hasDeepDive ? '07' : '06';
   const { Visual: CategoryVisual, label: visualCaption } = pickServiceVisual(service.slug);
+  const serviceProjects = getProjectsForService(service.slug, 3);
 
   return (
     <div>
@@ -167,6 +170,15 @@ const ServicePageTemplate = ({ service }) => {
               </Reveal>
             )}
           </div>
+
+          {serviceProjects.length > 0 && (
+            <div style={{ marginTop: 48 }}>
+              <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: '#17151A', marginBottom: 16 })}>
+                Verified Live Builds &amp; Case Examples
+              </div>
+              <FeaturedProjectGrid items={serviceProjects} columns={3} />
+            </div>
+          )}
         </div>
       </section>
 

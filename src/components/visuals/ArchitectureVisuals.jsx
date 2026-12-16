@@ -232,41 +232,152 @@ export function PaidAndCommerceVisual() {
   );
 }
 
-/** 5. Portfolio / Case Visual Slot (shows real image OR honest labeled placeholder until asset uploaded) */
-export function CasePreviewFrame({ screenshotUrl = null, clientName, categoryTag, highlightStat }) {
+/** 5. Portfolio / Case Visual Slot (real desktop + optional overlapping mobile device frame) */
+export function CasePreviewFrame({
+  screenshotUrl = null,
+  mobileScreenshotUrl = null,
+  domain = null,
+  creditVerified = false,
+  eager = false,
+  clientName,
+  categoryTag,
+  highlightStat,
+}) {
   if (screenshotUrl) {
     return (
-      <div style={{ borderRadius: 12, overflow: 'hidden', border: '2px solid #17151A', background: '#17151A', aspectRatio: '16 / 10' }}>
+      <div style={{ position: 'relative', borderRadius: 12, overflow: 'hidden', border: '2px solid #17151A', background: '#17151A', aspectRatio: '16 / 10' }}>
+        {/* Compact browser toolbar */}
+        <div style={{ height: 24, background: '#221F28', borderBottom: '1px solid rgba(244,242,236,.16)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 10px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#FF5F57' }} />
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#FFD84D' }} />
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#3DDC84' }} />
+            {domain && (
+              <span style={mono({ fontSize: 9, color: 'rgba(244,242,236,.78)', marginLeft: 4, letterSpacing: '.04em' })}>
+                {domain}
+              </span>
+            )}
+          </div>
+          <span style={mono({ fontSize: 8.5, fontWeight: 700, color: creditVerified ? '#3DDC84' : '#FFD84D', letterSpacing: '.06em' })}>
+            {creditVerified ? 'CREATIVALS CREDIT' : 'LIVE SITE'}
+          </span>
+        </div>
         <img
           src={screenshotUrl}
-          alt={`${clientName} digital growth project preview by Creativals`}
+          alt={`${clientName} website design and development desktop screenshot by Creativals`}
           width={640}
           height={400}
-          loading="lazy"
-          decoding="async"
-          style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+          loading={eager ? 'eager' : 'lazy'}
+          decoding={eager ? 'sync' : 'async'}
+          style={{ width: '100%', height: 'calc(100% - 24px)', objectFit: 'cover', objectPosition: 'top center', display: 'block' }}
         />
+        {mobileScreenshotUrl && (
+          <div
+            aria-hidden="true"
+            style={{
+              position: 'absolute',
+              right: 10,
+              bottom: 10,
+              width: '21%',
+              aspectRatio: '9 / 17',
+              borderRadius: 8,
+              border: '2px solid #FFD84D',
+              background: '#17151A',
+              overflow: 'hidden',
+              boxShadow: '0 6px 18px rgba(0,0,0,.45)',
+            }}
+          >
+            <img
+              src={mobileScreenshotUrl}
+              alt=""
+              width={160}
+              height={320}
+              loading={eager ? 'eager' : 'lazy'}
+              decoding={eager ? 'sync' : 'async'}
+              style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top center', display: 'block' }}
+            />
+          </div>
+        )}
       </div>
     );
   }
 
   return (
-    <div style={{ borderRadius: 12, overflow: 'hidden', border: '2px dashed rgba(23,21,26,.38)', background: '#F4F2EC', color: '#17151A', padding: '14px 16px', aspectRatio: '16 / 9', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', boxSizing: 'border-box' }}>
+    <div style={{ borderRadius: 12, overflow: 'hidden', border: '2px solid rgba(23,21,26,.28)', background: '#F4F2EC', color: '#17151A', padding: '16px 18px', aspectRatio: '16 / 10', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', boxSizing: 'border-box' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
         <span style={mono({ fontSize: 9.5, fontWeight: 700, letterSpacing: '.08em', background: '#17151A', color: '#FFD84D', padding: '3px 8px', borderRadius: 999 })}>
           {categoryTag}
         </span>
-        <span style={mono({ fontSize: 9.5, letterSpacing: '.06em', color: '#4F46E5', fontWeight: 700 })}>
-          SCREENSHOT SLOT (PENDING UPLOAD)
+        <span style={mono({ fontSize: 9, letterSpacing: '.06em', color: '#4F46E5', fontWeight: 700 })}>
+          CAMPAIGN ARCHIVE
         </span>
       </div>
       <div>
         <div style={{ fontWeight: 900, fontSize: 22, letterSpacing: '-0.02em', color: '#4F46E5', lineHeight: 1.05 }}>{highlightStat}</div>
         <div style={{ fontWeight: 800, fontSize: 15, marginTop: 4 }}>{clientName}</div>
       </div>
-      <div style={mono({ fontSize: 9.5, color: 'rgba(23,21,26,.62)', borderTop: '1px solid rgba(23,21,26,.15)', paddingTop: 7 })}>
-        Add approved verified site screenshot → /public/work/
+      <div style={mono({ fontSize: 9.5, color: 'rgba(23,21,26,.65)', borderTop: '1px solid rgba(23,21,26,.15)', paddingTop: 7 })}>
+        {domain ? `${domain} · Campaign Scope` : 'Verified Acquisition / Growth Campaign'}
       </div>
+    </div>
+  );
+}
+
+/** 6. Reusable Portfolio Showcase Grid for Services, Industries, Regional Hubs & Work */
+export function FeaturedProjectGrid({ items = [], dark = false, columns = 3 }) {
+  if (!items || items.length === 0) return null;
+  const gridCls = columns === 2 ? 'cx-bento-2' : 'cx-grid3';
+  return (
+    <div className={gridCls} style={{ gap: 22 }}>
+      {items.map((item) => (
+        <article
+          key={item.slug || item.client}
+          style={{
+            background: dark ? '#221F28' : '#FFFFFF',
+            color: dark ? '#F4F2EC' : '#17151A',
+            border: `2px solid ${dark ? 'rgba(244,242,236,.24)' : '#17151A'}`,
+            borderRadius: 16,
+            padding: 18,
+            display: 'flex',
+            flexDirection: 'column',
+            gap: 14,
+            boxSizing: 'border-box',
+          }}
+        >
+          <CasePreviewFrame
+            screenshotUrl={item.desktopImg || item.screenshotUrl}
+            mobileScreenshotUrl={item.mobileImg || item.mobileScreenshotUrl}
+            domain={item.domain}
+            creditVerified={Boolean(item.creditVerified)}
+            clientName={item.client}
+            categoryTag={(item.industry || 'CLIENT BUILD').toUpperCase()}
+            highlightStat={item.domain || item.country || 'VERIFIED'}
+          />
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+            <span style={mono({ fontSize: 10, fontWeight: 700, color: dark ? '#FFD84D' : '#4F46E5', textTransform: 'uppercase' })}>
+              {item.industry}
+            </span>
+            <span style={mono({ fontSize: 10, opacity: .74, textTransform: 'uppercase' })}>
+              {item.country}
+            </span>
+          </div>
+          <h3 style={{ margin: 0, fontWeight: 900, fontSize: 19, letterSpacing: '-0.015em' }}>{item.client}</h3>
+          <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.55, color: dark ? 'rgba(244,242,236,.8)' : 'rgba(23,21,26,.76)', flex: 1 }}>
+            {item.headline || item.summary}
+          </p>
+          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', paddingTop: 4 }}>
+            {item.casePath ? (
+              <a href={item.casePath} style={mono({ fontSize: 11, fontWeight: 700, color: dark ? '#FFD84D' : '#4F46E5', textDecoration: 'underline', textUnderlineOffset: 3 })}>
+                Inspect Case Study →
+              </a>
+            ) : item.url ? (
+              <a href={item.url} target="_blank" rel="noreferrer" style={mono({ fontSize: 11, fontWeight: 700, color: dark ? '#FFD84D' : '#4F46E5', textDecoration: 'underline', textUnderlineOffset: 3 })}>
+                {`Visit ${item.domain} →`}
+              </a>
+            ) : null}
+          </div>
+        </article>
+      ))}
     </div>
   );
 }

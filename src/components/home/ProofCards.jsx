@@ -7,32 +7,80 @@ const FEATURED_CASES = [
   {
     slug: 'glampinn-valley',
     theme: 'indigo',
-    categoryTag: 'HOSPITALITY · 12 MONTHS',
-    highlightStat: '30M+ Views · 30K Followers',
+    domain: 'glampinnvalley.com',
+    categoryTag: 'HOSPITALITY · INDIA',
+    highlightStat: '30M+ Campaign Views',
     clientName: 'Glampinn Valley',
-    summary: 'Built end-to-end digital brand ecosystem and direct discovery engine for a destination resort starting from zero online presence.',
-    pills: ['Content Engine', 'Direct Bookings'],
-    screenshotUrl: null, // [PENDING FOUNDER ASSET] Add /work/glampinn-valley.webp once provided
+    summary: 'Built a luxury geodesic-dome hospitality website, availability flow, and discovery funnel from zero.',
+    pills: ['Custom Web UX', 'Live Footer Credit'],
+    screenshotUrl: '/work/glampinn-valley-desktop.webp',
+    mobileScreenshotUrl: '/work/glampinn-valley-mobile.webp',
+    creditVerified: true,
   },
   {
-    slug: 'hotel-sky-international',
+    slug: 'learniz',
     theme: 'white',
-    categoryTag: 'HOTELS · HYDERABAD',
-    highlightStat: '+92% Direct Revenue (Same Ad Spend)',
-    clientName: 'Hotel Sky International',
-    summary: 'Reduced OTA commission dependency by connecting high-intent search funnels to direct WhatsApp & booking workflows.',
-    pills: ['Direct Search Funnel', 'WhatsApp Concierge'],
-    screenshotUrl: null,
+    domain: 'learniz.in',
+    categoryTag: 'EDTECH SAAS · INDIA',
+    highlightStat: 'Persona Demo Architecture',
+    clientName: 'Learniz',
+    summary: 'Persona-switched EdTech platform comparing traditional vs interactive classrooms for school leaders.',
+    pills: ['Custom UI/UX', 'Live Footer Credit'],
+    screenshotUrl: '/work/learniz-desktop.webp',
+    mobileScreenshotUrl: '/work/learniz-mobile.webp',
+    creditVerified: true,
   },
   {
-    slug: 'teak-studio',
+    slug: 'curlvee',
     theme: 'ink',
-    categoryTag: 'HIGH-TICKET RETAIL · INDIA',
-    highlightStat: '10x Inbound Lead Volume',
-    clientName: 'Teak Studio',
-    summary: 'Transformed a showroom-only premium furniture studio into a repeatable digital enquiry machine.',
-    pills: ['Performance Ads', 'Lead Capture UX'],
-    screenshotUrl: null,
+    domain: 'curlvee.co.in',
+    categoryTag: 'B2B ENGINEERING · INDIA',
+    highlightStat: 'FEA / CFD Simulation Hub',
+    clientName: 'CurlVee Techno Labs',
+    summary: 'Enterprise multi-physics simulation website with workstation visuals and structured R&D brief intake.',
+    pills: ['Enterprise B2B', 'Live Footer Credit'],
+    screenshotUrl: '/work/curlvee-desktop.webp',
+    mobileScreenshotUrl: '/work/curlvee-mobile.webp',
+    creditVerified: true,
+  },
+  {
+    slug: 'shield-lock-and-key',
+    theme: 'white',
+    domain: 'shieldlockandkey.com.au',
+    categoryTag: 'LOCAL SERVICES · AUSTRALIA',
+    highlightStat: 'Perth 24/7 Call Funnel',
+    clientName: 'Shield Lock & Key Australia',
+    summary: 'Dark high-contrast Perth trade website built around mobile emergency call conversions and suburb SEO.',
+    pills: ['Perth, AU', 'Live Footer Credit'],
+    screenshotUrl: '/work/shield-lock-and-key-desktop.webp',
+    mobileScreenshotUrl: '/work/shield-lock-and-key-mobile.webp',
+    creditVerified: true,
+  },
+  {
+    slug: 'amego-home-studio',
+    theme: 'indigo',
+    domain: 'amegohomestudio.com',
+    categoryTag: 'LUXURY INTERIORS · INDIA',
+    highlightStat: 'Estimator + 2-Hr Callback',
+    clientName: 'Amego Home Studio',
+    summary: 'Co-branded turnkey interior platform featuring an interactive Price Calculator and paid search landing pages.',
+    pills: ['Paid Funnel + Web', 'Live Footer Credit'],
+    screenshotUrl: '/work/amego-home-studio-desktop.webp',
+    mobileScreenshotUrl: '/work/amego-home-studio-mobile.webp',
+    creditVerified: true,
+  },
+  {
+    slug: 'gore-rabell',
+    theme: 'white',
+    domain: 'gore-rabell.com',
+    categoryTag: 'REAL ESTATE · FLORIDA, USA',
+    highlightStat: 'MLS Search + Portals',
+    clientName: 'Gore-Rabell Real Estate',
+    summary: 'Gainesville FL brokerage and property management platform uniting For Sale, Rental, and Portal journeys.',
+    pills: ['Florida, USA', 'Live Footer Credit'],
+    screenshotUrl: '/work/gore-rabell-desktop.webp',
+    mobileScreenshotUrl: '/work/gore-rabell-mobile.webp',
+    creditVerified: true,
   },
 ];
 
@@ -57,20 +105,20 @@ const ProofCards = () => (
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 24, flexWrap: 'wrap', marginBottom: 42 }}>
         <div>
           <h2 className="cx-display cx-h2" style={{ marginBottom: 14 }}>
-            Commercial outcomes.<br />
+            Real client websites.<br />
             <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Real leadership.</span>
           </h2>
-          <p className="cx-lead" style={{ maxWidth: 600 }}>
-            Inspect documented engagement structures and meet the senior practitioners running every sprint from Kondapur HQ.
+          <p className="cx-lead" style={{ maxWidth: 620 }}>
+            Inspect verified production websites delivered across India, the USA, and Australia — alongside the senior team running every sprint from Kondapur HQ.
           </p>
         </div>
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-          <Link to="/case-studies" className="cx-btn cx-btn-ink cx-btn-sm">All Case Studies →</Link>
-          <Link to="/results" className="cx-btn cx-btn-outline-ink cx-btn-sm">Filter 160+ Clients</Link>
+          <Link to="/case-studies" className="cx-btn cx-btn-ink cx-btn-sm">Explore 34+ Visual Builds →</Link>
+          <Link to="/results" className="cx-btn cx-btn-outline-ink cx-btn-sm">Browse 190+ Clients</Link>
         </div>
       </div>
 
-      {/* 3 Visual-First Case Cards */}
+      {/* 6 Verified Real-Screenshot Project Cards (Desktop + Mobile Device Frames) */}
       <div className="cx-grid3" style={{ gap: 22, marginBottom: 48 }}>
         {FEATURED_CASES.map((c) => {
           const t = THEMES[c.theme];
@@ -78,11 +126,16 @@ const ProofCards = () => (
             <article key={c.slug} style={{ background: t.bg, color: t.fg, border: t.border, borderRadius: 18, padding: '22px', display: 'flex', flexDirection: 'column', gap: 16 }}>
               <CasePreviewFrame
                 screenshotUrl={c.screenshotUrl}
+                mobileScreenshotUrl={c.mobileScreenshotUrl}
+                domain={c.domain}
+                creditVerified={c.creditVerified}
+                eager
                 clientName={c.clientName}
                 categoryTag={c.categoryTag}
                 highlightStat={c.highlightStat}
               />
               <div style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
+                <div style={mono({ fontSize: 10, opacity: .76, letterSpacing: '.08em', textTransform: 'uppercase', marginBottom: 4 })}>{c.categoryTag}</div>
                 <h3 style={{ fontWeight: 900, fontSize: 21, letterSpacing: '-0.015em', margin: '0 0 8px' }}>{c.clientName}</h3>
                 <p style={{ margin: '0 0 16px', fontSize: 14.5, lineHeight: 1.58, color: t.muted, flex: 1 }}>{c.summary}</p>
                 <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 16 }}>
@@ -91,7 +144,7 @@ const ProofCards = () => (
                   ))}
                 </div>
                 <Link to={`/case-studies/${c.slug}`} className={`cx-btn cx-btn-sm ${t.ctaCls}`} style={{ width: '100%', boxSizing: 'border-box' }}>
-                  Inspect Full Case Study →
+                  Inspect Case Study →
                 </Link>
               </div>
             </article>
@@ -99,7 +152,7 @@ const ProofCards = () => (
         })}
       </div>
 
-      {/* Leadership & HQ Authority Strip (renders all 5 real WebP photos on Homepage!) */}
+      {/* Leadership & HQ Authority Strip (eager WebP portraits) */}
       <div style={{ background: '#FFFFFF', border: '2px solid #17151A', borderRadius: 18, padding: '26px 28px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 14, marginBottom: 20 }}>
           <div>

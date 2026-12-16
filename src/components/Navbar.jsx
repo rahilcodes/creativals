@@ -47,7 +47,7 @@ const SERVICE_COLS = [
 
 const RESULTS_LINKS = [
   { to: '/case-studies', title: 'Visual Portfolio & Case Studies', desc: 'Project transformations across core verticals' },
-  { to: '/results#client-wall', title: 'Verified Client Directory', desc: 'Filter 160+ brands by country & sector' },
+  { to: '/results#client-wall', title: 'Verified Client Directory', desc: 'Filter 190+ brands by country, sector & service' },
   { to: '/approach', title: 'Our Engineering Approach', desc: 'How we combine Web, Search, Ads & CRM' },
 ];
 

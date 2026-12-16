@@ -2,14 +2,14 @@ import React from 'react';
 import { Marquee } from '../ui/primitives';
 
 const WINS = [
-  'Glampinn Valley — 30M+ views',
-  'Teak Studio — 10x lead growth',
-  'Hotel Sky Intl — +92% revenue in 6 mo',
-  'MRA Motors — 50M views',
-  'Pista House — 200% order growth',
-  'Gopuppy — 1 store → franchise',
-  'Mahindra — 500+ monthly leads',
-  'GMR Group — 3-year partner',
+  'Glampinn Valley — Hospitality Web + 30M+ Views',
+  'CMR Group — 6+ Campus Portals',
+  'Shield Lock & Key — Perth, Australia',
+  'Gore-Rabell — Florida MLS Portal',
+  'Quick Cell Repairs — Burnaby, Canada',
+  'CurlVee — FEA/CFD B2B Engineering',
+  'Learniz — Interactive EdTech SaaS',
+  'One Stop Realty — Georgetown, Guyana',
 ];
 
 const ClientTicker = () => (
