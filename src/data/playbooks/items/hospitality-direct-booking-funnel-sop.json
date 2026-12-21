@@ -1,0 +1,157 @@
+{
+  "slug": "hospitality-direct-booking-funnel-sop",
+  "category": "Industry Growth",
+  "metaTitle": "Hospitality Direct Booking Funnel SOP | Creativals",
+  "metaDesc": "Step-by-step hospitality playbook for resorts and hotels: Meta reel visual hooks, room availability UX, WhatsApp event quoting, and OTA recovery.",
+  "primaryKeyword": "hospitality direct booking funnel sop",
+  "keywords": "hotel direct booking funnel playbook, resort meta ads funnel, reduce ota fees hospitality sop",
+  "eyebrow": "Hospitality Execution SOP",
+  "h1": "Hospitality Direct Booking Funnel SOP",
+  "h1Accent": "converting wanderlust into direct stays.",
+  "heroSub": "How boutique resorts, glamping properties, and city hotels pair vertical experience reels, fast room availability pages, and instant WhatsApp concierge quoting to win direct margin.",
+  "stats": [
+    {
+      "v": "0% OTA",
+      "l": "Commission on Direct Stays"
+    },
+    {
+      "v": "15–20%",
+      "l": "Direct Perks Conversion Lift"
+    },
+    {
+      "v": "< 2 min",
+      "l": "Group Event Quote Reply"
+    },
+    {
+      "v": "Retargeting",
+      "l": "7-Day High-Intent Window"
+    }
+  ],
+  "badges": [
+    "Direct Bookings",
+    "Resort Funnels",
+    "WhatsApp Concierge"
+  ],
+  "defaultGoal": "Google & Meta Paid Advertising",
+  "sections": [
+    {
+      "id": "visual-experience-to-date-picker",
+      "eyebrow": "Top-to-Mid Funnel",
+      "heading": "Bridging Short-Form Property Reels Directly Into Instant Date Availability",
+      "paragraphs": [
+        "Hospitality buyers rarely pick a weekend resort from text bullet points—they fall in love with morning mist over a private plunge pool, bonfire evenings, architectural interiors, and dining atmosphere. Yet too many resort ads dump enchanted reel viewers onto a sluggish corporate homepage lacking visible per-night pricing or date pickers.",
+        "Our hospitality funnel pairs crisp 9:16 ambient property reels (showing authentic guest POV walkthroughs without cheesy stock music) directly with a dedicated Experience Landing Page displaying seasonal package pricing, transparent inclusions (breakfast, activities, check-in timing), and a frictionless date-selection + WhatsApp Concierge bar."
+      ],
+      "bullets": [
+        "Publish explicit direct-booking perks right beside your \"Check Availability\" button: early check-in subject to room readiness, complimentary sunset high-tea, or lowest-rate match vs OTAs.",
+        "Separate weekend leisure room bookings from high-ticket group buyouts (corporate offsites, pre-wedding shoots, intimate destination weddings) into distinct ad sets and landing pages.",
+        "Retarget 75%-video-viewers and date-picker abandoners over a tight 7-day window with verified guest review snippets and scarcity nudges for upcoming long weekends."
+      ]
+    },
+    {
+      "id": "whatsapp-group-and-weekend-closing",
+      "eyebrow": "Concierge Conversion",
+      "heading": "Using Instant WhatsApp Concierge Flows for Custom Stays & Buyouts",
+      "paragraphs": [
+        "When families or HR managers plan a 6-room group stay or corporate offsite, standard single-room online checkout engines choke. Routing \"Group & Event Inquiries\" directly into a structured WhatsApp Cloud API flow captures check-in dates, guest count, meal plan preferences, and delivers a branded PDF property deck instantly—booking site visits and deposits before competing properties even return a missed phone call."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Reducing Friction Between Room Discovery and Deposit Confirmation",
+      "paragraphs": [
+        "Prospective guests researching boutique retreats or convention venues frequently bounce when mobile availability widgets fail to show clear occupancy pricing, meal inclusions, or instant human help. Pair crisp compressed room photography with direct date-picker integration, transparent seasonal package summaries, verified guest review links, and one-tap WhatsApp concierge booking so high-intent travelers reserve directly rather than returning to commission-heavy OTAs."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Hospitality Direct Booking Stack & Metrics",
+    "subtitle": "Coordinating brand, speed, paid social, and WhatsApp concierge systems.",
+    "columns": [
+      "Funnel Layer",
+      "Execution Asset",
+      "Primary KPI"
+    ],
+    "rows": [
+      [
+        "Discovery Creative",
+        "15s–25s POV property reels & suite walkthroughs",
+        "3-sec hold rate & outbound CTR"
+      ],
+      [
+        "Room & Package Page",
+        "Fast WebP gallery + transparent rate + direct perks",
+        "Date-picker initiation rate"
+      ],
+      [
+        "Checkout / PMS Handoff",
+        "Unified GA4 cross-domain tracking & UPI/card checkout",
+        "Direct booking ROAS"
+      ],
+      [
+        "Group / Event Desk",
+        "Instant WhatsApp deck + date/pax qualification bot",
+        "Confirmed buyout / retreat revenue"
+      ]
+    ]
+  },
+  "checklistTitle": "Hospitality Funnel Rollout Steps",
+  "steps": [
+    {
+      "title": "Shoot 10 Authentic Vertical POV Clips",
+      "desc": "Capture room entry reveals, pool lighting at golden hour, dining plating, and outdoor amenities in crisp 4K vertical."
+    },
+    {
+      "title": "Fix Cross-Domain GA4 Booking Attribution",
+      "desc": "Ensure jumps from your website to external PMS booking engines preserve session source rather than resetting to Direct."
+    },
+    {
+      "title": "Add Direct-Perks Bar Above Checkout",
+      "desc": "Give comparison shoppers a clear financial or experience incentive to book straight on your domain."
+    },
+    {
+      "title": "Automate Post-Stay Feedback & Repeat Vouchers",
+      "desc": "Trigger polite WhatsApp checkout notes collecting Google reviews and offering direct-only anniversary return credits."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can direct booking campaigns beat MakeMyTrip or Booking.com ROAS?",
+      "a": "When factoring the 18%–25% commission saved on every direct night plus higher F&B and repeat-guest LTV, well-tuned Google brand defense and Meta weekend campaigns routinely deliver strong net-margin ROAS."
+    },
+    {
+      "q": "Should resorts display starting room prices on ads and landing pages?",
+      "a": "Yes—transparent starting tariffs filter out budget mismatches early so WhatsApp concierge staff spend time closing qualified guests."
+    },
+    {
+      "q": "How do we track bookings when our availability calendar runs on a third-party PMS?",
+      "a": "Configure GA4 cross-domain measurement across both hostnames and fire purchase events via your PMS confirmation callback or Google Tag Manager."
+    },
+    {
+      "q": "Does Creativals work with luxury glamping and boutique resorts?",
+      "a": "Yes—our portfolio includes custom hospitality booking platforms, resort brand identities, and local hospitality SEO systems."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/industries/hotels-resorts",
+      "tag": "Hospitality",
+      "label": "Hotels & Resorts Growth Systems",
+      "note": "Direct reservation platforms and OTA-free revenue."
+    },
+    {
+      "to": "/services/paid-social-ads",
+      "tag": "Paid Social",
+      "label": "Meta & Reel Booking Funnels",
+      "note": "Visual demand engines for weekend stays and events."
+    },
+    {
+      "to": "/services/custom-websites",
+      "tag": "Web UX",
+      "label": "Resort Web & Calendar UX",
+      "note": "Fast galleries paired with direct availability workflows."
+    }
+  ],
+  "route": "/playbooks/hospitality-direct-booking-funnel-sop"
+}

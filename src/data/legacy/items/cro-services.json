@@ -1,0 +1,112 @@
+{
+  "slug": "cro-services",
+  "route": "/cro-services",
+  "category": "Conversion Rate Optimization",
+  "primaryKeyword": "cro services",
+  "keywords": "cro services, conversion rate optimization services, landing page cro audit, ecommerce checkout cro",
+  "metaTitle": "CRO Services & Conversion Audit Programs | Creativals",
+  "metaDesc": "Data-backed CRO services: fix mobile form friction, Shopify checkout drop-offs, weak hero copy, and broken GA4 tracking to lift leads per click.",
+  "eyebrow": "Conversion Engineering Services",
+  "h1": "CRO Services That Turn Existing Traffic Into Higher Revenue",
+  "h1Accent": "Multiply lead and order yield before buying another ad click.",
+  "heroSub": "Most businesses can double sales enquiries faster by fixing mobile UX friction, slow pages, and unclear CTAs than by doubling media spend. We pair behavioral telemetry with direct frontend code execution.",
+  "lastmod": "2026-12-20",
+  "badges": [
+    "Heatmaps & Session Diagnostics",
+    "Code-Level UI Fixes Included",
+    "14-Day Hypothesis Sprints",
+    "GA4 + Funnel Telemetry"
+  ],
+  "stats": [
+    { "value": "14-Day", "label": "Experiment & Deployment Cycle" },
+    { "value": "<1.6s", "label": "Post-Optimization Mobile LCP" },
+    { "value": "100%", "label": "GA4 Micro-Conversion Clarity" },
+    { "value": "Zero", "label": "Guesswork Opinion Redesigns" }
+  ],
+  "sections": [
+    {
+      "id": "cro-evidence",
+      "eyebrow": "Diagnostic methodology",
+      "heading": "Why Evidence-Backed CRO Beats Opinion-Led Redesigns Every Time",
+      "paragraphs": [
+        "Too many agencies approach conversion optimization by guessing button colors or copying competitor templates blindly. True CRO services start by measuring where real prospects hesitate: GA4 step-by-step funnel drop-offs, Microsoft Clarity rage-clicks and dead-scroll zones, mobile viewport form errors, and sales-team feedback on why submitted leads failed to book.",
+        "Unlike advisory-only CRO consultants who leave you with a slide deck of Figma suggestions, Creativals engineers ship the winning UI, copy, speed, and form-routing changes directly in your React, WordPress, or Shopify codebase—eliminating implementation backlog."
+      ],
+      "bullets": [
+        "Above-the-Fold Value & Trust Engineering: Clarify offer, buyer fit, starting scope, and verifiable client proof inside the first mobile screen.",
+        "Multi-Step Qualification & Friction Removal: Replace intimidating 10-field contact walls with progressive 2-step selectors paired with instant WhatsApp or calendar shortcuts.",
+        "E-Commerce Cart & Checkout CRO: Strip app script drag, clarify delivery ETAs and return guarantees near Add to Cart, and streamline UPI/COD OTP flows.",
+        "Technical Speed & INP Recovery: Every 500ms cut from mobile page response reduces paid-click bounce before persuasion copy even loads."
+      ]
+    },
+    {
+      "id": "cro-testing-rules",
+      "eyebrow": "Experimentation rigor",
+      "heading": "Testing Smartly on Both High-Traffic Stores and Mid-Volume B2B Sites",
+      "paragraphs": [
+        "Classical split testing requires thousands of conversions per variant to reach 95% statistical significance—meaning low-to-mid traffic B2B websites waste months waiting on tiny button tests. We adapt experimentation rigor to your real traffic volume.",
+        "For high-traffic D2C and consumer funnels, we run disciplined A/B experiments across hero hooks, bundle pricing tables, and cart drawers. For B2B and local service sites, we prioritize high-leverage qualitative UX fixes, session recording analysis, and pre/post cohort tracking tied directly to qualified CRM calls."
+      ],
+      "bullets": [
+        "High-Traffic Sites (10,000+ monthly sessions): Controlled A/B split testing on pricing framing, checkout layouts, and offer hooks.",
+        "Mid-Traffic B2B & Local Sites: Rapid elimination of obvious speed, trust, mobile-input, and follow-up latency defects measured against qualified enquiry rate.",
+        "Closed-Loop Sales Verification: Confirm higher form conversion actually yields higher booked meetings rather than low-intent spam."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Creativals CRO Sprint Focus Across Business Models",
+    "subtitle": "Where conversion optimization delivers the fastest revenue lift depending on how you sell.",
+    "columns": ["Site Model", "Top Conversion Killer", "Priority CRO Intervention", "Primary Success Metric"],
+    "rows": [
+      ["B2B & SaaS Marketing Sites", "Vague buzzword hero & slow manual demo request", "Product UI previews + ROI calculator + instant Calendly routing", "Demo-booked conversion rate"],
+      ["Shopify / WooCommerce D2C", "Bloated PDP apps, hidden shipping & clunky checkout", "Liquid cleanup + sticky ATC + UPI/COD OTP verification", "Checkout completion & revenue/session"],
+      ["Real Estate & Interior Firms", "Unqualified forms & sluggish image galleries", "WebP optimization + interactive price/BHK qualifier + WhatsApp", "Qualified site visits / consultations"],
+      ["Healthcare & Education", "Buried branch contact info & slow mobile forms", "Sticky call/WhatsApp bar + 2-step campus/OPD intake", "Completed bookings per 100 visitors"]
+    ]
+  },
+  "checklistTitle": "30-Day CRO Audit & Implementation Sprint",
+  "steps": [
+    {
+      "title": "Week 1 · Telemetry & Session Audit",
+      "desc": "Verify GA4 funnel tracking, deploy Clarity heatmaps, and diagnose speed, mobile UI, and form-submission failures."
+    },
+    {
+      "title": "Week 2 · High-Leverage Copy & UX Wireframes",
+      "desc": "Prioritize top 5 conversion blockers by ICE score (Impact, Confidence, Ease) and draft focused page & CTA upgrades."
+    },
+    {
+      "title": "Week 3 · Direct Code & Funnel Deployment",
+      "desc": "Ship clean frontend changes, mobile speed optimizations, and WhatsApp/CRM handoff triggers in staging and production."
+    },
+    {
+      "title": "Week 4 · Cohort Validation & Next Hypothesis",
+      "desc": "Measure conversion lift across landing cohorts and queue the next highest-impact test cycle."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much traffic do we need before investing in CRO services?",
+      "a": "Strict statistical A/B split testing works best above ~10,000 monthly sessions per tested template, whereas heuristic CRO audits, mobile speed remediation, form simplification, and session-recording fixes deliver immediate value even at 1,000+ monthly visitors."
+    },
+    {
+      "q": "Do your CRO retainers include developer implementation?",
+      "a": "Yes. Because our UX designers, conversion copywriters, and React/WordPress/Shopify engineers sit on the same team, approved experiments ship straight to production without waiting months on external dev queues."
+    },
+    {
+      "q": "Can CRO hurt our SEO rankings if headlines or layouts change?",
+      "a": "Not when managed properly—we preserve primary H1 keyword relevance, internal links, structured schema, and word depth while testing persuasion framing, proof placement, and CTA UX."
+    },
+    {
+      "q": "What is the fastest CRO win on most business websites?",
+      "a": "Fixing mobile speed under 2 seconds, putting specific proof and a clear offer above the fold, and trimming multi-field forms down to 3–4 essentials paired with instant WhatsApp or calendar booking."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/services/conversion-optimization", "tag": "Service", "label": "Conversion Rate Optimization Agency", "note": "Full-service CRO retainers" },
+    { "to": "/guides/why-website-not-generating-leads", "tag": "Diagnostic", "label": "7 Fixes for Zero-Lead Websites", "note": "Find messaging & tracking leaks" },
+    { "to": "/guides/shopify-store-not-converting", "tag": "E-Commerce", "label": "9 Shopify CRO Fixes", "note": "PDP speed & checkout recovery" },
+    { "to": "/services/landing-pages", "tag": "Build", "label": "High-Converting Landing Pages", "note": "Dedicated campaign pages" }
+  ],
+  "defaultGoal": "Website & E-Commerce Development"
+}

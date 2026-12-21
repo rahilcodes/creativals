@@ -41,6 +41,27 @@ export const CHANNELS = {
     : '',
 };
 
+export const DIRECTORY_PROFILES = [
+  {
+    name: 'GoodFirms',
+    rating: '5.0',
+    reviews: 2,
+    label: '5.0★ on GoodFirms (2 verified reviews)',
+    url: 'https://www.goodfirms.co/company/creativals-digital-agency',
+  },
+  {
+    name: 'The Manifest',
+    rating: '5.0',
+    reviews: 2,
+    label: '5.0★ on The Manifest (2 verified reviews)',
+    url: 'https://themanifest.com/company/creativals',
+  },
+];
+
+const EXTRA_SAME_AS = typeof import.meta !== 'undefined' && import.meta.env?.VITE_EXTRA_SAME_AS
+  ? import.meta.env.VITE_EXTRA_SAME_AS.split(',').map((s) => s.trim()).filter(Boolean)
+  : [];
+
 export const ORG = {
   name: 'Creativals',
   url: 'https://creativals.com',
@@ -58,12 +79,39 @@ export const ORG = {
     postalCode: '500084',
     addressCountry: 'IN',
   },
+  geo:
+    typeof import.meta !== 'undefined' &&
+    import.meta.env?.VITE_GBP_LAT &&
+    import.meta.env?.VITE_GBP_LNG
+      ? {
+          latitude: Number(import.meta.env.VITE_GBP_LAT),
+          longitude: Number(import.meta.env.VITE_GBP_LNG),
+        }
+      : null,
   sameAs: [
     'https://www.instagram.com/creativals.agency/',
     'https://www.facebook.com/people/Creativalsagency/61560510279989/',
     'https://www.linkedin.com/company/creativals-digital-marketing-agency/',
     'https://www.youtube.com/@creativalsagency',
+    ...DIRECTORY_PROFILES.map((d) => d.url),
+    'https://www.designrush.com/agency/profile/creativals',
+    ...EXTRA_SAME_AS,
   ],
+};
+
+// ─── Authoritative Single Source of Truth for Proof Numbers & Public Reviews ─
+export const PROOF_FACTS = {
+  serviceCount: 39,
+  serviceCategoriesCount: 5,
+  brandsServed: '192+',
+  verifiedClientProfiles: 43,
+  verifiedDomainsCount: '43+',
+  flagshipCaseStudies: 18,
+  priorityMarketsCount: 5,
+  countriesServedCount: 7,
+  industriesCount: 13,
+  foundingYear: '2019',
+  replySla: 'Reply within 2 business hours',
 };
 
 // ── Display/NAP helpers (single source for every visible address render) ─────

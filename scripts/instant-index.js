@@ -1,43 +1,71 @@
 // Master Instant Indexing Script for Creativals
 //
-// Submits all site URLs (~52 routes) to:
+// Submits indexable site URLs (excluding NOINDEX_ROUTES) to:
 //   1. IndexNow API (Bing, Yandex, Seznam, Naver)
-//   2. Google Indexing API (Googlebot)
+//   2. Google Indexing API (ONLY when explicitly passed --eligible-job-or-livestream,
+//      per Google policy limiting v3/urlNotifications:publish to JobPosting / BroadcastEvent)
 //
 // Usage:
 //   npm run instant-index
+//   node scripts/instant-index.js --eligible-job-or-livestream
 
 import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
 import { fileURLToPath } from 'url';
-import { getExpandedRoutes } from './routes.js';
+import { NOINDEX_ROUTES, getExpandedRoutes } from './routes.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.join(__dirname, '..');
+const PUBLIC_DIR = path.join(REPO_ROOT, 'public');
 const HOST = 'creativals.com';
 const BASE_URL = `https://${HOST}`;
+const allowGoogleApi = process.argv.includes('--eligible-job-or-livestream');
 
 console.log('🚀 Starting Instant Indexing for Creativals...\n');
 
-// ── 1. Gather all site URLs ───────────────────────────────────────────────────
-const { urls, errors } = getExpandedRoutes();
-if (errors.length) {
-  console.error('❌ Route expansion failed:');
-  errors.forEach((e) => console.error('   - ' + e));
-  process.exit(1);
+// ── 1. Gather indexable site URLs (from <sitemapindex> or route expansion) ──
+function collectIndexableUrls() {
+  const indexPath = path.join(PUBLIC_DIR, 'sitemap.xml');
+  if (fs.existsSync(indexPath)) {
+    const xml = fs.readFileSync(indexPath, 'utf8');
+    if (/<sitemapindex\b/i.test(xml)) {
+      const childLocs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/gi)].map((m) => m[1].trim());
+      const out = [];
+      for (const loc of childLocs) {
+        const rel = new URL(loc).pathname.replace(/^\/+/, '');
+        const childPath = path.join(PUBLIC_DIR, rel);
+        if (!fs.existsSync(childPath)) continue;
+        const childXml = fs.readFileSync(childPath, 'utf8');
+        for (const m of childXml.matchAll(/<loc>([^<]+)<\/loc>/gi)) {
+          const u = m[1].trim();
+          const pathname = new URL(u).pathname.replace(/\/+$/, '') || '/';
+          if (!NOINDEX_ROUTES.has(pathname)) out.push(u);
+        }
+      }
+      if (out.length) return [...new Set(out)];
+    }
+  }
+
+  const { urls, errors } = getExpandedRoutes();
+  if (errors.length) {
+    console.error('❌ Route expansion failed:');
+    errors.forEach((e) => console.error('   - ' + e));
+    process.exit(1);
+  }
+  return urls
+    .filter(({ url }) => !NOINDEX_ROUTES.has(url))
+    .map(({ url }) => `${BASE_URL}${url === '/' ? '/' : url}`);
 }
 
-const urlList = urls.map(({ url }) => `${BASE_URL}${url === '/' ? '/' : url}`);
-console.log(`📌 Found ${urlList.length} site URLs to submit.`);
+const urlList = collectIndexableUrls();
+console.log(`📌 Found ${urlList.length} indexable URLs (excluded ${NOINDEX_ROUTES.size} noindex routes).`);
 
 // ── 2. IndexNow Submission (Bing, Yandex, Naver, Seznam) ─────────────────────
 async function submitIndexNow() {
   console.log('\n--- 1/2: Submitting to IndexNow (Bing / Yandex / Naver) ---');
-  
-  const publicDir = path.join(REPO_ROOT, 'public');
-  const keyFile = fs.readdirSync(publicDir).find((f) => /^[0-9a-f]{32}\.txt$/.test(f));
-  
+
+  const keyFile = fs.readdirSync(PUBLIC_DIR).find((f) => /^[0-9a-f]{32}\.txt$/.test(f));
   if (!keyFile) {
     console.error('⚠️ IndexNow skipped: No 32-hex key file found in public/');
     return;
@@ -68,7 +96,7 @@ async function submitIndexNow() {
   }
 }
 
-// ── 3. Google Indexing API Submission ─────────────────────────────────────────
+// ── 3. Google Indexing API Submission (gated to eligible JobPosting/BroadcastEvent) ──
 function base64url(str) {
   return Buffer.from(str)
     .toString('base64')
@@ -94,7 +122,6 @@ async function getGoogleAccessToken(creds) {
   const signer = crypto.createSign('RSA-SHA256');
   signer.update(signatureInput);
   const signature = base64url(signer.sign(creds.private_key));
-
   const jwt = `${signatureInput}.${signature}`;
 
   const tokenRes = await fetch('https://oauth2.googleapis.com/token', {
@@ -116,7 +143,13 @@ async function getGoogleAccessToken(creds) {
 }
 
 async function submitGoogleIndexing() {
-  console.log('\n--- 2/2: Submitting to Google Indexing API ---');
+  console.log('\n--- 2/2: Google Indexing API ---');
+  if (!allowGoogleApi) {
+    console.log(
+      'ℹ️ Skipped Google Indexing API: only JobPosting/BroadcastEvent URLs are eligible. Pass --eligible-job-or-livestream only for eligible pages.'
+    );
+    return;
+  }
 
   const keyPath = path.join(REPO_ROOT, 'google-service-account.json');
   let creds = null;
@@ -137,10 +170,6 @@ async function submitGoogleIndexing() {
 
   if (!creds || !creds.client_email || !creds.private_key) {
     console.log('ℹ️ Google Indexing API credentials (google-service-account.json) not found.');
-    console.log('   To enable Google instant indexing:');
-    console.log('   1. Create a Google Cloud Service Account & download the JSON key file.');
-    console.log('   2. Save it as "google-service-account.json" in the repository root.');
-    console.log('   3. Add the Service Account email as Owner in Google Search Console.');
     return;
   }
 
@@ -165,9 +194,8 @@ async function submitGoogleIndexing() {
           }),
         });
 
-        if (res.ok) {
-          successCount++;
-        } else {
+        if (res.ok) successCount++;
+        else {
           failCount++;
           const errJson = await res.json().catch(() => ({}));
           console.warn(`   ⚠️ ${url} -> ${res.status}: ${errJson.error?.message || 'Failed'}`);
@@ -183,7 +211,6 @@ async function submitGoogleIndexing() {
   }
 }
 
-// ── 4. Main Execution ────────────────────────────────────────────────────────
 await submitIndexNow();
 await submitGoogleIndexing();
 console.log('\n🎉 Instant Indexing process completed!\n');

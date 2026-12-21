@@ -1,0 +1,179 @@
+{
+  "slug": "programmatic-seo",
+  "route": "/glossary/programmatic-seo",
+  "category": "Technical SEO",
+  "tags": [
+    "Technical SEO",
+    "Scaled Content",
+    "Glossary"
+  ],
+  "metaTitle": "Programmatic SEO (pSEO) Explained | Creativals",
+  "metaDesc": "Clear Programmatic SEO (pSEO) guide: Systematic engineering of data-backed landing page collections—such as calculators, solution matrices, and cur",
+  "primaryKeyword": "programmatic seo safe scale",
+  "keywords": "programmatic seo safe scale, what is programmatic seo (pseo), programmatic seo (pseo) technical seo",
+  "eyebrow": "Technical SEO Glossary",
+  "title": "Programmatic SEO (pSEO)",
+  "h1": "Programmatic SEO (pSEO)",
+  "h1Accent": "scaled content guide.",
+  "heroSub": "Systematic engineering of data-backed landing page collections—such as calculators, solution matrices, and curated hubs—from structured schemas and reusable templates.",
+  "stats": [
+    {
+      "v": "Jaccard < 0.40",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Scaled Content",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Technical SEO",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Technical SEO",
+    "Scaled Content",
+    "Jaccard < 0.40"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Scaled Content",
+      "heading": "What Programmatic SEO (pSEO) Covers",
+      "paragraphs": [
+        "Systematic engineering of data-backed landing page collections—such as calculators, solution matrices, and curated hubs—from structured schemas and reusable templates. Programmatic speed works only when structured data adds genuine unique decision value rather than rewriting synonyms around city names.",
+        "Technical SEO teams rely on Programmatic SEO (pSEO) as a verifiable yardstick for scaled content discipline. Search crawlers parse raw HTTP status codes, head tags, and semantic HTML structure first—never assume client JavaScript alone compensates for broken foundations."
+      ],
+      "bullets": [
+        "Programmatic SEO (pSEO) Category: Technical SEO (Scaled Content).",
+        "Programmatic SEO (pSEO) Target: Jaccard < 0.40.",
+        "Optimal Signal: Safe: Unique Utility."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Programmatic SEO (pSEO)",
+      "paragraphs": [
+        "To reach Jaccard < 0.40, prioritize these implementation mechanics: Ship only genuinely differentiated collections passing automated thin-content, cannibalization, and 5-gram similarity checks alongside real proofs, compliance rules, and interactive tools.",
+        "Ignoring Programmatic SEO (pSEO) forces technical seo investments to underperform: Generating hundreds of identical city-swap doorway pages with empty placeholder stats and zero local relevance—violating Scaled Content Abuse policies."
+      ],
+      "bullets": [
+        "Risk Signal (Risky: Boilerplate >40%): review implementation priorities.",
+        "Critical Signal (Penalty: Doorway Clones): pause scaling until fixed.",
+        "Primary Check: Automated prebuild validation (validate-pseo.js) plus Search Console Indexed-to-Discovered ratio tracking per child sitemap."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Programmatic SEO (pSEO) After Releases",
+      "paragraphs": [
+        "Validate live production parity before closing tickets using: Automated prebuild validation (validate-pseo.js) plus Search Console Indexed-to-Discovered ratio tracking per child sitemap.",
+        "Record exact Programmatic SEO (pSEO) baseline values (Safe: Unique Utility vs Risky: Boilerplate >40% vs Penalty: Doorway Clones) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in scaled content outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Programmatic SEO (pSEO)",
+      "paragraphs": [
+        "Real Audit Case: Shipping validator-gated interactive calculators, comparison matrices, and State/UT hubs with distinct market data captured broad non-branded queries without triggering scaled-content penalties.",
+        "Primary Owner: Growth Engineer + Content Director. Key Practical Trade-Off: Pause batch expansion and refine templates immediately whenever Search Console reveals rising Discovered-not-indexed ratios inside a specific child sitemap."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Technical SEO technical audits.",
+        "Accountable Role: Growth Engineer + Content Director.",
+        "Decision Rule: Pause batch expansion and refine templates immediately whenever Search Console reveals rising Discovered-not-indexed ratios inside a specific child sitemap."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Programmatic SEO (pSEO) Reference Bands",
+    "subtitle": "Diagnostic tiers covering scaled content performance inside technical seo.",
+    "columns": [
+      "Tier",
+      "Programmatic SEO (pSEO) State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Safe: Unique Utility",
+        "Keep Programmatic SEO (pSEO) monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Risky: Boilerplate >40%",
+        "Schedule targeted scaled content tuning."
+      ],
+      [
+        "Red",
+        "Penalty: Doorway Clones",
+        "Remediate Programmatic SEO (pSEO) root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Programmatic SEO (pSEO) Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Programmatic SEO (pSEO)",
+      "desc": "Automated prebuild validation (validate-pseo.js) plus Search Console Indexed-to-Discovered ratio tracking per child sitemap."
+    },
+    {
+      "title": "Spot Programmatic SEO (pSEO) Pitfalls",
+      "desc": "Generating hundreds of identical city-swap doorway pages with empty placeholder stats and zero local relevance—violating Scaled Content Abuse policies."
+    },
+    {
+      "title": "Apply Programmatic SEO (pSEO) Fix",
+      "desc": "Ship only genuinely differentiated collections passing automated thin-content, cannibalization, and 5-gram similarity checks alongside real proofs, compliance rules, and interactive tools."
+    },
+    {
+      "title": "Confirm Jaccard < 0.40",
+      "desc": "Verify \"Safe: Unique Utility\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Programmatic SEO (pSEO)?",
+      "a": "Aim for \"Safe: Unique Utility\" (Jaccard < 0.40) and escalate investigations whenever readings approach \"Penalty: Doorway Clones\"."
+    },
+    {
+      "q": "Which mistake breaks Programmatic SEO (pSEO) most frequently?",
+      "a": "Generating hundreds of identical city-swap doorway pages with empty placeholder stats and zero local relevance—violating Scaled Content Abuse policies."
+    },
+    {
+      "q": "How should teams measure Programmatic SEO (pSEO) reliably?",
+      "a": "Automated prebuild validation (validate-pseo.js) plus Search Console Indexed-to-Discovered ratio tracking per child sitemap."
+    },
+    {
+      "q": "When should Technical SEO teams prioritize Programmatic SEO (pSEO)?",
+      "a": "Prioritize Programmatic SEO (pSEO) whenever diagnostics slip out of target (Jaccard < 0.40) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Programmatic Seo Anti Spam Governance so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Programmatic SEO (pSEO) monitoring after launch?",
+      "a": "Assign clear review ownership across Technical Seo and technical QA rather than leaving Programmatic SEO (pSEO) unchecked post-launch. Primary Check: Automated prebuild validation (validate-pseo.js) plus Search Console Indexed-to-Discovered ratio tracking per child sitemap. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "Technical SEO",
+      "label": "Technical Seo",
+      "note": "Engineering support covering Programmatic SEO (pSEO)."
+    },
+    {
+      "to": "/playbooks/programmatic-seo-anti-spam-governance",
+      "tag": "Related",
+      "label": "Programmatic Seo Anti Spam Governance",
+      "note": "Companion guide or tool for Programmatic SEO (pSEO)."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Technical SEO and SEO term."
+    }
+  ]
+}

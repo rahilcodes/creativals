@@ -1,0 +1,179 @@
+{
+  "slug": "meta-robots-noindex",
+  "route": "/glossary/meta-robots-noindex",
+  "category": "Technical SEO",
+  "tags": [
+    "Technical SEO",
+    "Index Control",
+    "Glossary"
+  ],
+  "metaTitle": "Meta Robots Noindex: Definition & Thresholds | Creativals",
+  "metaDesc": "Clear Meta Robots Noindex guide: Page-level HTML or X-Robots-Tag HTTP header instructing compliant search engines to exclude a specific URL fro",
+  "primaryKeyword": "meta robots noindex tag",
+  "keywords": "meta robots noindex tag, what is meta robots noindex, meta robots noindex technical seo",
+  "eyebrow": "Technical SEO Glossary",
+  "title": "Meta Robots Noindex",
+  "h1": "Meta Robots Noindex",
+  "h1Accent": "index control guide.",
+  "heroSub": "Page-level HTML or X-Robots-Tag HTTP header instructing compliant search engines to exclude a specific URL from search result indexes.",
+  "stats": [
+    {
+      "v": "Head Directive",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Index Control",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Technical SEO",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Technical SEO",
+    "Index Control",
+    "Head Directive"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Index Control",
+      "heading": "Meta Robots Noindex: Operational Definition",
+      "paragraphs": [
+        "Page-level HTML or X-Robots-Tag HTTP header instructing compliant search engines to exclude a specific URL from search result indexes. Pair thin placeholder or filter utility pages with noindex, follow so internal link equity still flows cleanly to core commercial pages.",
+        "Practitioners treat Meta Robots Noindex as an essential technical seo control point affecting index control. Search crawlers parse raw HTTP status codes, head tags, and semantic HTML structure first—never assume client JavaScript alone compensates for broken foundations."
+      ],
+      "bullets": [
+        "Meta Robots Noindex Category: Technical SEO (Index Control).",
+        "Meta Robots Noindex Target: Head Directive.",
+        "Optimal Signal: Clean: Single Early Tag."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Meta Robots Noindex",
+      "paragraphs": [
+        "Engineering remediation focuses squarely on practical production changes: Keep noindex tags in the first few kilobytes of prerendered HTML, allow crawling so bots can actually see the directive, and omit noindexed URLs from XML sitemaps and IndexNow pings.",
+        "Ignoring Meta Robots Noindex forces technical seo investments to underperform: Combining robots.txt Disallow with meta noindex (preventing crawlers from reading the tag), duplicating conflicting meta robots tags in static snapshots, or leaving teaser pages in sitemaps."
+      ],
+      "bullets": [
+        "Risk Signal (Drift: In Sitemap): review implementation priorities.",
+        "Critical Signal (Conflict: Disallowed): pause scaling until fixed.",
+        "Primary Check: Raw HTTP GET head inspection confirming single clean directive plus Search Console Excluded by noindex tag monitoring."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Meta Robots Noindex After Releases",
+      "paragraphs": [
+        "Validate live production parity before closing tickets using: Raw HTTP GET head inspection confirming single clean directive plus Search Console Excluded by noindex tag monitoring.",
+        "Record exact Meta Robots Noindex baseline values (Clean: Single Early Tag vs Drift: In Sitemap vs Conflict: Disallowed) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in index control outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Meta Robots Noindex",
+      "paragraphs": [
+        "Real Audit Case: Thin teaser hubs (/products, /resources, /experiments) kept noindex, follow in early HTML head while disappearing automatically from XML sitemaps and IndexNow pings until fully populated.",
+        "Primary Owner: SEO Engineer + Content Owner. Key Practical Trade-Off: Audit head byte placement on prerendered snapshots so lightweight bots encounter noindex directives inside the first few kilobytes without scrolling scripts."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Technical SEO technical audits.",
+        "Accountable Role: SEO Engineer + Content Owner.",
+        "Decision Rule: Audit head byte placement on prerendered snapshots so lightweight bots encounter noindex directives inside the first few kilobytes without scrolling scripts."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Meta Robots Noindex Reference Bands",
+    "subtitle": "Diagnostic tiers covering index control performance inside technical seo.",
+    "columns": [
+      "Tier",
+      "Meta Robots Noindex State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Clean: Single Early Tag",
+        "Keep Meta Robots Noindex monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Drift: In Sitemap",
+        "Schedule targeted index control tuning."
+      ],
+      [
+        "Red",
+        "Conflict: Disallowed",
+        "Remediate Meta Robots Noindex root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Meta Robots Noindex Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Meta Robots Noindex",
+      "desc": "Raw HTTP GET head inspection confirming single clean directive plus Search Console Excluded by noindex tag monitoring."
+    },
+    {
+      "title": "Spot Meta Robots Noindex Pitfalls",
+      "desc": "Combining robots.txt Disallow with meta noindex (preventing crawlers from reading the tag), duplicating conflicting meta robots tags in static snapshots, or leaving teaser pages in sitemaps."
+    },
+    {
+      "title": "Apply Meta Robots Noindex Fix",
+      "desc": "Keep noindex tags in the first few kilobytes of prerendered HTML, allow crawling so bots can actually see the directive, and omit noindexed URLs from XML sitemaps and IndexNow pings."
+    },
+    {
+      "title": "Confirm Head Directive",
+      "desc": "Verify \"Clean: Single Early Tag\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Meta Robots Noindex?",
+      "a": "Aim for \"Clean: Single Early Tag\" (Head Directive) and escalate investigations whenever readings approach \"Conflict: Disallowed\"."
+    },
+    {
+      "q": "Which mistake breaks Meta Robots Noindex most frequently?",
+      "a": "Combining robots.txt Disallow with meta noindex (preventing crawlers from reading the tag), duplicating conflicting meta robots tags in static snapshots, or leaving teaser pages in sitemaps."
+    },
+    {
+      "q": "How should teams measure Meta Robots Noindex reliably?",
+      "a": "Raw HTTP GET head inspection confirming single clean directive plus Search Console Excluded by noindex tag monitoring."
+    },
+    {
+      "q": "When should Technical SEO teams prioritize Meta Robots Noindex?",
+      "a": "Prioritize Meta Robots Noindex whenever diagnostics slip out of target (Head Directive) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Programmatic Seo Anti Spam Governance so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Meta Robots Noindex monitoring after launch?",
+      "a": "Assign clear review ownership across Technical Seo and technical QA rather than leaving Meta Robots Noindex unchecked post-launch. Primary Check: Raw HTTP GET head inspection confirming single clean directive plus Search Console Excluded by noindex tag monitoring. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "Technical SEO",
+      "label": "Technical Seo",
+      "note": "Engineering support covering Meta Robots Noindex."
+    },
+    {
+      "to": "/playbooks/programmatic-seo-anti-spam-governance",
+      "tag": "Related",
+      "label": "Programmatic Seo Anti Spam Governance",
+      "note": "Companion guide or tool for Meta Robots Noindex."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Technical SEO and SEO term."
+    }
+  ]
+}

@@ -1,6 +1,13 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
 import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import { PlatformLogoStrip, FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
+
+const APPROACH_BUILDS = [
+  { slug: 'glampinn-valley', casePath: '/case-studies/glampinn-valley', client: 'Glampinn Valley', domain: 'glampinnvalley.com', country: 'India', industry: 'Hospitality', summary: 'Phase 01-05 execution: hospitality UX build + direct availability funnel.', desktopImg: '/work/glampinn-valley-desktop.webp', mobileImg: '/work/glampinn-valley-mobile.webp', creditVerified: true },
+  { slug: 'curlvee', casePath: '/case-studies/curlvee', client: 'CurlVee Techno Labs', domain: 'curlvee.co.in', country: 'India', industry: 'B2B Engineering', summary: 'Positioning, custom site engineering & structured R&D lead intake.', desktopImg: '/work/curlvee-desktop.webp', mobileImg: '/work/curlvee-mobile.webp', creditVerified: true },
+  { slug: 'quick-cell-repairs', casePath: '/case-studies/quick-cell-repairs', client: 'Quick Cell Repairs', domain: 'quickcellrepairs.ca', country: 'Canada', industry: 'Burnaby Repair SEO', summary: 'Speed optimization, service pages & local BC conversion flows.', desktopImg: '/work/quick-cell-repairs-desktop.webp', mobileImg: '/work/quick-cell-repairs-mobile.webp', creditVerified: false },
+];
 
 const STEPS = [
   {
@@ -69,11 +76,10 @@ const ApproachPage = () => {
   return (
     <div>
       {/* ── HERO — indigo ── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
           <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              <span className="cx-dot" />
               Proprietary system · 5 steps · One outcome
             </div>
           </Reveal>
@@ -99,7 +105,7 @@ const ApproachPage = () => {
       </section>
 
       {/* ── 01 THE 5 STEPS — ink ── */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="01" label="The framework" dark /></Reveal>
           <Reveal delay={60}>
@@ -135,8 +141,8 @@ const ApproachPage = () => {
                   className="cx-systag"
                   style={mono(
                     s.close
-                      ? { fontSize: 11, fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '9px 15px', whiteSpace: 'nowrap' }
-                      : { fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', border: '1px solid rgba(244,242,236,.35)', borderRadius: 999, padding: '8px 14px', whiteSpace: 'nowrap' }
+                      ? { fontSize: 11, fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '9px 15px', whiteSpace: 'nowrap' }
+                      : { fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', border: '1px solid rgba(244,242,236,.35)', borderRadius: 4, padding: '8px 14px', whiteSpace: 'nowrap' }
                   )}
                 >
                   {s.timeline}
@@ -163,7 +169,7 @@ const ApproachPage = () => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
               How it plays out.<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>And what we refuse.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>And what we refuse.</span>
             </h2>
           </Reveal>
           <Reveal delay={120}>
@@ -177,7 +183,7 @@ const ApproachPage = () => {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: 22, marginBottom: 56 }}>
             {TIMELINE.map((t, i) => (
               <Reveal key={t.period} delay={i * 90}>
-                <article className={`cx-card ${i % 2 ? 'tilt-r' : 'tilt-l'}`} style={{ height: '100%', boxSizing: 'border-box', padding: '30px 26px' }}>
+                <article className={`cx-card `} style={{ height: '100%', boxSizing: 'border-box', padding: '30px 26px' }}>
                   <div className="cx-badge" style={{ fontSize: 11, padding: '6px 12px', marginBottom: 20 }}>{t.period}</div>
                   <h3 style={{ fontWeight: 800, fontSize: 20, letterSpacing: '-0.01em', margin: '0 0 10px' }}>{t.milestone}</h3>
                   <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.68)' }}>{t.desc}</p>
@@ -211,7 +217,7 @@ const ApproachPage = () => {
             </Reveal>
             <Reveal delay={140}>
               <article className="cx-card" style={{ height: '100%', boxSizing: 'border-box' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 10 })}>
+                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 10 })}>
                   Our stack
                 </div>
                 <h3 style={{ fontWeight: 800, fontSize: 21, letterSpacing: '-0.01em', margin: '0 0 24px' }}>
@@ -220,7 +226,7 @@ const ApproachPage = () => {
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '24px 20px' }}>
                   {TOOLS.map((g) => (
                     <div key={g.cat}>
-                      <div style={mono({ fontSize: 10.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 10 })}>{g.cat}</div>
+                      <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 10 })}>{g.cat}</div>
                       <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 6 }}>
                         {g.items.map((item) => (
                           <li key={item} style={{ fontSize: 14, color: 'rgba(23,21,26,.72)' }}>{`· ${item}`}</li>
@@ -229,18 +235,27 @@ const ApproachPage = () => {
                     </div>
                   ))}
                 </div>
+                <div style={{ marginTop: 22, paddingTop: 18, borderTop: '1px solid rgba(23,21,26,.12)' }}>
+                  <PlatformLogoStrip heading="Integrated Engineering & Automation Stack" />
+                </div>
               </article>
             </Reveal>
+          </div>
+
+          <div style={{ marginTop: 48 }}>
+            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: 'var(--indigo)', textTransform: 'uppercase', marginBottom: 16 })}>
+              THE GROWTH ENGINE™ IN PRODUCTION
+            </div>
+            <FeaturedProjectGrid items={APPROACH_BUILDS} columns={3} />
           </div>
         </div>
       </section>
 
       {/* ── FINAL CTA — indigo ── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              <span className="cx-dot" />
               Start with a free audit
             </div>
           </Reveal>

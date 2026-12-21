@@ -1,0 +1,185 @@
+{
+  "slug": "melbourne",
+  "route": "/locations/melbourne",
+  "locationName": "Melbourne",
+  "regionType": "global-metro",
+  "category": "Global Commercial Metro",
+  "areaServed": "Melbourne, VIC, Australia",
+  "areaServedType": "City",
+  "tags": [
+    "metro",
+    "global",
+    "australia",
+    "melbourne",
+    "victoria",
+    "aest",
+    "aud"
+  ],
+  "metaTitle": "Melbourne D2C Shopify, SaaS & Clinic Web Studio | Creativals",
+  "metaDesc": "Editorial Shopify storefronts, React/WordPress builds, suburb SEO, and CRM automation for Melbourne CBD, Cremorne, Fitzroy & Southbank teams.",
+  "primaryKeyword": "melbourne cremorne shopify d2c and saas web studio",
+  "eyebrow": "Melbourne Commercial Metro · Cremorne–CBD–Fitzroy · AUD ($)",
+  "h1": "Editorial D2C & Web Craft",
+  "h1Accent": "for Melbourne Brands",
+  "heroSub": "Tailored for Cremorne and Richmond tech teams, Fitzroy and Collingwood hospitality/D2C labels, and Greater Melbourne specialist clinics and trades — delivering sub-1.5s web engineering with live Australian production pedigree.",
+  "stats": [
+    {
+      "v": "Cremorne",
+      "l": "SaaS & Creative UX"
+    },
+    {
+      "v": "AUD $",
+      "l": "Zero Lock-In"
+    },
+    {
+      "v": "AEST Sync",
+      "l": "Weekday Overlap"
+    }
+  ],
+  "badges": [
+    "Cremorne Tech & SaaS",
+    "Fitzroy Hospitality & D2C",
+    "Victorian Suburb SEO",
+    "AHPRA-Aware Clinics"
+  ],
+  "primaryCtaLabel": "Request Melbourne Scope →",
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Economic Footprint",
+      "heading": "Understanding Melbourne Commercial Hubs",
+      "paragraphs": [
+        "Digital discovery throughout Melbourne revolves around Cremorne-Richmond tech, SaaS & digital hub, Melbourne CBD-Southbank corporate & advisory towers, Fitzroy-Collingwood specialty coffee, dining & fashion D2C scene, and Bayside-Doncaster healthcare & trades.",
+        "Modernizing legacy sites across SaaS & digital hub immediately separates credible operators from generic directory profiles."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Sector Leaks",
+      "heading": "Where Melbourne Sectors Leak Enquiries",
+      "paragraphs": [
+        "Our Melbourne vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "Fitzroy & Melbourne Fashion, Coffee & Retail D2C: Combines specialty coffee storefront craft (Brewed Roots Coffee) and editorial apparel Shopify UX (Lady Fauzia Co.) with AUD checkout optimization.",
+        "Cremorne B2B SaaS & Creative Partner Agencies: White-label React/Vite marketing sites, interactive comparison tools, and HubSpot RevOps automation.",
+        "Melbourne Dental, Physio & Allied Health Practices: AHPRA-compliant clinic portals with suburb-level search visibility across Inner North, Inner South, and Eastern suburbs.",
+        "Victorian Hospitality Venues & Local Service Trades: Direct booking menus, venue inquiry flows, and urgent mobile call-first UX proven across Australian local markets."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Language & Performance",
+      "heading": "Bilingual Intent & Sub-Two-Second Loads",
+      "paragraphs": [
+        "Melbourne's design-conscious founders expect refined typography, authentic brand voice without hype, and fast mobile checkout or consultation booking.",
+        "Clean component design, accessible WCAG contrast, and Core Web Vitals optimization keep bounce rates low across competitive Melbourne categories.",
+        "Prioritizing Cremorne Tech & SaaS, Fitzroy Hospitality & D2C, Victorian Suburb SEO, AHPRA-Aware Clinics alongside clean Melbourne, VIC, Australia structured data helps organizations around Cremorne-Richmond tech convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Governance",
+      "heading": "Working Hours, Ownership & Retainer Clarity",
+      "paragraphs": [
+        "Daily AEST/AEDT afternoon overlap (14:30–19:30 Melbourne time) directly from Kondapur, Hyderabad HQ — honest single-HQ model with zero fake Collins Street pins — billed in AUD ($). We serve Melbourne honestly from Kondapur, Hyderabad — publishing our real street address and zero synthetic pins.",
+        "Grounded in live Australian .com.au execution (Shield Lock & Key) alongside specialty coffee e-commerce (Brewed Roots Coffee) and AI SaaS UI (Ansera AI). Every Melbourne engagement applies battle-tested architecture refined across 43 audited live client websites and 192+ brand deployments."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Melbourne Execution Blueprint",
+    "subtitle": "Operational fit across industries, search behaviors, and collaboration windows in Melbourne.",
+    "columns": [
+      "Dimension",
+      "Local Pattern",
+      "Creativals Approach"
+    ],
+    "rows": [
+      [
+        "Fitzroy & Melbourne Fashion, Coffee & Retail D2C",
+        "Cremorne-Richmond tech buyers",
+        "Cremorne Tech & SaaS with GA4 tracking"
+      ],
+      [
+        "Cremorne B2B SaaS & Creative Partner Agencies",
+        "SaaS & digital hub demand",
+        "Fitzroy Hospitality & D2C + schema clarity"
+      ],
+      [
+        "Melbourne Dental, Physio & Allied Health Practices",
+        "Regional Melbourne intent",
+        "Victorian Suburb SEO eliminating aggregator fees"
+      ],
+      [
+        "Victorian Hospitality Venues & Local Service Trades",
+        "Growth-stage Melbourne teams",
+        "AHPRA-Aware Clinics with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Structured Rollout for Melbourne",
+  "steps": [
+    {
+      "title": "Telemetry Setup · Melbourne",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Cremorne-Richmond tech while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Conversion Rebuild · Fitzroy & Melbourne Fashion, Coffee & Retail D2C",
+      "desc": "Ship sub-1.5s mobile pages and Cremorne Tech & SaaS tailored to Melbourne device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Local Visibility · Cremorne B2B SaaS & Creative Partner Agencies",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Melbourne phrasing."
+    },
+    {
+      "title": "CRM Integration · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Melbourne sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do teams in Melbourne collaborate day-to-day with Kondapur HQ?",
+      "a": "Daily AEST/AEDT afternoon overlap (14:30–19:30 Melbourne time) directly from Kondapur, Hyderabad HQ — honest single-HQ model with zero fake Collins Street pins — billed in AUD ($). We serve Melbourne honestly from Kondapur, Hyderabad — publishing our real street address and zero synthetic pins."
+    },
+    {
+      "q": "Which verticals in Melbourne do you focus on versus decline?",
+      "a": "We concentrate strictly on verified Creativals sectors — such as Fitzroy & Melbourne Fashion, Coffee & Retail D2C, Cremorne B2B SaaS & Creative Partner Agencies, Melbourne Dental, Physio & Allied Health Practices, and Victorian Hospitality Venues & Local Service Trades — and transparently decline unsupported categories."
+    },
+    {
+      "q": "Can Creativals manage web engineering, SEO, and CRM automation together for Melbourne?",
+      "a": "Yes. One senior engineering, search, and automation pod ships Cremorne Tech & SaaS, Fitzroy Hospitality & D2C, Victorian Suburb SEO inside a unified GA4 and CRM pipeline for Melbourne growth teams."
+    },
+    {
+      "q": "Do you promise fixed number-one rankings for Melbourne keywords?",
+      "a": "No ethical agency promises artificial ranking guarantees controlled by third-party search algorithms. Instead, Melbourne clients receive weekly execution logs, Core Web Vitals accountability, and measurable lead attribution."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/au",
+      "label": "Australia Market Hub (/au)",
+      "tag": "Country Hub",
+      "note": "AUD scoping & Australian compliance"
+    },
+    {
+      "to": "/locations/sydney",
+      "label": "Sydney Metro Hub",
+      "tag": "AU Peer",
+      "note": "NSW SaaS, clinics & Shopify CRO"
+    },
+    {
+      "to": "/locations/perth",
+      "label": "Perth Metro Hub",
+      "tag": "AU Proof Hub",
+      "note": "Live Western Australia build"
+    },
+    {
+      "to": "/services/brand-identity",
+      "label": "Brand & UI/UX Systems",
+      "tag": "Service",
+      "note": "Editorial visual craft for Melbourne D2C"
+    }
+  ]
+}

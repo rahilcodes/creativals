@@ -1,0 +1,179 @@
+{
+  "slug": "return-on-ad-spend-roas",
+  "route": "/glossary/return-on-ad-spend-roas",
+  "category": "Paid Media",
+  "tags": [
+    "Paid Media",
+    "Unit Economics",
+    "Glossary"
+  ],
+  "metaTitle": "Return on Ad Spend (ROAS) Explained | Creativals",
+  "metaDesc": "Clear Return on Ad Spend (ROAS) guide: Revenue multiplier measuring gross sales generated per unit of advertising spend (Gross Revenue ÷ Ad Spend), u",
+  "primaryKeyword": "return on ad spend roas formula",
+  "keywords": "return on ad spend roas formula, what is return on ad spend (roas), return on ad spend (roas) paid media",
+  "eyebrow": "Paid Media Glossary",
+  "title": "Return on Ad Spend (ROAS)",
+  "h1": "Return on Ad Spend (ROAS)",
+  "h1Accent": "unit economics guide.",
+  "heroSub": "Revenue multiplier measuring gross sales generated per unit of advertising spend (Gross Revenue ÷ Ad Spend), useful only alongside actual gross margins.",
+  "stats": [
+    {
+      "v": "Margin Aware",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Unit Economics",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Paid Media",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Paid Media",
+    "Unit Economics",
+    "Margin Aware"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Unit Economics",
+      "heading": "Return on Ad Spend (ROAS): Operational Definition",
+      "paragraphs": [
+        "Revenue multiplier measuring gross sales generated per unit of advertising spend (Gross Revenue ÷ Ad Spend), useful only alongside actual gross margins. For lead-generation businesses, pair ROAS with Cost Per Qualified Pipeline Opportunity and closed-deal LTV payback instead of raw clicks.",
+        "Practitioners treat Return on Ad Spend (ROAS) as an essential paid media control point affecting unit economics. Connecting backend margin and qualified CRM milestones back to acquisition platforms stops smart bidding from chasing cheap unqualified clicks."
+      ],
+      "bullets": [
+        "Return on Ad Spend (ROAS) Category: Paid Media (Unit Economics).",
+        "Return on Ad Spend (ROAS) Target: Margin Aware.",
+        "Optimal Signal: Profitable: Above Breakeven."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Return on Ad Spend (ROAS)",
+      "paragraphs": [
+        "Engineering remediation focuses squarely on practical production changes: Calculate true breakeven ROAS accounting for COGS, payment fees, shipping, COD return losses (RTO), and discount leakage before evaluating channel profitability.",
+        "Unresolved Return on Ad Spend (ROAS) flaws compound quietly over releases whenever sites exhibit: Celebrating a 3x ROAS dashboard screenshot while ignoring 65% COGS and 20% return rates that turn campaigns net cash-negative."
+      ],
+      "bullets": [
+        "Risk Signal (Tight: Margin Compressed): review implementation priorities.",
+        "Critical Signal (Loss: Below Breakeven): pause scaling until fixed.",
+        "Primary Check: Reconciling ad-platform reported revenue with net fulfilled backend order totals excluding canceled or refunded orders."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Return on Ad Spend (ROAS) After Releases",
+      "paragraphs": [
+        "Validate live production parity before closing tickets using: Reconciling ad-platform reported revenue with net fulfilled backend order totals excluding canceled or refunded orders.",
+        "Record exact Return on Ad Spend (ROAS) baseline values (Profitable: Above Breakeven vs Tight: Margin Compressed vs Loss: Below Breakeven) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in unit economics outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Return on Ad Spend (ROAS)",
+      "paragraphs": [
+        "Real Audit Case: Building a transparent breakeven ROAS calculator helped D2C founders discover that high COD return rates required 3.4x reported revenue ROAS merely to cover variable unit costs.",
+        "Primary Owner: Performance Marketing Lead. Key Practical Trade-Off: Always compute contribution margin post-shipping, taxes, gateway charges, and expected returns before approving higher daily media budgets."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Paid Media technical audits.",
+        "Accountable Role: Performance Marketing Lead.",
+        "Decision Rule: Always compute contribution margin post-shipping, taxes, gateway charges, and expected returns before approving higher daily media budgets."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Return on Ad Spend (ROAS) Reference Bands",
+    "subtitle": "Diagnostic tiers covering unit economics performance inside paid media.",
+    "columns": [
+      "Tier",
+      "Return on Ad Spend (ROAS) State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Profitable: Above Breakeven",
+        "Keep Return on Ad Spend (ROAS) monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Tight: Margin Compressed",
+        "Schedule targeted unit economics tuning."
+      ],
+      [
+        "Red",
+        "Loss: Below Breakeven",
+        "Remediate Return on Ad Spend (ROAS) root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Return on Ad Spend (ROAS) Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Return on Ad Spend (ROAS)",
+      "desc": "Reconciling ad-platform reported revenue with net fulfilled backend order totals excluding canceled or refunded orders."
+    },
+    {
+      "title": "Spot Return on Ad Spend (ROAS) Pitfalls",
+      "desc": "Celebrating a 3x ROAS dashboard screenshot while ignoring 65% COGS and 20% return rates that turn campaigns net cash-negative."
+    },
+    {
+      "title": "Apply Return on Ad Spend (ROAS) Fix",
+      "desc": "Calculate true breakeven ROAS accounting for COGS, payment fees, shipping, COD return losses (RTO), and discount leakage before evaluating channel profitability."
+    },
+    {
+      "title": "Confirm Margin Aware",
+      "desc": "Verify \"Profitable: Above Breakeven\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Return on Ad Spend (ROAS)?",
+      "a": "Aim for \"Profitable: Above Breakeven\" (Margin Aware) and escalate investigations whenever readings approach \"Loss: Below Breakeven\"."
+    },
+    {
+      "q": "Which mistake breaks Return on Ad Spend (ROAS) most frequently?",
+      "a": "Celebrating a 3x ROAS dashboard screenshot while ignoring 65% COGS and 20% return rates that turn campaigns net cash-negative."
+    },
+    {
+      "q": "How should teams measure Return on Ad Spend (ROAS) reliably?",
+      "a": "Reconciling ad-platform reported revenue with net fulfilled backend order totals excluding canceled or refunded orders."
+    },
+    {
+      "q": "When should Paid Media teams prioritize Return on Ad Spend (ROAS)?",
+      "a": "Prioritize Return on Ad Spend (ROAS) whenever diagnostics slip out of target (Margin Aware) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Roas Breakeven Calculator so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Return on Ad Spend (ROAS) monitoring after launch?",
+      "a": "Assign clear review ownership across Google Ads Ppc and technical QA rather than leaving Return on Ad Spend (ROAS) unchecked post-launch. Primary Check: Reconciling ad-platform reported revenue with net fulfilled backend order totals excluding canceled or refunded orders. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/google-ads-ppc",
+      "tag": "Paid Media",
+      "label": "Google Ads Ppc",
+      "note": "Engineering support covering Return on Ad Spend (ROAS)."
+    },
+    {
+      "to": "/tools/roas-breakeven-calculator",
+      "tag": "Related",
+      "label": "Roas Breakeven Calculator",
+      "note": "Companion guide or tool for Return on Ad Spend (ROAS)."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Paid Media and SEO term."
+    }
+  ]
+}

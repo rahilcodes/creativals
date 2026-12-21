@@ -9,12 +9,12 @@ export const HOME_FAQS = [
     a: "Speed depends on where you're starting from, but the sequence is always the same. Week one is setup: tracking, landing page, offer, and campaign build. Once your campaign launches, most clients see their first qualified enquiries within 7–14 days. From there the data compounds — we cut what doesn't convert, scale what does, and tighten the follow-up so enquiries turn into real conversations. A complete growth system takes about 30 days to fully optimise and scale. And you'll never wonder what's happening: you get reporting in plain language and a direct WhatsApp line to the team from day one.",
   },
   {
-    q: 'How much ad budget do I need to start?',
-    a: "There's no fixed minimum. We design the system around the budget you're comfortable with, then let performance decide when to scale. In practice, that means starting with enough spend for the platforms to gather real data, reading the numbers every week, and only increasing budget once cost-per-lead and lead quality prove out. What we don't do: burn your money 'testing creative' for months, or demand a big commitment before showing results. Most clients start small and grow spend as returns come in. Tell us your range on WhatsApp and we'll tell you honestly what it can and can't achieve.",
+    q: 'Do you handle both campaigns and websites under one team?',
+    a: 'Yes. We combine custom React, WordPress, and Shopify engineering with technical SEO, AI search visibility (GEO), Google Ads, Meta Ads, branding & creative, and CRM/WhatsApp automation so campaigns and landing pages never bottleneck across disconnected vendors.',
   },
   {
-    q: 'Do I need an existing website?',
-    a: "No. Our engineering team builds conversion-ready landing pages as well as full custom React, Next.js, Shopify, and WordPress websites (with 100+ verified production sites audited across industries). If you already have a website, we audit Core Web Vitals, technical SEO, and mobile conversion bottlenecks first so you only rebuild what will actually increase enquiries.",
+    q: 'Can you clarify what creative, branding, and automation services you deliver?',
+    a: 'Alongside web development and performance marketing, our team produces cohesive brand identities, logo suites, Figma UI/UX systems, product photography, packaging collateral, direct-response videos, and production n8n/WhatsApp/CRM automation workflows.',
   },
   {
     q: 'Am I locked into a long contract?',
@@ -38,25 +38,25 @@ const FAQ = () => (
   <section id="faq" style={{ background: '#F4F2EC', color: '#17151A' }}>
     <div className="cx-wrap cx-section cx-grid-faq">
       <div>
-        <Reveal><SecNum n="07" label="Clear answers" /></Reveal>
+        <Reveal><SecNum n="08" label="Clear answers" /></Reveal>
         <Reveal delay={60}>
-          <h2 className="cx-display cx-h2" style={{ marginBottom: 22, lineHeight: .92 }}>
-            No agency<br />
-            <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>fluff.</span>
+          <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
+            Common questions.<br />
+            <span style={{ color: 'var(--indigo)' }}>Plain answers.</span>
           </h2>
         </Reveal>
         <Reveal delay={120}>
-          <p className="cx-lead" style={{ margin: '0 0 36px', maxWidth: 380 }}>
+          <p className="cx-lead" style={{ margin: '0 0 32px', maxWidth: 380 }}>
             Everything you need to know before we start working together. Straight answers only.
           </p>
         </Reveal>
         <Reveal delay={180}>
-          <a href={WA_INDIA} target="_blank" rel="noreferrer" className="cx-btn cx-btn-ink" style={{ padding: '18px 30px' }}>Ask us on WhatsApp →</a>
+          <a href={WA_INDIA} target="_blank" rel="noreferrer" className="cx-btn cx-btn-ink">Ask us on WhatsApp →</a>
         </Reveal>
       </div>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+      <div style={{ borderBottom: '1.5px solid rgba(23,21,26,.22)' }}>
         {HOME_FAQS.map((f, i) => (
-          <Reveal key={f.q} delay={i * 60}>
+          <Reveal key={f.q} delay={i * 40}>
             <details className="cx-faq" open={i === 0}>
               <summary>
                 <h3>{f.q}</h3>

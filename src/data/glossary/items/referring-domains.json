@@ -1,0 +1,179 @@
+{
+  "slug": "referring-domains",
+  "route": "/glossary/referring-domains",
+  "category": "Off-Page SEO",
+  "tags": [
+    "Off-Page SEO",
+    "Authority",
+    "Glossary"
+  ],
+  "metaTitle": "Referring Domains: Definition & Thresholds | Creativals",
+  "metaDesc": "Clear Referring Domains guide: Count of unique external websites linking to your domain—carrying far stronger weight than receiving hundreds",
+  "primaryKeyword": "referring domains backlink authority",
+  "keywords": "referring domains backlink authority, what is referring domains, referring domains off-page seo",
+  "eyebrow": "Off-Page SEO Glossary",
+  "title": "Referring Domains",
+  "h1": "Referring Domains",
+  "h1Accent": "authority guide.",
+  "heroSub": "Count of unique external websites linking to your domain—carrying far stronger weight than receiving hundreds of repeated sidebar links from one single site.",
+  "stats": [
+    {
+      "v": "Quality > Count",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Authority",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Off-Page SEO",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Off-Page SEO",
+    "Authority",
+    "Quality > Count"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Authority",
+      "heading": "Defining Referring Domains in Practice",
+      "paragraphs": [
+        "Count of unique external websites linking to your domain—carrying far stronger weight than receiving hundreds of repeated sidebar links from one single site. Ten contextual links from real industry sites and happy client domains outweigh thousands of automated directory blast links.",
+        "Inside modern off-page seo architecture, Referring Domains directly shapes authority quality. Credible editorial mentions, verified business directories, and consensual client credits build durable trust far beyond automated link blasts."
+      ],
+      "bullets": [
+        "Referring Domains Category: Off-Page SEO (Authority).",
+        "Referring Domains Target: Quality > Count.",
+        "Optimal Signal: Strong: Relevant Editorial."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Referring Domains",
+      "paragraphs": [
+        "To reach Quality > Count, prioritize these implementation mechanics: Earn editorial citations from relevant industry guides, verified B2B directories (Clutch, GoodFirms, The Manifest, DesignRush), consensual client website credits, and shareable free calculator tools.",
+        "Most revenue leakage tied to Referring Domains traces back to avoidable technical debt: Purchasing bulk PBN/guest-post farm packages or counting automated low-trust scraper subdomains as meaningful SEO authority."
+      ],
+      "bullets": [
+        "Risk Signal (Weak: Footer Spam Only): review implementation priorities.",
+        "Critical Signal (Toxic: PBN Networks): pause scaling until fixed.",
+        "Primary Check: Monitoring net active clean dofollow/nofollow referring domains monthly alongside lost-link reclamation outreach."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Referring Domains After Releases",
+      "paragraphs": [
+        "Validate live production parity before closing tickets using: Monitoring net active clean dofollow/nofollow referring domains monthly alongside lost-link reclamation outreach.",
+        "Record exact Referring Domains baseline values (Strong: Relevant Editorial vs Weak: Footer Spam Only vs Toxic: PBN Networks) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in authority outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Referring Domains",
+      "paragraphs": [
+        "Real Audit Case: Recovering live footer credits across verified client websites generated stronger clean referral authority than pursuing hundreds of low-quality paid directory submissions.",
+        "Primary Owner: Digital PR & Partnerships. Key Practical Trade-Off: Evaluate new outreach opportunities strictly on genuine topical audience overlap and real referral traffic rather than raw third-party authority scores alone."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Off-Page SEO technical audits.",
+        "Accountable Role: Digital PR & Partnerships.",
+        "Decision Rule: Evaluate new outreach opportunities strictly on genuine topical audience overlap and real referral traffic rather than raw third-party authority scores alone."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Referring Domains Reference Bands",
+    "subtitle": "Diagnostic tiers covering authority performance inside off-page seo.",
+    "columns": [
+      "Tier",
+      "Referring Domains State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Strong: Relevant Editorial",
+        "Keep Referring Domains monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Weak: Footer Spam Only",
+        "Schedule targeted authority tuning."
+      ],
+      [
+        "Red",
+        "Toxic: PBN Networks",
+        "Remediate Referring Domains root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Referring Domains Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Referring Domains",
+      "desc": "Monitoring net active clean dofollow/nofollow referring domains monthly alongside lost-link reclamation outreach."
+    },
+    {
+      "title": "Spot Referring Domains Pitfalls",
+      "desc": "Purchasing bulk PBN/guest-post farm packages or counting automated low-trust scraper subdomains as meaningful SEO authority."
+    },
+    {
+      "title": "Apply Referring Domains Fix",
+      "desc": "Earn editorial citations from relevant industry guides, verified B2B directories (Clutch, GoodFirms, The Manifest, DesignRush), consensual client website credits, and shareable free calculator tools."
+    },
+    {
+      "title": "Confirm Quality > Count",
+      "desc": "Verify \"Strong: Relevant Editorial\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Referring Domains?",
+      "a": "Aim for \"Strong: Relevant Editorial\" (Quality > Count) and escalate investigations whenever readings approach \"Toxic: PBN Networks\"."
+    },
+    {
+      "q": "Which mistake breaks Referring Domains most frequently?",
+      "a": "Purchasing bulk PBN/guest-post farm packages or counting automated low-trust scraper subdomains as meaningful SEO authority."
+    },
+    {
+      "q": "How should teams measure Referring Domains reliably?",
+      "a": "Monitoring net active clean dofollow/nofollow referring domains monthly alongside lost-link reclamation outreach."
+    },
+    {
+      "q": "When should Off-Page SEO teams prioritize Referring Domains?",
+      "a": "Prioritize Referring Domains whenever diagnostics slip out of target (Quality > Count) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Technical Seo Vs Link Building so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Referring Domains monitoring after launch?",
+      "a": "Assign clear review ownership across Search Engine Optimization and technical QA rather than leaving Referring Domains unchecked post-launch. Primary Check: Monitoring net active clean dofollow/nofollow referring domains monthly alongside lost-link reclamation outreach. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/search-engine-optimization",
+      "tag": "Off-Page SEO",
+      "label": "Search Engine Optimization",
+      "note": "Engineering support covering Referring Domains."
+    },
+    {
+      "to": "/compare/technical-seo-vs-link-building",
+      "tag": "Related",
+      "label": "Technical Seo Vs Link Building",
+      "note": "Companion guide or tool for Referring Domains."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Off-Page SEO and SEO term."
+    }
+  ]
+}

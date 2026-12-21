@@ -1,0 +1,100 @@
+{
+  "slug": "shopify-vs-woocommerce-tco-calculator",
+  "route": "/tools/shopify-vs-woocommerce-tco-calculator",
+  "category": "Cost Estimators",
+  "applicationCategory": "FinanceApplication",
+  "primaryKeyword": "shopify vs woocommerce tco calculator",
+  "title": "Shopify vs WooCommerce 3-Year TCO Calculator | Creativals",
+  "metaTitle": "Shopify vs WooCommerce 3-Year TCO Calculator | Creativals",
+  "description": "Compare 3-year Total Cost of Ownership between Shopify and WooCommerce across plan tiers, external payment fees, paid apps, hosting, and dev hours.",
+  "metaDesc": "Compare 3-year Total Cost of Ownership between Shopify and WooCommerce across plan tiers, external payment fees, paid apps, hosting, and dev hours.",
+  "eyebrow": "E-Commerce Platform Economics",
+  "h1": "Shopify vs WooCommerce TCO",
+  "h1Accent": "3-year ownership cost compared.",
+  "heroSub": "Look past the ₹0 WooCommerce plugin sticker price and Shopify monthly plan fee. Model 3-year total cost across GMV-based gateway surcharges, app subscriptions, cloud hosting, and monthly developer maintenance.",
+  "calculatorTitle": "3-Year Platform Ownership Cost Model",
+  "badges": ["3-Year TCO", "INR & USD", "GMV Fee Math", "App & Hosting Audit"],
+  "stats": [
+    { "value": "3 Yr", "label": "Ownership Horizon" },
+    { "value": "GMV", "label": "Transaction Fee Impact" },
+    { "value": "Dev Hrs", "label": "Maintenance Reality" }
+  ],
+  "defaultGoal": "E-Commerce Platform Selection",
+  "sections": [
+    {
+      "id": "tco-truth",
+      "eyebrow": "Platform Accounting",
+      "heading": "Why WooCommerce Is Never Free and Shopify Gets Expensive via Apps",
+      "paragraphs": [
+        "Platform debates often compare Shopify's visible monthly subscription against WooCommerce's free WordPress plugin download—ignoring the two largest line items on each side. On WooCommerce, high-concurrency checkout caching, server security, PHP/plugin conflict fixes, and database scaling consume recurring cloud hosting and developer hours every single month.",
+        "Conversely, Shopify absorbs server uptime and PCI security yet taxes growing stores through third-party payment gateway surcharges (2.0% on Basic, 1.0% on Grow, 0.6% on Advanced where Shopify Payments is unavailable, such as India) plus stacked recurring app subscriptions for reviews, upsells, and subscriptions."
+      ],
+      "bullets": [
+        "Shopify 3-Year TCO = (Plan Fee + Paid Apps + External Gateway Fee % × GMV + Light Theme Tweaks) × 3.",
+        "WooCommerce 3-Year TCO = (Managed Cloud Hosting + Premium Plugin Licenses + Monthly Dev/Security Hours) × 3.",
+        "High-GMV stores using external gateways like Razorpay often save meaningfully by upgrading from Basic to Advanced Shopify purely for the 1.4% fee drop."
+      ]
+    },
+    {
+      "id": "when-to-pick-each",
+      "eyebrow": "Architecture Fit",
+      "heading": "Decision Triggers Beyond Pure Subscription Cost",
+      "paragraphs": [
+        "Choose Shopify when speed-to-launch, zero server babysitting, and high-velocity Meta/Google creative testing matter most. Choose WooCommerce when deep WordPress editorial SEO, bespoke ERP pricing logic, or strict freedom from platform transaction surcharges outweighs DevOps simplicity."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Shopify vs WooCommerce Ownership Cost Drivers",
+    "subtitle": "Where recurring budget actually flows over 36 months of active e-commerce operations.",
+    "columns": ["Cost Driver", "Shopify Behavior", "WooCommerce Behavior", "Optimization Lever"],
+    "rows": [
+      ["Server & Security Ops", "Included in plan", "Paid VPS / Cloudways / Kinsta + DevOps", "Use static page caching & Cloudflare"],
+      ["Payment Gateway Surcharge", "0.6% – 2.0% on non-Shopify Payments", "0% extra platform fee", "Upgrade Shopify tier as GMV crosses threshold"],
+      ["Apps & Extensions", "Monthly per-app SaaS fees stack quickly", "Annual plugin renewals (lower recurring)", "Replace 5 single-purpose apps with custom Liquid"],
+      ["Developer Maintenance", "Low (2–4 hrs/mo theme & CRO)", "Higher (6–15 hrs/mo updates & QA)", "Avoid bloated multipurpose themes"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Enter Realistic Annual GMV",
+      "desc": "Input trailing or projected 12-month Gross Merchandise Value so external gateway fees calculate accurately."
+    },
+    {
+      "title": "Audit Current App Stack",
+      "desc": "Sum every recurring Shopify app or WooCommerce extension charge rather than estimating low."
+    },
+    {
+      "title": "Price True Developer Hours",
+      "desc": "Include internal dev time or agency retainer hours spent debugging plugin updates, checkout breaks, and speed regressions."
+    },
+    {
+      "title": "Check Plan Upgrade Breakeven",
+      "desc": "Switch the Shopify Plan dropdown between Basic, Grow, and Advanced to see when lower transaction fees pay for the higher tier."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does upgrading from Basic Shopify to Shopify Grow or Advanced pay for itself?",
+      "a": "In markets using Razorpay or third-party gateways, dropping from a 2.0% surcharge to 1.0% saves 1% of annual GMV. Once monthly sales exceed roughly ₹5.5 lakh (or ~$6,600), upgrading pays for itself immediately."
+    },
+    {
+      "q": "Is WooCommerce better for SEO than Shopify?",
+      "a": "WooCommerce allows unrestricted URL structures and rich WordPress content hubs, whereas Shopify enforces /products/ and /collections/ paths. Both can rank strongly when canonicals, schema, and mobile speed are engineered cleanly."
+    },
+    {
+      "q": "Does this calculator include initial store design and migration fees?",
+      "a": "No—it isolates ongoing 3-year operating TCO. Use our India or Global Website Cost Estimator to budget the initial store build or migration."
+    },
+    {
+      "q": "Can Creativals migrate a slow WooCommerce store to Shopify without losing Google rankings?",
+      "a": "Yes. We map every legacy URL, preserve metadata and structured data, and benchmark sub-2-second mobile speed before switching DNS."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/blog/shopify-vs-woocommerce-conversion-breakdown", "tag": "Guide", "label": "Shopify vs WooCommerce Conversion Guide", "note": "Checkout UX & speed comparison" },
+    { "to": "/services/shopify-development", "tag": "Service", "label": "Shopify Store Development", "note": "Custom Liquid sections & conversion engineering" },
+    { "to": "/services/woocommerce-development", "tag": "Service", "label": "WooCommerce Engineering", "note": "High-speed WordPress commerce without bloat" },
+    { "to": "/tools/d2c-cod-rto-margin-calculator", "tag": "Tool", "label": "D2C COD RTO Margin Calculator", "note": "Factor Indian delivery & return unit costs" }
+  ]
+}

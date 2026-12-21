@@ -1,0 +1,112 @@
+{
+  "slug": "website-redesign-vs-new-development",
+  "route": "/compare/website-redesign-vs-new-development",
+  "category": "Web Engineering Decision",
+  "primaryKeyword": "website redesign vs new website development",
+  "keywords": "website redesign vs new website development, rebuild vs refresh business website cost seo risk, when to rebuild website",
+  "metaTitle": "Website Redesign vs. New Build Guide | Creativals",
+  "metaDesc": "Deciding between a targeted website redesign/CRO refresh vs. a full custom rebuild? Compare code debt, Core Web Vitals, 301 SEO risk, and total cost.",
+  "eyebrow": "Architecture & Cost Comparison",
+  "h1": "Website Redesign vs. Building New: Code Debt, Cost & SEO Risk",
+  "h1Accent": "Upgrade conversion fast without breaking search rankings.",
+  "heroSub": "Founders often overspend on a ground-up rebuild when targeted UI/CRO fixes would lift enquiries in two weeks—or waste months patching a bloated page-builder theme that needs clean replacement.",
+  "lastmod": "2026-12-20",
+  "badges": [
+    "301 Migration Safety",
+    "Core Web Vitals Decision",
+    "WordPress / Shopify / React",
+    "Zero Vendor Lock-In"
+  ],
+  "stats": [
+    { "value": "2–3 Wks", "label": "Targeted Redesign / CRO Sprint" },
+    { "value": "4–8 Wks", "label": "Full Clean Custom Rebuild" },
+    { "value": "100%", "label": "Legacy URL Redirect Mapping" },
+    { "value": "0-Drop", "label": "GSC Traffic Preservation Target" }
+  ],
+  "table": {
+    "title": "Website Redesign (Refresh) vs. Full New Development Matrix",
+    "subtitle": "Evaluate underlying CMS health, Lighthouse speed limits, and business pivot scope before committing engineering budget.",
+    "columns": ["Decision Factor", "Targeted Website Redesign / Refactor", "Full New Custom Development", "Practical Rule of Thumb"],
+    "rows": [
+      ["Underlying Code & CMS", "Clean WordPress, Shopify 2.0, or modern React base", "Heavy Elementor/Divi bloat, legacy PHP, or hacked theme", "Patch clean stacks; replace dead builders"],
+      ["Mobile Core Web Vitals", "LCP fixable via WebP, font/script cleanup & caching", "DOM depth >2,500 nodes capping mobile speed <50 PSI", "Rebuild when architecture blocks <2s LCP"],
+      ["Information Architecture", "Core service/product hierarchy already makes sense", "Major rebrand, multi-market hubs, or new portal logic", "New structure requires fresh UX mapping"],
+      ["SEO Equity Protection", "Same URLs kept intact; zero 301 redirect risk", "Requires strict URL-by-URL 301 map & staging parity QA", "Never change working URLs unnecessarily"],
+      ["Launch Timeline & Cost", "Lower upfront investment; ships in 10–21 days", "Higher initial scope; ships in 4–8+ weeks", "Sequence quick CRO wins before big builds"]
+    ]
+  },
+  "sections": [
+    {
+      "id": "when-refresh-wins",
+      "eyebrow": "Case 1 · Targeted redesign & CRO",
+      "heading": "When a Surgical Website Redesign Beats Starting From Zero",
+      "paragraphs": [
+        "If your existing website already ranks on Page 1–2 for core keywords, runs on a relatively healthy WordPress or Shopify 2.0 foundation, and simply suffers from dated visual hierarchy, weak mobile CTAs, or unoptimized assets, tearing the whole site down introduces unnecessary SEO risk and multi-month delay.",
+        "In that scenario, a surgical redesign delivers faster ROI: keep all high-performing URL slugs intact, rewrite hero positioning around buyer intent, replace cluttered sliders with crisp WebP graphics and verified client proof, simplify lead forms, and embed WhatsApp/CRM capture. You capture conversion gains immediately without jeopardizing existing Search Console equity."
+      ],
+      "bullets": [
+        "Preserve Existing Ranking URLs: Keep slugs, canonical tags, and internal link hubs untouched while upgrading layout and conversion copy.",
+        "Fix Specific Paid Landing Routes First: Deploy ultra-fast dedicated landing pages for Google and Meta Ads while the core site iterates safely.",
+        "Eliminate Plugin & App Drag: Strip unused third-party scripts and compress heavy media to recover Core Web Vitals quickly."
+      ]
+    },
+    {
+      "id": "when-rebuild-wins",
+      "eyebrow": "Case 2 · Ground-up custom development",
+      "heading": "When Patching Legacy Code Costs More Than a Clean New Build",
+      "paragraphs": [
+        "Conversely, some websites have hit an architectural ceiling. Multi-year WordPress installs layered with conflicting Elementor/WPBakery builders, 35+ unmaintained plugins, broken database tables, or client-side React SPAs invisible to Googlebot cannot be fixed with cosmetic CSS tweaks.",
+        "Similarly, when a company pivots upmarket—requiring custom interactive calculators, multi-campus portals, multi-country subfolder hubs, or SaaS product demos—building clean React/Next.js or native Gutenberg code from scratch lowers long-term maintenance cost and dramatically improves Lighthouse speed. Just ensure every legacy URL gets a tested 301 redirect map and metadata parity check before cutover."
+      ],
+      "bullets": [
+        "Zero Technical Debt: Clean semantic HTML, modular components, and private Git version control you own 100%.",
+        "Baked-In Technical SEO: Automated XML sitemaps, valid JSON-LD schema, SSR/prerendering, and <1.5s mobile LCP from launch day.",
+        "Mandatory Pre-Launch Migration Checklist: Export every indexed GSC URL, external backlink target, and title/meta tag to guarantee zero-drop cutover."
+      ]
+    }
+  ],
+  "checklistTitle": "Pre-Decision Audit Before Signing Any Web Proposal",
+  "steps": [
+    {
+      "title": "Export Top 50 Organic Landing Pages",
+      "desc": "Pull 12-month clicks, impressions, and backlinks from Google Search Console so zero revenue URLs get accidentally deleted."
+    },
+    {
+      "title": "Inspect DOM Size & Plugin Stack",
+      "desc": "Check if a 10-minute asset & script cleanup brings mobile LCP under 2.0s—or if core theme architecture blocks speed permanently."
+    },
+    {
+      "title": "Audit Functional & Integration Gaps",
+      "desc": "List required CRM webhooks, calculators, booking portals, or multi-currency tools that legacy templates fail to support."
+    },
+    {
+      "title": "Lock 301 Redirect & Staging QA Rules",
+      "desc": "Demand written 301 mapping, canonical verification, and post-launch Search Console monitoring inside your agency scope."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will building a brand-new website cause my Google traffic to drop?",
+      "a": "Only if the migration is mishandled. Dropping legacy URLs into 404s, removing ranking copy, shifting from SSR to un-prerendered client JS, or forgetting canonical/robots rules causes drops. A disciplined 301 redirect map and staging parity QA protects rankings cleanly."
+    },
+    {
+      "q": "Can Creativals tell us honestly if we only need a refresh instead of a full rebuild?",
+      "a": "Yes. During our initial technical audit, we inspect your live stack, Search Console data, and Lighthouse bottlenecks—recommending a focused CRO redesign whenever a full rebuild is unnecessary."
+    },
+    {
+      "q": "Should a new custom build use React/Next.js or WordPress?",
+      "a": "Choose clean Gutenberg WordPress when marketing teams publish frequent editorial updates and standard service pages; choose React/Next.js when you need sub-second static speed, interactive tools/portals, or enterprise web-app flexibility; choose Shopify for D2C product catalogs."
+    },
+    {
+      "q": "What happens to our old domain authority during a rebuild?",
+      "a": "Keeping the same domain and mapping every moved page via direct 1-hop 301 redirects preserves link equity and historical domain trust seamlessly."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/services/website-redesign", "tag": "Service", "label": "SEO-Safe Website Redesign", "note": "301-protected conversion upgrades" },
+    { "to": "/services/custom-websites", "tag": "Service", "label": "Custom Website Engineering", "note": "Bespoke React, Next.js & WP builds" },
+    { "to": "/guides/why-website-not-generating-leads", "tag": "Diagnostic", "label": "Why Website Not Generating Leads", "note": "Fix 7 leaks before rebuilding" },
+    { "to": "/services/website-maintenance", "tag": "Care", "label": "Website Maintenance & Care", "note": "Protect speed & uptime post-launch" }
+  ],
+  "defaultGoal": "Website & E-Commerce Development"
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "whatsapp-automation-for-dental",
+  "route": "/solutions/whatsapp-automation-for-dental",
+  "service": "whatsapp-automation",
+  "vertical": "dental",
+  "category": "Dental Practices",
+  "tags": [
+    "WhatsApp API",
+    "Dental Practices"
+  ],
+  "metaTitle": "WhatsApp Automation for Dental Clinics | Creativals",
+  "metaDesc": "Automate dental clinic chair bookings, recall checkups, and missed-call follow-ups via official Meta WhatsApp Business API.",
+  "primaryKeyword": "whatsapp automation for dental clinics",
+  "eyebrow": "Patient Recall & Booking Bot",
+  "title": "WhatsApp Automation for Dental Clinics",
+  "h1": "WhatsApp Automation for Dental Clinics",
+  "h1Accent": "cutting chair no-shows and missed calls.",
+  "heroSub": "Turn missed reception phone calls and evening ad clicks into confirmed dental slots, pre-visit X-ray instructions, and six-month hygiene recall bookings automatically.",
+  "stats": [
+    {
+      "v": "24/7",
+      "l": "Slot & Triage Concierge"
+    },
+    {
+      "v": "6-Mo",
+      "l": "Recall Hygiene Loops"
+    },
+    {
+      "v": "Zero Ban",
+      "l": "Official Meta WABA"
+    }
+  ],
+  "badges": [
+    "Appointment Reminders",
+    "Missed-Call Textback",
+    "DCI / HIPAA Safe"
+  ],
+  "defaultGoal": "AI, WhatsApp & CRM Automation",
+  "proofSlugs": [
+    "dr-keertis-dental"
+  ],
+  "compliance": {
+    "framework": "Patient Consent & Clinical Privacy on Messaging",
+    "title": "Zero PHI Leakage Inside Automated Dental Notifications",
+    "summary": "Automated dental reminders must confirm appointment timing and clinic navigation without broadcasting sensitive surgical notes or X-ray diagnoses over shared consumer devices.",
+    "rules": [
+      "Generic utility reminder phrasing (\"Your appointment with Dr. Rao is tomorrow at 11 AM\")—zero diagnostic details in template text.",
+      "Explicit digital opt-in logged before six-month scaling or orthodontic adjustment recalls.",
+      "Multi-agent shared inbox keeping patient numbers inside practice ownership rather than receptionist personal phones.",
+      "Instant \"STOP\" unsubscribe compliance honored across CRM and broadcast queues."
+    ]
+  },
+  "sections": [
+    {
+      "id": "chairside-missed-call-recovery",
+      "eyebrow": "Zero Dropped Patients",
+      "heading": "Capturing callers while your front desk handles check-ins",
+      "paragraphs": [
+        "Busy dental front desks juggle walk-in patients, billing receipts, insurance claims, and incoming phone lines simultaneously. When a prospective root-canal or implant caller hits ring-no-answer during peak evening OPD hours, they rarely leave a voicemail—they immediately call the next clinic on Google Maps.",
+        "Our missed-call WhatsApp workflow triggers within ten seconds of an unanswered clinic line or web inquiry, greeting the patient warmly, offering direct consultation slot options, and sharing the clinic Google Maps landmark pin automatically."
+      ],
+      "bullets": [
+        "Instant interactive slot selection separating new-patient consultations from follow-up adjustments.",
+        "Urgent toothache triage flagging swelling or trauma cases to the duty coordinator immediately.",
+        "Pre-visit preparation checklists advising fasting or old radiograph bring-alongs cleanly."
+      ]
+    },
+    {
+      "id": "hygiene-recall-and-treatment-followups",
+      "eyebrow": "Patient Lifetime Retention",
+      "heading": "Automating 6-month scaling recalls and multi-stage implant reminders",
+      "paragraphs": [
+        "Most dental practices spend heavily acquiring brand-new patients while letting thousands of existing patient records sit idle after one filling or cleaning. Yet recurring preventive hygiene visits, aligner tray checkups, and second-stage crown placements carry the highest net practice margin.",
+        "Using n8n connected to your practice calendar or spreadsheet roster, automated Meta utility reminders reach past patients at 180-day scaling intervals or 48-hour post-extraction wellness check-ins—filling mid-week morning chairs without additional ad spend."
+      ],
+      "bullets": [
+        "Six-month scaling and annual pediatric dental checkup recall triggers.",
+        "Post-procedure care sheets delivered automatically after wisdom-tooth extractions or root canals.",
+        "Polite post-visit satisfaction pulse inviting happy patients to review on Google Maps."
+      ]
+    },
+    {
+      "id": "crm-practice-inbox",
+      "eyebrow": "Unified Desk Operations",
+      "heading": "Replacing personal WhatsApp Web tabs with accountable team routing",
+      "paragraphs": [
+        "When front-desk staff respond to leads from a personal smartphone, clinic owners lose visibility into unfollowed implant quotes and missed inquiries whenever staff rotate. An official WABA shared inbox logs every patient message, response SLA, and branch assignment in one auditable dashboard.",
+        "Treatment coordinators can filter open implant inquiries, send transparent EMI options upon request, and trigger gentle 3-day follow-ups without manual tracking spreadsheets."
+      ],
+      "bullets": [
+        "Branch-level routing for multi-location clinics operating under one central WhatsApp number.",
+        "Automated CRM sync tagging ad source (Google Search, Meta, or Maps) alongside booked visit status.",
+        "Manager SLA alerts whenever high-value implant chats wait longer than 15 minutes during OPD hours."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Automated WhatsApp Lifecycle for Dental Practices",
+    "subtitle": "Replacing manual front-desk follow-ups across every patient touchpoint.",
+    "columns": [
+      "Touchpoint",
+      "Automation Trigger",
+      "Message Content",
+      "Practice Outcome"
+    ],
+    "rows": [
+      [
+        "Missed Clinic Call",
+        "Unanswered call webhook (>20s)",
+        "Instant booking link + OPD timings",
+        "Recovers urgent local callers"
+      ],
+      [
+        "Slot Confirmation",
+        "Patient books consult online",
+        "Date, doctor name, Maps pin & parking",
+        "Slashes first-visit no-shows"
+      ],
+      [
+        "Post-Extraction Care",
+        "24h after surgical visit",
+        "Diet, icing & emergency contact guide",
+        "Improves patient comfort & trust"
+      ],
+      [
+        "6-Month Hygiene Recall",
+        "180 days since last prophylaxis",
+        "Gentle checkup slot reminder",
+        "Fills off-peak weekday chairs"
+      ]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Official WABA & Shared Inbox Setup",
+      "desc": "Verify your clinic phone number on Meta Business API and configure branch-level reception seats."
+    },
+    {
+      "title": "Template Approval & Triage Scripting",
+      "desc": "Author privacy-safe booking, reminder, and recall templates aligned with Meta utility guidelines."
+    },
+    {
+      "title": "Calendar, Call & Form Webhook Sync",
+      "desc": "Connect clinic website forms, Google/Meta ads, and missed-call logs into automated n8n workflows."
+    },
+    {
+      "title": "Front-Desk SOP & Recall Rollout",
+      "desc": "Train coordinators on human handoff rules and activate six-month hygiene retention sequences."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we keep our existing clinic reception landline or mobile number on WhatsApp API?",
+      "a": "Yes, provided the number can receive an OTP via voice call or SMS during Meta activation and is removed from the consumer WhatsApp app beforehand."
+    },
+    {
+      "q": "Does WhatsApp automation replace our clinic receptionists?",
+      "a": "No—it eliminates repetitive typing of directions, timings, and reminder calls so receptionists can focus on welcoming patients seated in the lobby."
+    },
+    {
+      "q": "Is it legal to send automated 6-month dental checkup reminders?",
+      "a": "Yes, when patients opt into appointment communications during intake and messages include an effortless opt-out option without disclosing medical diagnoses."
+    },
+    {
+      "q": "Can multi-clinic dental chains route patients to the nearest branch automatically?",
+      "a": "Yes. Quick-reply location buttons let patients pick their suburb so chats route immediately to that branch’s front desk."
+    },
+    {
+      "q": "Can we automate orthodontic aligner check-in reminders every four weeks?",
+      "a": "Yes. Scheduled utility reminders nudge aligner patients to share progress photos or book quick chair checks cleanly without manual staff spreadsheets."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/whatsapp-sms-marketing",
+      "tag": "Core Service",
+      "label": "WhatsApp & SMS Marketing"
+    },
+    {
+      "to": "/solutions/local-seo-for-dental",
+      "tag": "Traffic Driver",
+      "label": "Local SEO for Dental Clinics"
+    },
+    {
+      "to": "/solutions/google-ads-for-dental",
+      "tag": "Paid Acquisition",
+      "label": "Google Ads for Dental Clinics"
+    },
+    {
+      "to": "/tools/whatsapp-link-generator",
+      "tag": "Free Tool",
+      "label": "WhatsApp Link Generator"
+    },
+    {
+      "to": "/clients/dr-keertis-dental",
+      "tag": "Live Proof",
+      "label": "Dr. Keerti's Dental Profile"
+    }
+  ]
+}

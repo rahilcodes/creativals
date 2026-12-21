@@ -1,0 +1,111 @@
+{
+  "slug": "youtube-ads-management",
+  "route": "/youtube-ads-management",
+  "category": "Video Performance Ads",
+  "primaryKeyword": "youtube ads management",
+  "keywords": "youtube ads management, youtube video advertising agency, direct response youtube ads, youtube shorts ads",
+  "metaTitle": "YouTube Ads Management & Video Funnel Agency | Creativals",
+  "metaDesc": "Direct-response YouTube Ads management: 5-second skippable hooks, Shorts performance cuts, custom intent targeting, and tracked post-view conversions.",
+  "eyebrow": "YouTube & Shorts Performance Desk",
+  "h1": "YouTube Ads Management Built for Direct-Response Conversions",
+  "h1Accent": "Win attention in the first 5 seconds—before the Skip button appears.",
+  "heroSub": "Repurposing slow corporate brand reels onto YouTube burns view-through budget fast. We script, edit, and manage In-Stream and YouTube Shorts campaigns engineered to drive measurable site visits and leads.",
+  "lastmod": "2026-12-20",
+  "badges": [
+    "5-Second Hook Scripting",
+    "In-Stream + Shorts Formats",
+    "Custom Search-Intent Audiences",
+    "View-Through + Click Attribution"
+  ],
+  "stats": [
+    { "value": "5 Sec", "label": "Skippable Hook Qualification" },
+    { "value": "Shorts+Feed", "label": "Vertical + 16:9 Creative" },
+    { "value": "Intent", "label": "Google Search Custom Segments" },
+    { "value": "GA4", "label": "Engaged-View Attribution" }
+  ],
+  "sections": [
+    {
+      "id": "yt-hook-engineering",
+      "eyebrow": "Creative mechanics",
+      "heading": "Why the First Five Seconds of Your YouTube Ad Decide Both Cost and Lead Quality",
+      "paragraphs": [
+        "Most agencies approach YouTube Ads like television commercials: slow fades, floating logos for four seconds, and generic background music. On skippable In-Stream placements, 80 percent of viewers click 'Skip Ad' the instant the countdown hits zero—meaning passive openers pay for impressions without communicating who the offer is for.",
+        "Direct-response YouTube creative works backwards from the Skip button. In seconds 0 to 5, we call out the exact buyer pain or qualifier verbally and visually on screen—both hooking ideal prospects and intentionally repelling non-buyers so you do not waste CPV spend on wrong-fit clicks."
+      ],
+      "bullets": [
+        "Hook-Story-Offer Scripting: Open with a visceral problem statement or tangible result, demonstrate the mechanism in seconds 6–35, and drive a single unambiguous CTA.",
+        "Vertical 9:16 YouTube Shorts Cuts: Pair horizontal desktop/CTV In-Stream ads with native-feeling vertical Shorts edits built for mobile thumb-stop.",
+        "On-Screen Captions & Pattern Interrupts: Design cuts every 2–4 seconds with clear kinetic subtitles for mobile viewers watching muted or commuting."
+      ]
+    },
+    {
+      "id": "yt-targeting-funnel",
+      "eyebrow": "Audience & placement control",
+      "heading": "Custom Search Intent Targeting and Placement Exclusion Hygiene",
+      "paragraphs": [
+        "YouTube's greatest performance advantage is its native link to Google Search behavior. Rather than relying strictly on broad affinity categories, we build Custom Segments targeting users who recently searched your exact commercial Google keywords, browsed competitor domains, or watched high-intent comparison tutorials.",
+        "Just as critical: exclude children's cartoon channels, mobile gaming apps, and irrelevant entertainment placements upfront so ad spend concentrates strictly on serious adult decision-makers across desktop, mobile, and connected TV."
+      ],
+      "bullets": [
+        "Search-Backed Custom Intent Segments: Reach buyers researching software demos, real estate corridors, coaching batches, or clinic procedures right while they watch YouTube.",
+        "Strict Kid-Channel & App Exclusions: Block wasted impressions on nursery rhyme channels and casual gaming apps that distort view metrics.",
+        "Warm Retargeting Sequences: Follow up high-intent Google Search and website visitors with founder walkthroughs, client stories, and FAQ explainers."
+      ]
+    }
+  ],
+  "table": {
+    "title": "YouTube Ad Format & Funnel Mapping",
+    "subtitle": "Deploy the right YouTube placement and creative ratio for awareness, consideration, and direct action.",
+    "columns": ["YouTube Ad Format", "Aspect & Length", "Best Targeting Layer", "Primary Conversion Role"],
+    "rows": [
+      ["Skippable In-Stream (DR)", "16:9 · 45–90 seconds", "Custom Search Intent & Competitor URLs", "Direct lead generation & webinar/demo signups"],
+      ["YouTube Shorts Ads", "9:16 · 15–35 seconds", "Remarketing + Lookalike / In-Market", "High-velocity mobile product & D2C discovery"],
+      ["In-Feed Video Discovery", "16:9 · Thumbnail + Hook", "Topic & keyword search on YouTube", "Deep product demos & high-ticket buyer education"],
+      ["6-Sec Bumper / Retargeting", "16:9 or 9:16 · 6–15s", "30-day website & cart abandoners", "Cheap frequency reminders & offer urgency"]
+    ]
+  },
+  "checklistTitle": "YouTube Ads Campaign Launch Checklist",
+  "steps": [
+    {
+      "title": "Script 3–5 Distinct 5-Second Openers",
+      "desc": "Shoot one core body explanation paired with multiple opening hooks so we test hook retention without reshooting the whole video."
+    },
+    {
+      "title": "Build Custom Search-Intent & Remarketing Lists",
+      "desc": "Import converting Google Search keywords and segmented GA4 visitor audiences directly into Google Ads targeting."
+    },
+    {
+      "title": "Configure Placement Exclusions & Frequency Caps",
+      "desc": "Block kids channels, low-relevance mobile apps, and excessive repeat impressions before turning spend live."
+    },
+    {
+      "title": "Track Both Click & Engaged-View Conversions",
+      "desc": "Measure direct landing page leads alongside 10-second engaged-view lift on branded Search and direct traffic."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do we need an expensive studio production crew to run profitable YouTube Ads?",
+      "a": "No. Authentic founder-to-camera walkthroughs, crisp screen-share product demos, and tight direct-response editing frequently outperform glossy studio commercials on YouTube—as long as audio clarity, pacing, and the 5-second hook are sharp."
+    },
+    {
+      "q": "How does YouTube Ads work alongside Google Search campaigns?",
+      "a": "YouTube Ads let you target people who already searched your top commercial Google keywords at a fraction of Search CPC, while warming prospects so branded search clicks and landing conversion rates rise."
+    },
+    {
+      "q": "Can Creativals handle both video editing and YouTube campaign management?",
+      "a": "Yes. Our direct-response video editors script, cut, caption, and version both 16:9 In-Stream and 9:16 Shorts creatives inside the same pod managing your Google Ads targeting."
+    },
+    {
+      "q": "How do you prevent budget from burning on children's channels?",
+      "a": "We apply curated negative placement lists, exclude kids/family content categories, monitor 'Where ads showed' reports weekly, and restrict campaigns away from irrelevant mobile app inventory."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/services/direct-response-video", "tag": "Creative", "label": "Direct-Response Video Production", "note": "Scripted hooks, UGC & ad editing" },
+    { "to": "/google-ads-management", "tag": "Google Ads", "label": "Google Ads Management", "note": "Coordinate Search + YouTube intent" },
+    { "to": "/services/short-form-content", "tag": "Vertical", "label": "Short-Form Reels & Shorts", "note": "9:16 vertical creative systems" },
+    { "to": "/services/landing-pages", "tag": "Funnel", "label": "Video Campaign Landing Pages", "note": "Fast conversion destination UX" }
+  ],
+  "defaultGoal": "Paid Ads & Lead Generation"
+}

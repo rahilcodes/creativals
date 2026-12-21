@@ -1,0 +1,163 @@
+{
+  "slug": "whatsapp-cloud-api-qualification-playbook",
+  "category": "WhatsApp API",
+  "metaTitle": "WhatsApp Cloud API Lead Qualification Playbook | Creativals",
+  "metaDesc": "Step-by-step SOP for building Meta WhatsApp Cloud API lead qualification bots: template rules, interactive buttons, 24h windows, and CRM sync.",
+  "primaryKeyword": "whatsapp cloud api qualification playbook",
+  "keywords": "whatsapp cloud api bot playbook, whatsapp lead qualification workflow, meta cloud api webhook sop",
+  "eyebrow": "Conversational Sales SOP",
+  "h1": "WhatsApp Cloud API Qualification Playbook",
+  "h1Accent": "booking qualified calls while sales sleeps.",
+  "heroSub": "How we deploy Meta-approved WhatsApp Cloud API templates, interactive list menus, and branching qualification flows that filter junk inquiries and book Calendly/clinic slots automatically.",
+  "stats": [
+    {
+      "v": "3 Buttons",
+      "l": "Interactive Reply Cap"
+    },
+    {
+      "v": "10 List Rows",
+      "l": "Menu Selection Limit"
+    },
+    {
+      "v": "24h Window",
+      "l": "Free Session Replies"
+    },
+    {
+      "v": "< 15 sec",
+      "l": "Webhook Round-Trip"
+    }
+  ],
+  "badges": [
+    "Cloud API Graph",
+    "Interactive Flows",
+    "Opt-In Compliance"
+  ],
+  "defaultGoal": "AI, WhatsApp & CRM Automation",
+  "sections": [
+    {
+      "id": "template-vs-session-mechanics",
+      "eyebrow": "Meta API Mechanics",
+      "heading": "Designing Outbound Templates That Unlock Free 24-Hour Qualification Windows",
+      "paragraphs": [
+        "Meta enforces a strict boundary on WhatsApp Cloud API: you cannot initiate an outbound conversation with a free-form text message—you must send a pre-approved Message Template. The moment the prospect taps a Quick Reply button or types back, a 24-hour Customer Service Window opens, allowing unlimited interactive button prompts, list pickers, PDF brochures, and AI/human replies without extra Meta per-message template fees.",
+        "Design your opening template with two frictionless quick-reply buttons (e.g., \"Yes, Send Pricing & Timeline\" and \"Book a 15-Min Call\") instead of open-ended \"How can I help?\" prompts—button taps yield 2x to 3x higher response rates."
+      ],
+      "bullets": [
+        "Verify webhook X-Hub-Signature-256 HMAC headers on every incoming Meta Cloud API POST request before processing state.",
+        "Return HTTP 200 OK to Meta within 3 seconds of webhook receipt—process LLM or CRM lookups asynchronously so Meta never retries duplicate events.",
+        "Handle incoming non-text message types gracefully (voice notes, PDFs, images) with a friendly fallback routing to human reps."
+      ]
+    },
+    {
+      "id": "state-machine-qualification",
+      "eyebrow": "Bot Logic",
+      "heading": "Structuring a Crisp 3-Question State Machine Before Human Handoff",
+      "paragraphs": [
+        "Endless 9-question chatbots frustrate high-intent buyers. Cap automated qualification at three crisp data points tailored to your vertical: (1) Primary Goal/Product, (2) Target City or Market, and (3) Budget Bracket or Timeline.",
+        "Store conversation step state cleanly in Redis or PostgreSQL keyed by normalized sender wa_id. Once Question 3 completes, write the structured qualification summary into your CRM, trigger an instant Slack/WhatsApp rep ping, and send the buyer a direct Calendly link."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Designing Graceful Human Handoff From Automated Qualification Flows",
+      "paragraphs": [
+        "Automated WhatsApp bots boost conversion only when prospects can reach a knowledgeable human effortlessly on complex pricing, custom scope, or urgent support requests. Limit automated intake to three concise interactive button taps capturing service type, timeline, and city, write structured tags directly into your CRM contact record, and trigger immediate agent notification whenever free-text questions fall outside configured intent boundaries."
+      ]
+    }
+  ],
+  "table": {
+    "title": "WhatsApp Cloud API Qualification State Architecture",
+    "subtitle": "Mapping user interactions across template initiation and session follow-through.",
+    "columns": [
+      "State Step",
+      "API Payload Type",
+      "User Action",
+      "Backend CRM / Ops Action"
+    ],
+    "rows": [
+      [
+        "0 · Trigger",
+        "Approved Template (2 Quick Replies)",
+        "Taps \"Get Pricing & Brochure\"",
+        "Opens 24h free session; logs opted_in = true"
+      ],
+      [
+        "1 · Scope / Need",
+        "Interactive List Message (4–6 rows)",
+        "Selects Service / Property / Treatment",
+        "Updates CRM Deal Category property"
+      ],
+      [
+        "2 · Budget / Fit",
+        "Interactive Reply Buttons (3 tiers)",
+        "Selects budget / timeline bracket",
+        "Scores lead Hot / Warm / Nurture"
+      ],
+      [
+        "3 · Handoff",
+        "Text + CTA URL Button (Calendly)",
+        "Books slot or taps \"Speak Now\"",
+        "Notifies assigned rep; sets bot_paused = true"
+      ]
+    ]
+  },
+  "checklistTitle": "WhatsApp Bot Deployment Steps",
+  "steps": [
+    {
+      "title": "Register Permanent System User Token in Meta Business",
+      "desc": "Generate a scoped non-expiring whatsapp_business_messaging token rather than temporary 24-hour developer tokens."
+    },
+    {
+      "title": "Persist Message IDs for Webhook Idempotency",
+      "desc": "Ignore duplicate Meta status updates (sent/delivered/read) and deduplicate incoming message.id strings cleanly."
+    },
+    {
+      "title": "Build Instant Human Takeover Keyword",
+      "desc": "Allow any user typing \"Agent\", \"Human\", or \"Call\" to bypass remaining bot steps and alert the live desk immediately."
+    },
+    {
+      "title": "Audit Quality Rating & Block Rates Weekly",
+      "desc": "Keep promotional template opt-outs low so messaging limits scale smoothly from 1k to 10k+ daily conversations."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do Meta Cloud API webhooks sometimes fire the same message twice?",
+      "a": "If your webhook endpoint takes more than a few seconds to respond or returns non-200 HTTP codes, Meta retries delivery; checking message.id deduplication solves this completely."
+    },
+    {
+      "q": "Can we send PDF brochures and location pins via WhatsApp Cloud API?",
+      "a": "Yes, interactive session replies support hosted HTTPS PDF attachments (pricing decks, floorplans), images, and native Google Map location pins."
+    },
+    {
+      "q": "What happens if a buyer replies two days after our initial message?",
+      "a": "Once 24 hours pass since the user’s last message, the session closes—you simply re-open contact with an approved Utility or Marketing template if opted in."
+    },
+    {
+      "q": "Can Creativals connect WhatsApp Cloud API bots to Zoho, HubSpot, and Google Calendar?",
+      "a": "Yes. We engineer full state-machine bots via n8n/Node synced cleanly with your CRM and booking calendars."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/whatsapp-sms-marketing",
+      "tag": "WhatsApp",
+      "label": "WhatsApp Cloud API Systems",
+      "note": "Interactive qualification bots and compliant follow-ups."
+    },
+    {
+      "to": "/services/ai-chatbots",
+      "tag": "AI Agents",
+      "label": "AI Lead Agents",
+      "note": "Combine deterministic buttons with grounded AI answers."
+    },
+    {
+      "to": "/services/workflow-automations",
+      "tag": "Orchestration",
+      "label": "n8n Automation Pipelines",
+      "note": "Reliable state management and CRM syncing."
+    }
+  ],
+  "route": "/playbooks/whatsapp-cloud-api-qualification-playbook"
+}

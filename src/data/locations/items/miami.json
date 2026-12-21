@@ -1,0 +1,185 @@
+{
+  "slug": "miami",
+  "route": "/locations/miami",
+  "locationName": "Miami",
+  "regionType": "global-metro",
+  "category": "Global Commercial Metro",
+  "areaServed": "Miami, Florida, USA",
+  "areaServedType": "City",
+  "tags": [
+    "metro",
+    "global",
+    "usa",
+    "miami",
+    "florida",
+    "spanish",
+    "est"
+  ],
+  "metaTitle": "Miami & South Florida Web, SEO & Lead Agency | Creativals",
+  "metaDesc": "Custom websites, bilingual EN/ES local SEO, and marine/realty/hospitality funnels across Miami, Brickell, Palm Beach & Lake Worth — 7 FL clients.",
+  "primaryKeyword": "miami south florida bilingual web and local seo",
+  "eyebrow": "Miami & South Florida Metro · EST (-05:00) Overlap · 7 Live FL Clients",
+  "h1": "Web & Local Growth Proof",
+  "h1Accent": "Across Miami & South FL",
+  "heroSub": "Anchored by real South Florida production builds — including Miami Boat Lifts, Realtor Shakir in Palm Beach County, and Crazee Marios in Lake Worth — Creativals delivers bilingual English/Spanish web craft and local Map Pack authority.",
+  "stats": [
+    {
+      "v": "7 FL",
+      "l": "Live Florida Clients"
+    },
+    {
+      "v": "EN + ES",
+      "l": "Bilingual Miami UX"
+    },
+    {
+      "v": "9AM–1PM",
+      "l": "EST Live Overlap"
+    }
+  ],
+  "badges": [
+    "Miami Marine & Trades",
+    "Palm Beach & Brickell RE",
+    "Bilingual EN/ES SEO",
+    "Hospitality & Retail UX"
+  ],
+  "primaryCtaLabel": "Request Miami Scope →",
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Corridor Map",
+      "heading": "Navigating Miami Business Corridors",
+      "paragraphs": [
+        "Revenue-focused digital activity inside Miami anchors around Miami-Dade coastal marine & Brickell commercial corridor, Coral Gables-Doral advisory & retail hubs, Palm Beach County & Lake Worth brokerage/dining belts, and Gainesville-Alachua FL university/community cluster.",
+        "Linking search discovery straight to structured intake workflows eliminates manual spreadsheet delays across Miami-Dade coastal marine & Brickell commercial corridor."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Industry Playbooks",
+      "heading": "Sector-Level Execution Across Miami",
+      "paragraphs": [
+        "Our Miami vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "South Florida Marine, Coastal Construction & Trades: Proven directly via Miami Boat Lifts (miamiboatlifts.com) — showcasing seawalls, docks, and custom lifts with clean visual identity and high-intent waterfront quote forms.",
+        "Miami, Palm Beach & Florida Real Estate Brokerages: Backed by Realtor Shakir (Palm Beach County) and Gore-Rabell Real Estate (Gainesville MLS & portals) — turning Zillow-dependent agents into independent lead engines.",
+        "Restaurants, Hospitality & Regulated Specialty Retail: Delivered for Crazee Marios (Lake Worth ordering UX) and Airbee USA / PlugMart (compliant 21+ age-gated multi-location retail).",
+        "Civic Nonprofits, Clinics & Bilingual B2B Services: Maintained reliably for Al-Amin Center of Florida and ICCGFL with accessible event calendars and community donor pathways."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Localization & CWV",
+      "heading": "Query Localization & Edge Performance",
+      "paragraphs": [
+        "Miami-Dade and Broward businesses capture massive conversion lift when English and Spanish (es-US) service pages, Map Pack profiles, and SMS/WhatsApp intake flows work cleanly side by side.",
+        "Every South Florida site is engineered for coastal mobile shoppers on the go — fast mobile LCP, clean Google Business Profile alignment, and zero bloated builder drag.",
+        "Prioritizing Miami Marine & Trades, Palm Beach & Brickell RE, Bilingual EN/ES SEO, Hospitality & Retail UX alongside clean Miami, Florida, USA structured data helps organizations around Miami-Dade coastal marine & Brickell commercial corridor convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Accountability",
+      "heading": "Clear Scoping & Headquarters Accountability",
+      "paragraphs": [
+        "Daily 9:00 AM–1:00 PM EST live overlap plus our US desk (+1 628 628 4743), served honestly from Hyderabad HQ with zero fabricated Brickell mailbox addresses. Scoped transparently in USD ($). All Miami engineering and growth retainers operate transparently out of Kondapur, Hyderabad.",
+        "Direct live South Florida & Florida cluster proof: Miami Boat Lifts, Realtor Shakir, Crazee Marios, Gore-Rabell, Airbee USA, Al-Amin Center of Florida, and ICCGFL. Every Miami engagement applies battle-tested architecture refined across 43 audited live client websites and 192+ brand deployments."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Miami Delivery & Channel Grid",
+    "subtitle": "Evaluating web, search, and automation fit across Miami organizations.",
+    "columns": [
+      "Scope Track",
+      "Market Dynamic",
+      "Engineering Output"
+    ],
+    "rows": [
+      [
+        "South Florida Marine, Coastal Construction & Trades",
+        "Miami-Dade coastal marine & Brickell commercial corridor buyers",
+        "Miami Marine & Trades with GA4 tracking"
+      ],
+      [
+        "Miami, Palm Beach & Florida Real Estate Brokerages",
+        "Coral Gables-Doral advisory & retail hubs demand",
+        "Palm Beach & Brickell RE + schema clarity"
+      ],
+      [
+        "Restaurants, Hospitality & Regulated Specialty Retail",
+        "Regional Miami intent",
+        "Bilingual EN/ES SEO eliminating aggregator fees"
+      ],
+      [
+        "Civic Nonprofits, Clinics & Bilingual B2B Services",
+        "Growth-stage Miami teams",
+        "Hospitality & Retail UX with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Action Plan for Miami Growth",
+  "steps": [
+    {
+      "title": "GA4 & Tech Audit · Miami",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Miami-Dade coastal marine & Brickell commercial corridor while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Core Build Launch · South Florida Marine, Coastal Construction & Trades",
+      "desc": "Ship sub-1.5s mobile pages and Miami Marine & Trades tailored to Miami device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Regional Authority · Miami, Palm Beach & Florida Real Estate Brokerages",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Miami phrasing."
+    },
+    {
+      "title": "Lead Nurture Flow · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Miami sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do teams in Miami collaborate day-to-day with Kondapur HQ?",
+      "a": "Daily 9:00 AM–1:00 PM EST live overlap plus our US desk (+1 628 628 4743), served honestly from Hyderabad HQ with zero fabricated Brickell mailbox addresses. Scoped transparently in USD ($). All Miami engineering and growth retainers operate transparently out of Kondapur, Hyderabad."
+    },
+    {
+      "q": "Which verticals in Miami do you focus on versus decline?",
+      "a": "We concentrate strictly on verified Creativals sectors — such as South Florida Marine, Coastal Construction & Trades, Miami, Palm Beach & Florida Real Estate Brokerages, Restaurants, Hospitality & Regulated Specialty Retail, and Civic Nonprofits, Clinics & Bilingual B2B Services — and transparently decline unsupported categories."
+    },
+    {
+      "q": "Can Creativals manage web engineering, SEO, and CRM automation together for Miami?",
+      "a": "Yes. One senior engineering, search, and automation pod ships Miami Marine & Trades, Palm Beach & Brickell RE, Bilingual EN/ES SEO inside a unified GA4 and CRM pipeline for Miami growth teams."
+    },
+    {
+      "q": "Do you promise fixed number-one rankings for Miami keywords?",
+      "a": "No ethical agency promises artificial ranking guarantees controlled by third-party search algorithms. Instead, Miami clients receive weekly execution logs, Core Web Vitals accountability, and measurable lead attribution."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/fl",
+      "label": "Florida Cluster Hub (/fl)",
+      "tag": "State Hub",
+      "note": "Inspect all 7 verified Florida client builds"
+    },
+    {
+      "to": "/us",
+      "label": "United States Hub (/us)",
+      "tag": "Country Hub",
+      "note": "Full US engineering & RevOps desk"
+    },
+    {
+      "to": "/clients/miami-boat-lifts",
+      "label": "Miami Boat Lifts Profile",
+      "tag": "Live Miami Proof",
+      "note": "South Florida marine engineering web & brand"
+    },
+    {
+      "to": "/clients/realtor-shakir",
+      "label": "Realtor Shakir Profile",
+      "tag": "Live Palm Beach Proof",
+      "note": "MLS lookup & home valuation UX"
+    }
+  ]
+}

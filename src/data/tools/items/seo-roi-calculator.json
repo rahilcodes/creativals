@@ -1,0 +1,101 @@
+{
+  "slug": "seo-roi-calculator",
+  "route": "/tools/seo-roi-calculator",
+  "category": "ROI & Budget",
+  "applicationCategory": "BusinessApplication",
+  "primaryKeyword": "seo roi calculator",
+  "title": "SEO ROI Calculator — 12-Month Organic Forecast | Creativals",
+  "metaTitle": "SEO ROI Calculator — 12-Month Organic Forecast | Creativals",
+  "description": "Estimate 12-month organic search traffic, cumulative SEO ROI, break-even month, and equivalent paid-click value with our free browser calculator.",
+  "metaDesc": "Estimate 12-month organic search traffic, cumulative SEO ROI, break-even month, and equivalent paid-click value with our free browser calculator.",
+  "eyebrow": "Organic Growth Modeling",
+  "h1": "SEO ROI Calculator",
+  "h1Accent": "compounding organic equity.",
+  "heroSub": "Forecast 12-month search visibility, quarter-by-quarter pipeline revenue, cumulative break-even timing, and equivalent Google Ads CPC savings from technical SEO and content hubs.",
+  "calculatorTitle": "12-Month Organic Traffic & Payback Forecaster",
+  "badges": ["Quarterly Ramp Model", "Paid-Click Equivalent", "Break-Even Month", "No Registration"],
+  "stats": [
+    { "value": "12 Mo", "label": "Compounding Horizon" },
+    { "value": "Q1–Q4", "label": "Quarterly Breakdown" },
+    { "value": "CPC", "label": "Ad Replacement Value" }
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "compounding-curve",
+      "eyebrow": "Search Economics",
+      "heading": "Why SEO ROI Follows a Ramp Curve Rather Than Linear Monthly Returns",
+      "paragraphs": [
+        "Unlike paid search, where turning on a daily budget produces impressions the same afternoon, organic search requires crawl cleanup, template engineering, internal link consolidation, and authority signals before commercial pages climb into top-five positions.",
+        "Our SEO ROI calculator explicitly models an adjustable technical and indexing ramp window (typically three to five months). Early quarters invest in canonical hygiene, Core Web Vitals, and bottom-of-funnel landing architecture while later quarters capture compounding non-branded clicks at zero incremental click cost."
+      ],
+      "bullets": [
+        "Mature Monthly Visits = Addressable Monthly Search Volume × Target Click Share %.",
+        "Quarterly Conversions = Monthly Organic Visits × Organic Visitor Conversion Rate %.",
+        "Monthly Paid-Click Value = Mature Organic Visits × Equivalent Google Ads CPC for the same commercial queries."
+      ]
+    },
+    {
+      "id": "demand-sizing",
+      "eyebrow": "Keyword Demand Hygiene",
+      "heading": "Avoiding Inflated Search Volume Traps in Organic Forecasting",
+      "paragraphs": [
+        "Forecasts break down when teams sum informational blog searches alongside buyer-intent queries and apply a uniform conversion rate to both. High-intent service, category, and comparison queries convert at 2.5% to 6%, whereas broad top-of-funnel definitions rarely convert above 0.4%.",
+        "Enter only verified commercial and solution-aware monthly search volume from Google Search Console or Keyword Planner, then calibrate your organic conversion rate conservatively so finance teams can rely on the break-even month."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Typical Organic Ramp Milestones Across 12 Months",
+    "subtitle": "How technical remediation and commercial page clusters convert into pipeline over four quarters.",
+    "columns": ["Quarter", "Primary Engineering Focus", "Expected Traffic Share", "Attribution Signal"],
+    "rows": [
+      ["Q1 (Months 1–3)", "Crawl budget, canonicals, Core Web Vitals & core money pages", "15% – 30% of target", "Impressions & indexing velocity rise"],
+      ["Q2 (Months 4–6)", "Commercial solution hubs, schema markup & internal link mesh", "40% – 60% of target", "Non-branded top-10 rankings convert leads"],
+      ["Q3 (Months 7–9)", "Comparison guides, digital PR citations & regional expansion", "65% – 85% of target", "Cumulative revenue approaches break-even"],
+      ["Q4 (Months 10–12)", "CRO iteration on winning pages & AI answer citations", "85% – 100% of target", "Paid-click replacement value compounds"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Sum Verified Commercial Demand",
+      "desc": "Aggregate monthly search volume only for buyer-intent terms where your product or service solves the exact query."
+    },
+    {
+      "title": "Set Realistic Top-3 Click Share",
+      "desc": "Even strong domains rarely capture more than 12% to 22% blended click share across a competitive keyword set once SERP features are factored."
+    },
+    {
+      "title": "Use Customer LTV Carefully",
+      "desc": "For retainer or repeat-purchase models, use realized 12-month customer gross value rather than hypothetical multi-year totals."
+    },
+    {
+      "title": "Compare Against Paid CPC",
+      "desc": "Review the equivalent monthly Google Ads spend column to see how much paid budget your organic rankings replace each month."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many months does it usually take for SEO to reach cumulative break-even?",
+      "a": "For high-ticket B2B, healthcare, or real estate offers, break-even often arrives between Month 5 and Month 8; lower-AOV e-commerce catalogs typically cross cumulative break-even around Month 7 to Month 10."
+    },
+    {
+      "q": "Why does the calculator ask for an equivalent Google Ads CPC?",
+      "a": "Comparing organic clicks against what the exact same commercial keywords cost in Google Search auctions quantifies the recurring media savings your owned pages deliver."
+    },
+    {
+      "q": "Does technical SEO speed up the indexing ramp?",
+      "a": "Yes. Eliminating duplicate parameters, broken redirects, slow mobile LCP, and weak internal linking lets search engines crawl and rank new commercial pages weeks faster."
+    },
+    {
+      "q": "How does AI search visibility affect organic ROI modeling?",
+      "a": "Structured schema, grounded comparison tables, and clean llms.txt documentation help pages earn citations inside AI Overviews and LLM answer engines alongside classic blue-link clicks."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/services/search-engine-optimization", "tag": "Service", "label": "Search Engine Optimization", "note": "Full-stack organic acquisition architecture" },
+    { "to": "/services/technical-seo", "tag": "Service", "label": "Technical SEO Engineering", "note": "Crawl budget, SSR & Core Web Vitals" },
+    { "to": "/services/ai-seo-geo", "tag": "Service", "label": "AI Search Visibility (GEO)", "note": "Entity clarity & LLM answer citations" },
+    { "to": "/tools/page-speed-revenue-leak-calculator", "tag": "Tool", "label": "Page Speed Revenue Leak Calculator", "note": "Quantify mobile LCP conversion upside" }
+  ]
+}

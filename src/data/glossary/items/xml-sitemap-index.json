@@ -1,0 +1,179 @@
+{
+  "slug": "xml-sitemap-index",
+  "route": "/glossary/xml-sitemap-index",
+  "category": "Technical SEO",
+  "tags": [
+    "Technical SEO",
+    "Discovery",
+    "Glossary"
+  ],
+  "metaTitle": "XML Sitemap Index: Definition & Thresholds | Creativals",
+  "metaDesc": "Clear XML Sitemap Index guide: Parent XML manifest organizing large websites into focused child sitemaps grouped by content family such as se",
+  "primaryKeyword": "xml sitemap index file",
+  "keywords": "xml sitemap index file, what is xml sitemap index, xml sitemap index technical seo",
+  "eyebrow": "Technical SEO Glossary",
+  "title": "XML Sitemap Index",
+  "h1": "XML Sitemap Index",
+  "h1Accent": "discovery guide.",
+  "heroSub": "Parent XML manifest organizing large websites into focused child sitemaps grouped by content family such as services, tools, guides, and locations.",
+  "stats": [
+    {
+      "v": "≤50K URLs/Child",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Discovery",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Technical SEO",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Technical SEO",
+    "Discovery",
+    "≤50K URLs/Child"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Discovery",
+      "heading": "Defining XML Sitemap Index in Practice",
+      "paragraphs": [
+        "Parent XML manifest organizing large websites into focused child sitemaps grouped by content family such as services, tools, guides, and locations. Segmented child sitemaps let you instantly isolate indexation drop-offs across specific template families inside Search Console.",
+        "Inside modern technical seo architecture, XML Sitemap Index directly shapes discovery quality. Search crawlers parse raw HTTP status codes, head tags, and semantic HTML structure first—never assume client JavaScript alone compensates for broken foundations."
+      ],
+      "bullets": [
+        "XML Sitemap Index Category: Technical SEO (Discovery).",
+        "XML Sitemap Index Target: ≤50K URLs/Child.",
+        "Optimal Signal: Valid: 100% 200/Indexable."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing XML Sitemap Index",
+      "paragraphs": [
+        "To reach ≤50K URLs/Child, prioritize these implementation mechanics: Include only indexable HTTP 200 canonical URLs, emit accurate lastmod dates driven by real content updates, split collections cleanly by template family, and reference the index inside robots.txt.",
+        "Unresolved XML Sitemap Index flaws compound quietly over releases whenever sites exhibit: Stuffing 301 redirects, 404 errors, parameterized duplicates, or noindex pages into sitemaps—eroding trust signals in sitemap lastmod accuracy."
+      ],
+      "bullets": [
+        "Risk Signal (Warning: Stale lastmod): review implementation priorities.",
+        "Critical Signal (Broken: 4xx/Noindex): pause scaling until fixed.",
+        "Primary Check: Search Console Sitemaps status report plus prebuild XML parser scripts verifying every child loc matches real prerendered HTML."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing XML Sitemap Index After Releases",
+      "paragraphs": [
+        "Confirm outcomes cleanly after every release via: Search Console Sitemaps status report plus prebuild XML parser scripts verifying every child loc matches real prerendered HTML.",
+        "Record exact XML Sitemap Index baseline values (Valid: 100% 200/Indexable vs Warning: Stale lastmod vs Broken: 4xx/Noindex) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in discovery outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for XML Sitemap Index",
+      "paragraphs": [
+        "Real Audit Case: Splitting a flat sitemap into 13 collection-scoped child XML files allowed instant visibility into whether /tools, /solutions, /glossary, or /locations lagged behind during Search Console indexing.",
+        "Primary Owner: Technical SEO Engineer. Key Practical Trade-Off: Automate lastmod timestamps directly from real content commits or JSON manifest fields rather than stamping every unchanged URL with today’s date."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Technical SEO technical audits.",
+        "Accountable Role: Technical SEO Engineer.",
+        "Decision Rule: Automate lastmod timestamps directly from real content commits or JSON manifest fields rather than stamping every unchanged URL with today’s date."
+      ]
+    }
+  ],
+  "table": {
+    "title": "XML Sitemap Index Reference Bands",
+    "subtitle": "Diagnostic tiers covering discovery performance inside technical seo.",
+    "columns": [
+      "Tier",
+      "XML Sitemap Index State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Valid: 100% 200/Indexable",
+        "Keep XML Sitemap Index monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Warning: Stale lastmod",
+        "Schedule targeted discovery tuning."
+      ],
+      [
+        "Red",
+        "Broken: 4xx/Noindex",
+        "Remediate XML Sitemap Index root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "XML Sitemap Index Quick Audit",
+  "steps": [
+    {
+      "title": "Measure XML Sitemap Index",
+      "desc": "Search Console Sitemaps status report plus prebuild XML parser scripts verifying every child loc matches real prerendered HTML."
+    },
+    {
+      "title": "Spot XML Sitemap Index Pitfalls",
+      "desc": "Stuffing 301 redirects, 404 errors, parameterized duplicates, or noindex pages into sitemaps—eroding trust signals in sitemap lastmod accuracy."
+    },
+    {
+      "title": "Apply XML Sitemap Index Fix",
+      "desc": "Include only indexable HTTP 200 canonical URLs, emit accurate lastmod dates driven by real content updates, split collections cleanly by template family, and reference the index inside robots.txt."
+    },
+    {
+      "title": "Confirm ≤50K URLs/Child",
+      "desc": "Verify \"Valid: 100% 200/Indexable\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy XML Sitemap Index?",
+      "a": "Aim for \"Valid: 100% 200/Indexable\" (≤50K URLs/Child) and escalate investigations whenever readings approach \"Broken: 4xx/Noindex\"."
+    },
+    {
+      "q": "Which mistake breaks XML Sitemap Index most frequently?",
+      "a": "Stuffing 301 redirects, 404 errors, parameterized duplicates, or noindex pages into sitemaps—eroding trust signals in sitemap lastmod accuracy."
+    },
+    {
+      "q": "How should teams measure XML Sitemap Index reliably?",
+      "a": "Search Console Sitemaps status report plus prebuild XML parser scripts verifying every child loc matches real prerendered HTML."
+    },
+    {
+      "q": "When should Technical SEO teams prioritize XML Sitemap Index?",
+      "a": "Prioritize XML Sitemap Index whenever diagnostics slip out of target (≤50K URLs/Child) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Technical Seo Crawl Budget Sop so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing XML Sitemap Index monitoring after launch?",
+      "a": "Assign clear review ownership across Technical Seo and technical QA rather than leaving XML Sitemap Index unchecked post-launch. Primary Check: Search Console Sitemaps status report plus prebuild XML parser scripts verifying every child loc matches real prerendered HTML. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "Technical SEO",
+      "label": "Technical Seo",
+      "note": "Engineering support covering XML Sitemap Index."
+    },
+    {
+      "to": "/playbooks/technical-seo-crawl-budget-sop",
+      "tag": "Related",
+      "label": "Technical Seo Crawl Budget Sop",
+      "note": "Companion guide or tool for XML Sitemap Index."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Technical SEO and SEO term."
+    }
+  ]
+}

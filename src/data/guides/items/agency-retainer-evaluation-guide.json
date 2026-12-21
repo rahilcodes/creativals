@@ -1,0 +1,168 @@
+{
+  "slug": "agency-retainer-evaluation-guide",
+  "category": "Growth Strategy",
+  "metaTitle": "How to Evaluate a Digital Agency Retainer 2026 | Creativals",
+  "metaDesc": "Founder’s scorecard for evaluating SEO, web, and performance agency retainers: contract red flags, asset ownership, reporting rigor, and SLAs.",
+  "primaryKeyword": "agency retainer evaluation guide",
+  "keywords": "how to evaluate digital marketing agency, agency retainer red flags, seo agency contract checklist",
+  "eyebrow": "Executive Procurement Guide",
+  "h1": "How to Evaluate a Digital Agency Retainer",
+  "h1Accent": "contract red flags vs real accountability.",
+  "heroSub": "A founder’s due-diligence scorecard covering source-code ownership, ad-spend transparency, lock-in clauses, and deliverable verification before signing any monthly agency agreement.",
+  "stats": [
+    {
+      "v": "Day 1",
+      "l": "Full Account & Code Ownership"
+    },
+    {
+      "v": "0 Lock-In",
+      "l": "Post-Onboarding Flexibility"
+    },
+    {
+      "v": "Direct Card",
+      "l": "Client Pays Google/Meta Directly"
+    },
+    {
+      "v": "Live URLs",
+      "l": "Proof Beats Slide Decks"
+    }
+  ],
+  "badges": [
+    "Procurement SOP",
+    "Contract Safety",
+    "Founder Checklist"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "six-contract-traps",
+      "eyebrow": "Contract Red Flags",
+      "heading": "Six Clauses That Trap Founders Inside Underperforming Agency Retainers",
+      "paragraphs": [
+        "Too many businesses stay stuck with mediocre agencies simply because untangling their domain DNS, ad pixels, WordPress hosting, or 12-month lock-in contract feels painful. Reputable engineering and growth partners earn renewal every 30 days through shipped deliverables and pipeline telemetry—never legal handcuffs.",
+        "Before signing any Statement of Work, inspect asset ownership carefully: your company must hold Super Admin ownership of Google Analytics 4, Google Search Console, Google Ads, Meta Business Manager, Git repositories, and domain registrars from Day 1."
+      ],
+      "bullets": [
+        "Reject \"promised #1 Google ranking\" promises—no external agency controls Google’s algorithm, and guarantees usually hide low-value zero-search-volume keywords.",
+        "Insist on paying Google and Meta media spend directly from your corporate card; agencies taking bundled ad-spend checks hide real management fees and withhold account history.",
+        "Verify exactly who executes the work—many sales-heavy agencies pitch senior partners on Zoom and immediately outsource fulfillment to unvetted junior contractors."
+      ]
+    },
+    {
+      "id": "scorecard-for-weekly-output",
+      "eyebrow": "Accountability Rhythm",
+      "heading": "Measuring Weekly Execution Velocity Instead of Monthly Vanity PDFs",
+      "paragraphs": [
+        "Automated 40-page Looker Studio PDFs stuffed with raw impressions and generic keyword graphs mask months of inactivity. Demand transparent sprint tracking: which landing pages shipped, which technical Core Web Vitals bottlenecks closed, which negative keywords were sculpted, and how qualified CRM opportunities trended month-over-month.",
+        "Clear communication SLAs (such as a 2-business-hour response window) and direct Slack/WhatsApp access to the engineers and strategists doing the work prevent misunderstandings early."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Practical 15-Minute Scorecard Before Signing Any Agency Retainer",
+      "paragraphs": [
+        "Before approving an annual or multi-quarter statement of work, request read-only walkthroughs of two live analytics properties managed by the proposed delivery pod—not anonymized PDF slide decks. Ask who physically edits your code, writes commercial copy, configures conversion tracking, and reviews weekly Search Console anomalies. When ownership maps clearly to named practitioners with verifiable deliverables and transparent exit terms, switching risk drops sharply."
+      ],
+      "bullets": [
+        "Confirm written GitHub, GA4, Search Console, domain, and ad-account ownership remains inside your company entity from day one.",
+        "Separate pass-through media budgets or third-party SaaS licensing clearly from agency management fees on every invoice.",
+        "Establish a clear 60-day baseline review measuring non-branded query impressions, technical health, and qualified pipeline velocity."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Agency Retainer Due-Diligence Scorecard",
+    "subtitle": "Benchmark any prospective web, SEO, or paid media partner against these standards.",
+    "columns": [
+      "Evaluation Area",
+      "Red Flag (Walk Away)",
+      "Green Flag (Healthy Partner)"
+    ],
+    "rows": [
+      [
+        "Asset & Account Ownership",
+        "Agency creates ad accounts/domains under their email",
+        "Client retains root Admin on DNS, Git, GA4, GSC & Ads"
+      ],
+      [
+        "Contract Term",
+        "Mandatory 12-month lock-in with steep exit penalties",
+        "Focused 60–90d setup then flexible month-to-month"
+      ],
+      [
+        "Ad Spend Billing",
+        "Agency bundles ad budget + fee with zero raw invoice",
+        "Direct card billing to Google/Meta + transparent fee"
+      ],
+      [
+        "Proof Verification",
+        "Unnamed screenshots or vague unverified client-count claims",
+        "Live clickable client domains & verifiable directory reviews"
+      ],
+      [
+        "Technical Execution",
+        "Sends PDF SEO checklists without touching code",
+        "Ships production PRs, schema, speed & CRM fixes directly"
+      ]
+    ]
+  },
+  "checklistTitle": "Pre-Signing Agency Verification Steps",
+  "steps": [
+    {
+      "title": "Inspect 5 Live Client Websites Personally",
+      "desc": "Click through actual client URLs on your phone to test mobile speed, UX clarity, and footer legitimacy."
+    },
+    {
+      "title": "Verify Independent Directory Profiles",
+      "desc": "Check third-party platforms like GoodFirms, The Manifest, or DesignRush for verified client feedback."
+    },
+    {
+      "title": "Meet the Delivery Lead Before Paying",
+      "desc": "Have the actual technical SEO, developer, or ad strategist walk through a 15-minute diagnostic of your current site."
+    },
+    {
+      "title": "Document Exit & Handover Rights",
+      "desc": "Include a plain clause guaranteeing clean Git/asset handoff with zero hostage fees upon notice."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do reputable SEO agencies refuse to guarantee #1 rankings?",
+      "a": "Google’s ranking systems weigh hundreds of live signals and competitor moves outside any vendor’s control; honest agencies guarantee clean technical standards, sprint deliverables, and transparent pipeline telemetry instead."
+    },
+    {
+      "q": "Is a 3-month minimum commitment ever reasonable?",
+      "a": "An initial 60–90 day foundation window is reasonable for technical builds and campaign ramp-up, provided post-onboarding months roll flexibly without long-term lock-ins."
+    },
+    {
+      "q": "How does Creativals handle source code and ad account ownership?",
+      "a": "Every client owns 100% of their source code repositories, domain DNS, Google/Meta ad accounts, GA4 properties, and CRM databases from Day 1."
+    },
+    {
+      "q": "What should happen during the first 14 days of a new agency retainer?",
+      "a": "Access audit, technical baseline crawl, conversion tracking verification, priority backlog mapping, and immediate quick-win fixes—never two weeks of silence."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/pricing",
+      "tag": "Transparency",
+      "label": "Creativals Pricing & Ownership Rules",
+      "note": "Inspect our month-to-month terms and Day-1 ownership pledge."
+    },
+    {
+      "to": "/clients",
+      "tag": "Verified Proof",
+      "label": "43+ Domain-Verified Client Sites",
+      "note": "Click and test live production sites built by our team."
+    },
+    {
+      "to": "/services/search-engine-optimization",
+      "tag": "Accountable SEO",
+      "label": "Senior-Led SEO Execution",
+      "note": "Engineering-backed organic growth with zero lock-in traps."
+    }
+  ],
+  "route": "/guides/agency-retainer-evaluation-guide"
+}

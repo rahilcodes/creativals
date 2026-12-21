@@ -1,8 +1,7 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
+import { Reveal, SecNum, waLink , mono } from '../components/ui/primitives';
 
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
 
 const WA_MSG = 'Hi! I want to learn more about the internal tools you build for clients.';
 
@@ -12,7 +11,7 @@ const PRODUCTS = [
     name: 'OmniTrack Pixel',
     status: 'Live',
     live: true,
-    tilt: 'tilt-l',
+    tilt: '',
     desc: 'Our proprietary tracking script that bypasses iOS14 restrictions using Server-Side Tagging to recover 30%+ of "lost" ad attribution data.',
   },
   {
@@ -20,7 +19,7 @@ const PRODUCTS = [
     name: 'LeadVelocity CRM',
     status: 'Live',
     live: true,
-    tilt: 'tilt-r',
+    tilt: '',
     desc: 'A pre-configured GoHighLevel snapshot customized for Indian sales teams. Features built-in WhatsApp API and predictive lead scoring.',
   },
   {
@@ -28,7 +27,7 @@ const PRODUCTS = [
     name: 'CreativeBrain UI',
     status: 'Internal',
     live: false,
-    tilt: 'tilt-l',
+    tilt: '',
     desc: 'An internal library of 500+ high-converting landing page blocks tested in live campaigns across 22+ industries. We deploy winning layouts in minutes.',
   },
 ];
@@ -43,11 +42,10 @@ const ProductsPage = () => {
   return (
     <>
       {/* 1. HERO — indigo */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              <span className="cx-dot" />
               Technology &amp; Engineering
             </div>
           </Reveal>
@@ -79,7 +77,7 @@ const ProductsPage = () => {
             <Reveal delay={60}>
               <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
                 Proprietary tools.<br />
-                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Client-side firepower.</span>
+                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Client-side firepower.</span>
               </h2>
             </Reveal>
           </div>
@@ -88,9 +86,9 @@ const ProductsPage = () => {
               <Reveal key={p.name} delay={i * 120}>
                 <div className={`cx-card ${p.tilt}`} style={{ height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 24 }}>
-                    <div style={{ fontWeight: 900, fontSize: 56, fontStretch: '120%', lineHeight: 1, color: '#4F46E5' }}>{p.n}</div>
+                    <div style={{ fontWeight: 900, fontSize: 56, fontStretch: '120%', lineHeight: 1, color: 'var(--indigo)' }}>{p.n}</div>
                     {p.live ? (
-                      <span style={mono({ fontSize: 10, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', display: 'inline-flex', alignItems: 'center', gap: 7 })}>
+                      <span style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', display: 'inline-flex', alignItems: 'center', gap: 7 })}>
                         <span style={{ width: 8, height: 8, borderRadius: '50%', background: '#3DDC84', flex: 'none' }} />
                         Live
                       </span>
@@ -108,7 +106,7 @@ const ProductsPage = () => {
       </section>
 
       {/* 3. STATEMENT — ink */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="02" label="The unfair advantage" dark /></Reveal>
           <Reveal delay={60}>
@@ -127,11 +125,10 @@ const ProductsPage = () => {
       </section>
 
       {/* 4. FINAL CTA — indigo */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, marginBottom: 26 })}>
-              <span className="cx-dot" />
               Free technical audit
             </div>
           </Reveal>

@@ -24,44 +24,44 @@ const ContactDock = () => {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  // Exclude careers/hiring page completely so job applicants never hit sales WhatsApp
-  if (pathname.startsWith('/join-us')) return null;
+  // Exclude careers/hiring page and contact page (form & desks are already front-and-center)
+  if (pathname.startsWith('/join-us') || pathname.startsWith('/contact')) return null;
 
   const hideMobileAtHero = !open && !pastHero;
 
   return (
-    <div className={`cx-dock${hideMobileAtHero ? ' is-hero-hidden' : ''}`}>
+    <div className={`cx-dock${hideMobileAtHero ? ' is-hero-hidden' : ''}`} data-surface="dark">
       {open && (
-        <div style={{ width: 278, background: '#17151A', color: '#F4F2EC', border: '2px solid #17151A', borderRadius: 18, overflow: 'hidden', boxShadow: '8px 8px 0 #FFD84D' }}>
-          <div style={{ padding: '0.9rem 1rem', borderBottom: '1px solid rgba(244,242,236,.12)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+        <div style={{ width: 290, background: '#17151A', color: '#F4F2EC', border: '1.5px solid #17151A', borderRadius: 10, overflow: 'hidden', boxShadow: '5px 5px 0 #FFD84D' }}>
+          <div style={{ padding: '0.9rem 1rem', borderBottom: '1px solid rgba(244,242,236,.16)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
             <div>
-              <div style={{ fontWeight: 800, fontSize: '0.9rem' }}>Talk to Creativals</div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', marginTop: '0.2rem' }}>
-                <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#3DDC84', display: 'inline-block' }} />
-                <span style={mono({ fontSize: '0.58rem', letterSpacing: '.08em', textTransform: 'uppercase', opacity: .68 })}>Global &amp; India Desks Ready</span>
+              <div style={{ fontWeight: 800, fontSize: '0.92rem' }}>Talk to Creativals</div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', marginTop: '0.2rem' }}>
+                <span style={{ width: 6, height: 6, borderRadius: 2, background: '#3DDC84', display: 'inline-block' }} />
+                <span style={mono({ fontSize: 11, letterSpacing: '.04em', textTransform: 'uppercase', color: 'rgba(244,242,236,.82)' })}>Global &amp; India Desks</span>
               </div>
             </div>
-            <button onClick={() => setOpen(false)} aria-label="Close contact options" style={{ background: 'rgba(244,242,236,.08)', border: 'none', borderRadius: '50%', width: 26, height: 26, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#F4F2EC', padding: 0 }}>
-              <X size={13} />
+            <button onClick={() => setOpen(false)} aria-label="Close contact options" style={{ background: 'rgba(244,242,236,.12)', border: 'none', borderRadius: 6, width: 32, height: 32, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#F4F2EC', padding: 0 }}>
+              <X size={15} />
             </button>
           </div>
           <div style={{ padding: '0.5rem' }}>
             {ACTIONS.map(({ id, Icon, label, sub, href, to }) => {
               const content = (
                 <>
-                  <div style={{ width: 34, height: 34, borderRadius: 10, background: '#FFD84D', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#17151A', flexShrink: 0 }}>
+                  <div style={{ width: 34, height: 34, borderRadius: 6, background: '#FFD84D', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#17151A', flexShrink: 0 }}>
                     <Icon size={15} />
                   </div>
                   <div style={{ flex: 1, minWidth: 0 }}>
-                    <div style={{ fontSize: '0.8rem', fontWeight: 700, lineHeight: 1.2 }}>{label}</div>
-                    <div style={mono({ fontSize: '0.58rem', opacity: .64, marginTop: '0.1rem' })}>{sub}</div>
+                    <div style={{ fontSize: '0.84rem', fontWeight: 700, lineHeight: 1.25 }}>{label}</div>
+                    <div style={mono({ fontSize: 11, color: 'rgba(244,242,236,.78)', marginTop: '0.15rem' })}>{sub}</div>
                   </div>
-                  <ArrowRight size={12} color="#FFD84D" style={{ flexShrink: 0 }} />
+                  <ArrowRight size={13} color="#FFD84D" style={{ flexShrink: 0 }} />
                 </>
               );
               const sharedStyle = {
-                display: 'flex', alignItems: 'center', gap: '0.6rem', padding: '0.65rem 0.7rem',
-                borderRadius: 10, textDecoration: 'none', color: '#F4F2EC', marginBottom: '0.2rem', transition: 'background .15s',
+                display: 'flex', alignItems: 'center', gap: '0.65rem', padding: '0.7rem 0.7rem',
+                borderRadius: 6, textDecoration: 'none', color: '#F4F2EC', marginBottom: '0.2rem', transition: 'background .15s',
               };
               return to ? (
                 <Link key={id} to={to} onClick={() => setOpen(false)} className="cx-dock-item" style={sharedStyle}>
@@ -82,16 +82,16 @@ const ContactDock = () => {
         aria-label="Contact Creativals"
         className="cx-dock-toggle"
         style={{
-          padding: 0, borderRadius: '50%',
+          padding: 0, borderRadius: 8,
           background: open ? '#17151A' : '#FFD84D',
           color: open ? '#F4F2EC' : '#17151A',
-          border: '2px solid #17151A',
+          border: '1.5px solid #17151A',
           cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center',
-          boxShadow: '4px 4px 0 rgba(23,21,26,.35)',
-          transition: 'transform .15s, background .2s, color .2s',
+          boxShadow: '3px 3px 0 rgba(23,21,26,.32)',
+          transition: 'transform .15s ease-out, background .18s ease-out, color .18s ease-out',
         }}
-        onMouseEnter={(e) => { e.currentTarget.style.transform = 'scale(1.08)'; }}
-        onMouseLeave={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
+        onMouseEnter={(e) => { e.currentTarget.style.transform = 'translateY(-2px)'; }}
+        onMouseLeave={(e) => { e.currentTarget.style.transform = 'none'; }}
       >
         {open ? <X size={20} /> : <MessageCircle size={20} />}
       </button>

@@ -2,6 +2,7 @@ import React from 'react';
 import { useSEO } from '../hooks/useSEO';
 import { faqSchema } from '../config/schema';
 import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import { PROOF_FACTS } from '../config/organization';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
 
 const RAHIL_PILLARS = [
@@ -22,16 +23,16 @@ const RAHIL_PILLARS = [
   },
   {
     num: '04',
-    title: 'Total Market Dominance',
-    desc: 'Moving past simple retainers to help companies dominate their category through category-defining branding, systems, and distribution.',
+    title: 'Long-Term Category Positioning',
+    desc: 'Moving beyond isolated one-off vendors to unite brand positioning, web performance, SEO, paid demand, and automated CRM growth.',
   },
 ];
 
 const RAHIL_METRICS = [
-  { value: '2019', label: 'Year Founded' },
-  { value: '192+', label: 'Reconciled Clients' },
-  { value: '7', label: 'Countries Covered' },
-  { value: '100+', label: 'Live Sites Audited' },
+  { value: PROOF_FACTS.foundingYear, label: 'Year Founded' },
+  { value: PROOF_FACTS.brandsServed, label: 'Brands Served' },
+  { value: `${PROOF_FACTS.countriesServedCount}`, label: 'Countries Delivered' },
+  { value: `${PROOF_FACTS.verifiedClientProfiles}+`, label: 'Verified Client Profiles' },
 ];
 
 const RAHIL_LAWS = [
@@ -124,11 +125,10 @@ const RahilProfilePage = () => {
   return (
     <div>
       {/* ── HERO SECTION ── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
           <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              <span className="cx-dot" />
               Inside Creativals · Executive Profile · @rahil
             </div>
           </Reveal>
@@ -177,7 +177,7 @@ const RahilProfilePage = () => {
             {/* Profile Avatar Card */}
             <Reveal delay={120}>
               <div
-                className="cx-card tilt-r"
+                className="cx-card"
                 style={{
                   padding: 24,
                   background: '#17151A',
@@ -223,8 +223,8 @@ const RahilProfilePage = () => {
           <Reveal><SecNum n="01" label="The Origin Story" /></Reveal>
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 28 }}>
-              Built on blood.<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Driven by total dominance.</span>
+              Built on ownership.<br />
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Driven by measurable execution.</span>
             </h2>
           </Reveal>
 
@@ -232,10 +232,10 @@ const RahilProfilePage = () => {
             <Reveal delay={120}>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
                 <p className="cx-lead" style={{ fontSize: 19, fontWeight: 600, color: '#17151A' }}>
-                  Rahil founded Creativals in 2019 with a clear vision: not to run another agency, but to build a company that creates measurable business growth through systems, execution, and modern technology.
+                  Rahil founded Creativals in 2019 with a clear vision: not to run another agency selling vanity metrics, but to build an accountable partner delivering measurable business growth across web, search, media, creative, and automation.
                 </p>
                 <p className="cx-lead">
-                  "When I founded Creativals, I looked at an industry full of excuses and decided to build an execution machine that leaves no room for failure. But you don't build an empire with strangers who clock out at 5 PM. You need absolute trust, relentless execution, and loyalty money cannot buy."
+                  "When I founded Creativals, too many businesses were paying separate vendors for disconnected websites, social content, and ads without shared accountability. Our focus from Day 1 has been unifying senior delivery around real commercial outcomes."
                 </p>
                 <p className="cx-lead">
                   Under Rahil's leadership, Creativals expanded from a lean team in Hyderabad to a global execution partner operating across India, US, Canada, UAE, Malaysia, and Australia.
@@ -244,15 +244,15 @@ const RahilProfilePage = () => {
             </Reveal>
 
             <Reveal delay={180}>
-              <div className="cx-card tilt-l" style={{ boxSizing: 'border-box', padding: 32 }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 18 })}>
+              <div className="cx-card" style={{ boxSizing: 'border-box', padding: 32 }}>
+                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 18 })}>
                   A Note From Rahil
                 </div>
                 <p style={{ margin: '0 0 16px', fontWeight: 900, fontSize: 20, lineHeight: 1.3, textTransform: 'uppercase' }}>
-                  Most agencies want your retainer. We want your total market dominance.
+                  Full Day-1 Ownership &amp; Transparent Execution Standards.
                 </p>
-                <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.75)' }}>
-                  When you partner with Creativals, you aren't getting handed off to a junior account manager. You bring dedicated founders into your war room who treat your revenue like our own bank account.
+                <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.82)' }}>
+                  When you partner with Creativals, you collaborate directly with senior specialists across engineering, search, paid media, creative, and CRM who treat every milestone and asset as critical infrastructure.
                 </p>
               </div>
             </Reveal>
@@ -267,7 +267,7 @@ const RahilProfilePage = () => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 40 }}>
               How Rahil leads<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Creativals & client growth.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Creativals & client growth.</span>
             </h2>
           </Reveal>
 
@@ -275,7 +275,7 @@ const RahilProfilePage = () => {
             {RAHIL_PILLARS.map((p, idx) => (
               <Reveal key={p.num} delay={idx * 80}>
                 <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box', padding: 28 }}>
-                  <div style={{ fontWeight: 900, fontSize: 32, color: '#4F46E5', marginBottom: 12 }}>{p.num}</div>
+                  <div style={{ fontWeight: 900, fontSize: 32, color: 'var(--indigo)', marginBottom: 12 }}>{p.num}</div>
                   <div style={{ fontWeight: 800, fontSize: 20, marginBottom: 10 }}>{p.title}</div>
                   <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.75)' }}>{p.desc}</p>
                 </div>
@@ -286,7 +286,7 @@ const RahilProfilePage = () => {
       </section>
 
       {/* ── SECTION 3 — METRICS & LAWS (DARK) ── */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="03" label="Track Record & Laws" yellow /></Reveal>
 
@@ -340,11 +340,10 @@ const RahilProfilePage = () => {
       />
 
       {/* ── SECTION 5 — CONTACT / CTA ── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 24 })}>
-              <span className="cx-dot" />
               Connect with Rahil
             </div>
           </Reveal>

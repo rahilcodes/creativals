@@ -1,0 +1,111 @@
+{
+  "slug": "enterprise-seo-audit",
+  "route": "/enterprise-seo-audit",
+  "category": "Enterprise Technical SEO",
+  "primaryKeyword": "enterprise seo audit",
+  "keywords": "enterprise seo audit, large site technical seo audit, crawl budget optimization, log file analysis seo",
+  "metaTitle": "Enterprise SEO Audit & Crawl Architecture | Creativals",
+  "metaDesc": "Engineering-led enterprise SEO audit for 1,000+ URL sites: crawl budget optimization, faceted navigation rules, JS hydration parity & CDN bot diagnostics.",
+  "eyebrow": "Large-Scale Technical Audit",
+  "h1": "Enterprise SEO Audit Framework for Complex & High-Scale Websites",
+  "h1Accent": "Eliminate crawl traps, JS render gaps, and index bloat at scale.",
+  "heroSub": "At 1,000 to 100,000+ URLs, small template defects multiply into sitewide organic decay. Our engineering audit diagnoses edge CDN rules, faceted crawl waste, hydration parity, and internal link distribution.",
+  "lastmod": "2026-12-20",
+  "badges": [
+    "Server Log & Crawl Budget",
+    "Faceted & Param Governance",
+    "SSR / Prerender DOM Parity",
+    "Segmented Sitemapindex"
+  ],
+  "stats": [
+    { "value": "100%", "label": "SSR vs Hydrated DOM Parity" },
+    { "value": "0", "label": "Faceted Index Bloat Loops" },
+    { "value": "<400ms", "label": "Edge Cached HTML TTFB Goal" },
+    { "value": "Segmented", "label": "XML Sitemapindex Architecture" }
+  ],
+  "sections": [
+    {
+      "id": "enterprise-crawl-waste",
+      "eyebrow": "Crawl budget & architecture",
+      "heading": "Why Large Websites Lose Rankings Inside Parameter Explosions and Edge Caches",
+      "paragraphs": [
+        "Standard agency checklists focus on meta title lengths and alt tags—missing the infrastructure bottlenecks that actually starve enterprise domains of Googlebot crawl frequency. E-commerce filters, multi-city portals, and SaaS documentation hubs routinely expose millions of infinite sort, filter, and UTM URL combinations unless governed cleanly at robots.txt, canonical, and link-rendering layers.",
+        "Equally critical on modern CDN-fronted stacks (Cloudflare, Hostinger hCDN, Akamai, CloudFront) is verifying HTTP status and cache behavior under actual Googlebot, GPTBot, and PerplexityBot user-agent requests. A misconfigured WAF rule returning 429 rate limits or uncached 2-second TTFB stalls crawl rate immediately."
+      ],
+      "bullets": [
+        "Server Log & Crawl Efficiency Analysis: Compare Googlebot hits against revenue-generating URLs to spot parameter traps and soft-404 waste.",
+        "Faceted Navigation Control: Block low-value multi-attribute combinations (price + color + sort) via non-indexable states or clean parameter rules while preserving high-demand canonical category pages.",
+        "Segmented <sitemapindex> Feeds: Split URLs cleanly by template family (core, services, products, guides, locations) with accurate git-derived <lastmod> dates so stale pages stop wasting recrawl slots."
+      ]
+    },
+    {
+      "id": "enterprise-rendering-governance",
+      "eyebrow": "JavaScript & release safety",
+      "heading": "Preventing Frontend Deployments From Silently Breaking Indexation",
+      "paragraphs": [
+        "Modern React, Next.js, and Vite applications face a recurring enterprise hazard: a routine sprint release accidentally strips SSR prerendering, pushes duplicate <meta name='robots'> tags into 404 snapshots, or drops JSON-LD schema inside lazy-loaded Suspense boundaries.",
+        "Creativals embeds automated prebuild and post-build validation directly into CI/CD pipelines—verifying unique titles, canonical parity, single H1 presence, <main> word-count thresholds, and 5-gram duplicate detection before any new build ever reaches production."
+      ],
+      "bullets": [
+        "Raw HTML vs. Rendered DOM Diffing: Confirm primary headings, internal links, and canonical tags appear identically in initial cURL HTML before client hydration runs.",
+        "Link-Depth Flattening: Keep high-value commercial templates within 3 clicks of root via structured hub directories and contextual link graphs.",
+        "Migration & International Hreflang QA: Validate 1-hop 301 maps and reciprocal locale tags across multi-region subfolders before DNS or CDN cache purge."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Enterprise SEO Audit Pillars vs. Standard Small-Site Checks",
+    "subtitle": "Where engineering-grade audits diverge from automated crawler PDF exports.",
+    "columns": ["Enterprise Domain Layer", "Automated Tool Blind Spot", "Creativals Engineering Diagnostic", "Business Impact"],
+    "rows": [
+      ["CDN & Edge Headers", "Tools ignore hCDN/Cloudflare cache-miss TTFB & bot 429s", "Test Googlebot/AI bot headers & edge s-maxage caching directly", "Faster crawl rate & lower LCP"],
+      ["JavaScript Hydration", "Basic crawlers miss React #418 mismatches & Suspense drops", "Diff SSR HTML snapshot vs headless Chromium rendered DOM", "100% copy & links indexable"],
+      ["Programmatic Scale", "Flags minor warnings while missing 5-gram near-duplication", "Run pairwise Jaccard similarity & cannibalization gates in CI", "Protects against Scaled Content spam"],
+      ["Faceted & Legacy URLs", "Reports 404 count without checking backlink equity", "Cross-reference GSC impressions, Semrush links & 301 chains", "Recovers lost PageRank cleanly"]
+    ]
+  },
+  "checklistTitle": "Enterprise Audit Deliverable Roadmap",
+  "steps": [
+    {
+      "title": "01 · Full Crawl, Log & Search Console Extraction",
+      "desc": "Ingest site crawl, GSC index coverage, Core Web Vitals field data, and historical backlink targets into one prioritized inventory."
+    },
+    {
+      "title": "02 · Edge, SSR & Rendering Parity Inspection",
+      "desc": "Test live HTML snapshots across key templates for canonical conflicts, duplicate meta tags, bot blocks, and hydration errors."
+    },
+    {
+      "title": "03 · Internal Link Graph & Anti-Cannibalization Map",
+      "desc": "Reassign overlapping keyword targets, build segmented sitemaps, and design hub-and-spoke internal linking modules."
+    },
+    {
+      "title": "04 · Engineering Ticket Backlog & CI Quality Gates",
+      "desc": "Deliver copy-pasteable PR/code fixes—or implement them directly inside your Git repository with automated regression tests."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How is an enterprise SEO audit different from a standard WordPress SEO check?",
+      "a": "Enterprise sites deal with thousands of dynamically generated URLs, faceted filters, multi-region hreflang matrices, CDN caching rules, and JavaScript rendering pipelines—where single template bugs affect thousands of pages simultaneously."
+    },
+    {
+      "q": "Does Creativals just hand over a 100-page PDF, or do you help implement fixes?",
+      "a": "Our engineering pod can work directly inside your GitHub/staging workflows (React, Next.js, Vite, WordPress, Shopify) to ship prerendering, schema, canonical, redirect, and Core Web Vitals fixes alongside your developers."
+    },
+    {
+      "q": "Can an enterprise SEO audit uncover why organic traffic dropped after a core update or migration?",
+      "a": "Yes. By isolating template-level index coverage shifts, 5-gram content overlap, broken legacy redirects, and off-site spam backlink bursts, we pinpoint the exact root cause rather than guessing."
+    },
+    {
+      "q": "How long does a full enterprise SEO audit take?",
+      "a": "A complete technical, content, and authority audit typically completes in 10–15 business days, with critical crawl or index blockers flagged in the first 72 hours."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/services/technical-seo", "tag": "Service", "label": "Technical SEO Engineering", "note": "Code-level crawl & CWV fixes" },
+    { "to": "/franchise-seo-audit", "tag": "Multi-Site", "label": "Franchise Website Audit Checklist", "note": "Branch & local GBP governance" },
+    { "to": "/services/international-seo", "tag": "Global", "label": "International & Hreflang SEO", "note": "Multi-country domain architecture" },
+    { "to": "/google-page-experience-guide", "tag": "Speed", "label": "Google Page Experience Guide", "note": "Core Web Vitals & UX benchmarks" }
+  ],
+  "defaultGoal": "SEO & Organic Search Growth"
+}

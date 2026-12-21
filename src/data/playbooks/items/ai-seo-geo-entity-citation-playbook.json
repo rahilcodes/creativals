@@ -1,0 +1,158 @@
+{
+  "slug": "ai-seo-geo-entity-citation-playbook",
+  "category": "AI Search GEO",
+  "metaTitle": "AI Search (GEO) Entity & Citation Playbook | Creativals",
+  "metaDesc": "Execution SOP for Generative Engine Optimization (GEO): Organization @id graphs, sameAs corroboration, llms.txt governance, and extractable answer blocks.",
+  "primaryKeyword": "ai seo geo entity citation playbook",
+  "keywords": "geo entity playbook, llm citation sop, optimize website for ai search citations",
+  "eyebrow": "AI Search (GEO) SOP",
+  "h1": "AI Search (GEO) Entity & Citation Playbook",
+  "h1Accent": "engineering machine-verifiable authority.",
+  "heroSub": "Our internal runbook for aligning static SSR HTML, Schema.org entity graphs, verified directory consensus, and /llms.txt indexes so answer engines cite your brand accurately.",
+  "stats": [
+    {
+      "v": "Organization @id",
+      "l": "Canonical Graph Anchor"
+    },
+    {
+      "v": "sameAs",
+      "l": "Directory Corroboration"
+    },
+    {
+      "v": "/llms.txt",
+      "l": "AI Index Manifesto"
+    },
+    {
+      "v": "0 JS Gates",
+      "l": "Raw HTML Parity"
+    }
+  ],
+  "badges": [
+    "GEO Engineering",
+    "Knowledge Graph",
+    "LLM Retrieval"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "entity-reconciliation-protocol",
+      "eyebrow": "Step 1 · Identity",
+      "heading": "Reconciling Your Brand Entity Across Code, Schema & Third-Party Directories",
+      "paragraphs": [
+        "Large language models and Google AI Overviews decide whom to trust by cross-referencing claims made on your own domain against external third-party sources. If your homepage claims \"hundreds of unnamed clients\" while your footer links nowhere, your GoodFirms profile lists an old office address, and your JSON-LD omits author Person links, confidence scores drop silently.",
+        "Our GEO rollout starts with a strict Truth Audit: locking one central organization config (legal name, founding year, street address, verified service counts, verified directory URLs) and propagating those exact facts identically across footer NAP, schema.js sameAs arrays, and external profiles."
+      ],
+      "bullets": [
+        "Connect every Service, Article, DefinedTerm, and WebApplication JSON-LD block back to your root #organization @id rather than creating orphan Organization objects.",
+        "Link every Article schema author to a dedicated, crawlable Person leadership profile page containing real credentials and LinkedIn sameAs.",
+        "Audit external mentions on GoodFirms, The Manifest, DesignRush, Clutch, and Crunchbase so founding dates and service focus match 1-to-1."
+      ]
+    },
+    {
+      "id": "passage-and-llms-txt-engineering",
+      "eyebrow": "Step 2 · Extraction",
+      "heading": "Formatting Citation-Ready Passages and Curated /llms.txt Manifests",
+      "paragraphs": [
+        "Retrieval-augmented generation (RAG) pipelines split long web pages into 200-to-400-token chunks. Open every critical H2 section with a self-contained declarative claim, quantify pricing and technical thresholds inside clean HTML <table> structures, and publish explicit FAQs answering real buyer objections concisely.",
+        "Complement page structure with a clean Markdown /llms.txt file listing canonical URLs for Services, Case Studies, Pricing, and Playbooks—keeping token noise minimal for AI agents inspecting your domain."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Quarterly Entity Consistency Audit Checklist",
+      "paragraphs": [
+        "Run a structured quarterly sweep comparing your website Organization JSON-LD, llms.txt summary, Google Business Profile NAP, LinkedIn company profile, and B2B directory bios (GoodFirms, The Manifest, DesignRush, Clutch). Flag outdated phone numbers, mismatched founding dates, or deprecated service labels immediately—because conflicting external facts lower retrieval confidence scores inside modern AI answer engines and suppress brand recommendations across competitive commercial prompts."
+      ]
+    }
+  ],
+  "table": {
+    "title": "GEO Deployment & Verification Checklist",
+    "subtitle": "Technical checks executed before marking a domain AI-search ready.",
+    "columns": [
+      "Component",
+      "Implementation Specification",
+      "Verification Test"
+    ],
+    "rows": [
+      [
+        "Raw HTML Delivery",
+        "SSR / prerendered HTML per route without JS loading gates",
+        "curl -s URL contains full H1, tables & JSON-LD"
+      ],
+      [
+        "Root Entity Graph",
+        "Organization + ProfessionalService + WebSite @graph",
+        "Schema Validator shows 0 syntax warnings & unified @id"
+      ],
+      [
+        "Directory Consensus",
+        "sameAs includes LinkedIn, YouTube, GoodFirms, Manifest, DesignRush",
+        "All outbound sameAs URLs resolve HTTP 200 OK"
+      ],
+      [
+        "AI Index File",
+        "Clean /llms.txt updated with flagship commercial & proof routes",
+        "https://domain/llms.txt returns 200 text/plain or markdown"
+      ]
+    ]
+  },
+  "checklistTitle": "GEO Playbook Execution Steps",
+  "steps": [
+    {
+      "title": "Centralize Single-Source Organization Truth",
+      "desc": "Store official brand stats, address, phone, and sameAs URLs in one config file consumed by UI and JSON-LD builders alike."
+    },
+    {
+      "title": "Eliminate Client-Only Rendering Blind Spots",
+      "desc": "Ensure every commercial, tool, comparison, and glossary route emits complete prerendered HTML at build or request time."
+    },
+    {
+      "title": "Rewrite Buried Intros Into Answer-First Claims",
+      "desc": "Lead every section with crisp definitions, real INR/USD figures, and structured comparison tables."
+    },
+    {
+      "title": "Monitor AI Referral Traffic & Prompt Citations",
+      "desc": "Track GA4 referrals from chatgpt.com and perplexity.ai alongside monthly manual prompt audits across core commercial queries."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will publishing /llms.txt immediately put our brand into ChatGPT answers?",
+      "a": "llms.txt is a clean emerging standard that helps AI tools and crawlers navigate your priority pages efficiently, working alongside strong SSR HTML, schema clarity, and third-party entity mentions."
+    },
+    {
+      "q": "Can inconsistent numbers across pages hurt AI search citations?",
+      "a": "Yes. Contradictory client counts, pricing figures, or office addresses reduce entity confidence during cross-source fact verification."
+    },
+    {
+      "q": "What kind of pages earn the most citations in Perplexity and Google AI Overviews?",
+      "a": "Original pricing guides, side-by-side platform comparisons, technical playbooks with clear tables, and well-defined glossary entries."
+    },
+    {
+      "q": "Does Creativals offer standalone GEO audits for existing websites?",
+      "a": "Yes. Our AI Search Visibility (GEO) sprints audit raw HTML rendering, robots/WAF bot rules, connected JSON-LD graphs, and third-party entity alignment."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/ai-seo-geo",
+      "tag": "GEO Pod",
+      "label": "AI Search Visibility (GEO)",
+      "note": "Full entity architecture and LLM citation engineering."
+    },
+    {
+      "to": "/services/technical-seo",
+      "tag": "Technical",
+      "label": "SSR & Schema Engineering",
+      "note": "Ensure crawlers parse 100% of content and JSON-LD cleanly."
+    },
+    {
+      "to": "/services/search-engine-optimization",
+      "tag": "SEO",
+      "label": "Commercial BOFU Content",
+      "note": "Build citation-worthy comparisons and transparent pricing hubs."
+    }
+  ],
+  "route": "/playbooks/ai-seo-geo-entity-citation-playbook"
+}

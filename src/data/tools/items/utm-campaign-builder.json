@@ -1,0 +1,101 @@
+{
+  "slug": "utm-campaign-builder",
+  "route": "/tools/utm-campaign-builder",
+  "category": "Campaign & UTM",
+  "applicationCategory": "BusinessApplication",
+  "primaryKeyword": "utm campaign builder ga4",
+  "title": "UTM Campaign URL Builder for GA4 Attribution | Creativals",
+  "metaTitle": "UTM Campaign URL Builder for GA4 Attribution | Creativals",
+  "description": "Build lowercase, GA4-normalized UTM tracking URLs for Google Ads, Meta, LinkedIn, WhatsApp, and email campaigns with live channel grouping checks.",
+  "metaDesc": "Build lowercase, GA4-normalized UTM tracking URLs for Google Ads, Meta, LinkedIn, WhatsApp, and email campaigns with live channel grouping checks.",
+  "eyebrow": "Analytics & Attribution Hygiene",
+  "h1": "UTM Campaign Builder",
+  "h1Accent": "clean GA4 attribution every click.",
+  "heroSub": "Generate standardized UTM campaign links that map predictably into Google Analytics 4 Default Channel Groups. Eliminate case-sensitivity duplicates and preview exact channel classification live.",
+  "calculatorTitle": "GA4-Normalized UTM Tagging Workspace",
+  "badges": ["GA4 Channel Predictor", "Lowercase Sanitizer", "5 Channel Presets", "Zero Split Rows"],
+  "stats": [
+    { "value": "5", "label": "UTM Parameters" },
+    { "value": "GA4", "label": "Channel Rule Check" },
+    { "value": "100%", "label": "Lowercase Clean" }
+  ],
+  "defaultGoal": "Analytics & Conversion Tracking",
+  "sections": [
+    {
+      "id": "ga4-channel-rules",
+      "eyebrow": "Attribution Integrity",
+      "heading": "Why Sloppy UTM Naming Breaks Google Analytics 4 Reporting",
+      "paragraphs": [
+        "Google Analytics 4 treats utm_source=Facebook, utm_source=facebook, and utm_source=fb as three completely separate rows, fracturing ROAS comparisons across quarters. Worse, inventing non-standard medium names like social_boost or wa_blast pushes paid clicks into GA4's Unassigned bucket where media buyers lose visibility.",
+        "This UTM campaign builder enforces lowercase underscore normalization automatically, ships with one-click templates aligned to GA4 Default Channel Grouping rules, and previews the predicted GA4 channel bucket before you paste a link into Meta Ads Manager, LinkedIn, or WhatsApp broadcasts."
+      ],
+      "bullets": [
+        "utm_source: Identifies the exact platform or publisher (google, facebook, linkedin, whatsapp, newsletter).",
+        "utm_medium: Governs GA4 channel grouping (use cpc, paid_social, email, or messaging consistently).",
+        "utm_campaign: Groups initiatives cleanly (for example search_nonbrand_2026 or q1_d2c_launch)."
+      ]
+    },
+    {
+      "id": "internal-link-warning",
+      "eyebrow": "Tracking Pitfalls",
+      "heading": "Never Put UTM Parameters on Internal Website Navigation Links",
+      "paragraphs": [
+        "Adding UTM tags to internal homepage buttons or blog banners overwrites a visitor's original organic search or paid ad attribution mid-session, falsely crediting internal clicks for conversions. Reserve UTMs strictly for external inbound campaigns, emails, QR codes, and partner links."
+      ]
+    }
+  ],
+  "table": {
+    "title": "GA4 Default Channel Grouping Naming Standard",
+    "subtitle": "Recommended utm_source and utm_medium combinations that classify cleanly in GA4 reports.",
+    "columns": ["Marketing Channel", "utm_source", "utm_medium", "GA4 Channel Output"],
+    "rows": [
+      ["Google Search Ads", "google", "cpc", "Paid Search"],
+      ["Meta / Instagram Paid", "facebook or instagram", "paid_social", "Paid Social"],
+      ["LinkedIn B2B Sponsored", "linkedin", "paid_social", "Paid Social"],
+      ["WhatsApp Broadcasts", "whatsapp", "messaging", "Mobile / Messaging"],
+      ["Email Newsletters", "newsletter or klaviyo", "email", "Email"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Select a Channel Preset",
+      "desc": "Start from Google Search, Meta Ads, LinkedIn ABM, WhatsApp, or Email templates to lock compliant medium strings."
+    },
+    {
+      "title": "Keep Lowercase Normalization On",
+      "desc": "Automatically convert spaces to underscores and strip mixed casing so GA4 never splits identical sources."
+    },
+    {
+      "title": "Differentiate Creatives via utm_content",
+      "desc": "Label video hooks, carousel cards, or CTA positions cleanly to compare creative performance in GA4 explorations."
+    },
+    {
+      "title": "Verify Predicted GA4 Channel",
+      "desc": "Confirm the dark output banner shows Paid Search, Paid Social, Email, or Messaging instead of Unassigned."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which UTM parameters are strictly required for GA4 campaign tracking?",
+      "a": "Always include utm_source, utm_medium, and utm_campaign together. Omitting utm_medium often causes GA4 to drop sessions into Unassigned or Referral buckets."
+    },
+    {
+      "q": "Should I manually add UTMs to Google Ads if auto-tagging (GCLID) is active?",
+      "a": "Google Ads auto-tagging handles Google Analytics integration cleanly, though adding a tracking template with utm_source=google&utm_medium=cpc helps CRMs, HubSpot, and WhatsApp pipelines read campaign attribution directly."
+    },
+    {
+      "q": "Why should UTM values avoid spaces and uppercase letters?",
+      "a": "Spaces encode as %20 and uppercase variations create duplicate rows in analytics tables. Lowercase underscores keep reporting clean across every channel."
+    },
+    {
+      "q": "Can Creativals pass UTM parameters automatically into Zoho, HubSpot, and WhatsApp leads?",
+      "a": "Yes. Our lead attribution pipeline captures landing UTMs and GCLIDs cleanly and forwards them alongside enquiry submissions and WhatsApp clicks."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/tools/whatsapp-link-generator", "tag": "Tool", "label": "WhatsApp Link Generator", "note": "Build click-to-chat CTAs for paid & organic campaigns" },
+    { "to": "/tools/ad-budget-roi-calculator", "tag": "Tool", "label": "Ad Budget ROI Calculator", "note": "Forecast CPL, CAC & ROAS by channel" },
+    { "to": "/services/crm-management", "tag": "Service", "label": "CRM Architecture & Attribution", "note": "Persist UTMs from first click to closed revenue" },
+    { "to": "/services/google-ads-ppc", "tag": "Service", "label": "Google Ads & PPC Management", "note": "Full-funnel conversion & offline attribution" }
+  ]
+}

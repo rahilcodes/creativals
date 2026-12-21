@@ -12,13 +12,13 @@ import { DESKS } from '../../config/organization';
 import { buildBriefMailto, getSubmissionUiState, submitLeadToPipeline } from '../../utils/leadPipeline';
 
 const DEFAULT_GOALS = [
-  'Custom Website / Web App Build',
-  'SEO & AI Search Visibility (GEO)',
-  'Shopify / E-Commerce Growth',
-  'WordPress Engineering & Speed',
-  'Google & Meta Performance Ads',
-  'AI / WhatsApp / CRM Automation',
-  'Full-Stack Growth Retainer',
+  'Website & E-Commerce Development',
+  'SEO & Organic Search Growth',
+  'Digital Marketing & Paid Ads',
+  'Branding & Creative Services',
+  'AI, WhatsApp & CRM Automation',
+  'Website Maintenance & Support',
+  'Full-Service Growth Partner',
 ];
 
 const MARKET_DESKS = [
@@ -73,10 +73,11 @@ const QuickAuditBox = ({
     e.preventDefault();
     const nextErrors = {};
     if (!form.name.trim()) nextErrors.name = 'Please enter your name.';
-    if (!form.siteOrBrand.trim()) nextErrors.siteOrBrand = 'Enter your business name or website URL.';
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) nextErrors.email = 'Enter a valid work email.';
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
+
+    const cleanSite = form.siteOrBrand.trim() || 'New Build / No Website Yet';
 
     setSubmitting(true);
     const result = await submitLeadToPipeline({
@@ -85,7 +86,7 @@ const QuickAuditBox = ({
       name: form.name,
       email: form.email,
       phone: form.phone,
-      website: form.siteOrBrand,
+      website: cleanSite,
       market,
       scope: form.goal,
       hp_website: form.hpWebsite,
@@ -119,7 +120,7 @@ const QuickAuditBox = ({
       style={{ display: 'flex', flexDirection: 'column', gap: 15, color: '#17151A', padding: '28px 26px' }}
     >
       <div>
-        <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 8 })}>
+        <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 8 })}>
           {submission ? 'Step 2 / 2 · Choose Next Step' : 'Step 1 / 2 · Diagnostic Brief'}
         </div>
         <h3 style={{ margin: '0 0 8px', fontSize: 22, fontWeight: 800, letterSpacing: '-0.015em', lineHeight: 1.2 }}>
@@ -144,7 +145,7 @@ const QuickAuditBox = ({
                     onClick={() => setMarket(opt.id)}
                     aria-pressed={active}
                     style={{
-                      ...mono({ fontSize: 10.5, fontWeight: 700, letterSpacing: '.05em', textTransform: 'uppercase' }),
+                      ...mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.05em', textTransform: 'uppercase' }),
                       padding: '10px 8px',
                       borderRadius: 10,
                       border: '2px solid #17151A',
@@ -172,25 +173,24 @@ const QuickAuditBox = ({
           <div className="cx-grid2" style={{ gap: 14 }}>
             <div>
               <label className="cx-label" htmlFor={`${uid}-name`}>Your Name *</label>
-              <input id={`${uid}-name`} className="cx-input" type="text" value={form.name} onChange={setField('name')} placeholder="Full name" aria-invalid={!!errors.name} />
+              <input id={`${uid}-name`} className="cx-input" type="text" autoComplete="name" value={form.name} onChange={setField('name')} placeholder="Full name" aria-invalid={!!errors.name} />
               {errors.name && <span style={errStyle}>{errors.name}</span>}
             </div>
             <div>
               <label className="cx-label" htmlFor={`${uid}-email`}>Work Email *</label>
-              <input id={`${uid}-email`} className="cx-input" type="email" value={form.email} onChange={setField('email')} placeholder="you@company.com" aria-invalid={!!errors.email} />
+              <input id={`${uid}-email`} className="cx-input" type="email" autoComplete="email" value={form.email} onChange={setField('email')} placeholder="you@company.com" aria-invalid={!!errors.email} />
               {errors.email && <span style={errStyle}>{errors.email}</span>}
             </div>
           </div>
 
           <div className="cx-grid2" style={{ gap: 14 }}>
             <div>
-              <label className="cx-label" htmlFor={`${uid}-brand`}>Website URL or Brand *</label>
-              <input id={`${uid}-brand`} className="cx-input" type="text" value={form.siteOrBrand} onChange={setField('siteOrBrand')} placeholder="https://yourbrand.com" aria-invalid={!!errors.siteOrBrand} />
-              {errors.siteOrBrand && <span style={errStyle}>{errors.siteOrBrand}</span>}
+              <label className="cx-label" htmlFor={`${uid}-brand`}>Website URL or Company (Optional)</label>
+              <input id={`${uid}-brand`} className="cx-input" type="text" autoComplete="organization" value={form.siteOrBrand} onChange={setField('siteOrBrand')} placeholder="yourbrand.com or leave blank if new" />
             </div>
             <div>
               <label className="cx-label" htmlFor={`${uid}-phone`}>Phone / WhatsApp (Optional)</label>
-              <input id={`${uid}-phone`} className="cx-input" type="tel" value={form.phone} onChange={setField('phone')} placeholder="+1 / +971 / +91..." />
+              <input id={`${uid}-phone`} className="cx-input" type="tel" autoComplete="tel" value={form.phone} onChange={setField('phone')} placeholder="+1 / +44 / +971 / +91..." />
             </div>
           </div>
 
@@ -201,6 +201,9 @@ const QuickAuditBox = ({
           <button type="submit" disabled={submitting} className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
             {submitting ? 'Sending to hello@creativals.com…' : 'Send Audit Request →'}
           </button>
+          <div style={mono({ fontSize: 11, textAlign: 'center', color: 'rgba(23,21,26,.78)', marginTop: -4 })}>
+            We reply within 2 business hours (IST) · Direct delivery to hello@creativals.com
+          </div>
         </>
       ) : (
         <div role={emailSentOk ? 'status' : 'alert'} style={{ display: 'flex', flexDirection: 'column', gap: 12, background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '18px' }}>

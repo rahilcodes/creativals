@@ -1,8 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Reveal, SecNum } from './primitives';
-
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
+import { Reveal, SecNum, mono } from './primitives';
 
 /** Shared strategy & scope deep-dive section used by service and industry detail templates. */
 const DeepDiveSection = ({ deepDive, secNum = '04B', label = 'Strategy & Scope' }) => {

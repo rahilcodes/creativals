@@ -1,0 +1,168 @@
+{
+  "slug": "ecommerce-cro-audit-checklist",
+  "category": "Conversion Optimization",
+  "metaTitle": "E-Commerce CRO Audit Checklist (24 Fixes) | Creativals",
+  "metaDesc": "Operator e-commerce CRO audit checklist covering PDP clarity, mobile sticky ATC, cart drawer upsells, UPI checkout trust, and speed leaks.",
+  "primaryKeyword": "ecommerce cro audit checklist",
+  "keywords": "ecommerce cro checklist, shopify conversion rate audit, increase ecommerce checkout rate",
+  "eyebrow": "D2C Conversion Engineering",
+  "h1": "E-Commerce CRO Audit Checklist",
+  "h1Accent": "plugging checkout leaks before buying more ads.",
+  "heroSub": "A 24-point production audit covering Product Detail Pages (PDPs), slide-out carts, Indian UPI/COD friction, and mobile Core Web Vitals that lift store revenue without extra ad spend.",
+  "stats": [
+    {
+      "v": "2.5%–4%",
+      "l": "Healthy D2C Store Conv. Rate"
+    },
+    {
+      "v": "68%+",
+      "l": "Mobile Traffic Share"
+    },
+    {
+      "v": "+18–35%",
+      "l": "Typical Checkout Lift"
+    },
+    {
+      "v": "< 2.0s",
+      "l": "Target Mobile PDP LCP"
+    }
+  ],
+  "badges": [
+    "PDP Optimization",
+    "Checkout CRO",
+    "Mobile UX"
+  ],
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "above-the-fold-pdp-clarity",
+      "eyebrow": "Product Page Anatomy",
+      "heading": "Fixing the Top 600 Pixels Where 55% of Paid Mobile Traffic Bounces",
+      "paragraphs": [
+        "Most D2C stores leak conversions before a shopper ever scrolls past the first screen. Uncropped desktop banners push the product title, variant swatches, delivery promise, and Add-to-Cart button below the mobile fold. Worse, generic multi-tab review carousels stall JavaScript execution right as the shopper taps a size selector.",
+        "High-converting PDPs surface clear product imagery in a 1:1 or 4:5 carousel, concise benefit-driven subheadlines, transparent GST-inclusive pricing, visible estimated delivery dates (\"Delivers in 2–4 days · Free UPI discount\"), and a crisp high-contrast Add-to-Cart button immediately accessible with one thumb."
+      ],
+      "bullets": [
+        "Place size guides and fit assurance directly beside size pills—never hidden inside footer links.",
+        "Display star ratings linked smoothly to verified photo reviews rather than unverified anonymous badges.",
+        "Show accepted payment icons (UPI, GPay, PhonePe, Visa/Mastercard, COD) right under the primary Buy CTA to remove checkout uncertainty early."
+      ]
+    },
+    {
+      "id": "cart-and-checkout-friction",
+      "eyebrow": "Checkout Recovery",
+      "heading": "Eliminating Surprise Shipping Fees and Clunky Account Walls",
+      "paragraphs": [
+        "The #1 killer of cart-to-purchase completion is unexpected shipping or COD handling charges revealed only on the final payment step. Displaying a dynamic free-shipping progress bar inside an instant AJAX slide-out cart drawer boosts Average Order Value while preventing sticker shock.",
+        "Never force mandatory account creation before checkout—allow frictionless phone/OTP or guest checkout, and trigger automated 30-minute WhatsApp/email cart recovery reminders containing direct pre-filled checkout links."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Running Mobile Checkout Diagnostics on Real Mid-Range Devices",
+      "paragraphs": [
+        "Desktop Chrome simulations hide the slow script execution, sticky popup collisions, and tap-target misses experienced by Indian and global D2C shoppers on mid-range smartphones over variable cellular connections. Walk through the entire path from organic landing page to payment confirmation on throttled 4G mobile hardware, auditing third-party chat widgets, loyalty overlays, shipping fee surprises, and OTP friction at every step."
+      ],
+      "bullets": [
+        "Measure product-page LCP, add-to-cart rate, checkout initiation rate, and payment completion drop-off separately by device type.",
+        "Replace full-screen discount popups with non-blocking announcement bars that protect mobile reading space and Core Web Vitals.",
+        "Display clear delivery estimates, return policies, and COD/UPI trust badges directly beside the primary mobile Add to Cart button."
+      ]
+    }
+  ],
+  "table": {
+    "title": "E-Commerce Funnel Stage Benchmarks & Diagnostics",
+    "subtitle": "Spot exactly which funnel step is breaking your store’s blended ROAS.",
+    "columns": [
+      "Funnel Step",
+      "Healthy D2C Benchmark",
+      "Common Technical / UX Leak",
+      "Primary Fix"
+    ],
+    "rows": [
+      [
+        "Session → Product View",
+        "45% – 65%",
+        "Broken collection filters, slow hero banners, unclear nav",
+        "Sticky category pills & instant search autocomplete"
+      ],
+      [
+        "PDP View → Add to Cart",
+        "8% – 14%",
+        "Slow variant switching, missing sizing info, buried ATC",
+        "Sticky mobile ATC bar + crisp benefit bullets"
+      ],
+      [
+        "Add to Cart → Checkout",
+        "45% – 65%",
+        "Full-page cart reload, surprise shipping costs, broken coupons",
+        "AJAX slide-drawer cart with free-shipping meter"
+      ],
+      [
+        "Checkout → Paid Order",
+        "55% – 75%",
+        "Forced signup, UPI timeout errors, multi-page forms",
+        "One-step OTP/UPI checkout + WhatsApp cart recovery"
+      ]
+    ]
+  },
+  "checklistTitle": "High-Impact CRO Execution Steps",
+  "steps": [
+    {
+      "title": "Audit Mobile Funnel Drop-Offs in GA4",
+      "desc": "Inspect view_item → add_to_cart → begin_checkout → purchase specifically filtered for Mobile Chrome and Instagram WebView."
+    },
+    {
+      "title": "Prune Slow Third-Party Scripts",
+      "desc": "Remove redundant popup wheels, heavy chat bubbles, and unused Shopify apps adding >300ms Total Blocking Time."
+    },
+    {
+      "title": "Clarify Shipping, Returns & COD Policies",
+      "desc": "Surface 7-day return policies and prepaid UPI savings clearly inside both PDP accordion tabs and the cart drawer."
+    },
+    {
+      "title": "Test One Variable at a Time",
+      "desc": "Run 14-day split tests on hero gallery order, bundle pricing, or sticky ATC bars rather than redesigning blindly."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a good conversion rate for an Indian D2C Shopify store?",
+      "a": "Most established Indian D2C stores convert between 1.8% and 3.5% depending on Average Order Value; stores above ₹5,000 AOV convert slightly lower while consumable staples often exceed 4%."
+    },
+    {
+      "q": "Do exit-intent discount popups hurt conversion rates?",
+      "a": "Aggressive full-screen popups firing within 3 seconds on mobile annoy buyers and hurt Google page experience. Delay offers cleanly or embed incentives inside the cart drawer."
+    },
+    {
+      "q": "How much does a 1-second speed improvement affect e-commerce conversions?",
+      "a": "Across high-traffic D2C accounts, cutting mobile LCP by 1 second consistently recovers 7% to 15% of abandoned product views and improves Meta/Google ad ROAS."
+    },
+    {
+      "q": "Does Creativals execute CRO changes directly in Shopify or WooCommerce code?",
+      "a": "Yes. We audit funnel telemetry, design UX fixes, ship clean Liquid/React code updates, and measure conversion deltas directly inside GA4."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/conversion-optimization",
+      "tag": "CRO",
+      "label": "Conversion Rate Optimization",
+      "note": "Data-backed PDP, cart, and checkout uplift sprints."
+    },
+    {
+      "to": "/services/shopify-development",
+      "tag": "Shopify",
+      "label": "Shopify Speed & Liquid Engineering",
+      "note": "Strip slow apps and build native high-converting sections."
+    },
+    {
+      "to": "/services/whatsapp-sms-marketing",
+      "tag": "Recovery",
+      "label": "WhatsApp Cart & COD Recovery",
+      "note": "Recover abandoned checkouts and verify COD orders automatically."
+    }
+  ],
+  "route": "/guides/ecommerce-cro-audit-checklist"
+}

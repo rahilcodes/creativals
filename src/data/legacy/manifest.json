@@ -1,0 +1,145 @@
+[
+  {
+    "slug": "cro-services",
+    "route": "/cro-services",
+    "title": "CRO Services & Conversion Audit Programs | Creativals",
+    "h1": "CRO Services That Turn Existing Traffic Into Higher Revenue",
+    "eyebrow": "Conversion Engineering Services",
+    "heroSub": "Most businesses can double sales enquiries faster by fixing mobile UX friction, slow pages, and unclear CTAs than by doubling media spend. We pair behavioral telemetry with direct frontend code execution.",
+    "category": "Conversion Rate Optimization",
+    "tags": [],
+    "primaryKeyword": "cro services"
+  },
+  {
+    "slug": "enterprise-ppc",
+    "route": "/enterprise-ppc",
+    "title": "Enterprise PPC Management & Multi-Market Ads | Creativals",
+    "h1": "Enterprise PPC Management Across Multi-Region & High-SKU Portfolios",
+    "eyebrow": "High-Scale Paid Media Governance",
+    "heroSub": "Scaling paid search and shopping past regional borders exposes brutal structural flaws: overlapping geo targets, unsegmented SKU feeds, slow landing variants, and disconnected Salesforce or HubSpot revenue feedback.",
+    "category": "Multi-Market Paid Search",
+    "tags": [],
+    "primaryKeyword": "enterprise ppc management"
+  },
+  {
+    "slug": "enterprise-seo-audit",
+    "route": "/enterprise-seo-audit",
+    "title": "Enterprise SEO Audit & Crawl Architecture | Creativals",
+    "h1": "Enterprise SEO Audit Framework for Complex & High-Scale Websites",
+    "eyebrow": "Large-Scale Technical Audit",
+    "heroSub": "At 1,000 to 100,000+ URLs, small template defects multiply into sitewide organic decay. Our engineering audit diagnoses edge CDN rules, faceted crawl waste, hydration parity, and internal link distribution.",
+    "category": "Enterprise Technical SEO",
+    "tags": [],
+    "primaryKeyword": "enterprise seo audit"
+  },
+  {
+    "slug": "franchise-marketing-guide",
+    "route": "/franchise-marketing-guide",
+    "title": "Multi-Location Franchise Marketing Guide | Creativals",
+    "h1": "Multi-Location Franchise Marketing Guide: Brand Control Meets Local Demand",
+    "eyebrow": "Multi-Unit Growth Playbook",
+    "heroSub": "Franchise marketing breaks down in the tug-of-war between HQ brand control and local franchisee urgency. Here is how high-growth multi-unit brands coordinate web hubs, local Maps, and territory ads.",
+    "category": "Multi-Location Growth",
+    "tags": [],
+    "primaryKeyword": "franchise marketing guide"
+  },
+  {
+    "slug": "franchise-seo-audit",
+    "route": "/franchise-seo-audit",
+    "title": "Franchise Website Audit Checklist & SEO Guide | Creativals",
+    "h1": "Franchise Website Audit Checklist for Multi-Location Search Scale",
+    "eyebrow": "Franchise & Multi-Location Audit",
+    "heroSub": "Multi-location franchises fail organic search when 40 store pages share identical copy with swapped city names, conflicting phone numbers, and unlinked Google Business Profiles.",
+    "category": "Multi-Location SEO",
+    "tags": [],
+    "primaryKeyword": "franchise website audit checklist"
+  },
+  {
+    "slug": "google-ads-management",
+    "route": "/google-ads-management",
+    "title": "Google Ads Management & Campaign Optimization | Creativals",
+    "h1": "Google Ads Management Built Around Qualified Pipeline, Not Raw Clicks",
+    "eyebrow": "Search & Performance Max Management",
+    "heroSub": "Automated Performance Max and broad-match defaults spend budget fast on branded terms, job seekers, and competitor names. We engineer tightly segmented Google Ads accounts wired directly to CRM revenue.",
+    "category": "Paid Search Execution",
+    "tags": [],
+    "primaryKeyword": "google ads management services"
+  },
+  {
+    "slug": "google-page-experience-guide",
+    "route": "/google-page-experience-guide",
+    "title": "Google Page Experience & Core Web Vitals Guide | Creativals",
+    "h1": "Google Page Experience Guide: Core Web Vitals, Security & Mobile UX",
+    "eyebrow": "Search Signals & UX Standards",
+    "heroSub": "Google's page experience systems evaluate real-user Chrome UX (CrUX) speed, visual stability, HTTPS integrity, and uncluttered mobile navigation—affecting both search competitiveness and paid-click conversion.",
+    "category": "Page Experience & CWV",
+    "tags": [],
+    "primaryKeyword": "google page experience guide"
+  },
+  {
+    "slug": "haro-link-building",
+    "route": "/haro-link-building",
+    "title": "HARO Link Building & Digital PR Alternatives | Creativals",
+    "h1": "HARO Link Building & Modern Digital PR Alternatives in 2026",
+    "eyebrow": "Editorial Authority Playbook",
+    "heroSub": "Following HARO's shutdown and Connectively changes, low-effort AI pitches get ignored by editors. Here is how modern technical & marketing teams win authoritative editorial backlinks sustainably.",
+    "category": "Off-Page Authority & PR",
+    "tags": [],
+    "primaryKeyword": "haro link building"
+  },
+  {
+    "slug": "pay-per-click-ppc-marketing",
+    "route": "/pay-per-click-ppc-marketing",
+    "title": "Pay-Per-Click (PPC) Marketing Strategy Guide | Creativals",
+    "h1": "Pay-Per-Click (PPC) Marketing Engineered Around Unit Economics",
+    "eyebrow": "Cross-Channel PPC Architecture",
+    "heroSub": "Paying per click only works when click cost, landing conversion rate, and sales close rate stay mathematically aligned. We connect Google Search, LinkedIn, and Meta PPC straight into fast conversion pages.",
+    "category": "Paid Acquisition Strategy",
+    "tags": [],
+    "primaryKeyword": "pay per click ppc marketing"
+  },
+  {
+    "slug": "request-for-proposal-rfp-templates",
+    "route": "/request-for-proposal-rfp-templates",
+    "title": "Digital Marketing & Web RFP Templates (2026) | Creativals",
+    "h1": "Digital Marketing & Website Development RFP Templates for Clear Scoping",
+    "eyebrow": "Agency Procurement Templates",
+    "heroSub": "Vague RFPs invite copy-pasted 40-page pitch decks and surprise change orders. Use these structured RFP sections across web engineering, SEO, and paid media to surface real technical competence fast.",
+    "category": "Procurement & RFP Guide",
+    "tags": [],
+    "primaryKeyword": "digital marketing rfp template"
+  },
+  {
+    "slug": "review-generation",
+    "route": "/review-generation",
+    "title": "Google Review Generation & Reputation Systems | Creativals",
+    "h1": "Google Review Generation Systems That Compound Local Trust",
+    "eyebrow": "Local & Directory Reputation Engine",
+    "heroSub": "Happy customers rarely think to open Google Maps and write feedback unless prompted at peak satisfaction. We automate compliant WhatsApp and SMS review invitations straight from your CRM or billing desk.",
+    "category": "Local Reputation Systems",
+    "tags": [],
+    "primaryKeyword": "google review generation strategy"
+  },
+  {
+    "slug": "what-is-digital-pr-and-how-can-it-impact-my-business",
+    "route": "/what-is-digital-pr-and-how-can-it-impact-my-business",
+    "title": "What Is Digital PR? Authority & SEO Impact | Creativals",
+    "h1": "What Is Digital PR — And How Does It Impact Search, AI & Revenue?",
+    "eyebrow": "Authority & Brand Trust Guide",
+    "heroSub": "Publishing great pages on your own domain is only half of modern visibility. Digital PR earns credible external coverage, expert citations, and industry recognition that lift both organic rankings and buyer close rates.",
+    "category": "Digital PR & Brand Authority",
+    "tags": [],
+    "primaryKeyword": "what is digital pr"
+  },
+  {
+    "slug": "youtube-ads-management",
+    "route": "/youtube-ads-management",
+    "title": "YouTube Ads Management & Video Funnel Agency | Creativals",
+    "h1": "YouTube Ads Management Built for Direct-Response Conversions",
+    "eyebrow": "YouTube & Shorts Performance Desk",
+    "heroSub": "Repurposing slow corporate brand reels onto YouTube burns view-through budget fast. We script, edit, and manage In-Stream and YouTube Shorts campaigns engineered to drive measurable site visits and leads.",
+    "category": "Video Performance Ads",
+    "tags": [],
+    "primaryKeyword": "youtube ads management"
+  }
+]

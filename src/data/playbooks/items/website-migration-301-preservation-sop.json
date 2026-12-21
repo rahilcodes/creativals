@@ -1,0 +1,158 @@
+{
+  "slug": "website-migration-301-preservation-sop",
+  "category": "Technical SEO",
+  "metaTitle": "Zero-Loss Website Migration & 301 Redirect SOP | Creativals",
+  "metaDesc": "Execution SOP for migrating domains or redesigns without losing Google rankings: legacy URL crawl, 1-to-1 301 maps, staging locks, and post-cutover QA.",
+  "primaryKeyword": "website migration 301 preservation sop",
+  "keywords": "website migration seo checklist, zero loss 301 redirect sop, domain redesign seo playbook",
+  "eyebrow": "Migration Safety SOP",
+  "h1": "Zero-Loss Website Migration & 301 Preservation SOP",
+  "h1Accent": "redesigning stack without wiping organic traffic.",
+  "heroSub": "Our exact pre-launch, cutover-day, and 30-day post-launch engineering checklist for preserving 100% of Search Console equity across WordPress-to-React, WooCommerce-to-Shopify, and domain changes.",
+  "stats": [
+    {
+      "v": "1-to-1",
+      "l": "Exact Redirect Mapping"
+    },
+    {
+      "v": "0 Chains",
+      "l": "Single-Hop 301 Rule"
+    },
+    {
+      "v": "Staging Lock",
+      "l": "Noindex Until Cutover"
+    },
+    {
+      "v": "30-Day",
+      "l": "Post-Launch Log Watch"
+    }
+  ],
+  "badges": [
+    "301 Redirects",
+    "Migration QA",
+    "Equity Preservation"
+  ],
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "pre-cutover-url-inventory",
+      "eyebrow": "Pre-Launch Audit",
+      "heading": "Capturing Every Indexed, Linked, and High-Impression Legacy URL",
+      "paragraphs": [
+        "Most catastrophic traffic drops after a website redesign happen because developers rebuild only the 12 pages visible in the top navigation—forgetting 85 historical blog posts, legacy landing URLs, and category slugs carrying external backlinks and Search Console impressions.",
+        "Before touching DNS, merge four datasets into one master URL inventory: (1) full Screaming Frog crawl of the current live site, (2) 16-month Google Search Console Pages export, (3) Ahrefs/Semrush \"Best by Links\" referring-domain export, and (4) legacy server redirect rules. Every single URL with clicks, impressions, or external links gets an explicit destination—either preserved identically or 301-mapped 1-to-1 to its closest topical successor."
+      ],
+      "bullets": [
+        "Preserve winning URL slugs unchanged whenever possible; zero redirect beats even a clean 301 redirect.",
+        "Never bulk-redirect 40 old service or blog URLs to the homepage—Google treats mass homepage redirects as Soft 404s and drops accumulated link authority.",
+        "Password-protect staging environments and verify staging noindex headers never leak into the production build artifact."
+      ]
+    },
+    {
+      "id": "cutover-day-and-verification",
+      "eyebrow": "Cutover Day",
+      "heading": "Executing DNS Cutover, Batch Redirect Testing & 404 Monitoring",
+      "paragraphs": [
+        "Lower DNS TTL to 300 seconds 48 hours prior to launch. Within 15 minutes of production deployment, run Screaming Frog List Mode over the entire legacy URL inventory to verify every old path returns either 200 OK or a single-hop 301 straight to a 200 OK canonical page—catching trailing-slash loops, HTTP->HTTPS double hops, or case-sensitivity bugs on Linux servers.",
+        "Keep both old and new XML sitemaps visible temporarily in Search Console for 14 days when changing URL structures so Googlebot discovers the 301 signals rapidly."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Protecting Historical Search Equity During Launch Cutover",
+      "paragraphs": [
+        "Document every historical URL carrying impressions, backlinks, or referral traffic before touching DNS or templates. Map exact 1-to-1 single-hop HTTP 301 redirects to intent-matched destination pages—never dump defunct deep guides onto the homepage—and test the complete redirect sheet against staging prior to DNS switch. Monitor Search Console 404 reports, server logs, and canonical selection daily throughout the first two weeks post-migration."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Website Migration Phase Gate Matrix",
+    "subtitle": "Mandatory pass criteria at each stage of a redesign or re-platform.",
+    "columns": [
+      "Migration Phase",
+      "Critical Deliverable",
+      "Pass Criterion"
+    ],
+    "rows": [
+      [
+        "T-14 Days (Inventory)",
+        "Master URL + Backlink + GSC Merge",
+        "100% legacy URLs mapped to keep or 1-to-1 301 target"
+      ],
+      [
+        "T-3 Days (Staging QA)",
+        "Full Staging Crawl + Title/Schema Parity",
+        "H1, meta, canonical & JSON-LD match or exceed live baseline"
+      ],
+      [
+        "T-0 (Cutover Hour)",
+        "List-Mode Batch Crawl on Production",
+        "0 unexpected 404s, 0 redirect chains, 0 accidental noindex"
+      ],
+      [
+        "T+14 Days (Monitoring)",
+        "GSC Coverage + 404 Access Log Review",
+        "Indexed page count stabilizes & rankings hold/improve"
+      ]
+    ]
+  },
+  "checklistTitle": "Migration Launch Verification Steps",
+  "steps": [
+    {
+      "title": "Verify Exact Internal Link Updates",
+      "desc": "Confirm zero buttons or footer links on the new site point to old redirected URLs—all internal links must hit final 200 paths."
+    },
+    {
+      "title": "Check .htaccess / Nginx Rule Ordering",
+      "desc": "Place explicit legacy 301 rules above wildcard SPA fallback rewrites so old URLs redirect before hitting index.html."
+    },
+    {
+      "title": "Audit Canonical Tags on Launch Day",
+      "desc": "Confirm production <link rel=\"canonical\"> URLs point to your live HTTPS domain, never staging subdomains."
+    },
+    {
+      "title": "Watch Server 404 Logs for 30 Days",
+      "desc": "Patch any forgotten external backlink or media URL hitting 404 immediately within the first month."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much traffic drop is normal after a properly executed website migration?",
+      "a": "When URLs are preserved or mapped cleanly 1-to-1 with equivalent/better content and speed, rankings typically fluctuate slightly for 7–14 days before recovering or climbing—catastrophic 50% drops signal unmapped URLs or broken SSR rendering."
+    },
+    {
+      "q": "Should we change our domain name at the same time as redesigning the website?",
+      "a": "Avoid changing domain, CMS, and URL paths simultaneously if possible; isolating changes makes diagnosing ranking shifts vastly easier."
+    },
+    {
+      "q": "Do 301 redirects expire after a few months?",
+      "a": "Keep critical legacy 301 redirects active indefinitely (at least 12–24+ months) so long-standing external editorial links never decay into 404s."
+    },
+    {
+      "q": "Can Creativals manage full zero-loss migrations from WordPress or Webflow to React?",
+      "a": "Yes. We execute legacy URL audits, rule-tested .htaccess/edge redirects, SSR HTML parity, and post-launch Search Console telemetry checks."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "Migrations",
+      "label": "Zero-Loss Migration Engineering",
+      "note": "Preserve rankings across redesigns and platform moves."
+    },
+    {
+      "to": "/services/custom-websites",
+      "tag": "Rebuild",
+      "label": "Custom Website Engineering",
+      "note": "Upgrade slow templates into fast SSR growth architectures."
+    },
+    {
+      "to": "/services/hosting-server-ops",
+      "tag": "DNS & Rules",
+      "label": "Server & Redirect Operations",
+      "note": "Clean Apache/Nginx/Cloudflare rule deployments."
+    }
+  ],
+  "route": "/playbooks/website-migration-301-preservation-sop"
+}

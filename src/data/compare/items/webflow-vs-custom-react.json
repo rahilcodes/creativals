@@ -1,0 +1,168 @@
+{
+  "slug": "webflow-vs-custom-react",
+  "category": "Platform & Stack",
+  "metaTitle": "Webflow vs Custom React: Speed, SEO & Scale | Creativals",
+  "metaDesc": "Webflow vs custom React/Vite architecture compared for Core Web Vitals, CMS limits, interactive calculators, Git CI/CD, and multi-year cost.",
+  "primaryKeyword": "webflow vs custom react",
+  "keywords": "webflow vs react, webflow vs custom website, webflow seo vs react ssr",
+  "eyebrow": "Frontend Architecture Trade-Off",
+  "h1": "Webflow vs Custom React Architecture",
+  "h1Accent": "visual velocity vs code control.",
+  "heroSub": "When marketing teams should stay inside Webflow’s visual designer versus graduating to a Git-versioned React codebase with prerendered SSR HTML and zero CMS ceilings.",
+  "stats": [
+    {
+      "v": "10,000",
+      "l": "Webflow CMS Item Ceiling"
+    },
+    {
+      "v": "0ms",
+      "l": "Static Edge TTFB (Custom)"
+    },
+    {
+      "v": "100%",
+      "l": "Code Portability (React)"
+    },
+    {
+      "v": "Git CI/CD",
+      "l": "Automated QA Gate"
+    }
+  ],
+  "badges": [
+    "Frontend Engineering",
+    "CMS Limits",
+    "Core Web Vitals"
+  ],
+  "defaultGoal": "Website & E-Commerce Development",
+  "table": {
+    "title": "Webflow vs Custom React: Engineering Comparison",
+    "subtitle": "Built for SaaS, B2B, and high-growth digital teams evaluating long-term maintainability.",
+    "columns": [
+      "Criterion",
+      "Webflow (CMS / Enterprise)",
+      "Custom React (Vite SSR / Next.js)"
+    ],
+    "rows": [
+      [
+        "Publishing Workflow",
+        "Visual designer + editor mode for non-developers",
+        "Git pull requests, JSON/MDX data modules, automated QA"
+      ],
+      [
+        "CMS Item Limits",
+        "Hard caps (2,000–10,000 items depending on tier)",
+        "Unlimited structured pages via JSON manifests or headless CMS"
+      ],
+      [
+        "Interactive Calculators",
+        "Requires fragile inline embed scripts",
+        "Native stateful React components with URL sync and tests"
+      ],
+      [
+        "Hosting & Lock-In",
+        "Proprietary AWS/Fastly hosting; dynamic CMS cannot export cleanly",
+        "Deploy anywhere (Cloudflare, Vercel, VPS, Hostinger) with zero lock-in"
+      ],
+      [
+        "Technical SEO Governance",
+        "Manual page checks; limited programmatic validation",
+        "Pre-build automated linters for titles, canonicals, schema, and Jaccard"
+      ],
+      [
+        "Ideal Team Profile",
+        "Brand & marketing teams shipping 5–40 landing pages quickly",
+        "Growth engineering teams scaling 100–1,000+ pages and web apps"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "cms-ceilings-and-interactivity",
+      "eyebrow": "Engineering Boundaries",
+      "heading": "Where Visual Builders Hit Structural Ceilings",
+      "paragraphs": [
+        "Webflow excels when a design-led marketing team needs pixel-accurate landing pages, fluid typography, and rapid campaign iteration without touching code. For a 15-page corporate site or early-stage seed deck presence, custom React engineering can be unnecessary overhead.",
+        "Friction begins when a SaaS or multi-market company introduces interactive ROI calculators, custom pricing matrices, authenticated portals, or programmatic resource hubs exceeding Webflow’s CMS collection and reference-field limits. Injecting complex third-party JavaScript embeds inside Webflow blocks degrades Interaction to Next Paint (INP) and bypasses type checking and unit tests."
+      ],
+      "bullets": [
+        "Webflow’s static HTML export strips out CMS collections, dynamic filtering, and form handlers—creating real vendor lock-in.",
+        "Custom React builds paired with Node SSR prerendering deliver both instant static HTML for crawlers and rich client-side interactivity.",
+        "Automated pre-build scripts in a React repository block duplicate titles, missing canonicals, and broken JSON-LD before production deployment."
+      ]
+    },
+    {
+      "id": "cost-and-ownership",
+      "eyebrow": "Multi-Year TCO",
+      "heading": "Seat Pricing, Localization Fees & Source Ownership",
+      "paragraphs": [
+        "Webflow’s workspace seats, enterprise bandwidth overages, and native localization add-ons compound rapidly for international teams running multiple country subdirectories (/in, /uk, /us, /au). Each additional locale and CMS tier introduces recurring SaaS commitments.",
+        "A custom React codebase requires higher upfront engineering investment for design system setup and SSR prerendering, then drops ongoing hosting costs near zero while preserving complete intellectual property ownership in your Git repository."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Migration Tip: Evaluating Editorial Speed Versus Programmatic Scale",
+      "paragraphs": [
+        "Choose Webflow when non-technical marketers publish under 150 landing pages without complex state logic; choose custom React/Vite SSG when building calculators, dashboards, multi-hundred-page manifests, or strict CWV budgets."
+      ]
+    }
+  ],
+  "checklistTitle": "How to Decide Between Webflow and React",
+  "steps": [
+    {
+      "title": "Audit Page & Collection Complexity",
+      "desc": "If your roadmap stays under 80 pages with simple blog posts and lead forms, Webflow delivers faster time-to-launch."
+    },
+    {
+      "title": "Evaluate Custom Tooling Needs",
+      "desc": "If interactive estimators, multi-currency pricing switches, or CRM-connected dashboards drive pipeline, choose custom React."
+    },
+    {
+      "title": "Verify SEO Automation Requirements",
+      "desc": "Teams scaling structured comparison or location libraries need build-time validation scripts that Webflow cannot enforce natively."
+    },
+    {
+      "title": "Plan Your 3-Year Migration Path",
+      "desc": "Avoid rebuilding twice if your 18-month roadmap already includes product-led SEO tools or headless API integrations."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Webflow generate cleaner HTML than React?",
+      "a": "Webflow outputs semantic static HTML natively, whereas a poorly configured client-only React SPA serves an empty div shell. When React uses build-time SSR prerendering, both deliver complete semantic HTML in the initial document response."
+    },
+    {
+      "q": "Can non-technical marketers edit a custom React website?",
+      "a": "Yes. By decoupling copy and structured page data into clean JSON or headless CMS collections, marketers can update text, FAQs, and case studies without modifying layout components."
+    },
+    {
+      "q": "Is Webflow good enough for B2B SaaS SEO?",
+      "a": "Webflow is strong for core marketing pages and editorial blogs. It becomes restrictive when you need custom hreflang routing, dynamic schema graphs, or hundreds of structured programmatic landing pages."
+    },
+    {
+      "q": "How fast is migrating from Webflow to React?",
+      "a": "A structured migration typically takes 3 to 5 weeks, including design token translation, 1-to-1 URL redirect parity, and SSR hydration verification."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/custom-websites",
+      "tag": "Engineering",
+      "label": "Custom React Web Engineering",
+      "note": "Prerendered, fast, Git-owned marketing and growth architectures."
+    },
+    {
+      "to": "/services/ui-ux-design",
+      "tag": "Design",
+      "label": "UI / UX Design Systems",
+      "note": "Modular component libraries engineered for conversion clarity."
+    },
+    {
+      "to": "/services/technical-seo",
+      "tag": "SEO",
+      "label": "Technical SEO Architecture",
+      "note": "Zero-loss migrations, SSR verification, and schema graphs."
+    }
+  ],
+  "route": "/compare/webflow-vs-custom-react"
+}

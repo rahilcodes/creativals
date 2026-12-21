@@ -1,0 +1,185 @@
+{
+  "slug": "vancouver",
+  "route": "/locations/vancouver",
+  "locationName": "Vancouver",
+  "regionType": "global-metro",
+  "category": "Global Commercial Metro",
+  "areaServed": "Vancouver, BC, Canada",
+  "areaServedType": "City",
+  "tags": [
+    "metro",
+    "global",
+    "canada",
+    "vancouver",
+    "burnaby",
+    "bc",
+    "pst"
+  ],
+  "metaTitle": "Vancouver & Burnaby Next.js Web & Local SEO | Creativals",
+  "metaDesc": "Custom Next.js websites, Lower Mainland Map Pack SEO, and CRO backed by live Burnaby client Quick Cell Repairs (quickcellrepairs.ca).",
+  "primaryKeyword": "vancouver burnaby nextjs web and local conversion seo",
+  "eyebrow": "Vancouver & Lower Mainland · PST Sync · Live Burnaby BC Proof",
+  "h1": "Verified Next.js & Local UX",
+  "h1Accent": "for Vancouver & BC",
+  "heroSub": "Anchored by our live Next.js conversion build for Quick Cell Repairs in Burnaby (quickcellrepairs.ca), Creativals equips Greater Vancouver retail, tech, hospitality, and clinic brands with high-speed web architecture and local Map Pack visibility.",
+  "stats": [
+    {
+      "v": "Burnaby",
+      "l": "Live BC Client Site"
+    },
+    {
+      "v": "Next.js",
+      "l": "Sub-Second UX"
+    },
+    {
+      "v": "CAD $",
+      "l": "CASL-Ready CRM"
+    }
+  ],
+  "badges": [
+    "Lower Mainland Local SEO",
+    "Next.js Storefronts & UX",
+    "Surrey & Richmond Clinics",
+    "BC Real Estate & Trade"
+  ],
+  "primaryCtaLabel": "Request Vancouver Scope →",
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Regional Clusters",
+      "heading": "Mapping Commercial Clusters Around Vancouver",
+      "paragraphs": [
+        "Organizations operating in Vancouver compete primarily across Downtown Vancouver & Gastown tech/creative agencies, Burnaby Metrotown retail and local service corridor, Richmond-Surrey multicultural clinics & commercial hubs, and North Vancouver outdoor/hospitality brands.",
+        "Teams expanding out of Downtown Vancouver & Gastown tech/creative agencies gain durable margin when organic search authority compounds alongside fast landing pages rather than burning monthly ad budgets alone."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Vertical Execution",
+      "heading": "Sector-Specific Digital Bottlenecks in Vancouver",
+      "paragraphs": [
+        "Our Vancouver vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "Metro Vancouver Device Repair, Trades & Local Retail: Proven directly via Quick Cell Repairs (quickcellrepairs.ca) in Burnaby — featuring live open/closed status pills, transparent 30-60 minute turnaround messaging, and instant booking UX.",
+        "Vancouver SaaS, CleanTech & Creative Studios: Sub-second React/Vite websites and white-label engineering support for Yaletown and Gastown product teams.",
+        "Burnaby, Surrey & Richmond Dental and Allied Health: Clean booking flows, multi-location Google Business Profiles, and CASL-safe SMS reminders cut patient no-shows.",
+        "BC Boutique Hospitality, Tours & Real Estate Advisors: Mobile-first neighbourhood property pages and direct tour booking sites built for Pacific Northwest travelers and homebuyers."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Language & CWV",
+      "heading": "Language Nuances & Performance Engineering",
+      "paragraphs": [
+        "Greater Vancouver local services compete fiercely on mobile speed, transparent store hours, and multi-community trust across Downtown, Burnaby, Richmond, and Surrey.",
+        "Urgent mobile shoppers in Lower Mainland traffic expect immediate tap-to-call buttons, clear turnaround promises, and zero bloated scripts.",
+        "Prioritizing Lower Mainland Local SEO, Next.js Storefronts & UX, Surrey & Richmond Clinics, BC Real Estate & Trade alongside clean Vancouver, BC, Canada structured data helps organizations around Downtown Vancouver & Gastown tech/creative agencies convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Pricing & Overlap",
+      "heading": "Time-Zone Overlap & Budget Structure",
+      "paragraphs": [
+        "Morning PST (08:00–11:00 PT) live sprint reviews plus evening IST async velocity via +1 628 628 4743 — zero synthetic Burrard Street addresses — scoped transparently in CAD ($). Zero branch-office pretense: Vancouver partners work straight with senior pods in Kondapur, Hyderabad.",
+        "Directly verified by our live Burnaby/Greater Vancouver Next.js platform Quick Cell Repairs (quickcellrepairs.ca) plus North American retail builds. Every Vancouver engagement applies battle-tested architecture refined across 43 audited live client websites and 192+ brand deployments."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Capability Matrix Across Vancouver",
+    "subtitle": "Matching verified Creativals engineering and growth modules to Vancouver goals.",
+    "columns": [
+      "Capability",
+      "Regional Trigger",
+      "Measurement Anchor"
+    ],
+    "rows": [
+      [
+        "Metro Vancouver Device Repair, Trades & Local Retail",
+        "Downtown Vancouver & Gastown tech/creative agencies buyers",
+        "Lower Mainland Local SEO with GA4 tracking"
+      ],
+      [
+        "Vancouver SaaS, CleanTech & Creative Studios",
+        "Burnaby Metrotown retail and local service corridor demand",
+        "Next.js Storefronts & UX + schema clarity"
+      ],
+      [
+        "Burnaby, Surrey & Richmond Dental and Allied Health",
+        "Regional Vancouver intent",
+        "Surrey & Richmond Clinics eliminating aggregator fees"
+      ],
+      [
+        "BC Boutique Hospitality, Tours & Real Estate Advisors",
+        "Growth-stage Vancouver teams",
+        "BC Real Estate & Trade with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Delivery Roadmap for Vancouver Operators",
+  "steps": [
+    {
+      "title": "Market Mapping · Vancouver",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Downtown Vancouver & Gastown tech/creative agencies while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Architecture Setup · Metro Vancouver Device Repair, Trades & Local Retail",
+      "desc": "Ship sub-1.5s mobile pages and Lower Mainland Local SEO tailored to Vancouver device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Traffic Compounding · Vancouver SaaS, CleanTech & Creative Studios",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Vancouver phrasing."
+    },
+    {
+      "title": "Automated Routing · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Vancouver sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do teams in Vancouver collaborate day-to-day with Kondapur HQ?",
+      "a": "Morning PST (08:00–11:00 PT) live sprint reviews plus evening IST async velocity via +1 628 628 4743 — zero synthetic Burrard Street addresses — scoped transparently in CAD ($). Zero branch-office pretense: Vancouver partners work straight with senior pods in Kondapur, Hyderabad."
+    },
+    {
+      "q": "Which verticals in Vancouver do you focus on versus decline?",
+      "a": "We concentrate strictly on verified Creativals sectors — such as Metro Vancouver Device Repair, Trades & Local Retail, Vancouver SaaS, CleanTech & Creative Studios, Burnaby, Surrey & Richmond Dental and Allied Health, and BC Boutique Hospitality, Tours & Real Estate Advisors — and transparently decline unsupported categories."
+    },
+    {
+      "q": "Can Creativals manage web engineering, SEO, and CRM automation together for Vancouver?",
+      "a": "Yes. One senior engineering, search, and automation pod ships Lower Mainland Local SEO, Next.js Storefronts & UX, Surrey & Richmond Clinics inside a unified GA4 and CRM pipeline for Vancouver growth teams."
+    },
+    {
+      "q": "Do you promise fixed number-one rankings for Vancouver keywords?",
+      "a": "No ethical agency promises artificial ranking guarantees controlled by third-party search algorithms. Instead, Vancouver clients receive weekly execution logs, Core Web Vitals accountability, and measurable lead attribution."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/case-studies/quick-cell-repairs",
+      "label": "Quick Cell Repairs Case Study",
+      "tag": "Live BC Proof",
+      "note": "Burnaby Next.js local service platform"
+    },
+    {
+      "to": "/ca",
+      "label": "Canada Market Hub (/ca)",
+      "tag": "Country Hub",
+      "note": "Canadian scope, CASL & CAD pricing"
+    },
+    {
+      "to": "/locations/toronto",
+      "label": "Toronto Metro Hub",
+      "tag": "Canada Peer",
+      "note": "GTA & Eastern Canada web/SEO"
+    },
+    {
+      "to": "/services/conversion-optimization",
+      "label": "Conversion Optimization",
+      "tag": "Service",
+      "note": "Turn mobile searches into booked slots"
+    }
+  ]
+}

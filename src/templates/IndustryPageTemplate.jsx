@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { getRelatedServices } from '../data/allServices';
 import { getProjectsForIndustry } from '../data/caseStudies';
 import { Reveal, SecNum, waLink, CALENDLY_URL, mono } from '../components/ui/primitives';
+import { PROOF_FACTS } from '../config/organization';
 import DeepDiveSection from '../components/ui/DeepDiveSection';
 import { SeoGeoVisual, PaidAndCommerceVisual, AutomationFlowVisual, FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
 
@@ -26,12 +27,11 @@ const IndustryPageTemplate = ({ industry }) => {
   return (
     <div>
       {/* ── SPLIT HERO (indigo) ────────────────────────────────── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 'clamp(42px, 5vw, 68px)', paddingBottom: 'clamp(48px, 6vw, 76px)' }}>
           <div className="cx-split-hero">
             <div>
-              <div style={mono({ fontSize: 11.5, letterSpacing: '.14em', textTransform: 'uppercase', display: 'inline-flex', alignItems: 'center', gap: 10, background: 'rgba(23,21,26,.28)', border: '1px solid rgba(244,242,236,.25)', borderRadius: 999, padding: '7px 14px', marginBottom: 22 })}>
-                <span className="cx-dot" />
+              <div style={mono({ fontSize: 11.5, letterSpacing: '.1em', textTransform: 'uppercase', display: 'inline-flex', alignItems: 'center', gap: 9, color: 'rgba(244,242,236,.9)', marginBottom: 20 })}>
                 {`Vertical Playbook · ${industry.title}`}
               </div>
               <h1 className="cx-display cx-h1" style={{ fontSize: 'clamp(32px, 4.5vw, 60px)', marginBottom: 20 }}>
@@ -70,7 +70,7 @@ const IndustryPageTemplate = ({ industry }) => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 24, maxWidth: 980 }}>
               {`Why most ${industry.problemHeadingNoun || `${industry.title.toLowerCase()} businesses`}`}<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>leave money on the table.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>leave money on the table.</span>
             </h2>
           </Reveal>
           <Reveal delay={140}>
@@ -99,7 +99,7 @@ const IndustryPageTemplate = ({ industry }) => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 56 }}>
               {`${industry.title} system`}<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>deliverables &amp; targets.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>deliverables &amp; targets.</span>
             </h2>
           </Reveal>
 
@@ -123,9 +123,9 @@ const IndustryPageTemplate = ({ industry }) => {
                   <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 14 })}>Engagement scope</div>
                   <div style={{ fontWeight: 800, fontSize: 21, marginBottom: 18 }}>{cs.client}</div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap', marginBottom: 18 }}>
-                    <span style={mono({ fontSize: 12.5, padding: '6px 12px', borderRadius: 999, border: '1px solid rgba(244,242,236,.35)', color: 'rgba(244,242,236,.7)' })}>{cs.before}</span>
+                    <span style={mono({ fontSize: 12.5, padding: '6px 12px', borderRadius: 4, border: '1px solid rgba(244,242,236,.35)', color: 'rgba(244,242,236,.7)' })}>{cs.before}</span>
                     <span style={{ fontWeight: 900 }}>→</span>
-                    <span style={mono({ fontSize: 12.5, fontWeight: 600, padding: '6px 12px', borderRadius: 999, background: '#FFD84D', color: '#17151A' })}>{cs.after}</span>
+                    <span style={mono({ fontSize: 12.5, fontWeight: 600, padding: '6px 12px', borderRadius: 4, background: '#FFD84D', color: '#17151A' })}>{cs.after}</span>
                   </div>
                   <div style={mono({ fontSize: 11.5, letterSpacing: '.06em', opacity: .82 })}>{`SYSTEM: ${cs.system.toUpperCase()}`}</div>
                 </div>
@@ -136,7 +136,7 @@ const IndustryPageTemplate = ({ industry }) => {
 
           {industryProjects.length > 0 && (
             <div style={{ marginTop: 44 }}>
-              <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 16 })}>
+              <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 16 })}>
                 {`Verified ${industry.title} Websites & Launches`}
               </div>
               <FeaturedProjectGrid items={industryProjects} columns={3} />
@@ -146,7 +146,7 @@ const IndustryPageTemplate = ({ industry }) => {
       </section>
 
       {/* ── 03 · THE SYSTEM (ink) ──────────────────────────────── */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="03" label="How we fix it" dark /></Reveal>
           <Reveal delay={60}>
@@ -212,7 +212,7 @@ const IndustryPageTemplate = ({ industry }) => {
                 <Reveal delay={60}>
                   <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
                     {`Things ${industry.faqSubject || `${industry.title.toLowerCase()} owners`}`}<br />
-                    <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>owners ask us.</span>
+                    <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>owners ask us.</span>
                   </h2>
                 </Reveal>
               </div>
@@ -239,7 +239,7 @@ const IndustryPageTemplate = ({ industry }) => {
             <Reveal delay={60}>
               <h2 className="cx-display cx-h2" style={{ marginBottom: 48 }}>
                 What we deploy for<br />
-                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>{`${industry.title.toLowerCase()}.`}</span>
+                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>{`${industry.title.toLowerCase()}.`}</span>
               </h2>
             </Reveal>
             <div className="cx-grid2" style={{ gap: 18 }}>
@@ -258,7 +258,7 @@ const IndustryPageTemplate = ({ industry }) => {
             </div>
             <Reveal>
               <div style={{ marginTop: 40, display: 'flex', justifyContent: 'center' }}>
-                <Link to="/services" className="cx-btn cx-btn-outline-ink">View all 34 services →</Link>
+                <Link to="/services" className="cx-btn cx-btn-outline-ink">{`View all ${PROOF_FACTS.serviceCount} services →`}</Link>
               </div>
             </Reveal>
           </div>
@@ -266,7 +266,7 @@ const IndustryPageTemplate = ({ industry }) => {
       )}
 
       {/* ── FINAL CTA (indigo) ────────────────────────────────── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n={ctaSec} label="Free · No commitment" dark /></Reveal>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 40, flexWrap: 'wrap' }}>

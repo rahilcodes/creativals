@@ -1,0 +1,158 @@
+{
+  "slug": "core-web-vitals-lcp-inp-playbook",
+  "category": "Core Web Vitals",
+  "metaTitle": "Core Web Vitals LCP & INP Remediation SOP | Creativals",
+  "metaDesc": "Engineering SOP for cutting LCP below 1.8s and INP below 100ms: critical CSS inlining, font-display, script yielding, and hero image preloading.",
+  "primaryKeyword": "core web vitals lcp inp playbook",
+  "keywords": "fix lcp inp playbook, core web vitals engineering sop, improve mobile pagespeed",
+  "eyebrow": "Frontend Speed Playbook",
+  "h1": "LCP, INP & CLS Remediation Playbook",
+  "h1Accent": "surgical fixes in browser DevTools.",
+  "heroSub": "Our developer runbook for diagnosing slow LCP sub-parts, hunting down long main-thread INP handlers in Chrome Performance traces, and locking mobile CLS at 0.00.",
+  "stats": [
+    {
+      "v": "<= 1.8s",
+      "l": "Production LCP Target"
+    },
+    {
+      "v": "<= 100ms",
+      "l": "Mobile INP Target"
+    },
+    {
+      "v": "0.00",
+      "l": "Target CLS Score"
+    },
+    {
+      "v": "< 50ms",
+      "l": "Main-Thread Task Budget"
+    }
+  ],
+  "badges": [
+    "Chrome Trace",
+    "Critical CSS",
+    "WOFF2 Fonts"
+  ],
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "deconstructing-lcp-subparts",
+      "eyebrow": "LCP Waterfall",
+      "heading": "Isolating Which of the Four LCP Sub-Parts Is Dragging Your Hero Paint",
+      "paragraphs": [
+        "Blindly converting hero JPEGs to WebP fails whenever the real bottleneck sits in Element Render Delay or TTFB. Open Chrome DevTools Performance panel under 4x CPU slowdown and inspect the exact timestamps for (1) Time to First Byte, (2) Resource Load Delay, (3) Resource Load Duration, and (4) Element Render Delay.",
+        "If Resource Load Delay exceeds 200ms, the hero image URL is hidden inside an external CSS background-image or delayed until JS hydration runs—expose it immediately as a standard SSR <img> with fetchpriority=\"high\". If Element Render Delay is high, render-blocking stylesheets or synchronous head scripts are freezing first paint."
+      ],
+      "bullets": [
+        "Inline matched route CSS directly into <head> via <style data-inlined-css> during build prerendering so the browser paints styled pixels on Packet 1.",
+        "Subset Google Fonts/variable fonts locally to /fonts/*.woff2 with preconnect eliminated and preload restricted strictly to the 1–2 primary display/body weights.",
+        "Never wrap above-the-fold hero headings in opacity: 0 reveal animations waiting for IntersectionObserver JS on initial mount."
+      ]
+    },
+    {
+      "id": "hunting-long-tasks-for-inp",
+      "eyebrow": "INP & Hydration",
+      "heading": "Breaking Up 50ms+ JavaScript Tasks That Freeze Mobile Taps",
+      "paragraphs": [
+        "Interaction to Next Paint penalizes input delay, processing duration, and presentation delay whenever the main thread stays busy during user interaction. Heavy React state trees hydrating 500 elements simultaneously, chat-widget initializers, and unthrottled click handlers lock UI threads for 300ms+ on mid-tier Android CPUs.",
+        "Code-split heavy calculators and non-critical modals dynamically, load third-party chat/analytics cleanly after initial interactivity or via server-side GTM, and keep DOM node counts lean."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Separating Lab Diagnostics From Real-User Field Telemetry",
+      "paragraphs": [
+        "Synthetic Lighthouse runs catch structural regressions before release, while 28-day CrUX field distributions reflect real visitors on mid-range phones and fluctuating cellular networks. Track both side-by-side: preload LCP assets with explicit fetchpriority, defer non-critical third-party analytics scripts until idle or user interaction, chunk heavy JavaScript payloads per route, and reserve exact aspect-ratio containers for every image, embed, and dynamic TOC slot to eliminate layout shifts permanently."
+      ]
+    }
+  ],
+  "table": {
+    "title": "DevTools Performance Bottleneck -> Exact Code Fix",
+    "subtitle": "Mapping lab/field diagnostics directly to repository changes.",
+    "columns": [
+      "Diagnostic Signal",
+      "Root Technical Cause",
+      "Exact Production Patch"
+    ],
+    "rows": [
+      [
+        "High LCP Resource Load Delay",
+        "Hero image discovered late via JS or CSS url()",
+        "Render explicit SSR <img> with fetchpriority=\"high\""
+      ],
+      [
+        "High LCP Element Render Delay",
+        "Render-blocking CSS/JS in <head> or opacity:0 hero reveal",
+        "Inline critical CSS + start hero visible (opacity: 1)"
+      ],
+      [
+        "High INP Input Delay",
+        "Main thread blocked by GTM pixels or giant hydration chunk",
+        "Route-split JS chunks + offload pixels to sGTM / defer"
+      ],
+      [
+        "Non-Zero CLS (> 0.05)",
+        "Unsized <img> or late-swapping webfont metrics",
+        "Explicit width/height attrs + metric-matched fallback font"
+      ]
+    ]
+  },
+  "checklistTitle": "Speed Engineering Release Checklist",
+  "steps": [
+    {
+      "title": "Record Throttled Mobile Trace Before Touching Code",
+      "desc": "Capture baseline 4x-CPU Slow 4G trace in Chrome DevTools to verify the exact bottleneck."
+    },
+    {
+      "title": "Audit Head Render-Blocking Assets",
+      "desc": "Inline critical CSS or strip blocking third-party font/script links from document <head>."
+    },
+    {
+      "title": "Verify Hydration & Opacity-1 Static Paint",
+      "desc": "Confirm SSR static snapshots paint full visible hero text immediately without flashing or shifting during hydrateRoot()."
+    },
+    {
+      "title": "Track 28-Day CrUX Field Rollout",
+      "desc": "Validate mobile field improvements in PageSpeed Insights and Search Console CWV reports post-deploy."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does CLS happen even when all images have width and height attributes?",
+      "a": "Late-loading webfonts shifting line heights, sticky announcement bars injected via JavaScript at the top of the body, or async embeds without reserved min-height commonly cause non-image CLS."
+    },
+    {
+      "q": "Should we preload every image and font on the page?",
+      "a": "No. Over-preloading competes for early bandwidth; preload strictly the 1 primary hero LCP image (if needed) and 1–2 above-the-fold WOFF2 fonts."
+    },
+    {
+      "q": "How do Reveal scroll animations hurt LCP?",
+      "a": "If a hero headline starts at opacity: 0 and waits for JavaScript IntersectionObserver to add .is-in, Lighthouse delays LCP measurement until the fade finishes—keep above-fold content immediately visible."
+    },
+    {
+      "q": "Can Creativals fix Core Web Vitals on existing slow React or WordPress sites?",
+      "a": "Yes. We run focused performance engineering sprints resolving TTFB, critical CSS, hydration timing, and third-party script drag."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "CWV Sprint",
+      "label": "Core Web Vitals Engineering",
+      "note": "Pass real-user mobile LCP, INP, and CLS thresholds."
+    },
+    {
+      "to": "/services/custom-websites",
+      "tag": "Architecture",
+      "label": "Fast Static SSR Websites",
+      "note": "Inline CSS and sub-1.5s mobile speed built in."
+    },
+    {
+      "to": "/services/hosting-server-ops",
+      "tag": "Server Ops",
+      "label": "TTFB & Edge Caching",
+      "note": "Accelerate origin server response times worldwide."
+    }
+  ],
+  "route": "/playbooks/core-web-vitals-lcp-inp-playbook"
+}

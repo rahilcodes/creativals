@@ -1,29 +1,28 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
+import { Reveal, SecNum, waLink , mono } from '../components/ui/primitives';
 
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
 
 const RESOURCES = [
   {
     n: 'XLS',
     title: 'The True-ROAS Calculator',
     type: 'Google Sheet',
-    tilt: 'tilt-l',
+    tilt: '',
     desc: 'Input your product margins, ad spend, and agency fees to find out your true break-even ROAS required to survive.',
   },
   {
     n: 'FIG',
     title: 'Figma SaaS Wireframes',
     type: 'Figma File',
-    tilt: 'tilt-r',
+    tilt: '',
     desc: '12 high-converting landing page structures mapped out in low-fidelity. Swap the text and hand to your developer.',
   },
   {
     n: 'PDF',
     title: 'Cold Email Copy Swipes',
     type: 'PDF Document',
-    tilt: 'tilt-l',
+    tilt: '',
     desc: 'The exact 4-step sequence we use to get 40% open rates and 8% reply rates in Indian B2B outreach.',
   },
 ];
@@ -38,11 +37,10 @@ const ResourcesPage = () => {
   return (
     <>
       {/* 1. HERO — indigo */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              <span className="cx-dot" />
               The resource vault
             </div>
           </Reveal>
@@ -68,7 +66,7 @@ const ResourcesPage = () => {
             <Reveal delay={60}>
               <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
                 Templates we<br />
-                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>actually use.</span>
+                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>actually use.</span>
               </h2>
             </Reveal>
           </div>
@@ -77,7 +75,7 @@ const ResourcesPage = () => {
               <Reveal key={r.n} delay={i * 120}>
                 <div className={`cx-card ${r.tilt}`} style={{ height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 24 }}>
-                    <div style={mono({ fontWeight: 600, fontSize: 30, letterSpacing: '.06em', lineHeight: 1, color: '#4F46E5' })}>{`.${r.n}`}</div>
+                    <div style={mono({ fontWeight: 600, fontSize: 30, letterSpacing: '.06em', lineHeight: 1, color: 'var(--indigo)' })}>{`.${r.n}`}</div>
                     <span className="cx-tag cx-tag-ink">{r.type}</span>
                   </div>
                   <div style={{ fontWeight: 800, fontSize: 22, margin: '0 0 12px', letterSpacing: '-0.01em' }}>{r.title}</div>
@@ -106,7 +104,7 @@ const ResourcesPage = () => {
             <Reveal delay={60}>
               <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 0 }}>
                 Used daily.<br />
-                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Not lead magnets.</span>
+                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Not lead magnets.</span>
               </h2>
             </Reveal>
             <Reveal delay={140}>
@@ -120,11 +118,10 @@ const ResourcesPage = () => {
       </section>
 
       {/* 4. FINAL CTA — ink */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, marginBottom: 26 })}>
-              <span className="cx-dot" />
               Free growth audit
             </div>
           </Reveal>

@@ -1,0 +1,185 @@
+{
+  "slug": "west-bengal",
+  "route": "/locations/west-bengal",
+  "locationName": "West Bengal",
+  "regionType": "state",
+  "category": "Indian State",
+  "areaServed": "West Bengal, India",
+  "areaServedType": "State",
+  "tags": [
+    "state",
+    "india",
+    "west-bengal",
+    "kolkata",
+    "siliguri",
+    "durgapur",
+    "bengali"
+  ],
+  "metaTitle": "West Bengal Web, Bengali SEO & D2C Agency | Creativals",
+  "metaDesc": "Custom React/Shopify websites, Bengali-English SEO, SaaS CRO, and clinic/hospitality growth across Kolkata, Siliguri, Durgapur, and Asansol.",
+  "primaryKeyword": "west bengal kolkata web engineering and bengali seo",
+  "eyebrow": "West Bengal State Hub · Kolkata–Siliguri–Durgapur · Bengali & EN",
+  "h1": "Custom Web & Organic Scale",
+  "h1Accent": "Across West Bengal",
+  "heroSub": "Serving Salt Lake Sector V SaaS teams, Park Street and Ballygunge clinics and D2C brands, Siliguri North Bengal hospitality gateways, and Durgapur educational hubs with fast engineering and compounding search growth.",
+  "stats": [
+    {
+      "v": "Sector V",
+      "l": "Tech & B2B Hubs"
+    },
+    {
+      "v": "Bengali+EN",
+      "l": "Dual-Intent SEO"
+    },
+    {
+      "v": "Siliguri",
+      "l": "NE Travel Gateway"
+    }
+  ],
+  "badges": [
+    "Sector V SaaS & IT",
+    "Kolkata Healthcare & Ed",
+    "Siliguri & Darjeeling Stays",
+    "Bengali Heritage D2C"
+  ],
+  "primaryCtaLabel": "Request West Bengal Scope →",
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Regional Clusters",
+      "heading": "Mapping Commercial Clusters Around West Bengal",
+      "paragraphs": [
+        "Organizations operating in West Bengal compete primarily across Kolkata metro core (Salt Lake Sector V, New Town Rajarhat, Park Street, Ballygunge — see dedicated Kolkata hub), Siliguri-Darjeeling-Dooars hospitality and medical gateway, Durgapur-Asansol academic and commercial corridor, and Howrah.",
+        "Teams expanding out of Kolkata metro core (Salt Lake Sector V gain durable margin when organic search authority compounds alongside fast landing pages rather than burning monthly ad budgets alone."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Vertical Execution",
+      "heading": "Sector-Specific Digital Bottlenecks in West Bengal",
+      "paragraphs": [
+        "Our West Bengal vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "Salt Lake & New Town SaaS, IT & Consulting: Tech firms and agencies serving global markets require sub-1.5s React/Next.js storefronts, clean Technical SEO, and HubSpot/n8n workflow automation.",
+        "Eastern India Hospitals, Dental & Eye Networks: Kolkata and Siliguri serve patients from across West Bengal, Bihar, Jharkhand, and the Northeast. Treatment-specific SEO and verified doctor profiles capture high-intent referrals.",
+        "Darjeeling, Dooars & Sundarbans Hospitality: Heritage tea estates, hill hotels, and Siliguri tour operators replace OTA dependency with fast direct-booking sites and instant WhatsApp itinerary quotes.",
+        "Artisanal Food, Tea, Books & Apparel D2C: West Bengal's rich publishing, tea, and handloom brands modernize legacy catalogs onto fast Shopify/WooCommerce stores with pan-India UPI and WhatsApp retention."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Language & CWV",
+      "heading": "Language Nuances & Performance Engineering",
+      "paragraphs": [
+        "Kolkata enterprise and EdTech buyers search in fluent English, while consumer queries across districts blend English commercial keywords with Bengali and Banglish/Hindi voice search.",
+        "Upgrading slow legacy PHP/WordPress portals common across eastern India to clean, Core Web Vitals compliant builds delivers immediate organic ranking lifts.",
+        "Prioritizing Sector V SaaS & IT, Kolkata Healthcare & Ed, Siliguri & Darjeeling Stays, Bengali Heritage D2C alongside clean West Bengal, India structured data helps organizations around Kolkata metro core (Salt Lake Sector V convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Pricing & Overlap",
+      "heading": "Time-Zone Overlap & Budget Structure",
+      "paragraphs": [
+        "Full IST workday collaboration (10:00–19:00 Mon–Sat) directly from Kondapur, Hyderabad HQ — zero fake Salt Lake office pins — with retainers starting at ₹25,000/month. Zero branch-office pretense: West Bengal partners work straight with senior pods in Kondapur, Hyderabad.",
+        "Backed by live SaaS UI (Ansera AI, CurlVee), education e-commerce (Karthikeya Book Distributors), and direct stay systems (Glampinn Valley). Every West Bengal engagement applies battle-tested architecture refined across 43 audited live client websites and 192+ brand deployments."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Capability Matrix Across West Bengal",
+    "subtitle": "Matching verified Creativals engineering and growth modules to West Bengal goals.",
+    "columns": [
+      "Capability",
+      "Regional Trigger",
+      "Measurement Anchor"
+    ],
+    "rows": [
+      [
+        "Salt Lake & New Town SaaS, IT & Consulting",
+        "Kolkata metro core (Salt Lake Sector V buyers",
+        "Sector V SaaS & IT with GA4 tracking"
+      ],
+      [
+        "Eastern India Hospitals, Dental & Eye Networks",
+        "New Town Rajarhat demand",
+        "Kolkata Healthcare & Ed + schema clarity"
+      ],
+      [
+        "Darjeeling, Dooars & Sundarbans Hospitality",
+        "Regional West Bengal intent",
+        "Siliguri & Darjeeling Stays eliminating aggregator fees"
+      ],
+      [
+        "Artisanal Food, Tea, Books & Apparel D2C",
+        "Growth-stage West Bengal teams",
+        "Bengali Heritage D2C with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Delivery Roadmap for West Bengal Operators",
+  "steps": [
+    {
+      "title": "Market Mapping · West Bengal",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Kolkata metro core (Salt Lake Sector V while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Architecture Setup · Salt Lake & New Town SaaS, IT & Consulting",
+      "desc": "Ship sub-1.5s mobile pages and Sector V SaaS & IT tailored to West Bengal device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Traffic Compounding · Eastern India Hospitals, Dental & Eye Networks",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for West Bengal phrasing."
+    },
+    {
+      "title": "Automated Routing · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so West Bengal sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do teams in West Bengal collaborate day-to-day with Kondapur HQ?",
+      "a": "Full IST workday collaboration (10:00–19:00 Mon–Sat) directly from Kondapur, Hyderabad HQ — zero fake Salt Lake office pins — with retainers starting at ₹25,000/month. Zero branch-office pretense: West Bengal partners work straight with senior pods in Kondapur, Hyderabad."
+    },
+    {
+      "q": "Which verticals in West Bengal do you focus on versus decline?",
+      "a": "We concentrate strictly on verified Creativals sectors — such as Salt Lake & New Town SaaS, IT & Consulting, Eastern India Hospitals, Dental & Eye Networks, Darjeeling, Dooars & Sundarbans Hospitality, and Artisanal Food, Tea, Books & Apparel D2C — and transparently decline unsupported categories."
+    },
+    {
+      "q": "Can Creativals manage web engineering, SEO, and CRM automation together for West Bengal?",
+      "a": "Yes. One senior engineering, search, and automation pod ships Sector V SaaS & IT, Kolkata Healthcare & Ed, Siliguri & Darjeeling Stays inside a unified GA4 and CRM pipeline for West Bengal growth teams."
+    },
+    {
+      "q": "Do you promise fixed number-one rankings for West Bengal keywords?",
+      "a": "No ethical agency promises artificial ranking guarantees controlled by third-party search algorithms. Instead, West Bengal clients receive weekly execution logs, Core Web Vitals accountability, and measurable lead attribution."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/locations/kolkata",
+      "label": "Kolkata Metro Hub",
+      "tag": "Metro",
+      "note": "Sector V SaaS, healthcare & New Town real estate"
+    },
+    {
+      "to": "/locations/sikkim",
+      "label": "Sikkim State Hub",
+      "tag": "Himalayan Neighbor",
+      "note": "Darjeeling–Siliguri–Gangtok tourism synergy"
+    },
+    {
+      "to": "/industries/ecommerce-brands",
+      "label": "D2C & E-Commerce",
+      "tag": "Vertical",
+      "note": "Modernize catalogs into fast Shopify stores"
+    },
+    {
+      "to": "/services/technical-seo",
+      "label": "Technical SEO",
+      "tag": "Service",
+      "note": "Fix crawl traps & Core Web Vitals"
+    }
+  ]
+}

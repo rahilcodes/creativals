@@ -1,0 +1,179 @@
+{
+  "slug": "doorway-pages",
+  "route": "/glossary/doorway-pages",
+  "category": "Technical SEO",
+  "tags": [
+    "Technical SEO",
+    "Spam Policy",
+    "Glossary"
+  ],
+  "metaTitle": "Doorway Pages: Definition & Thresholds | Creativals",
+  "metaDesc": "Clear Doorway Pages guide: Near-duplicate pages built solely to capture variations of similar queries—such as empty district or zip-code",
+  "primaryKeyword": "doorway pages penalty seo",
+  "keywords": "doorway pages penalty seo, what is doorway pages, doorway pages technical seo",
+  "eyebrow": "Technical SEO Glossary",
+  "title": "Doorway Pages",
+  "h1": "Doorway Pages",
+  "h1Accent": "spam policy guide.",
+  "heroSub": "Near-duplicate pages built solely to capture variations of similar queries—such as empty district or zip-code clones—funneling readers toward the same generic offer.",
+  "stats": [
+    {
+      "v": "Strictly Avoid",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Spam Policy",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Technical SEO",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Technical SEO",
+    "Spam Policy",
+    "Strictly Avoid"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Spam Policy",
+      "heading": "Defining Doorway Pages in Practice",
+      "paragraphs": [
+        "Near-duplicate pages built solely to capture variations of similar queries—such as empty district or zip-code clones—funneling readers toward the same generic offer. Protecting domain trust on young or lower-authority sites requires depth and utility over risky templated URL volume.",
+        "Inside modern technical seo architecture, Doorway Pages directly shapes spam policy quality. Search crawlers parse raw HTTP status codes, head tags, and semantic HTML structure first—never assume client JavaScript alone compensates for broken foundations."
+      ],
+      "bullets": [
+        "Doorway Pages Category: Technical SEO (Spam Policy).",
+        "Doorway Pages Target: Strictly Avoid.",
+        "Optimal Signal: Safe: Distinct Data."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Doorway Pages",
+      "paragraphs": [
+        "Engineering remediation focuses squarely on practical production changes: Consolidate weak district variations into one authoritative metro or state hub backed by real regional data, local vertical insights, vernacular notes, and verified transparent delivery disclosures.",
+        "Unresolved Doorway Pages flaws compound quietly over releases whenever sites exhibit: Spinning up 500–800 district URLs swapping only the city name token while claiming fictitious offices or identical FAQ paragraphs."
+      ],
+      "bullets": [
+        "Risk Signal (Borderline: High Overlap): review implementation priorities.",
+        "Critical Signal (Violation: Cloned City): pause scaling until fixed.",
+        "Primary Check: Automated 5-gram Jaccard similarity sweeps (<0.40) and manual user-value review asking whether each URL genuinely deserves to exist independently."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Doorway Pages After Releases",
+      "paragraphs": [
+        "Verification relies strictly on objective telemetry: Automated 5-gram Jaccard similarity sweeps (<0.40) and manual user-value review asking whether each URL genuinely deserves to exist independently.",
+        "Record exact Doorway Pages baseline values (Safe: Distinct Data vs Borderline: High Overlap vs Violation: Cloned City) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in spam policy outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Doorway Pages",
+      "paragraphs": [
+        "Real Audit Case: Declining to mass-generate 790 cloned Indian district URLs protected an emerging domain from spam classifiers while directing effort toward unique State/UT hubs, calculators, and verified client profiles.",
+        "Primary Owner: Head of SEO + Founder. Key Practical Trade-Off: Before approving any geo or vertical page template, ask honestly: if we hid the city name, would a buyer still see unique useful data?"
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Technical SEO technical audits.",
+        "Accountable Role: Head of SEO + Founder.",
+        "Decision Rule: Before approving any geo or vertical page template, ask honestly: if we hid the city name, would a buyer still see unique useful data?"
+      ]
+    }
+  ],
+  "table": {
+    "title": "Doorway Pages Reference Bands",
+    "subtitle": "Diagnostic tiers covering spam policy performance inside technical seo.",
+    "columns": [
+      "Tier",
+      "Doorway Pages State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Safe: Distinct Data",
+        "Keep Doorway Pages monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Borderline: High Overlap",
+        "Schedule targeted spam policy tuning."
+      ],
+      [
+        "Red",
+        "Violation: Cloned City",
+        "Remediate Doorway Pages root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Doorway Pages Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Doorway Pages",
+      "desc": "Automated 5-gram Jaccard similarity sweeps (<0.40) and manual user-value review asking whether each URL genuinely deserves to exist independently."
+    },
+    {
+      "title": "Spot Doorway Pages Pitfalls",
+      "desc": "Spinning up 500–800 district URLs swapping only the city name token while claiming fictitious offices or identical FAQ paragraphs."
+    },
+    {
+      "title": "Apply Doorway Pages Fix",
+      "desc": "Consolidate weak district variations into one authoritative metro or state hub backed by real regional data, local vertical insights, vernacular notes, and verified transparent delivery disclosures."
+    },
+    {
+      "title": "Confirm Strictly Avoid",
+      "desc": "Verify \"Safe: Distinct Data\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Doorway Pages?",
+      "a": "Aim for \"Safe: Distinct Data\" (Strictly Avoid) and escalate investigations whenever readings approach \"Violation: Cloned City\"."
+    },
+    {
+      "q": "Which mistake breaks Doorway Pages most frequently?",
+      "a": "Spinning up 500–800 district URLs swapping only the city name token while claiming fictitious offices or identical FAQ paragraphs."
+    },
+    {
+      "q": "How should teams measure Doorway Pages reliably?",
+      "a": "Automated 5-gram Jaccard similarity sweeps (<0.40) and manual user-value review asking whether each URL genuinely deserves to exist independently."
+    },
+    {
+      "q": "When should Technical SEO teams prioritize Doorway Pages?",
+      "a": "Prioritize Doorway Pages whenever diagnostics slip out of target (Strictly Avoid) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Programmatic Seo Anti Spam Governance so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Doorway Pages monitoring after launch?",
+      "a": "Assign clear review ownership across Technical Seo and technical QA rather than leaving Doorway Pages unchecked post-launch. Primary Check: Automated 5-gram Jaccard similarity sweeps (<0.40) and manual user-value review asking whether each URL genuinely deserves to exist independently. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "Technical SEO",
+      "label": "Technical Seo",
+      "note": "Engineering support covering Doorway Pages."
+    },
+    {
+      "to": "/playbooks/programmatic-seo-anti-spam-governance",
+      "tag": "Related",
+      "label": "Programmatic Seo Anti Spam Governance",
+      "note": "Companion guide or tool for Doorway Pages."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Technical SEO and SEO term."
+    }
+  ]
+}

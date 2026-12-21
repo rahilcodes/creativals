@@ -1,0 +1,185 @@
+{
+  "slug": "delhi",
+  "route": "/locations/delhi",
+  "locationName": "Delhi",
+  "regionType": "ut",
+  "category": "Indian Union Territory",
+  "areaServed": "Delhi, India",
+  "areaServedType": "AdministrativeArea",
+  "tags": [
+    "ut",
+    "india",
+    "delhi",
+    "new-delhi",
+    "hindi",
+    "saas",
+    "clinics"
+  ],
+  "metaTitle": "Delhi NCT Web Engineering, Clinics & D2C Agency | Creativals",
+  "metaDesc": "Custom React/Shopify builds, Technical SEO, clinic/education funnels, and WhatsApp CRM automation for South, Central & West Delhi brands.",
+  "primaryKeyword": "new delhi nct technical seo and shopify studio",
+  "eyebrow": "NCT of Delhi Hub · South, Central & West Delhi · Hindi & English",
+  "h1": "Technical SEO & Custom Web",
+  "h1Accent": "for Delhi NCT Brands",
+  "heroSub": "From Connaught Place advisory practices and South Delhi boutique D2C/dental brands to Mukherjee Nagar and Rajendra Nagar coaching powerhouses, Creativals delivers fast engineering, Technical SEO, and WhatsApp CRM pipelines.",
+  "stats": [
+    {
+      "v": "NCT Core",
+      "l": "CP·South·West Delhi"
+    },
+    {
+      "v": "Hindi+EN",
+      "l": "Dual Search Copy"
+    },
+    {
+      "v": "<1.4s",
+      "l": "CWV Speed Target"
+    }
+  ],
+  "badges": [
+    "South Delhi D2C & Clinics",
+    "IAS/NEET Coaching UX",
+    "CP Law & B2B Advisory",
+    "High-CPC Efficiency"
+  ],
+  "primaryCtaLabel": "Request Delhi Scope →",
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Economic Footprint",
+      "heading": "Understanding Delhi Commercial Hubs",
+      "paragraphs": [
+        "Digital discovery throughout Delhi revolves around South Delhi (Greater Kailash, Saket, Hauz Khas, Defence Colony clinics, interiors & D2C), Central Delhi (Connaught Place, Barakhamba Road corporate & legal firms), West/North Delhi (Rajouri Garden, Pitampura, Mukherjee Nagar coaching), and East Delhi.",
+        "Modernizing legacy sites across Saket immediately separates credible operators from generic directory profiles."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Sector Leaks",
+      "heading": "Where Delhi Sectors Leak Enquiries",
+      "paragraphs": [
+        "Our Delhi vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "Luxury Dental, Dermatology & Specialty Clinics: Greater Kailash, Saket, and Punjabi Bagh clinics face fierce Map Pack competition. Verified doctor credentials, procedure schema, and instant WhatsApp booking win patient trust.",
+        "Civil Service, Medical & Law Coaching Powerhouses: Mukherjee Nagar, Old Rajinder Nagar, and South Extension institutes convert national student surges using high-concurrency test portals and CRM counselor routing.",
+        "South Delhi D2C Fashion, Beauty & Interior Studios: Boutique apparel labels and luxury residential interior studios leverage custom Shopify CRO and interactive budget estimators to capture high-AOV orders.",
+        "Legal Practices, CA Firms & Policy Consultancies: Connaught Place and Supreme Court corridor firms maintain Bar-Council-compliant, ultra-clean Next.js advisory hubs."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Language & Performance",
+      "heading": "Bilingual Intent & Sub-Two-Second Loads",
+      "paragraphs": [
+        "New Delhi blends high-ticket global English enterprise and luxury buyer journeys in South/Central Delhi with massive Hindi and Hinglish mobile search across coaching, healthcare, and retail.",
+        "Delhi boasts some of India's highest paid search CPCs. Engineering fast Core Web Vitals and deep organic comparison clusters protects margins against rising ad costs.",
+        "Prioritizing South Delhi D2C & Clinics, IAS/NEET Coaching UX, CP Law & B2B Advisory, High-CPC Efficiency alongside clean Delhi, India structured data helps organizations around South Delhi (Greater Kailash convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Governance",
+      "heading": "Working Hours, Ownership & Retainer Clarity",
+      "paragraphs": [
+        "Full IST workday overlap (10:00–19:00 Mon–Sat) directly with our Kondapur, Hyderabad HQ — zero fake Connaught Place coworking addresses — starting at ₹25,000/month. We serve Delhi honestly from Kondapur, Hyderabad — publishing our real street address and zero synthetic pins.",
+        "Backed by Bar-Council-compliant legal web UX (Quadri Law Firm), luxury interior estimators (Amego Home Studio), and Shopify fashion craft (Lady Fauzia Co.). Every Delhi engagement applies battle-tested architecture refined across 43 audited live client websites and 192+ brand deployments."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Delhi Execution Blueprint",
+    "subtitle": "Operational fit across industries, search behaviors, and collaboration windows in Delhi.",
+    "columns": [
+      "Dimension",
+      "Local Pattern",
+      "Creativals Approach"
+    ],
+    "rows": [
+      [
+        "Luxury Dental, Dermatology & Specialty Clinics",
+        "South Delhi (Greater Kailash buyers",
+        "South Delhi D2C & Clinics with GA4 tracking"
+      ],
+      [
+        "Civil Service, Medical & Law Coaching Powerhouses",
+        "Saket demand",
+        "IAS/NEET Coaching UX + schema clarity"
+      ],
+      [
+        "South Delhi D2C Fashion, Beauty & Interior Studios",
+        "Regional Delhi intent",
+        "CP Law & B2B Advisory eliminating aggregator fees"
+      ],
+      [
+        "Legal Practices, CA Firms & Policy Consultancies",
+        "Growth-stage Delhi teams",
+        "High-CPC Efficiency with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Structured Rollout for Delhi",
+  "steps": [
+    {
+      "title": "Telemetry Setup · Delhi",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across South Delhi (Greater Kailash while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Conversion Rebuild · Luxury Dental, Dermatology & Specialty Clinics",
+      "desc": "Ship sub-1.5s mobile pages and South Delhi D2C & Clinics tailored to Delhi device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Local Visibility · Civil Service, Medical & Law Coaching Powerhouses",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Delhi phrasing."
+    },
+    {
+      "title": "CRM Integration · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Delhi sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do teams in Delhi collaborate day-to-day with Kondapur HQ?",
+      "a": "Full IST workday overlap (10:00–19:00 Mon–Sat) directly with our Kondapur, Hyderabad HQ — zero fake Connaught Place coworking addresses — starting at ₹25,000/month. We serve Delhi honestly from Kondapur, Hyderabad — publishing our real street address and zero synthetic pins."
+    },
+    {
+      "q": "Which verticals in Delhi do you focus on versus decline?",
+      "a": "We concentrate strictly on verified Creativals sectors — such as Luxury Dental, Dermatology & Specialty Clinics, Civil Service, Medical & Law Coaching Powerhouses, South Delhi D2C Fashion, Beauty & Interior Studios, and Legal Practices, CA Firms & Policy Consultancies — and transparently decline unsupported categories."
+    },
+    {
+      "q": "Can Creativals manage web engineering, SEO, and CRM automation together for Delhi?",
+      "a": "Yes. One senior engineering, search, and automation pod ships South Delhi D2C & Clinics, IAS/NEET Coaching UX, CP Law & B2B Advisory inside a unified GA4 and CRM pipeline for Delhi growth teams."
+    },
+    {
+      "q": "Do you promise fixed number-one rankings for Delhi keywords?",
+      "a": "No ethical agency promises artificial ranking guarantees controlled by third-party search algorithms. Instead, Delhi clients receive weekly execution logs, Core Web Vitals accountability, and measurable lead attribution."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/locations/delhi-ncr",
+      "label": "Delhi NCR Metro Hub",
+      "tag": "Expanded Region",
+      "note": "Combined Delhi, Gurugram & Noida strategies"
+    },
+    {
+      "to": "/locations/gurugram",
+      "label": "Gurugram Metro Hub",
+      "tag": "NCR Neighbor",
+      "note": "Cyber City SaaS & HRERA growth"
+    },
+    {
+      "to": "/locations/noida",
+      "label": "Noida Metro Hub",
+      "tag": "NCR Neighbor",
+      "note": "Noida tech, EdTech & housing corridors"
+    },
+    {
+      "to": "/industries/interior-design",
+      "label": "Interior Design Growth",
+      "tag": "Vertical",
+      "note": "High-ticket consultation & calculator funnels"
+    }
+  ]
+}

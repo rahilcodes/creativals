@@ -1,0 +1,179 @@
+{
+  "slug": "crawl-budget",
+  "route": "/glossary/crawl-budget",
+  "category": "Technical SEO",
+  "tags": [
+    "Technical SEO",
+    "Indexing",
+    "Glossary"
+  ],
+  "metaTitle": "Crawl Budget: Definition & Thresholds | Creativals",
+  "metaDesc": "Clear Crawl Budget guide: Describes the combined rate and demand limit determining how many URLs Googlebot crawls on a domain within a g",
+  "primaryKeyword": "crawl budget optimization",
+  "keywords": "crawl budget optimization, what is crawl budget, crawl budget technical seo",
+  "eyebrow": "Technical SEO Glossary",
+  "title": "Crawl Budget",
+  "h1": "Crawl Budget",
+  "h1Accent": "indexing guide.",
+  "heroSub": "Describes the combined rate and demand limit determining how many URLs Googlebot crawls on a domain within a given timeframe.",
+  "stats": [
+    {
+      "v": "Log Verified",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Indexing",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Technical SEO",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Technical SEO",
+    "Indexing",
+    "Log Verified"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Indexing",
+      "heading": "What Crawl Budget Covers",
+      "paragraphs": [
+        "Describes the combined rate and demand limit determining how many URLs Googlebot crawls on a domain within a given timeframe. Smaller sites under a few thousand clean URLs rarely exhaust crawl host capacity unless broken parameters or slow TTFB intervene.",
+        "Technical SEO teams rely on Crawl Budget as a verifiable yardstick for indexing discipline. Search crawlers parse raw HTTP status codes, head tags, and semantic HTML structure first—never assume client JavaScript alone compensates for broken foundations."
+      ],
+      "bullets": [
+        "Crawl Budget Category: Technical SEO (Indexing).",
+        "Crawl Budget Target: Log Verified.",
+        "Optimal Signal: Healthy: >80% Money URLs."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Crawl Budget",
+      "paragraphs": [
+        "To reach Log Verified, prioritize these implementation mechanics: Eliminate infinite query-parameter traps, collapse redirect chains into single hops, return true HTTP 404/410 on removed spam URLs, and organize XML sitemaps into focused clean child indexes.",
+        "Most revenue leakage tied to Crawl Budget traces back to avoidable technical debt: Faceted ecommerce filter permutations generating millions of duplicate URLs, soft-404 catchall redirects, slow server error spikes (5xx), and bloated sitemap archives."
+      ],
+      "bullets": [
+        "Risk Signal (Warning: 40–80%): review implementation priorities.",
+        "Critical Signal (Critical: <40% Waste): pause scaling until fixed.",
+        "Primary Check: Raw HTTP access logs filtered by verified Googlebot IP ranges plus Search Console Crawl Stats response-time charts."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Crawl Budget After Releases",
+      "paragraphs": [
+        "Confirm outcomes cleanly after every release via: Raw HTTP access logs filtered by verified Googlebot IP ranges plus Search Console Crawl Stats response-time charts.",
+        "Record exact Crawl Budget baseline values (Healthy: >80% Money URLs vs Warning: 40–80% vs Critical: <40% Waste) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in indexing outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Crawl Budget",
+      "paragraphs": [
+        "Real Audit Case: An online retailer discovered 48,000 indexed filter URLs (?color=&sort=) starving new category pages; locking canonical tags and cleaning sitemap indexes refocused Googlebot onto revenue SKUs.",
+        "Primary Owner: Technical SEO Architect. Key Practical Trade-Off: Crawl stats diagnostics become vital once a site crosses thousands of dynamic URLs or introduces programmatic page collections across multiple languages."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Technical SEO technical audits.",
+        "Accountable Role: Technical SEO Architect.",
+        "Decision Rule: Crawl stats diagnostics become vital once a site crosses thousands of dynamic URLs or introduces programmatic page collections across multiple languages."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Crawl Budget Reference Bands",
+    "subtitle": "Diagnostic tiers covering indexing performance inside technical seo.",
+    "columns": [
+      "Tier",
+      "Crawl Budget State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Healthy: >80% Money URLs",
+        "Keep Crawl Budget monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Warning: 40–80%",
+        "Schedule targeted indexing tuning."
+      ],
+      [
+        "Red",
+        "Critical: <40% Waste",
+        "Remediate Crawl Budget root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Crawl Budget Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Crawl Budget",
+      "desc": "Raw HTTP access logs filtered by verified Googlebot IP ranges plus Search Console Crawl Stats response-time charts."
+    },
+    {
+      "title": "Spot Crawl Budget Pitfalls",
+      "desc": "Faceted ecommerce filter permutations generating millions of duplicate URLs, soft-404 catchall redirects, slow server error spikes (5xx), and bloated sitemap archives."
+    },
+    {
+      "title": "Apply Crawl Budget Fix",
+      "desc": "Eliminate infinite query-parameter traps, collapse redirect chains into single hops, return true HTTP 404/410 on removed spam URLs, and organize XML sitemaps into focused clean child indexes."
+    },
+    {
+      "title": "Confirm Log Verified",
+      "desc": "Verify \"Healthy: >80% Money URLs\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Crawl Budget?",
+      "a": "Aim for \"Healthy: >80% Money URLs\" (Log Verified) and escalate investigations whenever readings approach \"Critical: <40% Waste\"."
+    },
+    {
+      "q": "Which mistake breaks Crawl Budget most frequently?",
+      "a": "Faceted ecommerce filter permutations generating millions of duplicate URLs, soft-404 catchall redirects, slow server error spikes (5xx), and bloated sitemap archives."
+    },
+    {
+      "q": "How should teams measure Crawl Budget reliably?",
+      "a": "Raw HTTP access logs filtered by verified Googlebot IP ranges plus Search Console Crawl Stats response-time charts."
+    },
+    {
+      "q": "When should Technical SEO teams prioritize Crawl Budget?",
+      "a": "Prioritize Crawl Budget whenever server logs show fewer than 80% of Googlebot hits landing on revenue URLs or before launching faceted ecommerce catalogs and large programmatic collections. Pair monitoring with Technical SEO Crawl Budget SOP so crawl capacity concentrates on indexable commercial pages."
+    },
+    {
+      "q": "Who owns ongoing Crawl Budget monitoring after launch?",
+      "a": "Assign monthly log-file and Search Console Crawl Stats reviews to Technical SEO alongside hosting operations. Eliminating infinite query parameters, flattening redirect chains, and updating segmented XML sitemaps prevents silent crawl drift from degrading indexation velocity across new releases."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "Technical SEO",
+      "label": "Technical Seo",
+      "note": "Engineering support covering Crawl Budget."
+    },
+    {
+      "to": "/playbooks/technical-seo-crawl-budget-sop",
+      "tag": "Related",
+      "label": "Technical Seo Crawl Budget Sop",
+      "note": "Companion guide or tool for Crawl Budget."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Technical SEO and SEO term."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "page-speed-revenue-leak-calculator",
+  "route": "/tools/page-speed-revenue-leak-calculator",
+  "category": "Cost Estimators",
+  "applicationCategory": "BusinessApplication",
+  "primaryKeyword": "page speed revenue leak calculator",
+  "title": "Page Speed Revenue Leak Calculator (LCP) | Creativals",
+  "metaTitle": "Page Speed Revenue Leak Calculator (LCP) | Creativals",
+  "description": "Quantify monthly and annual revenue lost to slow Largest Contentful Paint (LCP) mobile load times. Model Core Web Vitals speed recovery upside.",
+  "metaDesc": "Quantify monthly and annual revenue lost to slow Largest Contentful Paint (LCP) mobile load times. Model Core Web Vitals speed recovery upside.",
+  "eyebrow": "Core Web Vitals Business Case",
+  "h1": "Page Speed Revenue Leak Calculator",
+  "h1Accent": "turn milliseconds into recovered margin.",
+  "heroSub": "Translate mobile Largest Contentful Paint (LCP) lag into concrete lost orders and gross profit. Build an evidence-backed engineering business case for speed optimization without increasing ad spend.",
+  "calculatorTitle": "Mobile LCP Conversion & Revenue Recovery Model",
+  "badges": ["Core Web Vitals", "Mobile LCP Focus", "Gross Profit Upside", "Conservative Elasticity"],
+  "stats": [
+    { "value": "<1.8s", "label": "Target Mobile LCP" },
+    { "value": "4.2%", "label": "Model Lift / Sec Saved" },
+    { "value": "$0", "label": "Extra Ad Spend Needed" }
+  ],
+  "defaultGoal": "Technical SEO & Core Web Vitals",
+  "sections": [
+    {
+      "id": "latency-tax",
+      "eyebrow": "Conversion Elasticity",
+      "heading": "Why Every Second of Mobile LCP Delay Taxes Both Paid Ads and SEO",
+      "paragraphs": [
+        "When a shopper clicks your Instagram Reel ad or Google Shopping card on a 4G mobile connection and waits four seconds for hero imagery and third-party scripts to paint, a measurable share abandons before the Add to Cart button even renders. You still pay full CPC for that bounce, inflating blended CAC across every channel.",
+        "Rather than exaggerating wildly, this page speed revenue leak calculator applies a conservative 4.2% relative conversion uplift per 1.0-second improvement in mobile Largest Contentful Paint (capped at 45%). That gives founders and CFOs a defensible estimate of how much existing traffic converts once render-blocking scripts, oversized hero PNGs, and uncached fonts are resolved."
+      ],
+      "bullets": [
+        "Check real field LCP inside Google Search Console Core Web Vitals or PageSpeed Insights (Mobile CrUX data).",
+        "Hero image preloading, WebP/AVIF compression, and deferring third-party chat/pixel scripts usually recover 1.2 to 2.4 seconds quickly.",
+        "Faster pages simultaneously unlock stronger Quality Scores in Google Ads and cleaner crawl throughput."
+      ]
+    },
+    {
+      "id": "common-culprits",
+      "eyebrow": "Diagnostic Priorities",
+      "heading": "Where Most Slow Mobile Storefronts and WordPress Sites Bleed Speed",
+      "paragraphs": [
+        "Speed regressions rarely stem from your hosting server alone. Unoptimized 2MB PNG hero banners, render-blocking Google Font stylesheets, heavy Elementor DOM trees, and twelve synchronous Shopify tracking scripts choke the browser main thread on mid-range Android devices."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Core Web Vitals Speed Tiers & Commercial Impact",
+    "subtitle": "Google field thresholds compared with practical engineering remediation levers.",
+    "columns": ["Mobile LCP Band", "Google Status", "User Experience", "Primary Engineering Fix"],
+    "rows": [
+      ["Under 1.8s", "Optimal (Green)", "Instant hero paint on 4G mobile", "Preload hero WebP + inline critical CSS"],
+      ["1.8s – 2.5s", "Good (Passing)", "Smooth above-the-fold readiness", "Self-host WOFF2 fonts & trim unused JS"],
+      ["2.6s – 4.0s", "Needs Improvement", "Visible white-screen hesitation", "Defer non-critical apps & optimize TTFB"],
+      ["Over 4.0s", "Poor (Failing)", "Severe paid-click bounce rate", "Strip page-builder bloat or refactor template"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Measure CrUX Mobile Field LCP",
+      "desc": "Run PageSpeed Insights and read the 28-day real-user Mobile LCP figure rather than desktop lab scores alone."
+    },
+    {
+      "title": "Set Realistic 1.8s Target",
+      "desc": "Aim for 1.5s to 2.0s mobile LCP—ambitious enough to pass Core Web Vitals comfortably without stripping analytics."
+    },
+    {
+      "title": "Input True Session Volume",
+      "desc": "Include both organic and paid sessions because latency taxes every acquisition channel equally."
+    },
+    {
+      "title": "Compare Fix Cost vs 90-Day Recovery",
+      "desc": "Divide your engineering sprint quote by monthly recovered gross profit to see payback speed."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I enter desktop or mobile LCP into the calculator?",
+      "a": "Always use mobile field LCP from PageSpeed Insights or Search Console. Over 70% of paid social and local search traffic arrives on mobile devices where CPU and network throttling amplify lag."
+    },
+    {
+      "q": "How does this calculator estimate conversion uplift from faster LCP?",
+      "a": "It applies a conservative 4.2% relative conversion rate gain per second of LCP reduction, capped at 45%, reflecting observed retail and B2B Core Web Vitals field studies."
+    },
+    {
+      "q": "Does improving LCP directly boost Google Search rankings?",
+      "a": "Page experience is a tie-breaker ranking signal, while lower bounce rates, stronger user engagement, and faster crawl efficiency reinforce broader organic gains."
+    },
+    {
+      "q": "Can Creativals speed up an existing Shopify or WordPress site without rebuilding?",
+      "a": "Yes. Most WordPress and Shopify stores recover 1.5 to 3 seconds through script deferral, self-hosted fonts, critical CSS, and media pipeline cleanup before needing a full theme rewrite."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/blog/speed-and-conversion-flaws-mobile-traffic", "tag": "Article", "label": "Speed & Conversion Flaws on Mobile", "note": "Field study of why slow mobile pages waste ad spend" },
+    { "to": "/services/technical-seo", "tag": "Service", "label": "Technical SEO & Core Web Vitals", "note": "LCP, INP & CLS engineering remediation" },
+    { "to": "/services/conversion-optimization", "tag": "Service", "label": "Conversion Rate Optimization", "note": "Post-click speed + checkout friction audits" },
+    { "to": "/tools/seo-roi-calculator", "tag": "Tool", "label": "SEO ROI Calculator", "note": "Forecast 12-month organic search revenue" }
+  ]
+}

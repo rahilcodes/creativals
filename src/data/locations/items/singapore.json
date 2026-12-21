@@ -1,0 +1,184 @@
+{
+  "slug": "singapore",
+  "route": "/locations/singapore",
+  "locationName": "Singapore",
+  "regionType": "global-metro",
+  "category": "Global Commercial Metro",
+  "areaServed": "Singapore",
+  "areaServedType": "City",
+  "tags": [
+    "metro",
+    "global",
+    "singapore",
+    "apac",
+    "saas",
+    "fintech"
+  ],
+  "metaTitle": "Singapore Web Engineering, SaaS SEO & CRO | Creativals",
+  "metaDesc": "Custom React/Next.js websites, Technical SEO, HubSpot RevOps, and Shopify CRO for Marina Bay, One-North & CBD teams — 2.5h ahead of India HQ.",
+  "primaryKeyword": "singapore saas web engineering and technical seo",
+  "eyebrow": "Singapore Metro Hub · Marina Bay–One-North–CBD · SGT (+08:00) · SGD ($)",
+  "h1": "Senior Web & Technical SEO",
+  "h1Accent": "for Singapore Teams",
+  "heroSub": "Giving Marina Bay fintechs, One-North SaaS startups, Orchard specialist clinics, and Singapore D2C brands dedicated React, Shopify, and Technical SEO engineering — operating across the exact same APAC workday without CBD agency retainers.",
+  "stats": [
+    {
+      "v": "2.5h",
+      "l": "IST–SGT Gap"
+    },
+    {
+      "v": "PDPA SG",
+      "l": "Compliant Lead UX"
+    },
+    {
+      "v": "SGD $",
+      "l": "Fixed Milestones"
+    }
+  ],
+  "badges": [
+    "One-North SaaS Web",
+    "CBD B2B & Advisory",
+    "Orchard Medical & Dental",
+    "APAC Multi-Market SEO"
+  ],
+  "primaryCtaLabel": "Request Singapore Scope →",
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Market Density",
+      "heading": "Commercial Geography & Buyer Density in Singapore",
+      "paragraphs": [
+        "Local visibility throughout Singapore hinges on capturing demand across Marina Bay & Raffles Place CBD financial/advisory core, One-North (LaunchPad/Block71) SaaS & deep-tech ecosystem, Orchard Road specialist clinics & retail, and Paya Lebar-Tanjong Pagar commercial hubs.",
+        "Clean technical architecture gives Singapore teams verifiable analytics rather than vanity impression reports."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Sector Solutions",
+      "heading": "Vertical Solutions Anchored in Singapore",
+      "paragraphs": [
+        "Our Singapore vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "One-North SaaS, AI & Enterprise Fintech Teams: High-burn Singapore startups avoid S$150+/hr local retainers by pairing internal product teams with our React/Vite marketing engineers, interactive calculators, and AI search (GEO) content.",
+        "Orchard & Novena Specialist Clinics & Dental: High-trust medical websites with clear specialist credentials, PDPA-compliant appointment forms, and regional APAC patient SEO attract local and medical-traveler bookings.",
+        "Singapore Shopify D2C & Cross-Border Retail: PayNow/GrabPay/Stripe-ready Shopify storefronts built for sub-1.3s mobile loads lift paid acquisition profitability across tight SG ad auctions.",
+        "APAC Advisory Firms, Schools & Boutique Hospitality: Clean multi-market Next.js platforms and WhatsApp/HubSpot intake pipelines serve regional clients smoothly."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Regional UX",
+      "heading": "Regional Search Behavior & Mobile Friction",
+      "paragraphs": [
+        "Singapore B2B, SaaS, and regional APAC headquarters demand impeccable international English and clean multi-country hreflang structures (en-SG, en-MY, en-AU) when targeting ASEAN and ANZ markets.",
+        "Singapore's ultra-fast mobile network users expect zero layout shift, crisp typography, strict PDPA consent clarity, and sub-second page transitions.",
+        "Prioritizing One-North SaaS Web, CBD B2B & Advisory, Orchard Medical & Dental, APAC Multi-Market SEO alongside clean Singapore structured data helps organizations around Marina Bay & Raffles Place CBD financial/advisory core convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Overlap & Milestones",
+      "heading": "Overlap Windows & Milestone Governance",
+      "paragraphs": [
+        "Full SGT (+08:00) workday overlap (11:30–20:30 Singapore time) from our Kondapur, Hyderabad HQ — plus regional ASEAN proof just across the causeway in Malaysia — quoted in SGD ($) or USD. Singapore founders deal straight with our Hyderabad headquarters — never routed through shell addresses or junior outsourcers.",
+        "Backed by live ASEAN production work in nearby Petaling Jaya/KL (Embun Teratai, BPL Baseball Malaysia) alongside AI SaaS UI (Ansera AI) and engineering portals (CurlVee). Backed by 43 domain-verified live builds across 7 countries within our 192+ brand track record, every deliverable ships under client ownership."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Singapore Engagement & Stack Matrix",
+    "subtitle": "Clear mapping of deliverables and accountability for Singapore companies.",
+    "columns": [
+      "Engagement Area",
+      "Client Priority",
+      "Verification Metric"
+    ],
+    "rows": [
+      [
+        "One-North SaaS, AI & Enterprise Fintech Teams",
+        "Marina Bay & Raffles Place CBD financial/advisory core buyers",
+        "One-North SaaS Web with GA4 tracking"
+      ],
+      [
+        "Orchard & Novena Specialist Clinics & Dental",
+        "One-North (LaunchPad/Block71) SaaS & deep-tech ecosystem demand",
+        "CBD B2B & Advisory + schema clarity"
+      ],
+      [
+        "Singapore Shopify D2C & Cross-Border Retail",
+        "Regional Singapore intent",
+        "Orchard Medical & Dental eliminating aggregator fees"
+      ],
+      [
+        "APAC Advisory Firms, Schools & Boutique Hospitality",
+        "Growth-stage Singapore teams",
+        "APAC Multi-Market SEO with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Operational Phases for Singapore",
+  "steps": [
+    {
+      "title": "Scope & GA4 Prep · Singapore",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Marina Bay & Raffles Place CBD financial/advisory core while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Architecture Ship · One-North SaaS, AI & Enterprise Fintech Teams",
+      "desc": "Ship sub-1.5s mobile pages and One-North SaaS Web tailored to Singapore device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Map & Organic Push · Orchard & Novena Specialist Clinics & Dental",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Singapore phrasing."
+    },
+    {
+      "title": "Retention Loop · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Singapore sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where does Creativals execute work for Singapore clients?",
+      "a": "Singapore founders deal straight with our Hyderabad headquarters — never routed through shell addresses or junior outsourcers. Teams across Marina Bay & Raffles Place CBD financial/advisory core collaborate directly with our Kondapur, Hyderabad strategists and engineers via scheduled video sprints and shared Slack/WhatsApp channels."
+    },
+    {
+      "q": "Which Singapore sectors see the fastest digital ROI with your pod?",
+      "a": "Businesses across Singapore operating in One-North SaaS, AI & Enterprise Fintech Teams and Orchard & Novena Specialist Clinics & Dental typically unlock immediate gains by fixing slow mobile pages, Map Pack gaps, and unrouted enquiries. Backed by live ASEAN production work in nearby Petaling Jaya/KL (Embun Teratai, BPL Baseball Malaysia) alongside AI SaaS UI (Ansera AI) and engineering portals (CurlVee)."
+    },
+    {
+      "q": "How does Creativals handle bilingual or regional queries across Singapore?",
+      "a": "Singapore B2B, SaaS, and regional APAC headquarters demand impeccable international English and clean multi-country hreflang structures (en-SG, en-MY, en-AU) when targeting ASEAN and ANZ markets. Structuring separate clean URLs and localized schema prevents keyword cannibalization across One-North (LaunchPad/Block71) SaaS & deep-tech ecosystem."
+    },
+    {
+      "q": "Who owns the website code, domains, and ad accounts for Singapore projects?",
+      "a": "Every Singapore client retains 100% Day-1 administrative ownership of GitHub repositories, domain registrars, GA4 properties, Google Ads, and CRM instances."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/my",
+      "label": "Malaysia Market Hub",
+      "tag": "ASEAN Neighbor",
+      "note": "Live Embun Teratai & BPL Baseball proof"
+    },
+    {
+      "to": "/au",
+      "label": "Australia Market Hub",
+      "tag": "APAC Peer",
+      "note": "Live Perth WA production architecture"
+    },
+    {
+      "to": "/industries/saas-tech",
+      "label": "SaaS & Tech Marketing",
+      "tag": "Vertical",
+      "note": "Product marketing & BOFU GEO"
+    },
+    {
+      "to": "/services/international-seo",
+      "label": "International SEO",
+      "tag": "Service",
+      "note": "Clean ASEAN en-SG/en-MY/en-AU hreflang"
+    }
+  ]
+}

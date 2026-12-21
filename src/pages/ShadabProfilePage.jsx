@@ -124,11 +124,10 @@ const ShadabProfilePage = () => {
   return (
     <div>
       {/* ── HERO SECTION ── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
           <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              <span className="cx-dot" />
               Inside Creativals · Executive Profile · @shadab
             </div>
           </Reveal>
@@ -177,7 +176,7 @@ const ShadabProfilePage = () => {
             {/* Profile Avatar Card */}
             <Reveal delay={120}>
               <div
-                className="cx-card tilt-r"
+                className="cx-card"
                 style={{
                   padding: 24,
                   background: '#17151A',
@@ -223,7 +222,7 @@ const ShadabProfilePage = () => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 28 }}>
               Where vision meets execution.<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Engineered for scale.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Engineered for scale.</span>
             </h2>
           </Reveal>
 
@@ -243,8 +242,8 @@ const ShadabProfilePage = () => {
             </Reveal>
 
             <Reveal delay={180}>
-              <div className="cx-card tilt-l" style={{ boxSizing: 'border-box', padding: 32 }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 18 })}>
+              <div className="cx-card" style={{ boxSizing: 'border-box', padding: 32 }}>
+                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 18 })}>
                   Strategic Expertise
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
@@ -278,7 +277,7 @@ const ShadabProfilePage = () => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 40 }}>
               Methodologies Shadab uses to<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>turn vision into reality.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>turn vision into reality.</span>
             </h2>
           </Reveal>
 
@@ -286,7 +285,7 @@ const ShadabProfilePage = () => {
             {SHADAB_PILLARS.map((p, idx) => (
               <Reveal key={p.num} delay={idx * 80}>
                 <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box', padding: 28 }}>
-                  <div style={{ fontWeight: 900, fontSize: 32, color: '#4F46E5', marginBottom: 12 }}>{p.num}</div>
+                  <div style={{ fontWeight: 900, fontSize: 32, color: 'var(--indigo)', marginBottom: 12 }}>{p.num}</div>
                   <div style={{ fontWeight: 800, fontSize: 20, marginBottom: 10 }}>{p.title}</div>
                   <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.75)' }}>{p.desc}</p>
                 </div>
@@ -297,7 +296,7 @@ const ShadabProfilePage = () => {
       </section>
 
       {/* ── SECTION 3 — METRICS & LAWS (DARK) ── */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="03" label="Leadership Impact" yellow /></Reveal>
 
@@ -351,11 +350,10 @@ const ShadabProfilePage = () => {
       />
 
       {/* ── SECTION 5 — CONTACT / CTA ── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 24 })}>
-              <span className="cx-dot" />
               Connect with Shadab
             </div>
           </Reveal>

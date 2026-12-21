@@ -1,0 +1,186 @@
+{
+  "slug": "punjab",
+  "route": "/locations/punjab",
+  "locationName": "Punjab",
+  "regionType": "state",
+  "category": "Indian State",
+  "areaServed": "Punjab, India",
+  "areaServedType": "State",
+  "tags": [
+    "state",
+    "india",
+    "punjab",
+    "ludhiana",
+    "amritsar",
+    "jalandhar",
+    "mohali",
+    "punjabi"
+  ],
+  "metaTitle": "Punjab Web, Mohali SaaS & D2C Growth Agency | Creativals",
+  "metaDesc": "Custom websites, Punjabi-English SEO, Shopify D2C stores, and NRI real estate/clinic funnels across Mohali, Ludhiana, Amritsar, and Jalandhar.",
+  "primaryKeyword": "punjab mohali saas and nri digital growth agency",
+  "eyebrow": "Punjab State Hub · Mohali–Ludhiana–Amritsar–Jalandhar · INR (₹)",
+  "h1": "High-ROI Digital Growth",
+  "h1Accent": "Across Punjab",
+  "heroSub": "Built for Mohali IT and SaaS companies, Ludhiana D2C apparel and lifestyle labels, Jalandhar overseas education and dental clinics, and Amritsar heritage hospitality — pairing fast web engineering with global Punjabi diaspora reach.",
+  "stats": [
+    {
+      "v": "NRI + IN",
+      "l": "CA/UK/AU Reach"
+    },
+    {
+      "v": "Mohali IT",
+      "l": "SaaS & Web Pods"
+    },
+    {
+      "v": "Shopify",
+      "l": "Apparel & D2C CRO"
+    }
+  ],
+  "badges": [
+    "Mohali SaaS & Tech",
+    "Ludhiana Apparel D2C",
+    "Amritsar Direct Stays",
+    "Overseas Ed & Clinics"
+  ],
+  "primaryCtaLabel": "Request Punjab Scope →",
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Economic Footprint",
+      "heading": "Understanding Punjab Commercial Hubs",
+      "paragraphs": [
+        "Digital discovery throughout Punjab revolves around Mohali IT City and Tricity tech corridor, Ludhiana apparel and retail powerhouses (Sarabha Nagar, Ferozepur Road), Jalandhar overseas education and medical belt, Amritsar Ranjit Avenue hospitality and clinics, and Patiala academic hub.",
+        "Modernizing legacy sites across Ludhiana apparel and retail powerhouses (Sarabha Nagar immediately separates credible operators from generic directory profiles."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Sector Leaks",
+      "heading": "Where Punjab Sectors Leak Enquiries",
+      "paragraphs": [
+        "Our Punjab vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "Ludhiana Apparel, Athleisure & Lifestyle D2C: Brands transitioning from wholesale or marketplaces into direct consumer margins need high-speed Shopify/WooCommerce catalogs, size-guide clarity, and automated WhatsApp cart recovery.",
+        "Jalandhar & Amritsar Dental, Eye & Specialty Clinics: Serving both local families and visiting NRIs from Brampton, Surrey, London, and Melbourne requires trustworthy doctor showcases, treatment pricing transparency, and instant WhatsApp scheduling.",
+        "Mohali IT Firms, SaaS & Overseas Ed Consultancies: Software agencies, B2B SaaS products, and study-abroad advisors convert North American and Indian clients via crisp Next.js sites and compliance-clean lead qualification.",
+        "Amritsar & Highway Heritage Hospitality: Boutique hotels and wedding resorts capture direct family and tourist bookings without surrendering margin to aggregators."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Language & Performance",
+      "heading": "Bilingual Intent & Sub-Two-Second Loads",
+      "paragraphs": [
+        "Punjab combines high-spending urban English and Punjabi/Hinglish domestic search with deep international diaspora ties across Canada, the UK, and Australia — making multi-currency and international SEO unusually valuable.",
+        "Punjab's vibrant Instagram and YouTube creator culture sends massive mobile traffic bursts to websites. Fast edge-cached storefronts and sub-2s mobile landing pages prevent paid social waste.",
+        "Prioritizing Mohali SaaS & Tech, Ludhiana Apparel D2C, Amritsar Direct Stays, Overseas Ed & Clinics alongside clean Punjab, India structured data helps organizations around Mohali IT City and Tricity tech corridor convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Governance",
+      "heading": "Working Hours, Ownership & Retainer Clarity",
+      "paragraphs": [
+        "Full IST workday overlap (10:00–19:00 Mon–Sat) from Kondapur, Hyderabad HQ, plus seamless support for clients targeting Canada, UK, and Australia. Retainers start at ₹25,000/month. We serve Punjab honestly from Kondapur, Hyderabad — publishing our real street address and zero synthetic pins.",
+        "Backed by overseas education consultancy web experience (Student First Overseas), D2C fashion Shopify builds (Lady Fauzia Co.), and Canadian local platforms (Quick Cell Repairs). Every Punjab engagement applies battle-tested architecture refined across 43 audited live client websites and 192+ brand deployments."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Punjab Execution Blueprint",
+    "subtitle": "Operational fit across industries, search behaviors, and collaboration windows in Punjab.",
+    "columns": [
+      "Dimension",
+      "Local Pattern",
+      "Creativals Approach"
+    ],
+    "rows": [
+      [
+        "Ludhiana Apparel, Athleisure & Lifestyle D2C",
+        "Mohali IT City and Tricity tech corridor buyers",
+        "Mohali SaaS & Tech with GA4 tracking"
+      ],
+      [
+        "Jalandhar & Amritsar Dental, Eye & Specialty Clinics",
+        "Ludhiana apparel and retail powerhouses (Sarabha Nagar demand",
+        "Ludhiana Apparel D2C + schema clarity"
+      ],
+      [
+        "Mohali IT Firms, SaaS & Overseas Ed Consultancies",
+        "Regional Punjab intent",
+        "Amritsar Direct Stays eliminating aggregator fees"
+      ],
+      [
+        "Amritsar & Highway Heritage Hospitality",
+        "Growth-stage Punjab teams",
+        "Overseas Ed & Clinics with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Structured Rollout for Punjab",
+  "steps": [
+    {
+      "title": "Telemetry Setup · Punjab",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Mohali IT City and Tricity tech corridor while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Conversion Rebuild · Ludhiana Apparel, Athleisure & Lifestyle D2C",
+      "desc": "Ship sub-1.5s mobile pages and Mohali SaaS & Tech tailored to Punjab device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Local Visibility · Jalandhar & Amritsar Dental, Eye & Specialty Clinics",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Punjab phrasing."
+    },
+    {
+      "title": "CRM Integration · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Punjab sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do teams in Punjab collaborate day-to-day with Kondapur HQ?",
+      "a": "Full IST workday overlap (10:00–19:00 Mon–Sat) from Kondapur, Hyderabad HQ, plus seamless support for clients targeting Canada, UK, and Australia. Retainers start at ₹25,000/month. We serve Punjab honestly from Kondapur, Hyderabad — publishing our real street address and zero synthetic pins."
+    },
+    {
+      "q": "Which verticals in Punjab do you focus on versus decline?",
+      "a": "We concentrate strictly on verified Creativals sectors — such as Ludhiana Apparel, Athleisure & Lifestyle D2C, Jalandhar & Amritsar Dental, Eye & Specialty Clinics, Mohali IT Firms, SaaS & Overseas Ed Consultancies, and Amritsar & Highway Heritage Hospitality — and transparently decline unsupported categories."
+    },
+    {
+      "q": "Can Creativals manage web engineering, SEO, and CRM automation together for Punjab?",
+      "a": "Yes. One senior engineering, search, and automation pod ships Mohali SaaS & Tech, Ludhiana Apparel D2C, Amritsar Direct Stays inside a unified GA4 and CRM pipeline for Punjab growth teams."
+    },
+    {
+      "q": "Do you promise fixed number-one rankings for Punjab keywords?",
+      "a": "No ethical agency promises artificial ranking guarantees controlled by third-party search algorithms. Instead, Punjab clients receive weekly execution logs, Core Web Vitals accountability, and measurable lead attribution."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/locations/chandigarh-metro",
+      "label": "Chandigarh Tricity Hub",
+      "tag": "Metro",
+      "note": "Mohali, Panchkula & Chandigarh growth"
+    },
+    {
+      "to": "/ca",
+      "label": "Canada Market Hub",
+      "tag": "Diaspora Link",
+      "note": "Cross-border Toronto & Vancouver experience"
+    },
+    {
+      "to": "/services/shopify-development",
+      "label": "Shopify Development",
+      "tag": "Service",
+      "note": "D2C apparel & multi-currency UX"
+    },
+    {
+      "to": "/industries/healthcare",
+      "label": "Healthcare Marketing",
+      "tag": "Vertical",
+      "note": "Dental & specialty clinic acquisition"
+    }
+  ]
+}

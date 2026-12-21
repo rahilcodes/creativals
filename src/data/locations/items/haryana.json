@@ -1,0 +1,184 @@
+{
+  "slug": "haryana",
+  "route": "/locations/haryana",
+  "locationName": "Haryana",
+  "regionType": "state",
+  "category": "Indian State",
+  "areaServed": "Haryana, India",
+  "areaServedType": "State",
+  "tags": [
+    "state",
+    "india",
+    "gurugram",
+    "faridabad",
+    "panchkula",
+    "karnal"
+  ],
+  "metaTitle": "Haryana B2B SaaS, Clinic & Real Estate Agency | Creativals",
+  "metaDesc": "Enterprise React websites, Technical SEO, Google Ads, and HubSpot/WhatsApp automation for Gurugram, Faridabad, Panchkula, and Karnal businesses.",
+  "primaryKeyword": "haryana b2b saas and enterprise seo agency",
+  "eyebrow": "Haryana State Hub · Gurugram–Faridabad–Panchkula · INR (₹) Scoped",
+  "h1": "Enterprise Web & RevOps",
+  "h1Accent": "for Haryana Growth Teams",
+  "heroSub": "From Cyber City SaaS startups and Sohna Road residential launches to Faridabad healthcare networks and Panchkula retail brands, Creativals engineers fast web architecture, Technical SEO, and CRM automation from Hyderabad HQ.",
+  "stats": [
+    {
+      "v": "SaaS + RE",
+      "l": "NCR & State Focus"
+    },
+    {
+      "v": "HubSpot",
+      "l": "n8n & CRM Sync"
+    },
+    {
+      "v": "HRERA",
+      "l": "Compliant Property UX"
+    }
+  ],
+  "badges": [
+    "Gurugram B2B SaaS Web",
+    "HRERA Builder Funnels",
+    "Panchkula & Karnal Clinics",
+    "Technical SEO & GEO"
+  ],
+  "primaryCtaLabel": "Request Haryana Scope →",
+  "defaultGoal": "AI, WhatsApp & CRM Automation",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Economic Footprint",
+      "heading": "Understanding Haryana Commercial Hubs",
+      "paragraphs": [
+        "Digital discovery throughout Haryana revolves around Gurugram (Cyber City, Golf Course Extension, Sohna Road, Udyog Vihar), Faridabad commercial and medical belt, Panchkula Tricity corridor, Karnal-Panipat education and hospitality strip, and Sonipat university cluster.",
+        "Modernizing legacy sites across Golf Course Extension immediately separates credible operators from generic directory profiles."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Sector Leaks",
+      "heading": "Where Haryana Sectors Leak Enquiries",
+      "paragraphs": [
+        "Our Haryana vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "B2B SaaS, EdTech & Venture-Backed Platforms: Gurugram software teams pitching US and European buyers need crisp React/Next.js product showcases, interactive comparison hubs, and HubSpot/Calendly pipeline routing.",
+        "Luxury Residential & Commercial Real Estate: Golf Course Extension and Dwarka Expressway launches face extreme CPC competition. Pre-qualified HRERA microsites and organic corridor SEO lower acquisition cost per site visit.",
+        "Tertiary Hospitals, Fertility & Dental Centers: Panchkula, Faridabad, and Gurugram clinics rely on credible doctor profiles, transparent treatment FAQs, and Google Map Pack prominence to attract self-pay patients.",
+        "Universities, Private Schools & Hospitality Venues: Sonipat and Gurugram campuses plus highway wedding resorts convert enquiries efficiently via fast landing pages and automated WhatsApp follow-ups."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Language & Performance",
+      "heading": "Bilingual Intent & Sub-Two-Second Loads",
+      "paragraphs": [
+        "Cyber City and Golf Course Road buyers operate in global enterprise English, whereas district commerce across Karnal, Rohtak, Hisar, and Faridabad pairs Hinglish Google search with instant Hindi/English WhatsApp follow-up.",
+        "High-CPC NCR auctions punish slow landing pages with inflated Quality Score costs. Achieving <1.4s LCP and message-matched ad-to-page copy directly improves paid search efficiency.",
+        "Prioritizing Gurugram B2B SaaS Web, HRERA Builder Funnels, Panchkula & Karnal Clinics, Technical SEO & GEO alongside clean Haryana, India structured data helps organizations around Gurugram (Cyber City convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Governance",
+      "heading": "Working Hours, Ownership & Retainer Clarity",
+      "paragraphs": [
+        "Full IST workday overlap (10:00–19:00 Mon–Sat) directly with our Kondapur, Hyderabad engineers — delivering NCR-caliber craft without Gurugram agency retainer overhead, starting at ₹25,000/month. We serve Haryana honestly from Kondapur, Hyderabad — publishing our real street address and zero synthetic pins.",
+        "Supported by SaaS platforms (Ansera AI, Learniz, Mailpro Solutions), PropTech architecture (NexHouz), and luxury event venue systems (R9 Convention). Every Haryana engagement applies battle-tested architecture refined across 43 audited live client websites and 192+ brand deployments."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Haryana Execution Blueprint",
+    "subtitle": "Operational fit across industries, search behaviors, and collaboration windows in Haryana.",
+    "columns": [
+      "Dimension",
+      "Local Pattern",
+      "Creativals Approach"
+    ],
+    "rows": [
+      [
+        "B2B SaaS, EdTech & Venture-Backed Platforms",
+        "Gurugram (Cyber City buyers",
+        "Gurugram B2B SaaS Web with GA4 tracking"
+      ],
+      [
+        "Luxury Residential & Commercial Real Estate",
+        "Golf Course Extension demand",
+        "HRERA Builder Funnels + schema clarity"
+      ],
+      [
+        "Tertiary Hospitals, Fertility & Dental Centers",
+        "Regional Haryana intent",
+        "Panchkula & Karnal Clinics eliminating aggregator fees"
+      ],
+      [
+        "Universities, Private Schools & Hospitality Venues",
+        "Growth-stage Haryana teams",
+        "Technical SEO & GEO with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Structured Rollout for Haryana",
+  "steps": [
+    {
+      "title": "Telemetry Setup · Haryana",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Gurugram (Cyber City while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Conversion Rebuild · B2B SaaS, EdTech & Venture-Backed Platforms",
+      "desc": "Ship sub-1.5s mobile pages and Gurugram B2B SaaS Web tailored to Haryana device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Local Visibility · Luxury Residential & Commercial Real Estate",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Haryana phrasing."
+    },
+    {
+      "title": "CRM Integration · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Haryana sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do teams in Haryana collaborate day-to-day with Kondapur HQ?",
+      "a": "Full IST workday overlap (10:00–19:00 Mon–Sat) directly with our Kondapur, Hyderabad engineers — delivering NCR-caliber craft without Gurugram agency retainer overhead, starting at ₹25,000/month. We serve Haryana honestly from Kondapur, Hyderabad — publishing our real street address and zero synthetic pins."
+    },
+    {
+      "q": "Which verticals in Haryana do you focus on versus decline?",
+      "a": "We concentrate strictly on verified Creativals sectors — such as B2B SaaS, EdTech & Venture-Backed Platforms, Luxury Residential & Commercial Real Estate, Tertiary Hospitals, Fertility & Dental Centers, and Universities, Private Schools & Hospitality Venues — and transparently decline unsupported categories."
+    },
+    {
+      "q": "Can Creativals manage web engineering, SEO, and CRM automation together for Haryana?",
+      "a": "Yes. One senior engineering, search, and automation pod ships Gurugram B2B SaaS Web, HRERA Builder Funnels, Panchkula & Karnal Clinics inside a unified GA4 and CRM pipeline for Haryana growth teams."
+    },
+    {
+      "q": "Do you promise fixed number-one rankings for Haryana keywords?",
+      "a": "No ethical agency promises artificial ranking guarantees controlled by third-party search algorithms. Instead, Haryana clients receive weekly execution logs, Core Web Vitals accountability, and measurable lead attribution."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/locations/gurugram",
+      "label": "Gurugram Metro Hub",
+      "tag": "Metro",
+      "note": "Cyber City SaaS & HRERA growth systems"
+    },
+    {
+      "to": "/locations/delhi-ncr",
+      "label": "Delhi NCR Metro Hub",
+      "tag": "Region",
+      "note": "Cross-border NCR demand & SEO"
+    },
+    {
+      "to": "/industries/saas-tech",
+      "label": "B2B SaaS Growth",
+      "tag": "Vertical",
+      "note": "Product marketing sites & BOFU GEO"
+    },
+    {
+      "to": "/services/technical-seo",
+      "label": "Technical SEO & CWV",
+      "tag": "Service",
+      "note": "Crawl architecture & speed engineering"
+    }
+  ]
+}

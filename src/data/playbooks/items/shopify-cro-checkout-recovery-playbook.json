@@ -1,0 +1,163 @@
+{
+  "slug": "shopify-cro-checkout-recovery-playbook",
+  "category": "Shopify CRO",
+  "metaTitle": "Shopify CRO & Checkout Recovery Playbook | Creativals",
+  "metaDesc": "Execution SOP for lifting Shopify store conversions: slide-out cart drawer logic, Liquid script pruning, UPI/COD verification, and WhatsApp recovery.",
+  "primaryKeyword": "shopify cro checkout recovery playbook",
+  "keywords": "shopify cro playbook, shopify checkout abandonment recovery, shopify liquid speed optimization",
+  "eyebrow": "Shopify Growth SOP",
+  "h1": "Shopify CRO & Checkout Recovery Playbook",
+  "h1Accent": "lifting store yield without bloated apps.",
+  "heroSub": "Our technical runbook for auditing Shopify theme Liquid bottlenecks, building high-converting slide-out carts, cutting COD RTO losses, and automating multi-channel checkout recovery.",
+  "stats": [
+    {
+      "v": "< 8 Apps",
+      "l": "Frontend Script Cap"
+    },
+    {
+      "v": "+15–30%",
+      "l": "Cart-to-Checkout Uplift"
+    },
+    {
+      "v": "30m + 4h",
+      "l": "WhatsApp Recovery Cadence"
+    },
+    {
+      "v": "COD OTP",
+      "l": "RTO Reduction Lever"
+    }
+  ],
+  "badges": [
+    "Shopify Liquid",
+    "Cart Drawer UX",
+    "RTO Control"
+  ],
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "pruning-app-script-bloat",
+      "eyebrow": "Speed & Liquid Hygiene",
+      "heading": "Stripping Abandoned App Injections From Theme.liquid",
+      "paragraphs": [
+        "Every Shopify store we audit after six months of DIY marketing carries ghost JavaScript tags left behind by uninstalled apps inside theme.liquid—spinning up unused network requests, slowing Add-to-Cart button responsiveness, and degrading mobile INP. Cleaning theme.liquid and replacing five $20/month visual apps (countdown bars, announcement tickers, basic upsell boxes, sticky ATC buttons) with 120 lines of native Online Store 2.0 Liquid immediately restores crisp mobile speed.",
+        "Measure section render overhead using Shopify’s Theme Inspector for Chrome so slow nested collection loops inside mega-menus or product grids are refactored into clean cached snippets."
+      ],
+      "bullets": [
+        "Move heavy review carousels and UGC galleries below the fold with native IntersectionObserver lazy loading.",
+        "Build your slide-out AJAX cart drawer natively in theme Liquid featuring a live free-shipping progress bar and 1-click complementary cross-sells.",
+        "Disable automatic currency-converter popups that hijack the viewport on first mobile paint."
+      ]
+    },
+    {
+      "id": "abandoned-checkout-and-rto-loop",
+      "eyebrow": "Checkout & Retention",
+      "heading": "Recovering Abandoned Checkouts and Filtering High-RTO COD Orders",
+      "paragraphs": [
+        "Standard abandoned-cart emails recover roughly 4%–8% of drop-offs because inbox promotions tabs bury alerts for hours. Triggering a helpful WhatsApp Cloud API checkout-recovery reminder 30 minutes after checkout abandonment—linking straight back to the pre-filled cart with a small prepaid UPI incentive—consistently recovers 2x to 3x more revenue.",
+        "For Indian Cash-on-Delivery orders, pair automated WhatsApp order-confirmation buttons (Confirm Order / Cancel / Convert to Prepaid ₹50 Off) immediately post-purchase so fake or impulsive COD orders get flagged before warehouse dispatch."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Recovering Abandoned High-Intent Carts With Measured Offer Discipline",
+      "paragraphs": [
+        "Aggressive instant coupon blasting trains loyal shoppers to abandon carts intentionally for predictable discounts. Sequence recovery carefully: send a helpful product-question reminder within 45 minutes via email or opt-in WhatsApp, share verified trust proof (shipping window, return simplicity, sizing guide) on touch two, and reserve small time-bound incentives exclusively for first-time shoppers showing high basket value and low historical discount usage."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Shopify CRO Execution Priorities",
+    "subtitle": "Ordered by speed of conversion impact and implementation safety.",
+    "columns": [
+      "Optimization Lever",
+      "Target Funnel Step",
+      "Native Liquid / Flow Implementation",
+      "KPI Watched"
+    ],
+    "rows": [
+      [
+        "Ghost Script & App Purge",
+        "All Pages (INP / LCP)",
+        "Audit theme.liquid & app embeds; replace cosmetic apps natively",
+        "Mobile TBT/INP & bounce rate"
+      ],
+      [
+        "Mobile Sticky ATC + Delivery ETA",
+        "Product Detail Page",
+        "Sticky bottom CTA showing live price, variant, & dispatch date",
+        "PDP → Add to Cart %"
+      ],
+      [
+        "Free-Shipping Slide Cart",
+        "Cart Drawer",
+        "AJAX threshold bar + 2 complementary low-friction add-ons",
+        "Average Order Value (AOV)"
+      ],
+      [
+        "WhatsApp Checkout + COD Flow",
+        "Checkout & Post-Order",
+        "Webhook on checkouts/create & orders/create via n8n/Klaviyo",
+        "Recovery rate & COD RTO %"
+      ]
+    ]
+  },
+  "checklistTitle": "Shopify CRO Sprint Steps",
+  "steps": [
+    {
+      "title": "Run Theme.liquid & App Embed Audit",
+      "desc": "Remove leftover uninstalled app snippets and cap active storefront scripts strictly to revenue-proven tools."
+    },
+    {
+      "title": "Instrument GA4 E-Commerce Events Cleanly",
+      "desc": "Verify view_item, add_to_cart, begin_checkout, and purchase fire once per step with accurate item_id and currency."
+    },
+    {
+      "title": "Test Mobile Cart & Coupon UX End-to-End",
+      "desc": "Verify discount code auto-apply links, UPI/card options, and variant edits on a real 390px phone screen."
+    },
+    {
+      "title": "Activate 30-Minute Checkout Recovery + COD Confirm",
+      "desc": "Connect checkout webhooks to WhatsApp and Klaviyo email drips with automated suppression once payment succeeds."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should we replace Shopify native checkout with a third-party magic checkout?",
+      "a": "For Indian D2C brands struggling with high COD RTO or slow address entry, vetted native checkout extensions like GoKwik or Razorpay Magic can lift prepaid share—test cleanly over 14 days against standard checkout."
+    },
+    {
+      "q": "How many upsells belong inside a Shopify slide-out cart?",
+      "a": "Show 1 or 2 genuinely relevant, low-priced add-ons (under 25% of main item price) with 1-click Add buttons; stuffing 6 carousel upsells slows the drawer and distracts checkout."
+    },
+    {
+      "q": "Will editing theme Liquid break future Shopify theme updates?",
+      "a": "Keeping customizations cleanly isolated inside dedicated section/snippet files and Git branches makes merging upstream theme updates straightforward."
+    },
+    {
+      "q": "Does Creativals manage ongoing Shopify CRO sprints?",
+      "a": "Yes. We combine Liquid theme engineering, speed tuning, GA4 funnel analysis, and WhatsApp/Klaviyo recovery workflows."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/shopify-development",
+      "tag": "Shopify",
+      "label": "Shopify Theme & Speed Engineering",
+      "note": "Clean Online Store 2.0 code built for mobile yield."
+    },
+    {
+      "to": "/services/conversion-optimization",
+      "tag": "CRO",
+      "label": "E-Commerce CRO Audits",
+      "note": "Systematically lift PDP, cart, and checkout completion."
+    },
+    {
+      "to": "/services/whatsapp-sms-marketing",
+      "tag": "Recovery",
+      "label": "WhatsApp Cart & COD Workflows",
+      "note": "Recover lost checkouts and cut RTO shipping losses."
+    }
+  ],
+  "route": "/playbooks/shopify-cro-checkout-recovery-playbook"
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "request-for-proposal-rfp-templates",
+  "route": "/request-for-proposal-rfp-templates",
+  "category": "Procurement & RFP Guide",
+  "primaryKeyword": "digital marketing rfp template",
+  "keywords": "request for proposal rfp templates, digital marketing rfp template, website development rfp checklist, seo agency rfp",
+  "metaTitle": "Digital Marketing & Web RFP Templates (2026) | Creativals",
+  "metaDesc": "Structured digital marketing, SEO & custom web development RFP templates: copy exact scope sections, evaluation scorecards, and IP ownership clauses.",
+  "eyebrow": "Agency Procurement Templates",
+  "h1": "Digital Marketing & Website Development RFP Templates for Clear Scoping",
+  "h1Accent": "Compare agency proposals apples-to-apples without hidden lock-ins.",
+  "heroSub": "Vague RFPs invite copy-pasted 40-page pitch decks and surprise change orders. Use these structured RFP sections across web engineering, SEO, and paid media to surface real technical competence fast.",
+  "lastmod": "2026-12-20",
+  "badges": [
+    "Web + SEO + Ads Templates",
+    "IP & Code Ownership Clauses",
+    "100-Point Scoring Matrix",
+    "Zero Jargon Procurement"
+  ],
+  "stats": [
+    { "value": "6 Parts", "label": "Complete RFP Structure" },
+    { "value": "100%", "label": "Day-1 Asset Ownership Clause" },
+    { "value": "10 Qs", "label": "Mandatory Technical Vetting" },
+    { "value": "30-Day", "label": "Sprint Milestone Accountability" }
+  ],
+  "sections": [
+    {
+      "id": "rfp-structure",
+      "eyebrow": "Template blueprint",
+      "heading": "The 6 Essential Sections Every Website and Marketing RFP Should Include",
+      "paragraphs": [
+        "Most corporate and SME procurement teams accidentally write RFPs backwards: they spend four pages describing company history and zero lines specifying technical constraints, CRM integration endpoints, or success telemetry. Agencies respond with inflated hours or generic boilerplate pricing.",
+        "Keep your RFP concise (3 to 5 pages maximum) and anchor it around concrete business bottlenecks, current tech stack limitations, mandatory deliverables, and clear ownership terms. Good agencies welcome specific constraints because it lets them quote accurately without padding buffers for unknown risks."
+      ],
+      "bullets": [
+        "Section 1 — Commercial Objectives & Target Markets: State primary revenue goals (qualified demos, D2C ROAS, local campus tours), geographic markets, and realistic budget range.",
+        "Section 2 — Current Stack & Known Bottlenecks: List CMS/framework (WordPress, Shopify, React), CRM (HubSpot, Zoho, Salesforce), analytics gaps, and current conversion rates.",
+        "Section 3 — Explicit Deliverable Scope: Separate one-time build sprints (UX, 301 migration map, schema, GA4 setup) from ongoing monthly optimization retainers.",
+        "Section 4 — IP, Code & Ad Account Ownership Clause: Require that all Git repositories, Figma source files, domains, GA4 properties, and ad accounts remain under client admin billing.",
+        "Section 5 — Security, Privacy & Migration SLA: Specify Core Web Vitals targets (<2.0s mobile LCP), 301 redirect parity, and GDPR/local compliance needs.",
+        "Section 6 — Evaluation Timeline & Shortlist Questions: Ask agencies to submit 2–3 verifiable live client URLs and name the actual lead engineer/strategist assigned."
+      ]
+    },
+    {
+      "id": "rfp-red-flags",
+      "eyebrow": "Vendor evaluation",
+      "heading": "Questions That Expose Subcontracting and Vanity Agencies Immediately",
+      "paragraphs": [
+        "Before awarding any website redesign or SEO retainer, add five pointed technical verification questions to your vendor questionnaire. Ask how the agency handles 301 redirect testing, whether they install bloated multi-purpose themes or write clean custom code, and how they prevent keyword cannibalization.",
+        "Equally revealing: verify their own client roster. Any reputable agency can share real live client websites, transparent headquarters details, and realistic timelines—never promising overnight #1 Google rankings or locking your domain inside proprietary hosting."
+      ],
+      "bullets": [
+        "Ask for Live Verifiable Client URLs: Inspect real mobile loading speed and footer/portfolio proof rather than static Dribbble mockups.",
+        "Require Named Delivery Leads: Confirm whether senior Hyderabad/internal staff execute the work or if tasks are farmed out to unvetted gig marketplaces.",
+        "Reject 12-Month Lock-In Clauses: Insist on clear 30-day sprint deliverables and reasonable 30-day cancellation terms after onboarding."
+      ]
+    }
+  ],
+  "table": {
+    "title": "100-Point Agency RFP Evaluation Scorecard",
+    "subtitle": "Score competing proposals objectively across technical depth, proof, ownership, and commercial fit.",
+    "columns": ["Evaluation Criteria", "Weight", "Strong Agency Answer", "Disqualifying Red Flag"],
+    "rows": [
+      ["Verifiable Live Client Proof", "25 pts", "3+ inspectable live URLs in similar stack/vertical", "Only anonymous PDFs or dead/broken links"],
+      ["Technical & SEO Architecture", "25 pts", "Explicit 301 map, CWV budget, schema & GA4 plan", "Vague 'we install Yoast and optimize keywords'"],
+      ["Ownership & Exit Terms", "20 pts", "Client owns GitHub, Figma, ad accounts & month-to-month option", "Proprietary CMS lock-in or 12-month penalty"],
+      ["Delivery Team Transparency", "15 pts", "Direct Slack/call access to senior builders & clear SLA", "Zero access past account sales rep"],
+      ["Commercial Scope Clarity", "15 pts", "Itemized milestones, exclusions & realistic timelines", "Suspiciously low fixed bid or '#1 ranking guarantee'"]
+    ]
+  },
+  "checklistTitle": "Quick Copy-Paste RFP Scope Checklist by Project Type",
+  "steps": [
+    {
+      "title": "Website Redesign RFP Must-Haves",
+      "desc": "Include total page count, CMS preference, CRM/WhatsApp integrations, 301 URL migration scope, and mobile Core Web Vitals targets."
+    },
+    {
+      "title": "SEO & AI Search (GEO) RFP Must-Haves",
+      "desc": "Define priority commercial geographies, technical engineering implementation scope, monthly content output, and GSC non-branded KPIs."
+    },
+    {
+      "title": "Paid Ads & Funnel RFP Must-Haves",
+      "desc": "State monthly media budget separate from management fee, landing page build inclusion, ad creative cadence, and offline CRM tracking."
+    },
+    {
+      "title": "Invite Creativals to Quote Against Your RFP",
+      "desc": "Send your draft brief via our Contact desk—we return an itemized scope, timeline, and honest fit assessment within 2 business hours."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should we include our target budget range inside a digital marketing or web RFP?",
+      "a": "Yes. Sharing an honest budget band prevents agencies from pitching an over-engineered $50,000 custom build when you need a focused $6,000 sprint—letting vendors propose the smartest architecture within your real constraints."
+    },
+    {
+      "q": "How many agencies should we invite to respond to an RFP?",
+      "a": "Three to five thoroughly vetted specialists is ideal. Inviting 15+ vendors dilutes attention and forces agencies to spend minimal effort per response."
+    },
+    {
+      "q": "Can Creativals respond to formal corporate and international RFPs?",
+      "a": "Yes. We regularly submit itemized technical proposals in INR, USD, GBP, CAD, and AED complete with verifiable client references, architecture diagrams, and clear IP ownership terms."
+    },
+    {
+      "q": "What is the biggest mistake in website RFP templates?",
+      "a": "Asking strictly for visual mockups without specifying Core Web Vitals targets, technical SEO migration rules, CRM lead routing, or post-launch maintenance ownership."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/compare/in-house-marketing-vs-agency", "tag": "Compare", "label": "In-House Team vs. Agency Pod", "note": "Evaluate full-time hire vs pod math" },
+    { "to": "/pricing", "tag": "Pricing", "label": "Transparent Engagement Tiers", "note": "Benchmark project & retainer scopes" },
+    { "to": "/clients", "tag": "Proof", "label": "Inspect 43 Verified Client Builds", "note": "Live domains across 7 countries" },
+    { "to": "/contact", "tag": "Submit Brief", "label": "Send Your RFP or Scope Brief", "note": "Reply within 2 business hours" }
+  ],
+  "defaultGoal": "Full-Service Growth Partner"
+}

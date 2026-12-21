@@ -1,0 +1,179 @@
+{
+  "slug": "time-to-first-byte-ttfb",
+  "route": "/glossary/time-to-first-byte-ttfb",
+  "category": "Core Web Vitals",
+  "tags": [
+    "Core Web Vitals",
+    "Server Latency",
+    "Glossary"
+  ],
+  "metaTitle": "Time to First Byte (TTFB) Explained | Creativals",
+  "metaDesc": "Clear Time to First Byte (TTFB) guide: Measures elapsed milliseconds from browser request initiation until the very first byte of HTML response retur",
+  "primaryKeyword": "time to first byte ttfb",
+  "keywords": "time to first byte ttfb, what is time to first byte (ttfb), time to first byte (ttfb) core web vitals",
+  "eyebrow": "Core Web Vitals Glossary",
+  "title": "Time to First Byte (TTFB)",
+  "h1": "Time to First Byte (TTFB)",
+  "h1Accent": "server latency guide.",
+  "heroSub": "Measures elapsed milliseconds from browser request initiation until the very first byte of HTML response returns from origin or edge CDN.",
+  "stats": [
+    {
+      "v": "Under 800ms",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Server Latency",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Core Web Vitals",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Core Web Vitals",
+    "Server Latency",
+    "Under 800ms"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Server Latency",
+      "heading": "Time to First Byte (TTFB): Operational Definition",
+      "paragraphs": [
+        "Measures elapsed milliseconds from browser request initiation until the very first byte of HTML response returns from origin or edge CDN. Every millisecond lost during TTFB directly delays FCP, LCP, and downstream script discovery for both humans and crawlers.",
+        "Practitioners treat Time to First Byte (TTFB) as an essential core web vitals control point affecting server latency. Real-user mobile metrics from CrUX determine pass/fail UX eligibility independently of fast office Wi-Fi tests on developer laptops."
+      ],
+      "bullets": [
+        "Time to First Byte (TTFB) Category: Core Web Vitals (Server Latency).",
+        "Time to First Byte (TTFB) Target: Under 800ms.",
+        "Optimal Signal: Good: ≤ 800ms."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Time to First Byte (TTFB)",
+      "paragraphs": [
+        "Engineering remediation focuses squarely on practical production changes: Serve prerendered static HTML snapshots directly from CDN edge PoPs, enable Brotli compression, eliminate redundant PHP database queries on cacheable pages, and tune Cache-Control s-maxage headers cleanly.",
+        "Most revenue leakage tied to Time to First Byte (TTFB) traces back to avoidable technical debt: Cold uncached dynamic CMS requests, overloaded shared hosting CPUs, multi-hop HTTP redirect chains, and missing CDN edge caching rules."
+      ],
+      "bullets": [
+        "Risk Signal (Needs Work: 800–1800ms): review implementation priorities.",
+        "Critical Signal (Poor: > 1800ms): pause scaling until fixed.",
+        "Primary Check: curl timing breakdown (time_starttransfer), WebPageTest multi-region probes, and CrUX field TTFB breakdowns."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Time to First Byte (TTFB) After Releases",
+      "paragraphs": [
+        "Verification relies strictly on objective telemetry: curl timing breakdown (time_starttransfer), WebPageTest multi-region probes, and CrUX field TTFB breakdowns.",
+        "Record exact Time to First Byte (TTFB) baseline values (Good: ≤ 800ms vs Needs Work: 800–1800ms vs Poor: > 1800ms) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in server latency outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Time to First Byte (TTFB)",
+      "paragraphs": [
+        "Real Audit Case: Cold uncached HTML snapshots served from origin PHP/Node took 1.1s across Indian cities; adding proper CDN edge caching headers plus Brotli compression reduced cached TTFB below 180ms.",
+        "Primary Owner: DevOps Engineer + Hosting Admin. Key Practical Trade-Off: Aggressive HTML edge caching (24h s-maxage) speeds TTFB dramatically yet demands reliable purge automation immediately following production deployments."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Core Web Vitals technical audits.",
+        "Accountable Role: DevOps Engineer + Hosting Admin.",
+        "Decision Rule: Aggressive HTML edge caching (24h s-maxage) speeds TTFB dramatically yet demands reliable purge automation immediately following production deployments."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Time to First Byte (TTFB) Reference Bands",
+    "subtitle": "Diagnostic tiers covering server latency performance inside core web vitals.",
+    "columns": [
+      "Tier",
+      "Time to First Byte (TTFB) State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Good: ≤ 800ms",
+        "Keep Time to First Byte (TTFB) monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Needs Work: 800–1800ms",
+        "Schedule targeted server latency tuning."
+      ],
+      [
+        "Red",
+        "Poor: > 1800ms",
+        "Remediate Time to First Byte (TTFB) root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Time to First Byte (TTFB) Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Time to First Byte (TTFB)",
+      "desc": "curl timing breakdown (time_starttransfer), WebPageTest multi-region probes, and CrUX field TTFB breakdowns."
+    },
+    {
+      "title": "Spot Time to First Byte (TTFB) Pitfalls",
+      "desc": "Cold uncached dynamic CMS requests, overloaded shared hosting CPUs, multi-hop HTTP redirect chains, and missing CDN edge caching rules."
+    },
+    {
+      "title": "Apply Time to First Byte (TTFB) Fix",
+      "desc": "Serve prerendered static HTML snapshots directly from CDN edge PoPs, enable Brotli compression, eliminate redundant PHP database queries on cacheable pages, and tune Cache-Control s-maxage headers cleanly."
+    },
+    {
+      "title": "Confirm Under 800ms",
+      "desc": "Verify \"Good: ≤ 800ms\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Time to First Byte (TTFB)?",
+      "a": "Aim for \"Good: ≤ 800ms\" (Under 800ms) and escalate investigations whenever readings approach \"Poor: > 1800ms\"."
+    },
+    {
+      "q": "Which mistake breaks Time to First Byte (TTFB) most frequently?",
+      "a": "Cold uncached dynamic CMS requests, overloaded shared hosting CPUs, multi-hop HTTP redirect chains, and missing CDN edge caching rules."
+    },
+    {
+      "q": "How should teams measure Time to First Byte (TTFB) reliably?",
+      "a": "curl timing breakdown (time_starttransfer), WebPageTest multi-region probes, and CrUX field TTFB breakdowns."
+    },
+    {
+      "q": "When should Core Web Vitals teams prioritize Time to First Byte (TTFB)?",
+      "a": "Prioritize Time to First Byte (TTFB) whenever diagnostics slip out of target (Under 800ms) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Core Web Vitals Lcp Inp Playbook so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Time to First Byte (TTFB) monitoring after launch?",
+      "a": "Assign clear review ownership across Hosting Server Ops and technical QA rather than leaving Time to First Byte (TTFB) unchecked post-launch. Primary Check: curl timing breakdown (time_starttransfer), WebPageTest multi-region probes, and CrUX field TTFB breakdowns. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/hosting-server-ops",
+      "tag": "Core Web Vitals",
+      "label": "Hosting Server Ops",
+      "note": "Engineering support covering Time to First Byte (TTFB)."
+    },
+    {
+      "to": "/playbooks/core-web-vitals-lcp-inp-playbook",
+      "tag": "Related",
+      "label": "Core Web Vitals Lcp Inp Playbook",
+      "note": "Companion guide or tool for Time to First Byte (TTFB)."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Core Web Vitals and SEO term."
+    }
+  ]
+}

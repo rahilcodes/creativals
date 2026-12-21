@@ -1,0 +1,162 @@
+{
+  "slug": "real-estate-whatsapp-site-visit-rig",
+  "category": "WhatsApp API",
+  "metaTitle": "Real Estate WhatsApp Site-Visit Automation Rig | Creativals",
+  "metaDesc": "Step-by-step SOP for qualifying real estate leads on WhatsApp: instant floorplan delivery, budget verification, site-visit slot booking, and CRM sync.",
+  "primaryKeyword": "real estate whatsapp site visit rig",
+  "keywords": "real estate whatsapp automation playbook, property site visit whatsapp bot, builder crm whatsapp sop",
+  "eyebrow": "Property Sales SOP",
+  "h1": "The Real Estate WhatsApp Site-Visit Closing Rig",
+  "h1Accent": "turning ad clicks into Saturday walkthroughs.",
+  "heroSub": "Stop burning telecaller hours on cold, unreachable property leads. Deploy an automated WhatsApp Cloud API rig that delivers floorplans instantly, filters buyer budgets, and books weekend site visits.",
+  "stats": [
+    {
+      "v": "< 10 sec",
+      "l": "Brochure & RERA Dispatch"
+    },
+    {
+      "v": "2x–3x",
+      "l": "Site-Visit Show Rate Lift"
+    },
+    {
+      "v": "100%",
+      "l": "Auto-Filtered Cold Calls"
+    },
+    {
+      "v": "Location Pin",
+      "l": "Automated Visit Reminder"
+    }
+  ],
+  "badges": [
+    "Real Estate Ops",
+    "WhatsApp API",
+    "Site-Visit Funnel"
+  ],
+  "defaultGoal": "AI, WhatsApp & CRM Automation",
+  "sections": [
+    {
+      "id": "stopping-telecaller-waste",
+      "eyebrow": "Qualification Rig",
+      "heading": "Letting WhatsApp Filter Tire-Kickers Before Sales Calls Begin",
+      "paragraphs": [
+        "Property developers running Google and Meta campaigns across villas, high-rise apartments, and open plots lose thousands of productive sales hours dialing numbers that ring unanswered or discovering callers thought a ₹2.5 Crore villa cost ₹45 Lakh. Meanwhile, serious buyers genuinely wanting floorplans and RERA specs lose patience waiting for a call back.",
+        "Our automated closing rig flips the workflow: the moment a buyer submits a Meta Lead Ad or website inquiry, n8n dispatches a clean WhatsApp greeting delivering the requested e-brochure PDF immediately alongside three clickable buttons confirming configuration interest (e.g., 3 BHK / 4 BHK / Plot), budget readiness, and preferred Saturday/Sunday site-visit timing."
+      ],
+      "bullets": [
+        "Prioritize live outbound telecalling exclusively toward prospects who open the brochure or tap qualification buttons on WhatsApp.",
+        "Include RERA registration numbers, clear starting price brackets, and exact micro-market landmarks right inside the opening message so mismatched buyers self-filter gracefully.",
+        "Route multi-project developer leads dynamically to the exact branch sales team based on project_id metadata."
+      ]
+    },
+    {
+      "id": "automated-visit-reminders",
+      "eyebrow": "Show-Rate Protection",
+      "heading": "Pin-Drop Confirmations That Cut Weekend Site-Visit No-Shows",
+      "paragraphs": [
+        "Booking a Saturday 11 AM site visit on Wednesday means nothing if the family forgets or cannot find the approach road on Saturday morning. Trigger automated Utility reminder templates 24 hours and 2 hours before the scheduled slot—embedding a native WhatsApp Google Maps location pin of the experience center and the assigned relationship manager’s direct phone number."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Qualifying Serious Homebuyers Without Slowing Down Instant Replies",
+      "paragraphs": [
+        "Property developers lose weekend site visits when inquiries wait hours for a broker callback. Trigger instant WhatsApp confirmation sharing the exact project brochure, RERA registration reference, location pin, and three quick reply buttons for configuration preference (2BHK, 3BHK, Villa), purchase timeline, and preferred visit slot. Qualified responses automatically populate CRM stages and alert the assigned corridor advisor immediately."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Real Estate WhatsApp Rig Sequence",
+    "subtitle": "Automated touchpoints from ad lead capture to sales lounge arrival.",
+    "columns": [
+      "Timing",
+      "Automated Action",
+      "CRM Update",
+      "Sales Outcome"
+    ],
+    "rows": [
+      [
+        "T + 10 sec",
+        "Send Brochure PDF + Config/Budget Quick Replies",
+        "Create Lead with UTM/Project tags",
+        "Instant buyer gratification + intent filter"
+      ],
+      [
+        "T + Reply",
+        "Prompt preferred visit day (Sat / Sun / Weekday)",
+        "Tag \"WhatsApp Qualified\" + alert RM",
+        "Prioritized callback queue for reps"
+      ],
+      [
+        "T - 24 hrs",
+        "Send Visit Confirmation + Experience Center Map Pin",
+        "Confirm Slot Status in CRM",
+        "Drastically cuts weekend no-shows"
+      ],
+      [
+        "Post-Visit",
+        "Send Floorplan Summary + Payment Schedule Link",
+        "Update Deal Stage + Trigger Offline CAPI",
+        "Trains Meta/Google ads on real visitors"
+      ]
+    ]
+  },
+  "checklistTitle": "Property Automation Rollout Steps",
+  "steps": [
+    {
+      "title": "Compress Brochure PDFs Under 5 MB",
+      "desc": "Ensure mobile buyers on cellular connections open floorplan PDFs inside WhatsApp instantaneously without 40 MB downloads."
+    },
+    {
+      "title": "Sync Meta & Google Lead Webhooks via n8n",
+      "desc": "Eliminate manual CSV downloads from Meta Ads Manager—ingest leads in real time with source attribution intact."
+    },
+    {
+      "title": "Send Offline Visit Events Back to Ad Accounts",
+      "desc": "Feed \"Site Visit Completed\" back into Google Ads and Meta CAPI so bidding algorithms hunt actual homebuyers."
+    },
+    {
+      "title": "Pause Automated Drips Upon RM Takeover",
+      "desc": "Let sales managers pause automated messages in one CRM click once personalized negotiation begins."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does WhatsApp automation work with Meta Instant Lead Forms directly?",
+      "a": "Yes. Using Meta Leadgen webhooks via n8n, prospects receive their WhatsApp brochure within 5 to 10 seconds of tapping Submit inside Instagram or Facebook."
+    },
+    {
+      "q": "Can we share high-resolution floorplans and sample flat videos inside the bot?",
+      "a": "Yes—Meta Cloud API supports crisp PDFs, JPEG floorplan cards, walkthrough video links, and native GPS site pins cleanly."
+    },
+    {
+      "q": "How do we prevent bots from messaging existing active buyers?",
+      "a": "Our n8n dedup step queries your CRM by E.164 phone first and bypasses cold intro flows if an active Relationship Manager deal is already open."
+    },
+    {
+      "q": "Does Creativals build property microsites alongside the WhatsApp rig?",
+      "a": "Yes. We deliver fast RERA-ready project landing pages, paid search/social campaigns, and full WhatsApp + CRM automation together."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/industries/real-estate",
+      "tag": "Real Estate",
+      "label": "Real Estate Growth Systems",
+      "note": "Property microsites, search intent, and site-visit automation."
+    },
+    {
+      "to": "/services/whatsapp-sms-marketing",
+      "tag": "WhatsApp API",
+      "label": "WhatsApp Closing Systems",
+      "note": "Instant brochure delivery and appointment reminders."
+    },
+    {
+      "to": "/services/workflow-automations",
+      "tag": "n8n Ops",
+      "label": "n8n Lead Routing",
+      "note": "Real-time Meta/Google lead ingestion into Zoho & HubSpot."
+    }
+  ],
+  "route": "/playbooks/real-estate-whatsapp-site-visit-rig"
+}

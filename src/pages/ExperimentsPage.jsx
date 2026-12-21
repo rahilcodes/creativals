@@ -1,8 +1,7 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
+import { Reveal, SecNum, waLink , mono } from '../components/ui/primitives';
 
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
 
 const WA_MSG = 'Hi! I want to run a conversion experiment on my landing pages.';
 
@@ -16,11 +15,10 @@ const ExperimentsPage = () => {
   return (
     <>
       {/* 1. HERO — indigo */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              <span className="cx-dot" />
               Live · The Innovation Hub
             </div>
           </Reveal>
@@ -52,7 +50,7 @@ const ExperimentsPage = () => {
             <Reveal delay={60}>
               <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
                 Hypothesis. Test.<br />
-                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Verdict.</span>
+                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Verdict.</span>
               </h2>
             </Reveal>
           </div>
@@ -60,9 +58,9 @@ const ExperimentsPage = () => {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 26, maxWidth: 900 }}>
             {/* Experiment 01 — completed */}
             <Reveal>
-              <div className="cx-card tilt-l" style={{ boxSizing: 'border-box' }}>
+              <div className="cx-card" style={{ boxSizing: 'border-box' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap', marginBottom: 22 }}>
-                  <span style={{ fontWeight: 900, fontSize: 44, fontStretch: '120%', lineHeight: 1, color: '#4F46E5' }}>01</span>
+                  <span style={{ fontWeight: 900, fontSize: 44, fontStretch: '120%', lineHeight: 1, color: 'var(--indigo)' }}>01</span>
                   <span className="cx-tag cx-tag-ink">Completed</span>
                   <span style={mono({ fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', color: 'rgba(23,21,26,.55)' })}>March 2026</span>
                 </div>
@@ -72,7 +70,7 @@ const ExperimentsPage = () => {
                   10-minute long-form VSLs for high-ticket B2B Enterprise offers.
                 </p>
                 <div style={{ background: '#FFF8E0', border: '2px solid #17151A', borderRadius: 14, padding: '22px 26px', maxWidth: 680 }}>
-                  <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 10 })}>The Result</div>
+                  <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 10 })}>The Result</div>
                   <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6 }}>
                     Hypothesis Invalidated. The 10-minute deep-dive VSL booked 3x more meetings than the 60-second
                     "punchy" version because high-ticket buyers required intense logical justification before talking to sales.
@@ -83,10 +81,10 @@ const ExperimentsPage = () => {
 
             {/* Experiment 02 — ongoing */}
             <Reveal delay={120}>
-              <div className="cx-card tilt-r" style={{ boxSizing: 'border-box' }}>
+              <div className="cx-card" style={{ boxSizing: 'border-box' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap', marginBottom: 22 }}>
-                  <span style={{ fontWeight: 900, fontSize: 44, fontStretch: '120%', lineHeight: 1, color: '#4F46E5' }}>02</span>
-                  <span style={mono({ fontSize: 10, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', display: 'inline-flex', alignItems: 'center', gap: 7 })}>
+                  <span style={{ fontWeight: 900, fontSize: 44, fontStretch: '120%', lineHeight: 1, color: 'var(--indigo)' }}>02</span>
+                  <span style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', display: 'inline-flex', alignItems: 'center', gap: 7 })}>
                     <span className="cx-dot" style={{ background: '#3DDC84' }} />
                     Ongoing
                   </span>
@@ -105,7 +103,7 @@ const ExperimentsPage = () => {
       </section>
 
       {/* 3. LIVE COUNT — ink */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="02" label="Currently in the lab" dark /></Reveal>
           <div className="cx-grid2" style={{ alignItems: 'end' }}>
@@ -126,11 +124,10 @@ const ExperimentsPage = () => {
       </section>
 
       {/* 4. FINAL CTA — indigo */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, marginBottom: 26 })}>
-              <span className="cx-dot" />
               Your hypothesis next
             </div>
           </Reveal>

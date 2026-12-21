@@ -3,7 +3,15 @@ import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import industries from '../data/industries';
 import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import { FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
 import { faqSchema } from '../config/schema';
+import { PROOF_FACTS } from '../config/organization';
+
+const INDUSTRY_BUILDS = [
+  { slug: 'ansera', casePath: '/clients/ansera', client: 'Ansera AI (SaaS)', domain: 'ansera.ai', country: 'USA', industry: 'B2B SaaS & Tech', summary: 'AI Answer Engine web presence engineered for conversion & product clarity.', desktopImg: '/work/ansera-desktop.webp', mobileImg: '/work/ansera-mobile.webp', creditVerified: false },
+  { slug: 'cmr-group-institutions', casePath: '/case-studies/cmr-group-institutions', client: 'CMR Group (Education)', domain: 'cmrgroup.edu.in', country: 'India', industry: 'Multi-Campus Education', summary: 'Multi-campus institutional web ecosystem engineered for admissions scale.', desktopImg: '/work/cmr-group-desktop.webp', mobileImg: '/work/cmr-group-mobile.webp', creditVerified: true },
+  { slug: 'dr-keertis-dental', casePath: '/clients/dr-keertis-dental', client: "Dr. Keerti's Dental", domain: 'drkeertisdental.com', country: 'India', industry: 'Healthcare & Clinics', summary: 'Specialty clinical booking experience paired with local Maps visibility.', desktopImg: '/work/dr-keertis-dental-desktop.webp', mobileImg: '/work/dr-keertis-dental-mobile.webp', creditVerified: false },
+];
 
 const INDUSTRY_PILLARS = [
   {
@@ -54,12 +62,11 @@ const IndustriesPage = () => {
   return (
     <div>
       {/* ── 01 · HERO (indigo) ─────────────────────────────────── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 140, paddingBottom: 96 }}>
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 34 })}>
-              <span className="cx-dot" />
-              {`${industries.length} industries · 160+ brands grown`}
+              {`${industries.length} industries · ${PROOF_FACTS.brandsServed} brands served since ${PROOF_FACTS.foundingYear}`}
             </div>
           </Reveal>
           <Reveal delay={60}>
@@ -84,7 +91,7 @@ const IndustriesPage = () => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
               Battle-tested systems.<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Built for your market.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Built for your market.</span>
             </h2>
           </Reveal>
           <Reveal delay={140}>
@@ -114,6 +121,13 @@ const IndustriesPage = () => {
                 </Link>
               </Reveal>
             ))}
+          </div>
+
+          <div style={{ marginTop: 52 }}>
+            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: 'var(--indigo)', textTransform: 'uppercase', marginBottom: 16 })}>
+              PRODUCTION WEBSITES SHIPPED ACROSS VERTICALS
+            </div>
+            <FeaturedProjectGrid items={INDUSTRY_BUILDS} columns={3} />
           </div>
         </div>
       </section>
@@ -182,10 +196,17 @@ const IndustriesPage = () => {
               </div>
             ))}
           </div>
+
+          <div style={{ marginTop: 52 }}>
+            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: 'var(--indigo)', textTransform: 'uppercase', marginBottom: 16 })}>
+              PRODUCTION WEBSITES SHIPPED ACROSS VERTICALS
+            </div>
+            <FeaturedProjectGrid items={INDUSTRY_BUILDS} columns={3} />
+          </div>
         </div>
       </section>
 
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="03" label="Not listed?" dark /></Reveal>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 40, flexWrap: 'wrap' }}>

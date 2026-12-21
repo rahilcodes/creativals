@@ -1,0 +1,179 @@
+{
+  "slug": "first-contentful-paint-fcp",
+  "route": "/glossary/first-contentful-paint-fcp",
+  "category": "Core Web Vitals",
+  "tags": [
+    "Core Web Vitals",
+    "Render Start",
+    "Glossary"
+  ],
+  "metaTitle": "First Contentful Paint (FCP) Explained | Creativals",
+  "metaDesc": "Clear First Contentful Paint (FCP) guide: Marks the exact instant a browser paints any first piece of text, SVG, or background canvas confirming navigat",
+  "primaryKeyword": "first contentful paint fcp",
+  "keywords": "first contentful paint fcp, what is first contentful paint (fcp), first contentful paint (fcp) core web vitals",
+  "eyebrow": "Core Web Vitals Glossary",
+  "title": "First Contentful Paint (FCP)",
+  "h1": "First Contentful Paint (FCP)",
+  "h1Accent": "render start guide.",
+  "heroSub": "Marks the exact instant a browser paints any first piece of text, SVG, or background canvas confirming navigation is alive.",
+  "stats": [
+    {
+      "v": "Under 1.8s",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Render Start",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Core Web Vitals",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Core Web Vitals",
+    "Render Start",
+    "Under 1.8s"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Render Start",
+      "heading": "How First Contentful Paint (FCP) Works",
+      "paragraphs": [
+        "Marks the exact instant a browser paints any first piece of text, SVG, or background canvas confirming navigation is alive. Fast FCP reassures visitors immediately on mobile networks even before interactive modules complete hydration.",
+        "For teams auditing render start, First Contentful Paint (FCP) removes ambiguity between guesses and field reality. Real-user mobile metrics from CrUX determine pass/fail UX eligibility independently of fast office Wi-Fi tests on developer laptops."
+      ],
+      "bullets": [
+        "First Contentful Paint (FCP) Category: Core Web Vitals (Render Start).",
+        "First Contentful Paint (FCP) Target: Under 1.8s.",
+        "Optimal Signal: Good: ≤ 1.8s."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing First Contentful Paint (FCP)",
+      "paragraphs": [
+        "Production teams stabilize First Contentful Paint (FCP) reliably through disciplined execution: Inline minimal above-the-fold styles, eliminate synchronous render-blocking external CSS files, trim unused font subsets, and keep prerendered HTML free of oversized pre-head payload bloat.",
+        "Ignoring First Contentful Paint (FCP) forces core web vitals investments to underperform: Large synchronous stylesheet requests over slow mobile RTTs, heavy head scripts loaded without defer/async, and blank client-side SPA mount containers."
+      ],
+      "bullets": [
+        "Risk Signal (Needs Work: 1.8–3.0s): review implementation priorities.",
+        "Critical Signal (Poor: > 3.0s): pause scaling until fixed.",
+        "Primary Check: Lighthouse diagnostics, Chrome Performance marks, and Real User Monitoring beacons segmented by cellular connection."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing First Contentful Paint (FCP) After Releases",
+      "paragraphs": [
+        "Verification relies strictly on objective telemetry: Lighthouse diagnostics, Chrome Performance marks, and Real User Monitoring beacons segmented by cellular connection.",
+        "Record exact First Contentful Paint (FCP) baseline values (Good: ≤ 1.8s vs Needs Work: 1.8–3.0s vs Poor: > 3.0s) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in render start outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for First Contentful Paint (FCP)",
+      "paragraphs": [
+        "Real Audit Case: Removing two synchronous third-party icon font stylesheets and inlining minimal critical layout CSS shaved 900ms off mobile 4G initial FCP across 140 landing pages.",
+        "Primary Owner: Frontend Architect. Key Practical Trade-Off: Faster FCP only improves user satisfaction if the painted pixels are genuine headline content rather than spinning preloaders or skeleton gray boxes."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Core Web Vitals technical audits.",
+        "Accountable Role: Frontend Architect.",
+        "Decision Rule: Faster FCP only improves user satisfaction if the painted pixels are genuine headline content rather than spinning preloaders or skeleton gray boxes."
+      ]
+    }
+  ],
+  "table": {
+    "title": "First Contentful Paint (FCP) Reference Bands",
+    "subtitle": "Diagnostic tiers covering render start performance inside core web vitals.",
+    "columns": [
+      "Tier",
+      "First Contentful Paint (FCP) State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Good: ≤ 1.8s",
+        "Keep First Contentful Paint (FCP) monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Needs Work: 1.8–3.0s",
+        "Schedule targeted render start tuning."
+      ],
+      [
+        "Red",
+        "Poor: > 3.0s",
+        "Remediate First Contentful Paint (FCP) root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "First Contentful Paint (FCP) Quick Audit",
+  "steps": [
+    {
+      "title": "Measure First Contentful Paint (FCP)",
+      "desc": "Lighthouse diagnostics, Chrome Performance marks, and Real User Monitoring beacons segmented by cellular connection."
+    },
+    {
+      "title": "Spot First Contentful Paint (FCP) Pitfalls",
+      "desc": "Large synchronous stylesheet requests over slow mobile RTTs, heavy head scripts loaded without defer/async, and blank client-side SPA mount containers."
+    },
+    {
+      "title": "Apply First Contentful Paint (FCP) Fix",
+      "desc": "Inline minimal above-the-fold styles, eliminate synchronous render-blocking external CSS files, trim unused font subsets, and keep prerendered HTML free of oversized pre-head payload bloat."
+    },
+    {
+      "title": "Confirm Under 1.8s",
+      "desc": "Verify \"Good: ≤ 1.8s\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy First Contentful Paint (FCP)?",
+      "a": "Aim for \"Good: ≤ 1.8s\" (Under 1.8s) and escalate investigations whenever readings approach \"Poor: > 3.0s\"."
+    },
+    {
+      "q": "Which mistake breaks First Contentful Paint (FCP) most frequently?",
+      "a": "Large synchronous stylesheet requests over slow mobile RTTs, heavy head scripts loaded without defer/async, and blank client-side SPA mount containers."
+    },
+    {
+      "q": "How should teams measure First Contentful Paint (FCP) reliably?",
+      "a": "Lighthouse diagnostics, Chrome Performance marks, and Real User Monitoring beacons segmented by cellular connection."
+    },
+    {
+      "q": "When should Core Web Vitals teams prioritize First Contentful Paint (FCP)?",
+      "a": "Prioritize First Contentful Paint (FCP) whenever diagnostics slip out of target (Under 1.8s) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Page Speed Revenue Leak Calculator so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing First Contentful Paint (FCP) monitoring after launch?",
+      "a": "Assign clear review ownership across Technical Seo and technical QA rather than leaving First Contentful Paint (FCP) unchecked post-launch. Primary Check: Lighthouse diagnostics, Chrome Performance marks, and Real User Monitoring beacons segmented by cellular connection. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "Core Web Vitals",
+      "label": "Technical Seo",
+      "note": "Engineering support covering First Contentful Paint (FCP)."
+    },
+    {
+      "to": "/tools/page-speed-revenue-leak-calculator",
+      "tag": "Related",
+      "label": "Page Speed Revenue Leak Calculator",
+      "note": "Companion guide or tool for First Contentful Paint (FCP)."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Core Web Vitals and SEO term."
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { faqSchema } from '../config/schema';
 import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import { PROOF_FACTS } from '../config/organization';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
 
 const RIAN_GUIDES = [
@@ -71,10 +72,10 @@ const TECH_PILLARS = [
 ];
 
 const IMPACT_METRICS = [
-  { value: '100+', label: 'Live Websites Audited' },
+  { value: `${PROOF_FACTS.verifiedClientProfiles}+`, label: 'Verified Client Profiles' },
   { value: 'React/WP', label: 'Full-Stack Delivery' },
   { value: 'Sub-2s', label: 'LCP Speed Standard' },
-  { value: '0%', label: 'Cookie-Cutter Templates' },
+  { value: '100%', label: 'Day-1 Code Ownership' },
 ];
 
 const TECH_LAWS = [
@@ -125,11 +126,10 @@ const RianProfilePage = () => {
   return (
     <div>
       {/* ── HERO SECTION ── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
           <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              <span className="cx-dot" />
               Inside Creativals · Executive Profile · @rian
             </div>
           </Reveal>
@@ -178,7 +178,7 @@ const RianProfilePage = () => {
             {/* Profile Avatar Card */}
             <Reveal delay={120}>
               <div
-                className="cx-card tilt-r"
+                className="cx-card"
                 style={{
                   padding: 24,
                   background: '#17151A',
@@ -224,7 +224,7 @@ const RianProfilePage = () => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 28 }}>
               Engineering execution.<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Eliminating friction.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Eliminating friction.</span>
             </h2>
           </Reveal>
 
@@ -244,8 +244,8 @@ const RianProfilePage = () => {
             </Reveal>
 
             <Reveal delay={180}>
-              <div className="cx-card tilt-l" style={{ boxSizing: 'border-box' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 20 })}>
+              <div className="cx-card" style={{ boxSizing: 'border-box' }}>
+                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 20 })}>
                   Key Leadership Focus
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
@@ -279,7 +279,7 @@ const RianProfilePage = () => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 40 }}>
               Systems Rian builds for<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Creativals & global brands.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Creativals & global brands.</span>
             </h2>
           </Reveal>
 
@@ -287,7 +287,7 @@ const RianProfilePage = () => {
             {TECH_PILLARS.map((p, idx) => (
               <Reveal key={p.num} delay={idx * 80}>
                 <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box', padding: 28 }}>
-                  <div style={{ fontWeight: 900, fontSize: 32, color: '#4F46E5', marginBottom: 12 }}>{p.num}</div>
+                  <div style={{ fontWeight: 900, fontSize: 32, color: 'var(--indigo)', marginBottom: 12 }}>{p.num}</div>
                   <div style={{ fontWeight: 800, fontSize: 20, marginBottom: 10 }}>{p.title}</div>
                   <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.75)' }}>{p.desc}</p>
                 </div>
@@ -298,7 +298,7 @@ const RianProfilePage = () => {
       </section>
 
       {/* ── SECTION 3 — METRICS & LAWS (DARK) ── */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="03" label="Performance & Laws" yellow /></Reveal>
 
@@ -352,11 +352,10 @@ const RianProfilePage = () => {
       />
 
       {/* ── SECTION 5 — CONTACT / CTA ── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 24 })}>
-              <span className="cx-dot" />
               Connect with Rian
             </div>
           </Reveal>

@@ -1,0 +1,422 @@
+[
+  {
+    "slug": "crm-automation-for-real-estate",
+    "route": "/solutions/crm-automation-for-real-estate",
+    "title": "CRM Automation for Real Estate",
+    "h1": "CRM Automation for Real Estate",
+    "eyebrow": "Property RevOps & Routing",
+    "heroSub": "Unify Meta Lead Ads, Google Search GCLIDs, 99acres/portal inquiries, WhatsApp chats, and round-robin closer assignment into one leak-proof CRM pipeline with automated SLA escalation.",
+    "category": "Real Estate",
+    "tags": [
+      "CRM Automation",
+      "Real Estate"
+    ],
+    "primaryKeyword": "crm automation for real estate"
+  },
+  {
+    "slug": "cro-for-healthcare",
+    "route": "/solutions/cro-for-healthcare",
+    "title": "CRO for Healthcare & Clinics",
+    "h1": "Conversion Optimization for Healthcare",
+    "eyebrow": "Patient Funnel Optimization",
+    "heroSub": "Stop pouring more paid clicks into leaky hospital appointment pages—audit mobile drop-offs, simplify multi-step booking forms, surface clinician trust above the fold, and lift confirmed patient bookings.",
+    "category": "Healthcare & Clinics",
+    "tags": [
+      "Conversion (CRO)",
+      "Healthcare & Clinics"
+    ],
+    "primaryKeyword": "conversion rate optimization for healthcare"
+  },
+  {
+    "slug": "custom-websites-for-healthcare",
+    "route": "/solutions/custom-websites-for-healthcare",
+    "title": "Custom Websites for Healthcare & Clinics",
+    "h1": "Custom Websites for Healthcare",
+    "eyebrow": "Clinical Web Engineering",
+    "heroSub": "Move past sterile, slow hospital themes with custom-engineered web platforms integrating specialist directories, transparent package comparisons, multi-branch routing, and privacy-first appointment UX.",
+    "category": "Healthcare & Clinics",
+    "tags": [
+      "Custom Websites",
+      "Healthcare & Clinics"
+    ],
+    "primaryKeyword": "custom website development for healthcare"
+  },
+  {
+    "slug": "custom-websites-for-interior-design",
+    "route": "/solutions/custom-websites-for-interior-design",
+    "title": "Custom Websites for Interior Design",
+    "h1": "Custom Websites for Interior Design",
+    "eyebrow": "Editorial Studio Engineering",
+    "heroSub": "Showcase architectural portfolios with crisp typography, interactive interior cost calculators, dedicated paid landing variants, and lightning-fast WebP galleries that never stall on mobile.",
+    "category": "Interior Design",
+    "tags": [
+      "Custom Websites",
+      "Interior Design"
+    ],
+    "primaryKeyword": "custom website for interior design studio"
+  },
+  {
+    "slug": "custom-websites-for-real-estate",
+    "route": "/solutions/custom-websites-for-real-estate",
+    "title": "Custom Websites for Real Estate",
+    "h1": "Custom Websites for Real Estate",
+    "eyebrow": "PropTech & Developer Engineering",
+    "heroSub": "Move beyond sluggish WordPress brochure themes—ship Next.js multi-corridor portals, MLS search experiences, interactive floorplan selectors, and zero-spam consultation funnels.",
+    "category": "Real Estate",
+    "tags": [
+      "Custom Websites",
+      "Real Estate"
+    ],
+    "primaryKeyword": "custom website development for real estate"
+  },
+  {
+    "slug": "custom-websites-for-schools-colleges",
+    "route": "/solutions/custom-websites-for-schools-colleges",
+    "title": "Custom Websites for Schools & Colleges",
+    "h1": "Custom Websites for Schools & Colleges",
+    "eyebrow": "Institutional Web Engineering",
+    "heroSub": "Replace sluggish, vulnerable theme templates with custom-engineered institutional platforms handling results-day traffic surges, multi-campus routing, and role-based EdTech product demos.",
+    "category": "Schools & Colleges",
+    "tags": [
+      "Custom Websites",
+      "Schools & Colleges"
+    ],
+    "primaryKeyword": "custom website development for schools and colleges"
+  },
+  {
+    "slug": "google-ads-for-coworking",
+    "route": "/solutions/google-ads-for-coworking",
+    "title": "Google Ads for Coworking Spaces",
+    "h1": "Google Ads for Coworking Spaces",
+    "eyebrow": "Commercial Workspace PPC",
+    "heroSub": "Outbid workspace aggregator marketplaces on exact-intent commercial searches—capturing 5-to-50-seat teams, remote founders, and corporate project offices directly on your tour calendar.",
+    "category": "Coworking Spaces",
+    "tags": [
+      "Google Ads PPC",
+      "Coworking Spaces"
+    ],
+    "primaryKeyword": "google ads for coworking spaces"
+  },
+  {
+    "slug": "google-ads-for-dental",
+    "route": "/solutions/google-ads-for-dental",
+    "title": "Google Ads for Dental Clinics",
+    "h1": "Google Ads for Dental Clinics",
+    "eyebrow": "Patient PPC Acquisition",
+    "heroSub": "Stop paying high CPCs for students searching dental college courses or bargain hunters asking for ₹200 cleanings—focus paid search strictly on implants, aligners, crowns, and urgent local appointments.",
+    "category": "Dental Practices",
+    "tags": [
+      "Google Ads PPC",
+      "Dental Practices"
+    ],
+    "primaryKeyword": "google ads for dental clinics"
+  },
+  {
+    "slug": "google-ads-for-healthcare",
+    "route": "/solutions/google-ads-for-healthcare",
+    "title": "Google Ads for Healthcare & Clinics",
+    "h1": "Google Ads for Healthcare & Clinics",
+    "eyebrow": "Compliant Patient Acquisition",
+    "heroSub": "Navigate Google’s strict healthcare advertising policies without account suspensions—capturing urgent specialist, surgery, and diagnostic searches within exact hospital catchment zones.",
+    "category": "Healthcare & Clinics",
+    "tags": [
+      "Google Ads PPC",
+      "Healthcare & Clinics"
+    ],
+    "primaryKeyword": "google ads for healthcare clinics"
+  },
+  {
+    "slug": "google-ads-for-real-estate",
+    "route": "/solutions/google-ads-for-real-estate",
+    "title": "Google Ads for Real Estate",
+    "h1": "Google Ads for Real Estate",
+    "eyebrow": "High-Intent Property PPC",
+    "heroSub": "Stop burning Search budgets on rental hunters, job seekers, and low-ticket classified browsers—capture active homebuyers and NRI investors searching exact project corridors and ticket sizes.",
+    "category": "Real Estate",
+    "tags": [
+      "Google Ads PPC",
+      "Real Estate"
+    ],
+    "primaryKeyword": "google ads for real estate"
+  },
+  {
+    "slug": "google-ads-for-schools-colleges",
+    "route": "/solutions/google-ads-for-schools-colleges",
+    "title": "Google Ads for Schools & Colleges",
+    "h1": "Google Ads for Schools & Colleges",
+    "eyebrow": "Paid Admission Capture",
+    "heroSub": "Stop wasting seasonal admission budgets on broad coaching keywords, student job-seekers, and unverified aggregator clicks—capture active parents inside exact radius and stream targets.",
+    "category": "Schools & Colleges",
+    "tags": [
+      "Google Ads PPC",
+      "Schools & Colleges"
+    ],
+    "primaryKeyword": "google ads for schools and colleges"
+  },
+  {
+    "slug": "local-seo-for-coworking",
+    "route": "/solutions/local-seo-for-coworking",
+    "title": "Local SEO for Coworking Spaces",
+    "h1": "Local SEO for Coworking Spaces",
+    "eyebrow": "Workspace Map Pack Growth",
+    "heroSub": "Stop surrendering 10–15% desk commissions to third-party workspace brokers—capture startups, remote founders, and enterprise teams searching Google Maps for private cabins and day passes near metro hubs.",
+    "category": "Coworking Spaces",
+    "tags": [
+      "Local SEO & Maps",
+      "Coworking Spaces"
+    ],
+    "primaryKeyword": "local seo for coworking spaces"
+  },
+  {
+    "slug": "local-seo-for-dental",
+    "route": "/solutions/local-seo-for-dental",
+    "title": "Local SEO for Dental Clinics",
+    "h1": "Local SEO for Dental Clinics",
+    "eyebrow": "Dental Map Pack Capture",
+    "heroSub": "Over 75% of patients searching for a dentist check the top three Google Map Pack results first—we structure your clinic’s GBP profile, service categories, and neighbourhood citations to win those calls.",
+    "category": "Dental Practices",
+    "tags": [
+      "Local SEO & Maps",
+      "Dental Practices"
+    ],
+    "primaryKeyword": "local seo for dental clinics"
+  },
+  {
+    "slug": "local-seo-for-healthcare",
+    "route": "/solutions/local-seo-for-healthcare",
+    "title": "Local SEO for Healthcare & Clinics",
+    "h1": "Local SEO for Healthcare & Clinics",
+    "eyebrow": "Clinic Map Pack Dominance",
+    "heroSub": "Ensure patients searching urgent diagnostics, maternity visits, or specialist consultations within driving distance find accurate OPD hours, verified hospital pins, and direct reception numbers first.",
+    "category": "Healthcare & Clinics",
+    "tags": [
+      "Local SEO & Maps",
+      "Healthcare & Clinics"
+    ],
+    "primaryKeyword": "local seo for healthcare clinics"
+  },
+  {
+    "slug": "local-seo-for-interior-design",
+    "route": "/solutions/local-seo-for-interior-design",
+    "title": "Local SEO for Interior Design",
+    "h1": "Local SEO for Interior Design",
+    "eyebrow": "Studio Discovery & Map Pack",
+    "heroSub": "Outrank nationwide aggregator marketplaces like Livspace or HomeLane locally—capture villa and apartment homeowners searching Google Maps for verified design studios and experience centers nearby.",
+    "category": "Interior Design",
+    "tags": [
+      "Local SEO & Maps",
+      "Interior Design"
+    ],
+    "primaryKeyword": "local seo for interior designers"
+  },
+  {
+    "slug": "local-seo-for-real-estate",
+    "route": "/solutions/local-seo-for-real-estate",
+    "title": "Local SEO for Real Estate",
+    "h1": "Local SEO for Real Estate",
+    "eyebrow": "Showroom & Brokerage Maps",
+    "heroSub": "Ensure homebuyers driving toward weekend site visits or sellers searching local neighborhood realtors find your verified experience center pin, accurate showroom hours, and direct broker phone immediately.",
+    "category": "Real Estate",
+    "tags": [
+      "Local SEO & Maps",
+      "Real Estate"
+    ],
+    "primaryKeyword": "local seo for real estate"
+  },
+  {
+    "slug": "local-seo-for-schools-colleges",
+    "route": "/solutions/local-seo-for-schools-colleges",
+    "title": "Local SEO for Schools & Colleges",
+    "h1": "Local SEO for Schools & Colleges",
+    "eyebrow": "Campus Map Pack Visibility",
+    "heroSub": "Appear in the Google Map Pack when parents within daily bus-route distance search for CBSE schools, preschools, or coaching centers near their residential gated communities.",
+    "category": "Schools & Colleges",
+    "tags": [
+      "Local SEO & Maps",
+      "Schools & Colleges"
+    ],
+    "primaryKeyword": "local seo for schools and colleges"
+  },
+  {
+    "slug": "meta-ads-for-interior-design",
+    "route": "/solutions/meta-ads-for-interior-design",
+    "title": "Meta Ads for Interior Design",
+    "h1": "Meta Ads for Interior Design",
+    "eyebrow": "Visual Turnkey Lead Gen",
+    "heroSub": "Stop paying for \"how much for one wardrobe?\" tire-kickers—pair walk-through transformation reels with interactive interior price calculators and locality filters to fill your studio calendar.",
+    "category": "Interior Design",
+    "tags": [
+      "Meta Paid Social",
+      "Interior Design"
+    ],
+    "primaryKeyword": "meta ads for interior designers"
+  },
+  {
+    "slug": "meta-ads-for-real-estate",
+    "route": "/solutions/meta-ads-for-real-estate",
+    "title": "Meta Ads for Real Estate",
+    "h1": "Meta Ads for Real Estate",
+    "eyebrow": "Social Property Acquisition",
+    "heroSub": "Replace effortless one-tap junk Meta lead forms with higher-intent landing funnels, architectural reel hooks, WhatsApp budget qualification, and Conversion API feedback tied to site visits.",
+    "category": "Real Estate",
+    "tags": [
+      "Meta Paid Social",
+      "Real Estate"
+    ],
+    "primaryKeyword": "meta ads for real estate"
+  },
+  {
+    "slug": "seo-for-dental",
+    "route": "/solutions/seo-for-dental",
+    "title": "SEO for Dental Clinics",
+    "h1": "SEO for Dental Clinics",
+    "eyebrow": "Dental Search Authority",
+    "heroSub": "Move beyond generic \"dentist near me\" directory listings by ranking dedicated treatment pages for dental implants, aligners, root canals, and pediatric dentistry backed by verifiable doctor credentials.",
+    "category": "Dental Practices",
+    "tags": [
+      "SEO & Organic",
+      "Dental Practices"
+    ],
+    "primaryKeyword": "seo for dental clinics"
+  },
+  {
+    "slug": "seo-for-healthcare",
+    "route": "/solutions/seo-for-healthcare",
+    "title": "SEO for Healthcare & Clinics",
+    "h1": "SEO for Healthcare & Clinics",
+    "eyebrow": "Medical Search Authority",
+    "heroSub": "Outrank generic health directories for specialty consultations, surgical procedures, and diagnostic packages with medically reviewed pages authored around real physician credentials and clean schema.",
+    "category": "Healthcare & Clinics",
+    "tags": [
+      "SEO & Organic",
+      "Healthcare & Clinics"
+    ],
+    "primaryKeyword": "seo for healthcare clinics and hospitals"
+  },
+  {
+    "slug": "seo-for-real-estate",
+    "route": "/solutions/seo-for-real-estate",
+    "title": "SEO for Real Estate",
+    "h1": "SEO for Real Estate",
+    "eyebrow": "Property Search Authority",
+    "heroSub": "Stop renting buyer attention from classified marketplaces at rising per-lead fees—build corridor, configuration, and RERA-verified project authority across residential, villa, and commercial searches.",
+    "category": "Real Estate",
+    "tags": [
+      "SEO & Organic",
+      "Real Estate"
+    ],
+    "primaryKeyword": "seo for real estate developers and brokers"
+  },
+  {
+    "slug": "seo-for-schools-colleges",
+    "route": "/solutions/seo-for-schools-colleges",
+    "title": "SEO for Schools & Colleges",
+    "h1": "SEO for Schools & Colleges",
+    "eyebrow": "Education SEO Architecture",
+    "heroSub": "Capture parents and students researching curriculum tracks, fee transparency, placement audits, and campus credentials on Google before aggregator directories intercept your enquiries.",
+    "category": "Schools & Colleges",
+    "tags": [
+      "SEO & Organic",
+      "Schools & Colleges"
+    ],
+    "primaryKeyword": "seo for schools and colleges"
+  },
+  {
+    "slug": "whatsapp-automation-for-dental",
+    "route": "/solutions/whatsapp-automation-for-dental",
+    "title": "WhatsApp Automation for Dental Clinics",
+    "h1": "WhatsApp Automation for Dental Clinics",
+    "eyebrow": "Patient Recall & Booking Bot",
+    "heroSub": "Turn missed reception phone calls and evening ad clicks into confirmed dental slots, pre-visit X-ray instructions, and six-month hygiene recall bookings automatically.",
+    "category": "Dental Practices",
+    "tags": [
+      "WhatsApp API",
+      "Dental Practices"
+    ],
+    "primaryKeyword": "whatsapp automation for dental clinics"
+  },
+  {
+    "slug": "whatsapp-automation-for-healthcare",
+    "route": "/solutions/whatsapp-automation-for-healthcare",
+    "title": "WhatsApp Automation for Healthcare",
+    "h1": "WhatsApp Automation for Healthcare",
+    "eyebrow": "Automated Patient Concierge",
+    "heroSub": "Give patients instant specialty triage, OPD slot selection, clinic navigation pins, and automated checkup reminders via official Meta WhatsApp Business API—cutting front-desk phone bottlenecks cleanly.",
+    "category": "Healthcare & Clinics",
+    "tags": [
+      "WhatsApp API",
+      "Healthcare & Clinics"
+    ],
+    "primaryKeyword": "whatsapp automation for healthcare clinics"
+  },
+  {
+    "slug": "whatsapp-automation-for-real-estate",
+    "route": "/solutions/whatsapp-automation-for-real-estate",
+    "title": "WhatsApp Automation for Real Estate",
+    "h1": "WhatsApp Automation for Real Estate",
+    "eyebrow": "Automated Buyer Qualification",
+    "heroSub": "Stop sales executives from chasing cold ₹50L browsers on ₹2 Cr villa launches—automate instant brochure delivery, budget & corridor qualification, and weekend site-visit confirmations on official WhatsApp API.",
+    "category": "Real Estate",
+    "tags": [
+      "WhatsApp API",
+      "Real Estate"
+    ],
+    "primaryKeyword": "whatsapp automation for real estate"
+  },
+  {
+    "slug": "whatsapp-automation-for-schools-colleges",
+    "route": "/solutions/whatsapp-automation-for-schools-colleges",
+    "title": "WhatsApp Automation for Schools & Colleges",
+    "h1": "WhatsApp Automation for Schools & Colleges",
+    "eyebrow": "Conversational Admissions Desk",
+    "heroSub": "Stop losing evening and weekend parent leads to unanswered phone lines—deliver fee structures, book campus visits, and route qualified inquiries straight to admissions counselors via official WhatsApp API.",
+    "category": "Schools & Colleges",
+    "tags": [
+      "WhatsApp API",
+      "Schools & Colleges"
+    ],
+    "primaryKeyword": "whatsapp automation for schools and colleges"
+  },
+  {
+    "slug": "wordpress-for-coworking",
+    "route": "/solutions/wordpress-for-coworking",
+    "title": "WordPress for Coworking Spaces",
+    "h1": "WordPress for Coworking Spaces",
+    "eyebrow": "Workspace Web Platform",
+    "heroSub": "Showcase open-desk ergonomics, lockable private cabins, transparent seat pricing, and multi-location amenities on a fast, dark- or editorial-mode WordPress platform engineered for direct tours.",
+    "category": "Coworking Spaces",
+    "tags": [
+      "WordPress",
+      "Coworking Spaces"
+    ],
+    "primaryKeyword": "wordpress website for coworking space"
+  },
+  {
+    "slug": "wordpress-for-dental",
+    "route": "/solutions/wordpress-for-dental",
+    "title": "WordPress for Dental Clinics",
+    "h1": "WordPress for Dental Clinics",
+    "eyebrow": "Clinical WordPress Architecture",
+    "heroSub": "Upgrade outdated clinic templates to a clean, easily editable WordPress website showcasing doctor credentials, procedure explainers, hygiene standards, and frictionless WhatsApp or calendar booking.",
+    "category": "Dental Practices",
+    "tags": [
+      "WordPress",
+      "Dental Practices"
+    ],
+    "primaryKeyword": "wordpress website for dental clinic"
+  },
+  {
+    "slug": "wordpress-for-schools-colleges",
+    "route": "/solutions/wordpress-for-schools-colleges",
+    "title": "WordPress for Schools & Colleges",
+    "h1": "WordPress for Schools & Colleges",
+    "eyebrow": "Managed Campus Publishing",
+    "heroSub": "Empower admissions teams and academic coordinators to publish exam circulars, campus events, and faculty updates effortlessly on hardened, Core Web Vitals–tuned WordPress architecture.",
+    "category": "Schools & Colleges",
+    "tags": [
+      "WordPress",
+      "Schools & Colleges"
+    ],
+    "primaryKeyword": "wordpress development for schools and colleges"
+  }
+]

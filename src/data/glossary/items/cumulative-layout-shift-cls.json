@@ -1,0 +1,179 @@
+{
+  "slug": "cumulative-layout-shift-cls",
+  "route": "/glossary/cumulative-layout-shift-cls",
+  "category": "Core Web Vitals",
+  "tags": [
+    "Core Web Vitals",
+    "Visual Stability",
+    "Glossary"
+  ],
+  "metaTitle": "Cumulative Layout Shift (CLS) Explained | Creativals",
+  "metaDesc": "Clear Cumulative Layout Shift (CLS) guide: Quantifies unexpected visual movement of visible content as fonts, images, embeds, or injected UI banners fini",
+  "primaryKeyword": "cumulative layout shift cls",
+  "keywords": "cumulative layout shift cls, what is cumulative layout shift (cls), cumulative layout shift (cls) core web vitals",
+  "eyebrow": "Core Web Vitals Glossary",
+  "title": "Cumulative Layout Shift (CLS)",
+  "h1": "Cumulative Layout Shift (CLS)",
+  "h1Accent": "visual stability guide.",
+  "heroSub": "Quantifies unexpected visual movement of visible content as fonts, images, embeds, or injected UI banners finish loading.",
+  "stats": [
+    {
+      "v": "Under 0.1",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Visual Stability",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Core Web Vitals",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Core Web Vitals",
+    "Visual Stability",
+    "Under 0.1"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Visual Stability",
+      "heading": "Cumulative Layout Shift (CLS): Operational Definition",
+      "paragraphs": [
+        "Quantifies unexpected visual movement of visible content as fonts, images, embeds, or injected UI banners finish loading. User-initiated layout expansions occurring within 500ms of an explicit tap are excluded from unexpected CLS scoring.",
+        "Practitioners treat Cumulative Layout Shift (CLS) as an essential core web vitals control point affecting visual stability. Real-user mobile metrics from CrUX determine pass/fail UX eligibility independently of fast office Wi-Fi tests on developer laptops."
+      ],
+      "bullets": [
+        "Cumulative Layout Shift (CLS) Category: Core Web Vitals (Visual Stability).",
+        "Cumulative Layout Shift (CLS) Target: Under 0.1.",
+        "Optimal Signal: Good: ≤ 0.10."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Cumulative Layout Shift (CLS)",
+      "paragraphs": [
+        "Engineering remediation focuses squarely on practical production changes: Reserve explicit width/height or aspect-ratio CSS rules on all images and iframes, preload matched fallback font metrics using size-adjust, and give sticky bars or TOC slots fixed minimum heights.",
+        "When audits uncover weak Cumulative Layout Shift (CLS) signals, the root cause usually stems from: Unstyled images missing intrinsic dimensions, late-loading cookie or promo banners pushing main hero text downward, and web font swaps resizing multi-line headings."
+      ],
+      "bullets": [
+        "Risk Signal (Needs Work: 0.10–0.25): review implementation priorities.",
+        "Critical Signal (Poor: > 0.25): pause scaling until fixed.",
+        "Primary Check: Lighthouse Layout Shift Culprits report, Web Vitals JS extension overlays, and Search Console Core Web Vitals grouping."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Cumulative Layout Shift (CLS) After Releases",
+      "paragraphs": [
+        "Verification relies strictly on objective telemetry: Lighthouse Layout Shift Culprits report, Web Vitals JS extension overlays, and Search Console Core Web Vitals grouping.",
+        "Record exact Cumulative Layout Shift (CLS) baseline values (Good: ≤ 0.10 vs Needs Work: 0.10–0.25 vs Poor: > 0.25) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in visual stability outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Cumulative Layout Shift (CLS)",
+      "paragraphs": [
+        "Real Audit Case: Blog articles jumped downward 0.24 CLS whenever late-rendered Table of Contents blocks expanded above body paragraphs; locking CSS contain: layout and min-height fixed visual stability completely.",
+        "Primary Owner: UI/UX Designer + Frontend Developer. Key Practical Trade-Off: Watch dynamic cookie banners and promotional announcement strips injected after hydration—reserve height or overlay cleanly from edge anchors."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Core Web Vitals technical audits.",
+        "Accountable Role: UI/UX Designer + Frontend Developer.",
+        "Decision Rule: Watch dynamic cookie banners and promotional announcement strips injected after hydration—reserve height or overlay cleanly from edge anchors."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Cumulative Layout Shift (CLS) Reference Bands",
+    "subtitle": "Diagnostic tiers covering visual stability performance inside core web vitals.",
+    "columns": [
+      "Tier",
+      "Cumulative Layout Shift (CLS) State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Good: ≤ 0.10",
+        "Keep Cumulative Layout Shift (CLS) monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Needs Work: 0.10–0.25",
+        "Schedule targeted visual stability tuning."
+      ],
+      [
+        "Red",
+        "Poor: > 0.25",
+        "Remediate Cumulative Layout Shift (CLS) root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Cumulative Layout Shift (CLS) Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Cumulative Layout Shift (CLS)",
+      "desc": "Lighthouse Layout Shift Culprits report, Web Vitals JS extension overlays, and Search Console Core Web Vitals grouping."
+    },
+    {
+      "title": "Spot Cumulative Layout Shift (CLS) Pitfalls",
+      "desc": "Unstyled images missing intrinsic dimensions, late-loading cookie or promo banners pushing main hero text downward, and web font swaps resizing multi-line headings."
+    },
+    {
+      "title": "Apply Cumulative Layout Shift (CLS) Fix",
+      "desc": "Reserve explicit width/height or aspect-ratio CSS rules on all images and iframes, preload matched fallback font metrics using size-adjust, and give sticky bars or TOC slots fixed minimum heights."
+    },
+    {
+      "title": "Confirm Under 0.1",
+      "desc": "Verify \"Good: ≤ 0.10\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Cumulative Layout Shift (CLS)?",
+      "a": "Aim for \"Good: ≤ 0.10\" (Under 0.1) and escalate investigations whenever readings approach \"Poor: > 0.25\"."
+    },
+    {
+      "q": "Which mistake breaks Cumulative Layout Shift (CLS) most frequently?",
+      "a": "Unstyled images missing intrinsic dimensions, late-loading cookie or promo banners pushing main hero text downward, and web font swaps resizing multi-line headings."
+    },
+    {
+      "q": "How should teams measure Cumulative Layout Shift (CLS) reliably?",
+      "a": "Lighthouse Layout Shift Culprits report, Web Vitals JS extension overlays, and Search Console Core Web Vitals grouping."
+    },
+    {
+      "q": "When should Core Web Vitals teams prioritize Cumulative Layout Shift (CLS)?",
+      "a": "Prioritize Cumulative Layout Shift (CLS) whenever diagnostics slip out of target (Under 0.1) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Core Web Vitals Optimization Guide so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Cumulative Layout Shift (CLS) monitoring after launch?",
+      "a": "Assign clear review ownership across Custom Websites and technical QA rather than leaving Cumulative Layout Shift (CLS) unchecked post-launch. Primary Check: Lighthouse Layout Shift Culprits report, Web Vitals JS extension overlays, and Search Console Core Web Vitals grouping. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/custom-websites",
+      "tag": "Core Web Vitals",
+      "label": "Custom Websites",
+      "note": "Engineering support covering Cumulative Layout Shift (CLS)."
+    },
+    {
+      "to": "/guides/core-web-vitals-optimization-guide",
+      "tag": "Related",
+      "label": "Core Web Vitals Optimization Guide",
+      "note": "Companion guide or tool for Cumulative Layout Shift (CLS)."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Core Web Vitals and SEO term."
+    }
+  ]
+}

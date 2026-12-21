@@ -1,80 +1,134 @@
-// Sitemap + robots.txt generator — runs automatically before every build ("prebuild").
+// Sitemap + robots.txt + programmatic manifest generator — runs automatically before every build ("prebuild").
 //
-// The router (src/App.jsx) is the single source of truth: routes are parsed from it,
-// and dynamic routes (/services/:slug, /industries/:slug) are expanded from the same
-// data files the pages render from. If a route is added, removed, or renamed in the
-// router, the sitemap follows automatically. Never hand-edit public/sitemap.xml.
+// The router (src/App.jsx) and per-slug JSON collections (src/data/*/items/*.json)
+// are the single source of truth. Never hand-edit public/sitemap.xml or child sitemaps.
 
 import fs from 'fs';
 import path from 'path';
 import { execSync } from 'child_process';
 import { fileURLToPath } from 'url';
-import { getExpandedRoutes } from './routes.js';
+import {
+  COLLECTION_CONFIG,
+  NOINDEX_ROUTES,
+  REPO_ROOT,
+  expandPattern,
+  getExpandedRoutes,
+  readJsonCollectionItems,
+} from './routes.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const REPO_ROOT = path.join(__dirname, '..');
 const BASE_URL = 'https://creativals.com';
 
-// ── 1+2. Routes from the router, dynamic patterns expanded from data files ──
+const SITEMAP_GROUPS = [
+  'core',
+  'services',
+  'industries',
+  'solutions',
+  'tools',
+  'guides',
+  'compare',
+  'locations',
+  'clients',
+  'case-studies',
+  'playbooks',
+  'glossary',
+  'blog',
+];
+
+// ── 0. Generate lightweight hub manifests (src/data/<collection>/manifest.json) ──
+for (const [collection, cfg] of Object.entries(COLLECTION_CONFIG)) {
+  const items = readJsonCollectionItems(collection);
+  const manifest = items.map(({ slug, data }) => ({
+    slug,
+    route: data.route || expandPattern(cfg.routePattern, { slug }),
+    title: data.title || data.metaTitle || data.h1 || slug,
+    h1: data.h1 || data.title || slug,
+    eyebrow: data.eyebrow || '',
+    heroSub: data.heroSub || data.metaDesc || '',
+    category: data.category || data.vertical || data.service || '',
+    tags: Array.isArray(data.tags) ? data.tags : [],
+    primaryKeyword: data.primaryKeyword || '',
+  }));
+  const colDir = path.join(REPO_ROOT, 'src/data', collection);
+  fs.mkdirSync(colDir, { recursive: true });
+  fs.writeFileSync(path.join(colDir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
+}
+
+// ── 1+2. Routes from the router + dynamic collections ────────────────────────
 const { routePaths, urls: allUrls, errors } = getExpandedRoutes();
 
-// Exclude noindex thin/teaser routes from sitemap.xml (still prerendered by prerender.js)
-const NOINDEX_ROUTES = new Set(['/products', '/experiments', '/playbooks', '/resources']);
+// Exclude noindex thin/teaser/unpopulated hub routes from sitemaps
 const urls = allUrls.filter(({ url }) => !NOINDEX_ROUTES.has(url));
 
-// ── Real <lastmod> from git: last commit touching the URL's source files. ────
-// Files with uncommitted changes count as modified today (they'll ship in the
-// commit this build belongs to). <priority> is not emitted — Google ignores it.
+// ── Real <lastmod> from git: single git log pass + dirtyFiles override ───────
 const today = new Date().toISOString().split('T')[0];
 
 let dirtyFiles = new Set();
 try {
   dirtyFiles = new Set(
     execSync('git status --porcelain', { cwd: REPO_ROOT, encoding: 'utf8' })
-      .split('\n')
-      .map((l) => l.slice(3).trim().replace(/\\/g, '/'))
+      .split(/\r?\n/)
+      .map((l) => l.slice(3).trim().replace(/^"|"$/g, '').replace(/\\/g, '/'))
       .filter(Boolean)
   );
 } catch {
   /* not a git checkout — every lastmod falls back to today */
 }
 
-const gitDateCache = new Map();
-const gitLastTouched = (file) => {
-  if (gitDateCache.has(file)) return gitDateCache.get(file);
-  let date = null;
-  if (dirtyFiles.has(file)) {
-    date = today;
-  } else {
-    try {
-      const iso = execSync(`git log -1 --format=%cI -- "${file}"`, {
-        cwd: REPO_ROOT,
-        encoding: 'utf8',
-      }).trim();
-      if (iso) date = iso.split('T')[0];
-    } catch {
-      /* fall through to today */
+const gitFileDates = new Map();
+try {
+  const logOut = execSync('git log --name-only --format=GITDATE:%cI', {
+    cwd: REPO_ROOT,
+    encoding: 'utf8',
+    maxBuffer: 32 * 1024 * 1024,
+  });
+  let currentDate = today;
+  for (const line of logOut.split(/\r?\n/)) {
+    if (line.startsWith('GITDATE:')) {
+      currentDate = line.slice(8).trim().split('T')[0] || today;
+    } else if (line.trim()) {
+      const rel = line.trim().replace(/^"|"$/g, '').replace(/\\/g, '/');
+      if (!gitFileDates.has(rel)) {
+        gitFileDates.set(rel, currentDate);
+      }
     }
   }
-  date = date || today;
-  gitDateCache.set(file, date);
-  return date;
+} catch {
+  /* fall through to today */
+}
+
+const gitLastTouched = (file) => {
+  if (dirtyFiles.has(file)) return today;
+  return gitFileDates.get(file) || today;
 };
 
-const lastmodFor = (sources) => {
+const lastmodFor = (sources, itemLastmod) => {
+  if (itemLastmod && /^\d{4}-\d{2}-\d{2}/.test(itemLastmod)) {
+    return itemLastmod.slice(0, 10);
+  }
   const dates = (sources || []).map(gitLastTouched);
   return dates.length ? dates.sort().at(-1) : today;
 };
 
 // ── 3. Validate: every sitemap URL must match a real router route ────────────
-const matchesRoute = (url, route) =>
-  route.includes(':')
-    ? new RegExp(`^${route.replace(/:[^/]+/g, '[^/]+')}$`).test(url)
-    : url === route;
+const matchesRoute = (url, route) => {
+  if (!route.includes(':')) return url === route;
+  const regex = new RegExp(
+    '^' +
+      route
+        .split('/')
+        .map((seg) => (seg.startsWith(':') ? '[^/]+' : seg.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')))
+        .join('/') +
+      '$'
+  );
+  return regex.test(url);
+};
 
-const rows = urls.map(({ url, route }) => ({
+const rows = urls.map(({ url, route, sources, sitemapGroup, lastmod }) => ({
   url,
   route,
+  sitemapGroup: sitemapGroup || 'core',
+  lastmod: lastmodFor(sources, lastmod),
   ok: routePaths.some((r) => matchesRoute(url, r)),
 }));
 rows.filter((r) => !r.ok).forEach((r) => errors.push(`Sitemap URL ${r.url} matches no route`));
@@ -85,23 +139,63 @@ if (errors.length) {
   process.exit(1);
 }
 
-// ── 4. Write sitemap.xml ─────────────────────────────────────────────────────
-const entries = urls
-  .map(({ url, sources }) => `  <url>
-    <loc>${BASE_URL}${url === '/' ? '/' : url}</loc>
-    <lastmod>${lastmodFor(sources)}</lastmod>
-  </url>`)
-  .join('\n');
+// ── 4. Write segmented child sitemaps + <sitemapindex> in public/sitemap.xml ─
+const publicDir = path.join(__dirname, '../public');
+fs.mkdirSync(publicDir, { recursive: true });
 
-const sitemapXML = `<?xml version="1.0" encoding="UTF-8"?>
+const grouped = new Map();
+for (const g of SITEMAP_GROUPS) grouped.set(g, []);
+for (const row of rows) {
+  const g = grouped.has(row.sitemapGroup) ? row.sitemapGroup : 'core';
+  grouped.get(g).push(row);
+}
+
+const activeSitemaps = [];
+for (const group of SITEMAP_GROUPS) {
+  const groupRows = grouped.get(group) || [];
+  const fileName = `sitemap-${group}.xml`;
+  const filePath = path.join(publicDir, fileName);
+
+  if (groupRows.length === 0) {
+    if (fs.existsSync(filePath)) fs.unlinkSync(filePath);
+    continue;
+  }
+
+  const entries = groupRows
+    .map(
+      ({ url, lastmod }) => `  <url>
+    <loc>${BASE_URL}${url === '/' ? '/' : url}</loc>
+    <lastmod>${lastmod}</lastmod>
+  </url>`
+    )
+    .join('\n');
+
+  const childXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${entries}
 </urlset>
 `;
+  fs.writeFileSync(filePath, childXml);
 
-const publicDir = path.join(__dirname, '../public');
-fs.mkdirSync(publicDir, { recursive: true });
-fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemapXML);
+  const maxLastmod = groupRows.map((r) => r.lastmod).sort().at(-1) || today;
+  activeSitemaps.push({ fileName, lastmod: maxLastmod, count: groupRows.length });
+}
+
+const indexEntries = activeSitemaps
+  .map(
+    ({ fileName, lastmod }) => `  <sitemap>
+    <loc>${BASE_URL}/${fileName}</loc>
+    <lastmod>${lastmod}</lastmod>
+  </sitemap>`
+  )
+  .join('\n');
+
+const sitemapIndexXML = `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${indexEntries}
+</sitemapindex>
+`;
+fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemapIndexXML);
 
 // ── 5. Write robots.txt ──────────────────────────────────────────────────────
 fs.writeFileSync(
@@ -110,8 +204,11 @@ fs.writeFileSync(
 );
 
 // ── 6. Report ────────────────────────────────────────────────────────────────
-const pad = (s, n) => String(s).padEnd(n);
-console.log(`✅ sitemap.xml — ${urls.length} URLs (all match router routes)\n`);
-console.log(pad('URL', 52) + pad('ROUTE', 24) + 'OK');
-rows.forEach((r) => console.log(pad(r.url, 52) + pad(r.route, 24) + (r.ok ? '✓' : '✗')));
-console.log('\n✅ robots.txt regenerated');
+console.log(`✅ sitemap.xml (<sitemapindex>) — ${activeSitemaps.length} child sitemaps, ${urls.length} total indexable URLs:`);
+for (const sm of activeSitemaps) {
+  console.log(`   - ${sm.fileName.padEnd(28)} ${String(sm.count).padStart(4)} URLs (lastmod ${sm.lastmod})`);
+}
+if (NOINDEX_ROUTES.size > 0) {
+  console.log(`ℹ️ Excluded ${NOINDEX_ROUTES.size} noindex route(s): ${[...NOINDEX_ROUTES].join(', ')}`);
+}
+console.log('✅ robots.txt regenerated');

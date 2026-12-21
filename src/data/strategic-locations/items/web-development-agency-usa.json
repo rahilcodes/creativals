@@ -1,0 +1,116 @@
+{
+  "slug": "web-development-agency-usa",
+  "route": "/web-development-agency-usa",
+  "locationName": "United States",
+  "areaServed": "United States",
+  "areaServedType": "Country",
+  "category": "North America Hub · USA",
+  "primaryKeyword": "website development agency usa",
+  "keywords": "web development agency in usa, website development agency usa, custom react website agency us, shopify wordpress development usa",
+  "metaTitle": "Web Development Agency USA | React & Shopify | Creativals",
+  "metaDesc": "Custom React, Next.js, WordPress, and Shopify web engineering for US businesses. Sub-1.5s Core Web Vitals, Day-1 Git ownership, and 13+ live US builds.",
+  "eyebrow": "United States Web Engineering Desk",
+  "h1": "Custom Web Development Agency for US Businesses & SaaS Teams",
+  "h1Accent": "13+ verified live US client builds. Day-1 Git & IP ownership.",
+  "heroSub": "Creativals engineers fast React, Next.js, custom WordPress, and Shopify websites for US companies across Florida, Virginia, New Jersey, and California—backed by our +1 US desk and Kondapur HQ engineering pod.",
+  "lastmod": "2026-12-20",
+  "badges": [
+    "13+ Live Verified US Builds",
+    "Global US Desk (+1 628-628-4743)",
+    "EST / PST Overlap Windows",
+    "USD Scoped Proposals"
+  ],
+  "stats": [
+    { "value": "13+", "label": "Verified Live US Client Sites" },
+    { "value": "<1.5s", "label": "US Mobile Core Web Vitals Target" },
+    { "value": "100%", "label": "Private GitHub & Source Ownership" },
+    { "value": "EST/PST", "label": "Scheduled Sprint Overlap" }
+  ],
+  "sections": [
+    {
+      "id": "usa-proof",
+      "eyebrow": "Verified US track record",
+      "heading": "Real US Production Websites Running Live Across Florida, Virginia, New Jersey & California",
+      "paragraphs": [
+        "Most offshore agencies pitching US web development rely on generic Dribbble mockups with zero verifiable American deployments. Creativals brings 13 live, inspectable US client builds spanning coastal marine contractors, 50-year real estate brokerages, specialty coffee e-commerce, AI software startups, and community nonprofits.",
+        "From Gainesville's Gore-Rabell Real Estate (operating since 1972) and Palm Beach County's Realtor Shakir to Fairfax roaster Brewed Roots Coffee, California AI platform Ansera AI, Lake Worth's Crazee Marios, and South Florida's Miami Boat Lifts, our engineering team delivers clean, accessible US web architecture tailored to local compliance and buyer expectations."
+      ],
+      "bullets": [
+        "Real Estate & Brokerage Portals: MLS-integrated buyer search, owner/tenant portal routing, and neighborhood chips on Gore-Rabell and Realtor Shakir.",
+        "Specialty Retail & Shopify Commerce: Custom storefront storytelling for Brewed Roots Coffee, Fura Furniture, and 21+ age-gated compliance UX for Airbee USA.",
+        "Local US Service Redesigns: Mobile-first booking upgrades for D'yana's Mobile Pet Service (DC/VA), Happy Jack's Training (NJ), and Rawdah Express.",
+        "California AI SaaS & Nonprofits: Interactive product showcases for Ansera AI alongside community/donor hubs for Al-Amin Center of Florida and ICCGFL."
+      ]
+    },
+    {
+      "id": "usa-engineering",
+      "eyebrow": "Technical architecture",
+      "heading": "Why US Founders Move Off Bloated Agencies to Dedicated Engineering Pods",
+      "paragraphs": [
+        "US businesses often pay $25,000+ to domestic agencies only to receive sluggish Elementor templates bloated with 40 plugins, missing accessibility contrast, and weak Core Web Vitals. Worse, many retainers lock source files behind proprietary hosting or slow change-order queues.",
+        "Creativals ships clean, maintainable React, Next.js, custom Gutenberg WordPress, and Shopify Liquid builds directly into your own GitHub repository and cloud infrastructure (Vercel, Cloudflare, AWS, or WP Engine). Operating from our Kondapur, Hyderabad engineering center with dedicated EST/PST morning/evening overlap and our US desk (+1 628 628 4743), you gain senior full-stack velocity at transparent USD pricing."
+      ],
+      "bullets": [
+        "ADA & WCAG 2.1 AA Awareness: Semantic HTML landmarks, keyboard focus states, readable contrast ratios, and descriptive alt attributes.",
+        "Built-In Technical SEO & Schema: Static prerendering, canonical tags, XML sitemaps, and Organization/Service/FAQPage JSON-LD configured prior to launch.",
+        "Zero-Drop Redesign Migrations: Complete URL-by-URL 301 redirect mapping so domain authority transfers cleanly from legacy sites.",
+        "Honest HQ Disclosure: Every build is engineered by our in-house Hyderabad team—no undisclosed subcontracting chains or fake US street addresses."
+      ]
+    }
+  ],
+  "table": {
+    "title": "US Web Engineering Stacks & Best-Fit Use Cases",
+    "subtitle": "Choosing the right architecture for speed, editorial control, and long-term maintenance cost.",
+    "columns": ["Platform Stack", "Ideal US Buyer", "Engineering Focus", "Typical Timeline"],
+    "rows": [
+      ["Custom React / Next.js + Vite", "B2B SaaS, PropTech & high-speed marketing sites", "SSR/prerendered HTML, <1.4s LCP, custom calculators & API sync", "4–8 weeks"],
+      ["Custom Gutenberg WordPress", "Law firms, healthcare, local services & content teams", "Zero page-builder bloat, clean ACF/blocks, hardened security", "3–6 weeks"],
+      ["Shopify 2.0 / Custom Liquid", "D2C consumer brands & multi-SKU retail", "Fast collection UX, Stripe/Shop Pay, Klaviyo & CRO optimization", "3–6 weeks"],
+      ["Custom Web App & Client Portal", "Scheduling, booking, vendor or membership workflows", "PostgreSQL/Node APIs, role-based auth & webhook integrations", "6–16 weeks"]
+    ]
+  },
+  "checklistTitle": "Transparent US Remote Delivery Protocol",
+  "steps": [
+    {
+      "title": "01 · Discovery & Architecture Blueprint",
+      "desc": "Align on sitemap, conversion goals, HubSpot/CRM integrations, and ADA/compliance scope in USD with fixed milestones."
+    },
+    {
+      "title": "02 · Interactive Figma & Copy Sprint",
+      "desc": "Review desktop and mobile wireframes asynchronously with clear feedback loops in EST/PST overlap hours."
+    },
+    {
+      "title": "03 · Git-Backed Staging Engineering",
+      "desc": "Inspect live preview URLs, Lighthouse Core Web Vitals checks, and GA4/GTM event telemetry before launch."
+    },
+    {
+      "title": "04 · Safe DNS Cutover & Care Option",
+      "desc": "Execute 301 redirects, SSL verification, Search Console checks, and hand over full repository ownership."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where is your engineering team physically located?",
+      "a": "Our engineering, design, and SEO teams work in-house from our Kondapur, Hyderabad HQ in India, supported by our dedicated US contact desk (+1 628 628 4743) and daily EST/PST overlap windows for live Zoom/Slack collaboration."
+    },
+    {
+      "q": "Do US clients receive 100% ownership of source code and hosting?",
+      "a": "Yes. Everything is committed into your GitHub organization and deployed to your cloud accounts (Vercel, AWS, Shopify, or managed WordPress) with zero lock-in."
+    },
+    {
+      "q": "Can we verify your live US client work before signing?",
+      "a": "Yes—you can inspect live US deployments in our Verified Clients directory, including Gore-Rabell Real Estate (gore-rabell.com), Brewed Roots Coffee (brewedrootscoffee.com), Ansera AI (ansera.ai), and Realtor Shakir (realtorshakir.com)."
+    },
+    {
+      "q": "Do you support ongoing maintenance and SEO after the site launches?",
+      "a": "Yes. Many US clients pair launch with our Website Maintenance, Technical SEO, or AI Search (GEO) retainers to keep Core Web Vitals and organic leads growing."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/us", "tag": "Market Hub", "label": "USA Market Hub (/us)", "note": "USD scopes & US client showcase" },
+    { "to": "/clients/gore-rabell", "tag": "US Proof", "label": "Gore-Rabell Real Estate (FL)", "note": "Live MLS brokerage portal" },
+    { "to": "/clients/brewed-roots-coffee", "tag": "US Proof", "label": "Brewed Roots Coffee (VA)", "note": "Live US specialty Shopify build" },
+    { "to": "/services/website-redesign", "tag": "Service", "label": "SEO-Safe Website Redesign", "note": "Migrate off slow legacy builders" }
+  ],
+  "defaultGoal": "Website & E-Commerce Development"
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "franchise-marketing-guide",
+  "route": "/franchise-marketing-guide",
+  "category": "Multi-Location Growth",
+  "primaryKeyword": "franchise marketing guide",
+  "keywords": "franchise marketing guide, multi location digital marketing, franchise lead generation, local franchise brand governance",
+  "metaTitle": "Multi-Location Franchise Marketing Guide | Creativals",
+  "metaDesc": "Multi-location franchise marketing guide: balance national brand equity with hyper-local search, territory ad governance, and WhatsApp lead routing.",
+  "eyebrow": "Multi-Unit Growth Playbook",
+  "h1": "Multi-Location Franchise Marketing Guide: Brand Control Meets Local Demand",
+  "h1Accent": "Scale 5 to 100+ territories without brand dilution or ad overlap.",
+  "heroSub": "Franchise marketing breaks down in the tug-of-war between HQ brand control and local franchisee urgency. Here is how high-growth multi-unit brands coordinate web hubs, local Maps, and territory ads.",
+  "lastmod": "2026-12-20",
+  "badges": [
+    "HQ + Franchisee Alignment",
+    "Territory Ad Radius Rules",
+    "Branch-Level Attribution",
+    "Standardized Creative Kits"
+  ],
+  "stats": [
+    { "value": "5–15km", "label": "Territory Geo-Fence Discipline" },
+    { "value": "1 Hub", "label": "Central Brand & SEO Authority" },
+    { "value": "<60s", "label": "Branch Lead Routing SLA" },
+    { "value": "Co-Op", "label": "Transparent Media Split" }
+  ],
+  "sections": [
+    {
+      "id": "franchise-two-engines",
+      "eyebrow": "Dual-sided demand",
+      "heading": "Separating Consumer Branch Demand From Franchise Expansion Recruiting",
+      "paragraphs": [
+        "Every scaling franchise brand runs two fundamentally different marketing funnels: B2C local customer acquisition (filling seats, clinic appointments, dining tables, or retail walk-ins within 5–15 km of each outlet) and B2B franchise development (attracting vetted capital partners to open new territories).",
+        "Mixing those two audiences inside the same navigation menus, ad accounts, or Instagram feeds confuses prospects and kills conversion rates. Keep consumer /locations/ branches hyper-local and conversion-oriented while isolating 'Own a Franchise' investment kits, unit-economics briefs, and partner qualification forms onto a dedicated B2B growth funnel."
+      ],
+      "bullets": [
+        "Consumer Branch Engine: Localized branch landing pages, verified GBP Map Packs, radius-targeted Meta Reels, and instant branch WhatsApp booking.",
+        "B2B Expansion Engine: Territory availability maps, capex/payback estimators, LinkedIn & high-intent Search ads, and work-email partner qualification.",
+        "Zero Internal Ad Bidding Wars: Assign strict pin-code or ZIP exclusion rings across nearby outlets so franchisees never drive up each other's CPCs."
+      ]
+    },
+    {
+      "id": "franchise-governance",
+      "eyebrow": "Operational scale",
+      "heading": "Modular Creative Systems and Real-Time Branch CRM Accountability",
+      "paragraphs": [
+        "Giving 25 local franchisees raw Canva templates without guardrails destroys visual consistency within three months—yet forcing every branch to wait three weeks for HQ approval on a weekend offer stalls local sales. Solve both with modular brand systems: pre-approved ad templates, localized offer slots, and automated creative batching.",
+        "Equally vital is closed-loop lead routing. When a prospect submits an enquiry for Koramangala or Jubilee Hills, webhook automation must route that lead straight to the exact branch WhatsApp desk and CRM pipeline—alerting HQ only if the local operator misses the 15-minute response SLA."
+      ],
+      "bullets": [
+        "Centralized Tracking & Per-Branch Dashboards: Give each franchisee clear visibility into calls, map directions, and form enquiries generated in their exact territory.",
+        "Unified Review Engine: Automate post-visit Google review requests per branch while routing negative feedback privately for fast service recovery.",
+        "Consistent Multi-Campus & Chain Rollouts: Structured systems modeled on multi-branch institutional deployments like CMR Group and regional Aakash campaigns."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Franchise Marketing Responsibility Matrix: Corporate HQ vs. Local Branch",
+    "subtitle": "Clear division of ownership prevents duplicated vendor spend and rogue microsites.",
+    "columns": ["Growth Layer", "Corporate HQ Owns", "Local Franchisee / Territory Owns", "Shared Telemetry"],
+    "rows": [
+      ["Website & Technical SEO", "Root domain, /locations/ templates, CWV & schema", "Local photos, staff updates & holiday hours", "GSC organic clicks per branch URL"],
+      ["Google Business Profiles", "Primary GBP group governance & NAP standards", "Daily customer replies & on-site photo uploads", "Calls, directions & review velocity"],
+      ["Paid Search & Meta Ads", "Campaign structure, negative lists & video templates", "Territory media budget & local promo offers", "Cost per walk-in / booked enquiry"],
+      ["CRM & WhatsApp Follow-Up", "API webhooks, bot scripts & SLA escalation rules", "Prompt closing calls & showroom/branch conversion", "Response time & closed revenue"]
+    ]
+  },
+  "checklistTitle": "4-Step Multi-Location Rollout Blueprint",
+  "steps": [
+    {
+      "title": "Lock Corporate Domain & Branch URL Standard",
+      "desc": "Replace fragmented local sites with one fast, schema-rich /locations/ architecture where every outlet gets a dedicated conversion page."
+    },
+    {
+      "title": "Map Non-Overlapping Geo-Fence Territories",
+      "desc": "Define exact pin-code/radius rings per branch inside Google and Meta Ads so outlets never bid against sister locations."
+    },
+    {
+      "title": "Deploy Automated Branch Lead & Review Routing",
+      "desc": "Connect branch forms to local WhatsApp desks via n8n/CRM webhooks with automated SLA escalation and review invitations."
+    },
+    {
+      "title": "Run Monthly Territory Leaderboard Reviews",
+      "desc": "Compare Map Pack rankings, speed-to-lead, and CPL across branches to replicate top-performing local playbooks chain-wide."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should individual franchisees hire separate local agencies?",
+      "a": "Usually no—fragmented local vendors build competing websites, bid on overlapping keywords, and break brand consistency. A centralized agency pod managing territory-segmented campaigns and per-branch reporting delivers higher ROI at lower management overhead."
+    },
+    {
+      "q": "How do you prove to a franchisee that national or co-op marketing spend drove leads to their specific branch?",
+      "a": "Through UTM-tagged Google Business Profile links, branch-specific landing pages, dedicated call/WhatsApp tracking, and per-territory CRM pipeline dashboards."
+    },
+    {
+      "q": "Can Creativals build both our consumer branch system and our franchise recruitment funnel?",
+      "a": "Yes—we architect unified root websites with dedicated local conversion branches alongside separate B2B franchise partner acquisition pages."
+    },
+    {
+      "q": "How do we improve Google Maps rankings across newly opened franchise locations?",
+      "a": "Verify GBP ownership cleanly, link each listing to its dedicated branch page, build consistent local citations, and trigger automated post-service WhatsApp review requests from Day 1."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/franchise-seo-audit", "tag": "Audit", "label": "Franchise Website Audit Checklist", "note": "Technical audit for branch pages" },
+    { "to": "/services/local-maps-gbp", "tag": "Service", "label": "Local SEO & Google Maps (GBP)", "note": "Multi-branch Map Pack visibility" },
+    { "to": "/review-generation", "tag": "Reputation", "label": "Google Review Generation Systems", "note": "Automated WhatsApp review velocity" },
+    { "to": "/services/crm-management", "tag": "RevOps", "label": "CRM & Lead Routing Systems", "note": "Territory-based instant assignment" }
+  ],
+  "defaultGoal": "Full-Service Growth Partner"
+}

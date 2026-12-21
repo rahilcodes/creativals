@@ -1,0 +1,201 @@
+{
+  "slug": "wordpress-for-dental",
+  "route": "/solutions/wordpress-for-dental",
+  "service": "wordpress",
+  "vertical": "dental",
+  "category": "Dental Practices",
+  "tags": [
+    "WordPress",
+    "Dental Practices"
+  ],
+  "metaTitle": "WordPress Websites for Dental Clinics | Creativals",
+  "metaDesc": "Trust-first WordPress sites for dental clinics—fast mobile UX, specialist profiles, treatment pages, and instant WhatsApp booking.",
+  "primaryKeyword": "wordpress website for dental clinic",
+  "eyebrow": "Clinical WordPress Architecture",
+  "title": "WordPress for Dental Clinics",
+  "h1": "WordPress for Dental Clinics",
+  "h1Accent": "built for patient trust and speed.",
+  "heroSub": "Upgrade outdated clinic templates to a clean, easily editable WordPress website showcasing doctor credentials, procedure explainers, hygiene standards, and frictionless WhatsApp or calendar booking.",
+  "stats": [
+    {
+      "v": "<1.6s",
+      "l": "Cached Mobile Speed"
+    },
+    {
+      "v": "Treatment CPT",
+      "l": "Easy Procedure Updates"
+    },
+    {
+      "v": "Dr. Keerti",
+      "l": "Live Dental Build"
+    }
+  ],
+  "badges": [
+    "MedicalClinic Schema",
+    "Doctor Bio Architecture",
+    "WhatsApp & Slot UX"
+  ],
+  "defaultGoal": "Website & E-Commerce Development",
+  "proofSlugs": [
+    "dr-keertis-dental"
+  ],
+  "compliance": {
+    "framework": "DPDP / HIPAA Form Hygiene & Clinical Accessibility",
+    "title": "Clean Patient UX Without Over-Collecting Sensitive Data",
+    "summary": "Dental WordPress forms should capture scheduling preferences without storing unencrypted diagnostic records or clinical photos in insecure plugin databases. We build lean, SSL-hardened WordPress environments.",
+    "rules": [
+      "Minimalist intake forms collecting name, phone, branch, and general slot preference—no sensitive clinical records stored in WP DB.",
+      "Accessible font sizing, contrast ratios, and clear click-to-call buttons for senior dental patients.",
+      "Zero unmaintained medical-theme plugins or demo-importer bloat.",
+      "Automated SSL enforcement, security headers, and off-server backup snapshots."
+    ]
+  },
+  "sections": [
+    {
+      "id": "patient-first-navigation",
+      "eyebrow": "Clinical UX Design",
+      "heading": "Designing around anxious first-time patients on smartphones",
+      "paragraphs": [
+        "Generic dental themes overload the opening screen with stock smiles, spinning icons, and hidden phone numbers. A nervous patient comparing root-canal or implant specialists needs immediate reassurance: who the doctors are, what qualifications they hold, where the clinic sits, and how fast they can get an appointment.",
+        "Modeled on our production healthcare build for Dr. Keerti’s Multispeciality Dental in Secunderabad, we organize clean WordPress architectures where treatment cards, doctor credentials, and sticky WhatsApp/call actions sit cleanly within thumb reach."
+      ],
+      "bullets": [
+        "Dedicated Custom Post Types for Treatments, Doctors, Branches, and Patient FAQs.",
+        "Clean doctor roster blocks displaying MDS specialization, registration context, and clinical focus.",
+        "Zero intrusive auto-playing videos or broken booking popups blocking mobile screens."
+      ]
+    },
+    {
+      "id": "seo-and-speed-foundation",
+      "eyebrow": "Technical Performance",
+      "heading": "Lightweight WordPress engineering engineered for Google Maps & Search",
+      "paragraphs": [
+        "Heavy dental clinic templates packed with bundled sliders routinely score below 40 on mobile PageSpeed, hurting both Google Ads Quality Score and local SEO rankings. We strip unnecessary CSS/JS assets, serve compressed WebP clinic photography, and structure semantic headings plus MedicalClinic and Dentist JSON-LD schema.",
+        "Clinic managers can still publish blog articles, add new associate doctors, or update holiday timings effortlessly through clean block templates."
+      ],
+      "bullets": [
+        "Sub-2-second cached mobile rendering tailored for local 4G searches.",
+        "Built-in structured FAQ accordions generating clean expandable markup.",
+        "Multi-location branch switcher ready for practices expanding to second and third clinics."
+      ]
+    },
+    {
+      "id": "booking-and-maintenance",
+      "eyebrow": "Practice Operations",
+      "heading": "Seamless appointment routing with zero dropped inquiries",
+      "paragraphs": [
+        "Whether your front desk relies on Practo Ray, Calendly, Zoho, or WhatsApp scheduling, WordPress forms connect cleanly via webhook and authenticated SMTP—logging backup records securely and notifying reception instantly.",
+        "Paired with automated daily backups, SSL header hardening, and staging-tested core updates, practice owners gain a fast digital storefront that stays reliable across multi-chair expansions without agency bottlenecks."
+      ],
+      "bullets": [
+        "Branch-aware routing sending each clinic’s inquiries to its dedicated front-desk WhatsApp or email.",
+        "Optional monthly WordPress care keeping core, security rules, and backups spotless.",
+        "Full GA4 conversion instrumentation across phone, WhatsApp, and form completions.",
+        "Accessible clinic location maps, parking landmarks, and wheelchair-entry notes on contact sections."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Essential Modules in a Creativals Dental WordPress Site",
+    "subtitle": "Purpose-built components converting local searches into OPD appointments.",
+    "columns": [
+      "Website Module",
+      "Purpose for Patient",
+      "WordPress Implementation",
+      "Operational Benefit"
+    ],
+    "rows": [
+      [
+        "Treatment Hubs",
+        "Explains steps, comfort & visit count",
+        "Structured Treatment Custom Post Type",
+        "Drives specialist organic rankings"
+      ],
+      [
+        "Doctor Profiles",
+        "Builds personal trust before visit",
+        "Doctor CPT with MDS/BDS fields",
+        "Strengthens Google E-E-A-T signals"
+      ],
+      [
+        "Clinic & Hygiene Tour",
+        "Reduces fear via authentic visuals",
+        "Lazy-loaded WebP gallery blocks",
+        "Lifts consultation booking rate"
+      ],
+      [
+        "Sticky Mobile Bar",
+        "Instant call, Maps pin or WhatsApp",
+        "Lightweight global footer action",
+        "Captures urgent toothache callers"
+      ]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Specialty & Branch Sitemap Planning",
+      "desc": "Map every treatment hub, doctor bio, and clinic branch around local patient search demand."
+    },
+    {
+      "title": "Trust-First UI & Mobile Prototyping",
+      "desc": "Design clean, warm clinical layouts featuring high contrast, readable typography, and sticky call/WhatsApp triggers."
+    },
+    {
+      "title": "Clean WordPress & Schema Build",
+      "desc": "Develop lightweight custom blocks, Dentist/FAQ schema, and WebP clinic imagery with zero bloated builders."
+    },
+    {
+      "title": "Booking Integration & Launch QA",
+      "desc": "Verify SMTP, CRM/WhatsApp routing, redirects from any old site, and mobile speed metrics."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can our clinic staff update doctor timings and treatment pages themselves?",
+      "a": "Yes. We configure clean structured fields inside WordPress so reception or practice managers can update hours, associate bios, or holiday notices in minutes without breaking design."
+    },
+    {
+      "q": "Can we integrate existing clinic software like Practo Ray or Calendly?",
+      "a": "Yes. We embed clean booking links or connect custom intake forms directly to your clinic scheduling workflow via webhooks."
+    },
+    {
+      "q": "Will rebuilding our dental site on WordPress reset our Google Maps rankings?",
+      "a": "No—preserving URLs or implementing clean 301 redirects alongside consistent NAP details and improved mobile speed strengthens your Maps and organic presence."
+    },
+    {
+      "q": "Should we include pricing on a dental clinic WordPress site?",
+      "a": "Publishing transparent starting ranges or cost-factor explanations (material type, single vs multi-visit) builds high buyer confidence and reduces unqualified price-shopping calls."
+    },
+    {
+      "q": "Can we launch in English alongside regional languages on WordPress?",
+      "a": "Yes. Clean multilingual routing using Polylang or WPML paired with hreflang tags lets urban and suburban clinics serve patients comfortably across languages."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/wordpress-development",
+      "tag": "Core Service",
+      "label": "WordPress Development"
+    },
+    {
+      "to": "/solutions/seo-for-dental",
+      "tag": "Growth Pair",
+      "label": "SEO for Dental Clinics"
+    },
+    {
+      "to": "/solutions/local-seo-for-dental",
+      "tag": "Maps Growth",
+      "label": "Local SEO & Maps for Dental"
+    },
+    {
+      "to": "/clients/dr-keertis-dental",
+      "tag": "Live Proof",
+      "label": "Dr. Keerti's Dental Profile"
+    },
+    {
+      "to": "/tools/website-cost-estimator-india",
+      "tag": "Free Calculator",
+      "label": "Website Cost Estimator"
+    }
+  ]
+}

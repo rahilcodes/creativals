@@ -5,7 +5,14 @@ import { localAgencySchema, faqSchema } from '../config/schema';
 import { Reveal, SecNum, WA_INDIA, CALENDLY_URL, waLink, mono } from '../components/ui/primitives';
 import QuickAuditBox from '../components/ui/QuickAuditBox';
 import HyderabadHqBand from '../components/hyderabad/HyderabadHqBand';
+import { FeaturedProjectGrid, PlatformLogoStrip } from '../components/visuals/ArchitectureVisuals';
 import { FULL_ADDRESS } from '../config/organization';
+
+const HYD_SHOWCASE = [
+  { slug: 'glampinn-valley', casePath: '/case-studies/glampinn-valley', client: 'Glampinn Valley', domain: 'glampinnvalley.com', country: 'India', industry: 'Luxury Hospitality', summary: 'Built custom geodesic-dome retreat platform & direct availability booking UX from zero.', desktopImg: '/work/glampinn-valley-desktop.webp', mobileImg: '/work/glampinn-valley-mobile.webp', creditVerified: true },
+  { slug: 'amego-home-studio', casePath: '/case-studies/amego-home-studio', client: 'Amego Home Studio', domain: 'amegohomestudio.com', country: 'India', industry: 'Turnkey Interiors', summary: 'Co-branded interior platform featuring interactive quote calculator and paid search funnels.', desktopImg: '/work/amego-home-studio-desktop.webp', mobileImg: '/work/amego-home-studio-mobile.webp', creditVerified: true },
+  { slug: 'nexhouz', casePath: '/case-studies/nexhouz', client: 'NexHouz', domain: 'nexhouz.com', country: 'India', industry: 'Real Estate PropTech', summary: 'High-contrast Next.js real estate discovery experience engineered for corridor buyer search.', desktopImg: '/work/nexhouz-desktop.webp', mobileImg: '/work/nexhouz-mobile.webp', creditVerified: false },
+];
 
 const HYD_SERVICES = [
   {
@@ -70,7 +77,7 @@ const HYD_FAQS = [
   },
   {
     q: 'Can you build both the website and run ads/SEO under one roof?',
-    a: 'Yes. Having engineered clean custom WordPress, React, Shopify, and web portal systems across 100+ audited websites, we handle design, development, speed hardening, SEO, paid ads, and CRM/WhatsApp automation together so campaigns and landing pages never bottleneck across disconnected vendors.',
+    a: 'Yes. With verified production builds across custom WordPress, React, Shopify, and custom web portals, we unite design, development, SEO, paid ads, branding, and CRM/WhatsApp automation under one senior team in Hyderabad.',
   },
   {
     q: 'Does Creativals operate as a branding and social media marketing agency in Hyderabad?',
@@ -97,11 +104,11 @@ const HyderabadAgencyPage = () => {
   return (
     <div>
       {/* ── HERO — indigo ─────────────────────────────────────────── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal immediate>
-            <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '8px 16px', marginBottom: 30 })}>
-              <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />Kondapur, Hyderabad HQ · Est. 2019 · 100+ Audited Builds
+            <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '8px 16px', marginBottom: 30 })}>
+              <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />Kondapur, Hyderabad HQ · Est. 2019 · 192+ Brands Served
             </div>
           </Reveal>
           <Reveal immediate>
@@ -148,7 +155,7 @@ const HyderabadAgencyPage = () => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 20, maxWidth: 920 }}>
               Everything required to rank,<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>convert &amp; scale in Hyderabad.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>convert &amp; scale in Hyderabad.</span>
             </h2>
           </Reveal>
           <Reveal delay={100}>
@@ -187,7 +194,7 @@ const HyderabadAgencyPage = () => {
       </section>
 
       {/* ── 02 · VERIFIED LOCAL PROOF & INDUSTRIES — ink ──────────── */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="02" label="Industries & Local Proof" dark /></Reveal>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 36, flexWrap: 'wrap', marginBottom: 48 }}>
@@ -225,6 +232,13 @@ const HyderabadAgencyPage = () => {
               </Reveal>
             ))}
           </div>
+          {/* Real Verified Hyderabad Client Websites + Stack Strip */}
+          <div style={{ marginTop: 44, marginBottom: 18 }}>
+            <div style={{ background: '#FFFFFF', color: '#17151A', border: '2px solid #FFD84D', borderRadius: 16, padding: '18px 22px', marginBottom: 28 }}>
+              <PlatformLogoStrip heading="Full-Stack Tools Running Our Hyderabad Acquisition & Web Builds" />
+            </div>
+            <FeaturedProjectGrid items={HYD_SHOWCASE} dark columns={3} />
+          </div>
         </div>
       </section>
 
@@ -240,7 +254,7 @@ const HyderabadAgencyPage = () => {
               <Reveal delay={60}>
                 <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
                   Hyderabad agency<br />
-                  <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>questions answered.</span>
+                  <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>questions answered.</span>
                 </h2>
               </Reveal>
               <Reveal delay={120}>
@@ -271,7 +285,7 @@ const HyderabadAgencyPage = () => {
         </div>
       </section>
       {/* ── 05 · START YOUR HYDERABAD AUDIT (indigo) ──────────── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="05" label="Free Strategy Audit" dark /></Reveal>
           <div className="cx-grid2" style={{ gap: 40, alignItems: 'start' }}>

@@ -1,0 +1,179 @@
+{
+  "slug": "sameas-schema",
+  "route": "/glossary/sameas-schema",
+  "category": "AI Search (GEO)",
+  "tags": [
+    "AI Search (GEO)",
+    "Entity Proof",
+    "Glossary"
+  ],
+  "metaTitle": "Schema sameAs Property: Definition & Thresholds | Creativals",
+  "metaDesc": "Clear Schema sameAs Property guide: JSON-LD array pointing a brand or person entity to authoritative external profiles—social accounts, Wikipedia,",
+  "primaryKeyword": "schema sameas property seo",
+  "keywords": "schema sameas property seo, what is schema sameas property, schema sameas property ai search (geo)",
+  "eyebrow": "AI Search (GEO) Glossary",
+  "title": "Schema sameAs Property",
+  "h1": "Schema sameAs Property",
+  "h1Accent": "entity proof guide.",
+  "heroSub": "JSON-LD array pointing a brand or person entity to authoritative external profiles—social accounts, Wikipedia, Crunchbase, GoodFirms, and DesignRush—proving identity equivalence.",
+  "stats": [
+    {
+      "v": "Verified URLs",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Entity Proof",
+      "l": "Focus Area"
+    },
+    {
+      "v": "AI Search (GEO)",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "AI Search (GEO)",
+    "Entity Proof",
+    "Verified URLs"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Entity Proof",
+      "heading": "Defining Schema sameAs Property in Practice",
+      "paragraphs": [
+        "JSON-LD array pointing a brand or person entity to authoritative external profiles—social accounts, Wikipedia, Crunchbase, GoodFirms, and DesignRush—proving identity equivalence. Cross-referenced sameAs URLs strengthen entity disambiguation dramatically when multiple companies share similar brand names globally.",
+        "Inside modern ai search (geo) architecture, Schema sameAs Property directly shapes entity proof quality. Answer engines extract self-contained factual statements, tables, and cross-referenced brand profiles rather than decorative slogans."
+      ],
+      "bullets": [
+        "Schema sameAs Property Category: AI Search (GEO) (Entity Proof).",
+        "Schema sameAs Property Target: Verified URLs.",
+        "Optimal Signal: Strong: 5+ Verified Hubs."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Schema sameAs Property",
+      "paragraphs": [
+        "To reach Verified URLs, prioritize these implementation mechanics: Include only live, verified, canonical profile URLs sharing identical NAP, founding year, and service positioning matching your homepage.",
+        "Ignoring Schema sameAs Property forces ai search (geo) investments to underperform: Inserting broken links, competitor profiles, unverified directory placeholders, or dead social handles into the sameAs array."
+      ],
+      "bullets": [
+        "Risk Signal (Minimal: Social Only): review implementation priorities.",
+        "Critical Signal (Broken: Dead/Wrong URL): pause scaling until fixed.",
+        "Primary Check: Quarterly HTTP status checks and profile NAP audits reconciling external bios with central organization configuration."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Schema sameAs Property After Releases",
+      "paragraphs": [
+        "Audit pass/fail thresholds empirically using: Quarterly HTTP status checks and profile NAP audits reconciling external bios with central organization configuration.",
+        "Record exact Schema sameAs Property baseline values (Strong: 5+ Verified Hubs vs Minimal: Social Only vs Broken: Dead/Wrong URL) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in entity proof outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Schema sameAs Property",
+      "paragraphs": [
+        "Real Audit Case: Adding verified GoodFirms, The Manifest, and DesignRush profiles alongside official social channels disambiguated agency brand identity across both knowledge panels and AI assistants.",
+        "Primary Owner: Off-Page SEO + Brand Ops. Key Practical Trade-Off: Never paste unverified URLs, dead accounts, or Cloudflare-blocked guesswork links into sameAs—audit every profile destination periodically."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during AI Search (GEO) technical audits.",
+        "Accountable Role: Off-Page SEO + Brand Ops.",
+        "Decision Rule: Never paste unverified URLs, dead accounts, or Cloudflare-blocked guesswork links into sameAs—audit every profile destination periodically."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Schema sameAs Property Reference Bands",
+    "subtitle": "Diagnostic tiers covering entity proof performance inside ai search (geo).",
+    "columns": [
+      "Tier",
+      "Schema sameAs Property State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Strong: 5+ Verified Hubs",
+        "Keep Schema sameAs Property monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Minimal: Social Only",
+        "Schedule targeted entity proof tuning."
+      ],
+      [
+        "Red",
+        "Broken: Dead/Wrong URL",
+        "Remediate Schema sameAs Property root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Schema sameAs Property Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Schema sameAs Property",
+      "desc": "Quarterly HTTP status checks and profile NAP audits reconciling external bios with central organization configuration."
+    },
+    {
+      "title": "Spot Schema sameAs Property Pitfalls",
+      "desc": "Inserting broken links, competitor profiles, unverified directory placeholders, or dead social handles into the sameAs array."
+    },
+    {
+      "title": "Apply Schema sameAs Property Fix",
+      "desc": "Include only live, verified, canonical profile URLs sharing identical NAP, founding year, and service positioning matching your homepage."
+    },
+    {
+      "title": "Confirm Verified URLs",
+      "desc": "Verify \"Strong: 5+ Verified Hubs\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Schema sameAs Property?",
+      "a": "Aim for \"Strong: 5+ Verified Hubs\" (Verified URLs) and escalate investigations whenever readings approach \"Broken: Dead/Wrong URL\"."
+    },
+    {
+      "q": "Which mistake breaks Schema sameAs Property most frequently?",
+      "a": "Inserting broken links, competitor profiles, unverified directory placeholders, or dead social handles into the sameAs array."
+    },
+    {
+      "q": "How should teams measure Schema sameAs Property reliably?",
+      "a": "Quarterly HTTP status checks and profile NAP audits reconciling external bios with central organization configuration."
+    },
+    {
+      "q": "When should AI Search (GEO) teams prioritize Schema sameAs Property?",
+      "a": "Prioritize Schema sameAs Property whenever diagnostics slip out of target (Verified URLs) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Schema Markup Implementation Guide so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Schema sameAs Property monitoring after launch?",
+      "a": "Assign clear review ownership across Ai Seo Geo and technical QA rather than leaving Schema sameAs Property unchecked post-launch. Primary Check: Quarterly HTTP status checks and profile NAP audits reconciling external bios with central organization configuration. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/ai-seo-geo",
+      "tag": "AI Search (GEO)",
+      "label": "Ai Seo Geo",
+      "note": "Engineering support covering Schema sameAs Property."
+    },
+    {
+      "to": "/guides/schema-markup-implementation-guide",
+      "tag": "Related",
+      "label": "Schema Markup Implementation Guide",
+      "note": "Companion guide or tool for Schema sameAs Property."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every AI Search (GEO) and SEO term."
+    }
+  ]
+}

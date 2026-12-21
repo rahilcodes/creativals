@@ -1,0 +1,162 @@
+{
+  "slug": "google-ads-negative-keyword-sculpting",
+  "category": "Paid Search",
+  "metaTitle": "Google Ads Negative Keyword Sculpting SOP | Creativals",
+  "metaDesc": "Weekly Google Ads waste-cutting SOP: n-gram search term mining, match-type tier sculpting, competitor exclusions, and shared account negative lists.",
+  "primaryKeyword": "google ads negative keyword sculpting",
+  "keywords": "google ads negative keyword playbook, cut wasted ppc spend, search term mining sop",
+  "eyebrow": "Paid Search SOP",
+  "h1": "Google Ads Negative Keyword Sculpting SOP",
+  "h1Accent": "stopping silent search-term bleed.",
+  "heroSub": "How performance media buyers mine Search Term Reports using n-gram waste aggregation, lock shared exclusion lists across campaigns, and route exact intent cleanly to high-converting ad groups.",
+  "stats": [
+    {
+      "v": "18%–35%",
+      "l": "Typical Wasted Spend Reclaimed"
+    },
+    {
+      "v": "Weekly",
+      "l": "Search Term Audit Cadence"
+    },
+    {
+      "v": "Shared Lists",
+      "l": "Account-Wide Exclusions"
+    },
+    {
+      "v": "N-Gram",
+      "l": "Root Word Leak Detection"
+    }
+  ],
+  "badges": [
+    "PPC Hygiene",
+    "Search Terms",
+    "CPA Reduction"
+  ],
+  "defaultGoal": "Google & Meta Paid Advertising",
+  "sections": [
+    {
+      "id": "ngram-waste-aggregation",
+      "eyebrow": "Search Term Mining",
+      "heading": "Finding Hidden Multi-Click Leaks With N-Gram Root Analysis",
+      "paragraphs": [
+        "Reviewing search terms sorted purely by highest spend misses the death-by-a-thousand-cuts pattern inside broad and phrase-match Google Search campaigns. Individually, 120 different queries containing \"free\", \"course\", \"salary\", \"template\", or \"login\" may each consume only ₹150 and zero conversions—escaping casual weekly inspection while silently draining 25% of monthly budget.",
+        "Aggregating Search Term Reports by 1-word and 2-word n-grams exposes cumulative spend per root token immediately. If the root token \"intern\" or \"pdf\" spent ₹14,000 across 95 distinct long-tail queries with zero qualified leads, adding a single phrase/broad negative cuts future leakage across the entire funnel."
+      ],
+      "bullets": [
+        "Maintain centralized Shared Negative Lists at the MCC/Account level: Universal Trash (jobs, careers, free, torrent, pdf, meaning), DIY/Student (tutorial, syllabus, youtube, salary), and Out-of-Geography exclusions.",
+        "Use Negative Exact ([term]) carefully when blocking an off-target singular query without accidentally blocking a closely related winning commercial phrase.",
+        "Remember that Google Ads negative keywords do NOT match close variants—you must explicitly exclude plural, misspelled, and spacing variations (e.g., both \"freelancer\" and \"freelancers\")."
+      ]
+    },
+    {
+      "id": "cross-adgroup-sculpting",
+      "eyebrow": "Traffic Routing",
+      "heading": "Sculpting Intent Between High-Value and Discovery Campaigns",
+      "paragraphs": [
+        "When running both a high-priority Exact Match campaign for proven money keywords and a broader Phrase/DSA exploration campaign, apply exact-match negatives of your hero keywords inside the exploration campaign. That traffic sculpting forces high-value clicks straight to your tailored ad copy and dedicated landing page with clean bid ceilings."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Maintaining Living Shared Negative Lists Across Campaigns",
+      "paragraphs": [
+        "Organize recurring exclusions into reusable shared negative lists—career/job seekers, free/PDF/template seekers, DIY tutorials, unrelated cities, and incompatible competitor brands—applied consistently across active search campaigns. Review raw search-term exports weekly during launch sprints and bi-weekly at maturity, documenting every added exact or phrase negative with date and spend saved so wasted clicks steadily convert into higher-ROAS pipeline."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Shared Negative Keyword Architecture",
+    "subtitle": "Structured exclusion lists applied across every new lead-gen and e-commerce account.",
+    "columns": [
+      "List Name",
+      "Scope Level",
+      "Sample Excluded Tokens",
+      "Audit Frequency"
+    ],
+    "rows": [
+      [
+        "1. Universal Junk & Career",
+        "Account-Wide",
+        "jobs, hiring, salary, internship, interview, login, free, crack",
+        "Day 1 + Monthly"
+      ],
+      [
+        "2. Academic / DIY Research",
+        "Commercial Campaigns",
+        "definition, pdf, ppt, course, tutorial, reddit, quora, wiki",
+        "Weekly"
+      ],
+      [
+        "3. Competitor Support / Portal",
+        "Non-Brand Search",
+        "customer care, complaint, login, portal, refund, helpline",
+        "Weekly"
+      ],
+      [
+        "4. Exact Hero Traffic Sculpting",
+        "Discovery / Broad Ad Groups",
+        "[exact hero keyword] matched in dedicated Exact campaign",
+        "Bi-Weekly"
+      ]
+    ]
+  },
+  "checklistTitle": "Weekly PPC Sculpting Steps",
+  "steps": [
+    {
+      "title": "Export 14-Day Search Terms With Zero Conversions",
+      "desc": "Sort both by highest Cost and by 1-word n-gram spend totals to surface silent root-word leaks."
+    },
+    {
+      "title": "Check Singular, Plural & Spacing Variants",
+      "desc": "Add every relevant variant explicitly since Google Ads negatives ignore close-variant matching."
+    },
+    {
+      "title": "Verify Non-Blocking Against Winning Keywords",
+      "desc": "Confirm new phrase negatives never inadvertently block an active Exact Match money keyword (Google warns on conflicts)."
+    },
+    {
+      "title": "Reallocate Reclaimed Budget to Top-ROAS Ad Groups",
+      "desc": "Shift saved daily spend directly into Impression-Share-capped winning Exact campaigns."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why did my negative keyword fail to stop an irrelevant search query?",
+      "a": "Most often because Google negative keywords require exact plural/misspelling entries (no automatic close variants), or the query matched only a partial word when Exact negative brackets were used."
+    },
+    {
+      "q": "Should we exclude competitor brand names automatically?",
+      "a": "Test carefully: competitor clicks can be pricey with low Quality Scores unless you run dedicated ethical comparison landing pages clearly contrasting pricing and features."
+    },
+    {
+      "q": "Can Performance Max campaigns use account-level negative keywords?",
+      "a": "Yes, Google Ads supports Account-Level Negative Keywords plus campaign-level Brand Exclusions to curb PMax branded and junk query leakage."
+    },
+    {
+      "q": "How often should growing accounts run negative keyword mining?",
+      "a": "Check search terms every 48–72 hours during the first two weeks of any new campaign launch, then execute structured n-gram sculpting weekly."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/google-ads-ppc",
+      "tag": "PPC Ops",
+      "label": "Google Ads & PPC Management",
+      "note": "Disciplined query sculpting and zero wasted ad spend."
+    },
+    {
+      "to": "/services/landing-pages",
+      "tag": "Message Match",
+      "label": "Dedicated PPC Landing Pages",
+      "note": "Raise Quality Score and lower CPCs via exact intent alignment."
+    },
+    {
+      "to": "/services/conversion-optimization",
+      "tag": "CRO",
+      "label": "Paid Search Conversion Audits",
+      "note": "Turn sculpted clicks into qualified CRM deals."
+    }
+  ],
+  "route": "/playbooks/google-ads-negative-keyword-sculpting"
+}

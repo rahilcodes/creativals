@@ -1,0 +1,197 @@
+{
+  "slug": "meta-ads-for-real-estate",
+  "route": "/solutions/meta-ads-for-real-estate",
+  "service": "meta-ads",
+  "vertical": "real-estate",
+  "category": "Real Estate",
+  "tags": [
+    "Meta Paid Social",
+    "Real Estate"
+  ],
+  "metaTitle": "Meta Ads for Real Estate Leads & Visits | Creativals",
+  "metaDesc": "Intent-filtered Facebook and Instagram ads for residential projects, luxury villas, and plots—eliminating junk instant forms via CAPI & WhatsApp.",
+  "primaryKeyword": "meta ads for real estate",
+  "eyebrow": "Social Property Acquisition",
+  "title": "Meta Ads for Real Estate",
+  "h1": "Meta Ads for Real Estate",
+  "h1Accent": "filtering intent before your CRM.",
+  "heroSub": "Replace effortless one-tap junk Meta lead forms with higher-intent landing funnels, architectural reel hooks, WhatsApp budget qualification, and Conversion API feedback tied to site visits.",
+  "stats": [
+    {
+      "v": "Higher Intent",
+      "l": "2-Step Qualifier Forms"
+    },
+    {
+      "v": "Meta CAPI",
+      "l": "CRM Visit Feedback"
+    },
+    {
+      "v": "Reels+LP",
+      "l": "Walkthrough Creative"
+    }
+  ],
+  "badges": [
+    "Special Ad Category Ready",
+    "Click-to-WhatsApp",
+    "CAPI Site-Visit Sync"
+  ],
+  "defaultGoal": "Digital Marketing & Paid Ads",
+  "proofSlugs": [
+    "bollineni-mycasa",
+    "one-nine-rezo",
+    "realtor-shakir"
+  ],
+  "compliance": {
+    "framework": "Meta Special Ad Category (Housing) & RERA Disclosures",
+    "title": "Compliant Housing Targeting Without Junk Lead Floods",
+    "summary": "Meta mandates declaring the Housing Special Ad Category for property campaigns—disabling narrow lookalikes and age filters. Creative hooks, form friction, and CAPI conversion signals do the heavy lifting cleanly.",
+    "rules": [
+      "Mandatory Housing Special Ad Category declaration on all residential/rental ads to prevent ad-account bans.",
+      "Accurate RERA registration details inside Indian project creatives and destination pages.",
+      "Zero misleading \"zero downpayment\" or unverified guaranteed appreciation claims.",
+      "Privacy-compliant Meta Conversions API (CAPI) hashing buyer details securely before CRM upload."
+    ]
+  },
+  "sections": [
+    {
+      "id": "curing-meta-junk-lead-disease",
+      "eyebrow": "Friction Engineering",
+      "heading": "Why default Meta Instant Forms flood your sales team with unreachable numbers",
+      "paragraphs": [
+        "Out-of-the-box Meta Lead Ads auto-fill stale phone numbers and email addresses in two taps. Bored commuters tap \"Download Brochure\" while scrolling Instagram Reels, forget they submitted anything ten minutes later, and hang up when your sales executive calls—making CPL look deceptively cheap while Cost per Site Visit skyrockets.",
+        "We eliminate auto-fill junk through deliberate micro-friction: Higher-Intent Instant Forms requiring manual budget/timeline selection, dedicated Click-to-WhatsApp qualification flows, or fast mobile landing pages paired with OTP/WhatsApp verification."
+      ],
+      "bullets": [
+        "Custom qualifying questions (configuration, budget band, purchase timeline) filtering casual browsers cleanly.",
+        "Landing-page conversion campaigns sending serious prospects to interactive floorplan & connectivity hubs.",
+        "Manual phone confirmation or instant WhatsApp brochure delivery confirming active numbers."
+      ]
+    },
+    {
+      "id": "architectural-video-and-carousel-hooks",
+      "eyebrow": "Creative Strategy",
+      "heading": "Testing project hooks that pre-sell location and lifestyle before the click",
+      "paragraphs": [
+        "Generic 3D renders look identical across fifty competing developments on Instagram. Buyers stop scrolling for authentic visual contrast: drone drive-time clips showing actual ORR/metro access, sunlit corner-balcony walkthroughs, clubhouse lifestyle reels, and transparent price-per-sqft comparisons against neighboring corridors.",
+        "We rotate fresh vertical video hooks and carousel floorplan cards every two to three weeks to beat creative fatigue across metro and NRI audiences."
+      ],
+      "bullets": [
+        "Three-second location & lifestyle hooks tailored for vertical Reels and Stories.",
+        "Floorplan and carpet-area carousel cards educating buyers prior to inquiry.",
+        "Retargeting sequences showing construction progress, RERA trust proof, and weekend open-house invites."
+      ]
+    },
+    {
+      "id": "capi-offline-site-visit-loop",
+      "eyebrow": "Algorithmic Training",
+      "heading": "Feeding verified CRM site visits back through Meta Conversions API",
+      "paragraphs": [
+        "When Meta receives a conversion ping solely on raw form submits, its delivery model optimizes for chronic form-fillers. By sending CRM lifecycle events (\"Qualified Lead\" and \"Site Visit Completed\") back via Meta CAPI, delivery pivots automatically toward buyer cohorts matching your actual closing profile."
+      ],
+      "bullets": [
+        "n8n / CRM webhook pushing hashed Qualified and Tour Completed events to Meta CAPI.",
+        "Clear dashboard separating raw CPL from Cost per Qualified Lead and Cost per Walk-In.",
+        "Coordinated Search + Meta retargeting lifting overall campaign conversion efficiency."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Meta Ads Real Estate Funnel Comparison",
+    "subtitle": "Choosing the right Meta conversion path for project launch vs sustained inventory.",
+    "columns": [
+      "Meta Funnel Type",
+      "Friction Level",
+      "Best Use Case",
+      "Sales Team Experience"
+    ],
+    "rows": [
+      [
+        "Higher-Intent Instant Form",
+        "Medium (3 custom questions + review slider)",
+        "Pre-launch & high-volume metro outreach",
+        "Balanced volume with clear budget tags"
+      ],
+      [
+        "Click-to-WhatsApp Ad",
+        "Conversational triage inside chat",
+        "Projects with strong WhatsApp desk / NRI buyers",
+        "Instant active phone verification"
+      ],
+      [
+        "Landing Page Conversion",
+        "High (scroll specs + 2-step form)",
+        "Luxury villas & ₹2 Cr+ apartments",
+        "Highest site-visit show-up ratio"
+      ],
+      [
+        "Video View Retargeting",
+        "Warm follow-up after 50%+ reel watch",
+        "Moving fence-sitters to weekend open house",
+        "Pre-educated showroom visitors"
+      ]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Special Ad Category & Creative Audit",
+      "desc": "Configure Housing compliance cleanly and audit past instant-form junk rates against CRM outcomes."
+    },
+    {
+      "title": "Scroll-Stopping Reel & Carousel Kit",
+      "desc": "Produce location-drive, floorplan, and lifestyle ad angles featuring clear starting price qualifiers."
+    },
+    {
+      "title": "Qualified Form / Landing + WhatsApp Routing",
+      "desc": "Route ad clicks through budget-filtering questions or fast project microsites into your sales CRM."
+    },
+    {
+      "title": "Meta CAPI Site-Visit Optimization",
+      "desc": "Stream CRM qualification milestones back via CAPI so Meta optimizes for genuine property buyers."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does adding extra questions to Meta Lead Ads make cost per lead go up?",
+      "a": "Raw CPL rises slightly when casual tappers drop off, which is a healthy win: your sales executives stop wasting 80% of their day dialing wrong numbers, and Cost per Site Visit drops sharply."
+    },
+    {
+      "q": "Can we target high-income job titles or luxury ZIP codes on Meta real estate ads?",
+      "a": "Under Meta’s Housing Special Ad Category, ZIP-code and demographic targeting are restricted—so we qualify buyers through price-transparent creative hooks, landing-page depth, and CAPI conversion signals."
+    },
+    {
+      "q": "Do Click-to-WhatsApp ads work well for luxury villas and gated communities?",
+      "a": "Yes, especially when paired with an automated WhatsApp qualifier that verifies active interest, preferred BHK/villa size, and budget before handing the chat to a relationship manager."
+    },
+    {
+      "q": "How often should real estate Meta ad creatives be refreshed?",
+      "a": "Expect to test new hooks or visual variations every 2 to 4 weeks depending on metro population size so frequency stays healthy and CPL does not creep upward."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/paid-social-ads",
+      "tag": "Core Service",
+      "label": "Meta & LinkedIn Paid Ads"
+    },
+    {
+      "to": "/solutions/google-ads-for-real-estate",
+      "tag": "Search Pair",
+      "label": "Google Ads for Real Estate"
+    },
+    {
+      "to": "/solutions/whatsapp-automation-for-real-estate",
+      "tag": "Qualifier Bot",
+      "label": "WhatsApp Qualification for Real Estate"
+    },
+    {
+      "to": "/tools/roas-breakeven-calculator",
+      "tag": "Free Calculator",
+      "label": "ROAS Breakeven Calculator"
+    },
+    {
+      "to": "/industries/real-estate",
+      "tag": "Industry Hub",
+      "label": "Real Estate Growth Overview"
+    }
+  ]
+}

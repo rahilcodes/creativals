@@ -100,11 +100,10 @@ const JoinUsPage = () => {
   return (
     <div>
       {/* ── HERO — indigo ── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 84 }}>
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 28 })}>
-              <span className="cx-dot" />
               Careers · Engineering, Growth &amp; Creative · Hyderabad HQ &amp; Remote
             </div>
           </Reveal>
@@ -140,7 +139,7 @@ const JoinUsPage = () => {
           <Reveal>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
               Open roles<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>across our pods.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>across our pods.</span>
             </h2>
           </Reveal>
           <Reveal>
@@ -153,7 +152,7 @@ const JoinUsPage = () => {
             {ROLES.map((r) => (
               <article key={r.title} className="cx-card" style={{ padding: '24px 28px', display: 'flex', alignItems: 'center', gap: '16px 26px', flexWrap: 'wrap', boxSizing: 'border-box' }}>
                 <div style={{ flex: '1 1 240px', minWidth: 200 }}>
-                  <div style={mono({ fontSize: 10.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 6 })}>{r.team}</div>
+                  <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 6 })}>{r.team}</div>
                   <h3 style={{ fontWeight: 900, fontSize: 20, letterSpacing: '-0.01em', lineHeight: 1.15, margin: 0 }}>{r.title}</h3>
                 </div>
                 <p style={{ flex: '2 1 300px', margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.76)' }}>{r.desc}</p>
@@ -183,7 +182,7 @@ const JoinUsPage = () => {
             className="cx-card"
             style={{ maxWidth: 760, margin: '0 auto', padding: '32px', display: 'flex', flexDirection: 'column', gap: 18, scrollMarginTop: 90 }}
           >
-            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: '#4F46E5' })}>
+            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)' })}>
               Talent Intake · Isolated HR Channel
             </div>
             <h3 style={{ margin: 0, fontSize: 26, fontWeight: 900, letterSpacing: '-0.02em' }}>Submit Your Application</h3>
@@ -259,7 +258,7 @@ const JoinUsPage = () => {
       </section>
 
       {/* ── 02 CULTURE — ink ── */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="02" label="Life at Creativals" dark /></Reveal>
           <Reveal>
@@ -305,6 +304,28 @@ const JoinUsPage = () => {
                   </li>
                 ))}
               </ul>
+            </div>
+          </div>
+          <div style={{ marginTop: 48, borderTop: '1px solid rgba(244,242,236,.18)', paddingTop: 30 }}>
+            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 16 })}>
+              LEADERSHIP TEAM YOU WORK SIDE-BY-SIDE WITH
+            </div>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(195px, 1fr))', gap: 12 }}>
+              {[
+                { name: 'Mohammed Rahil Azeez', role: 'Founder & CEO', img: '/rahil.webp', to: '/mohammed-rahil-azeez' },
+                { name: 'Mohammed Rian Azeez', role: 'Head of Engineering', img: '/rian.webp', to: '/mohammed-rian-azeez' },
+                { name: 'Syed Ahmed', role: 'Head of Growth', img: '/ahmed.webp', to: '/syed-ahmed' },
+                { name: 'Mohammed Farhan Azeez', role: 'Creative Director', img: '/farhan.webp', to: '/mohammed-farhan-azeez' },
+                { name: 'Syed Ahmed Ali Shadab', role: 'CMO', img: '/shadab.webp', to: '/syed-ahmed-ali-shadab' },
+              ].map((m) => (
+                <Link key={m.to} to={m.to} style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '10px 12px', borderRadius: 12, border: '1px solid rgba(244,242,236,.24)', background: 'rgba(255,255,255,.04)', textDecoration: 'none', color: '#F4F2EC' }}>
+                  <img src={m.img} alt={`${m.name}, ${m.role} at Creativals`} width={48} height={48} loading="lazy" style={{ width: 48, height: 48, borderRadius: 10, objectFit: 'cover', border: '1.5px solid #FFD84D', flex: 'none' }} />
+                  <div>
+                    <div style={{ fontWeight: 800, fontSize: 13.5, color: '#FFD84D' }}>{m.name}</div>
+                    <div style={mono({ fontSize: 11, opacity: .78, marginTop: 2 })}>{m.role}</div>
+                  </div>
+                </Link>
+              ))}
             </div>
           </div>
         </div>
