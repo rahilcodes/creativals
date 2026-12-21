@@ -163,6 +163,37 @@ const Footer = () => {
           </div>
         </div>
 
+        {/* compact growth hubs, audits & free tools strip (internal PageRank flow) */}
+        <div style={{ paddingTop: 28, paddingBottom: 28, borderBottom: '1px solid rgba(244,242,236,.15)' }}>
+          <div style={mono({ fontSize: 11, letterSpacing: '.16em', textTransform: 'uppercase', color: 'rgba(244,242,236,.72)', marginBottom: 14 })}>
+            Growth Hubs, Audits &amp; Free Tools
+          </div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px 20px', fontSize: 13.5 }}>
+            {[
+              { label: 'Client Results', to: '/results' },
+              { label: 'India Growth Hub', to: '/digital-marketing-agency-india' },
+              { label: 'Franchise SEO Audit', to: '/franchise-seo-audit' },
+              { label: 'Google Ads Management', to: '/google-ads-management' },
+              { label: 'Enterprise SEO Audit', to: '/enterprise-seo-audit' },
+              { label: 'Page Experience Guide', to: '/google-page-experience-guide' },
+              { label: 'Franchise Marketing Guide', to: '/franchise-marketing-guide' },
+              { label: 'RFP Templates', to: '/request-for-proposal-rfp-templates' },
+              { label: 'Ad ROI Calculator', to: '/tools/ad-budget-roi-calculator' },
+              { label: 'SEO ROI Calculator', to: '/tools/seo-roi-calculator' },
+              { label: 'All Free Tools', to: '/tools' },
+              { label: 'Solutions', to: '/solutions' },
+              { label: 'Guides', to: '/guides' },
+              { label: 'Comparisons', to: '/compare' },
+              { label: 'Playbooks', to: '/playbooks' },
+              { label: 'Glossary', to: '/glossary' },
+            ].map((item) => (
+              <Link key={item.to} to={item.to} className="cx-flink" style={{ color: 'rgba(244,242,236,.84)' }}>
+                {item.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+
         {/* giant editorial wordmark */}
         <div className="cx-wordmark" aria-hidden="true" style={{ paddingBottom: 28 }}>
           {'CREATIVALS'.split('').map((ch, i) => (
