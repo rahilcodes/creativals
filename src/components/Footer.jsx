@@ -1,13 +1,11 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Marquee, WA_INDIA, WA_USA, mono } from './ui/primitives';
-import { ORG, FULL_ADDRESS, MAPS_DIRECTIONS_URL } from '../config/organization';
-
-const WORDMARK_ROT = [-6, 5, -4, 6, -5, 4, -6, 5, -4, 6];
+import { ORG, FULL_ADDRESS, MAPS_DIRECTIONS_URL, PROOF_FACTS } from '../config/organization';
 
 const Footer = () => {
   return (
-    <footer style={{ background: '#17151A', color: '#F4F2EC', position: 'relative', overflow: 'hidden' }}>
+    <footer data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC', position: 'relative', overflow: 'hidden' }}>
       {/* reverse marquee band */}
       <div style={{ background: '#FFD84D', color: '#17151A', borderBottom: '4px solid #17151A' }}>
         <Marquee speed={20} reverse segStyle={{ gap: 30, paddingRight: 30, fontWeight: 900, fontStretch: '122%', textTransform: 'uppercase', fontSize: 19, padding: '14px 30px 14px 0' }}>
@@ -26,8 +24,8 @@ const Footer = () => {
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
               <a href={WA_INDIA} target="_blank" rel="noreferrer" data-track-location="footer_top" className="cx-btn cx-btn-yellow" style={{ padding: '16px 26px', fontSize: 13 }}>WhatsApp us →</a>
-              <span style={mono({ fontSize: 11.5, letterSpacing: '.1em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 8, opacity: .82 })}>
-                <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#3DDC84', animation: 'cxBlink 1.3s infinite' }} />
+              <span style={mono({ fontSize: 11.5, letterSpacing: '.08em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 8, color: 'rgba(244,242,236,.86)' })}>
+                <span style={{ width: 7, height: 7, borderRadius: 2, background: '#3DDC84' }} />
                 Systems online · leads flowing
               </span>
             </div>
@@ -38,15 +36,19 @@ const Footer = () => {
               {[
                 { cc: 'IN', to: '/in' },
                 { cc: 'US', to: '/us' },
+                { cc: 'UK', to: '/uk' },
+                { cc: 'CA', to: '/ca' },
                 { cc: 'AE', to: '/ae' },
-                { cc: 'UK', to: '/contact?market=global' },
-                { cc: 'CA', to: '/contact?market=global' },
-                { cc: 'AU', to: '/contact?market=global' },
+                { cc: 'AU', to: '/au' },
+                { cc: 'MY', to: '/my' },
+                { cc: 'GY', to: '/gy' },
+                { cc: 'FL', to: '/fl' },
+                { cc: 'ALL →', to: '/locations' },
               ].map((m) => (
-                <Link key={m.cc} to={m.to} className="cx-office-pill cx-flink" style={mono({ fontSize: 11, fontWeight: 600, border: '1px solid rgba(244,242,236,.35)', borderRadius: 999, padding: '6px 12px', textDecoration: 'none' })}>{m.cc}</Link>
+                <Link key={m.cc} to={m.to} className="cx-office-pill cx-flink" style={mono({ fontSize: 11, fontWeight: 600, border: '1px solid rgba(244,242,236,.35)', borderRadius: 4, padding: '6px 11px', textDecoration: 'none' })}>{m.cc}</Link>
               ))}
             </div>
-            <div style={mono({ fontSize: 11.5, letterSpacing: '.1em', color: 'rgba(244,242,236,.8)' })}>HYD HQ · CLIENT ROSTER ACROSS 7 COUNTRIES · UK READY</div>
+            <div style={mono({ fontSize: 11.5, letterSpacing: '.1em', color: 'rgba(244,242,236,.8)' })}>HYD HQ · 9 MARKET HUBS + 69 LOCATIONS LIVE</div>
           </div>
         </div>
 
@@ -64,7 +66,7 @@ const Footer = () => {
               We build systems that scale businesses — not just run ads. Strategy, tech, and creative, unified.
               Yes, we built this website too. <span style={{ color: '#FFD84D' }}>Notice how you're still reading?</span>
             </p>
-            <div style={mono({ fontSize: 12, letterSpacing: '.1em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 14 })}>192+ clients · 7 countries</div>
+              <div style={mono({ fontSize: 12, letterSpacing: '.1em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 14 })}>192+ brands served · 7 countries · Est. 2019</div>
             <Link to="/mohammed-rahil-azeez" className="cx-flink" style={mono({ fontSize: 11.5, letterSpacing: '.08em', textTransform: 'uppercase' })}>
               Led by Mohammed Rahil Azeez →
             </Link>
@@ -76,30 +78,37 @@ const Footer = () => {
                     : url.includes('facebook') ? 'Facebook'
                     : url.includes('youtube') ? 'YouTube'
                     : url.includes('twitter') || url.includes('x.com') ? 'X'
+                    : url.includes('goodfirms') ? 'GoodFirms'
+                    : url.includes('themanifest') ? 'The Manifest'
+                    : url.includes('designrush') ? 'DesignRush'
                     : 'Social';
                   return (
-                    <a key={url} href={url} target="_blank" rel="noreferrer" className="cx-flink" style={mono({ fontSize: 11.5, color: 'rgba(244,242,236,.82)', textDecoration: 'underline', textUnderlineOffset: 3 })}>
+                    <a key={url} href={url} target="_blank" rel="noreferrer" className="cx-flink" style={mono({ fontSize: 11.5, color: 'rgba(244,242,236,.88)', textDecoration: 'underline', textUnderlineOffset: 3 })}>
                       {label}
                     </a>
                   );
                 })}
+                <a href="https://learn.creativals.com/" target="_blank" rel="noreferrer" className="cx-flink" style={mono({ fontSize: 11.5, color: '#FFD84D', textDecoration: 'underline', textUnderlineOffset: 3 })}>
+                  Creativals Academy ↗
+                </a>
               </div>
             )}
           </div>
           <div>
             <div style={mono({ fontSize: 11.5, letterSpacing: '.16em', textTransform: 'uppercase', color: 'rgba(244,242,236,.8)', marginBottom: 20 })}>Services &amp; Locations</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12, fontSize: 15 }}>
-              <Link to="/services/search-engine-optimization" className="cx-flink">Search Engine Optimization</Link>
-              <Link to="/services/google-ads-ppc" className="cx-flink">Google Ads &amp; PPC</Link>
-              <Link to="/services/paid-social-ads" className="cx-flink">Paid Social Ads</Link>
+              <Link to="/services/search-engine-optimization" className="cx-flink">SEO &amp; Organic Growth</Link>
+              <Link to="/services/technical-seo" className="cx-flink">Technical SEO &amp; AI Search</Link>
+              <Link to="/services/google-ads-ppc" className="cx-flink">Google Ads &amp; Paid Social</Link>
               <Link to="/services/custom-websites" className="cx-flink">Custom Web Development</Link>
-              <Link to="/services/wordpress-development" className="cx-flink">WordPress Development</Link>
-              <Link to="/services/shopify-development" className="cx-flink">Shopify Development</Link>
-              <Link to="/services/workflow-automations" className="cx-flink">AI &amp; Workflow Automations</Link>
+              <Link to="/services/shopify-development" className="cx-flink">Shopify &amp; E-Commerce</Link>
+              <Link to="/services/brand-identity" className="cx-flink">Branding &amp; Creative Design</Link>
+              <Link to="/services/workflow-automations" className="cx-flink">AI &amp; CRM Automation</Link>
+              <Link to="/services/hosting-server-ops" className="cx-flink">Website Maintenance &amp; Ops</Link>
               <Link to="/digital-marketing-agency-hyderabad" className="cx-flink">Digital Marketing Hyderabad</Link>
               <Link to="/seo-company-hyderabad" className="cx-flink">SEO Company Hyderabad</Link>
               <Link to="/website-development-company-hyderabad" className="cx-flink">Web Development Hyderabad</Link>
-              <Link to="/services" className="cx-flink" style={{ color: '#FFD84D' }}>All 36 services →</Link>
+              <Link to="/services" className="cx-flink" style={{ color: '#FFD84D' }}>{`All ${PROOF_FACTS.serviceCount} services →`}</Link>
             </div>
           </div>
           <div>
@@ -109,6 +118,7 @@ const Footer = () => {
               <Link to="/approach" className="cx-flink">Our Approach</Link>
               <Link to="/blog" className="cx-flink">Blog &amp; Insights</Link>
               <Link to="/case-studies" className="cx-flink">Case Studies</Link>
+              <Link to="/clients" className="cx-flink">Verified Clients</Link>
               <Link to="/industries/healthcare" className="cx-flink">Healthcare Marketing</Link>
               <Link to="/industries/real-estate" className="cx-flink">Real Estate Marketing</Link>
               <Link to="/industries/schools-colleges" className="cx-flink">Education Marketing</Link>
@@ -153,12 +163,12 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* giant playable wordmark */}
+        {/* giant editorial wordmark */}
         <div className="cx-wordmark" aria-hidden="true" style={{ paddingBottom: 28 }}>
           {'CREATIVALS'.split('').map((ch, i) => (
-            <span key={i} style={{ '--r': `${WORDMARK_ROT[i]}deg` }}>{ch}</span>
+            <span key={i}>{ch}</span>
           ))}
-          <span style={{ color: '#FFD84D', '--r': '0deg' }}>.</span>
+          <span style={{ color: '#FFD84D' }}>.</span>
         </div>
 
         {/* bottom bar */}

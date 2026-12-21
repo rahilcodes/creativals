@@ -1,0 +1,99 @@
+{
+  "slug": "meta-title-serp-preview",
+  "route": "/tools/meta-title-serp-preview",
+  "category": "Technical SEO",
+  "applicationCategory": "DeveloperApplication",
+  "primaryKeyword": "meta title serp preview tool",
+  "title": "Meta Title & Google SERP Preview Tool | Creativals",
+  "metaTitle": "Meta Title & Google SERP Preview Tool | Creativals",
+  "description": "Preview how your title tag, meta description, and URL render on Google Desktop and Mobile SERPs. Check pixel width limits, keyword match, and HTML output.",
+  "metaDesc": "Preview how your title tag, meta description, and URL render on Google Desktop and Mobile SERPs. Check pixel width limits, keyword match, and HTML output.",
+  "eyebrow": "On-Page SERP Engineering",
+  "h1": "Meta Title & SERP Preview",
+  "h1Accent": "pixel-accurate snippet testing.",
+  "heroSub": "Test title tags and meta descriptions against Google's desktop and mobile pixel width thresholds before publishing. Catch awkward truncation, missing keywords, and copy clean HTML tags.",
+  "calculatorTitle": "Desktop & Mobile Google Snippet Simulator",
+  "badges": ["600px / 920px Gauges", "Desktop & Mobile", "Keyword Check", "Copy HTML Tags"],
+  "stats": [
+    { "value": "600px", "label": "Desktop Title Cap" },
+    { "value": "60 Ch", "label": "Safe Character Target" },
+    { "value": "155 Ch", "label": "Description Budget" }
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "pixel-vs-chars",
+      "eyebrow": "Rendering Mechanics",
+      "heading": "Why Google Truncates by Pixel Width Instead of Character Count",
+      "paragraphs": [
+        "Google search results do not reserve a fixed 60-character slot; they allocate roughly 600 pixels of horizontal space on desktop titles and around 560 pixels on mobile viewports. A 58-character title packed with wide uppercase letters like W, M, and G overflows and gets clipped with an ellipsis, whereas narrow letters like i, l, and t fit cleanly past 65 characters.",
+        "This SERP preview tool estimates character-by-character proportional pixel width alongside raw character length, checks whether your target primary keyword appears naturally in both the title and meta description, and generates copy-ready HTML head tags."
+      ],
+      "bullets": [
+        "Front-load your commercial keyword in the first 35 characters so mobile wrap never hides core intent.",
+        "Keep brand suffixes short (| Creativals) rather than repeating redundant city or tagline strings.",
+        "Write meta descriptions around 135–155 characters with a concrete proof point or differentiator to lift organic CTR."
+      ]
+    },
+    {
+      "id": "title-rewrites",
+      "eyebrow": "Click-Through Hygiene",
+      "heading": "Stopping Search Engines From Rewriting Your Title Tags",
+      "paragraphs": [
+        "Google frequently replaces overly long, keyword-stuffed, or boilerplate titles with H1 text extracted from the page body. Keeping your title concise, aligned with your single H1, and free of pipe-separated keyword lists sharply reduces unwanted snippet rewrites."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Google Snippet Pixel & Character Safe Zones",
+    "subtitle": "Practical editorial guardrails for commercial, service, and programmatic landing pages.",
+    "columns": ["SERP Element", "Desktop Width Limit", "Mobile Width Limit", "Recommended Safe Length"],
+    "rows": [
+      ["Title Tag", "~600 pixels", "~560 pixels", "50 – 60 characters"],
+      ["Meta Description", "~920 pixels", "~680 pixels", "130 – 155 characters"],
+      ["URL Breadcrumb Path", "Truncates deep folders", "Single-line ellipsis", "2 – 3 clean lowercase segments"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Enter Primary Target Keyword",
+      "desc": "Verify that your exact commercial topic appears cleanly without awkward repetition."
+    },
+    {
+      "title": "Toggle Desktop and Mobile Views",
+      "desc": "Check both viewport modes because mobile searchers often see tighter description line wraps."
+    },
+    {
+      "title": "Eliminate Filler Words",
+      "desc": "Replace generic phrases like Best Leading Company With Affordable Services with crisp value propositions."
+    },
+    {
+      "title": "Paste Validated Head Markup",
+      "desc": "Copy the escaped HTML title and meta description tags straight into your CMS or static build template."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the maximum recommended title length for SEO in 2026?",
+      "a": "Target 50 to 60 characters (under 600 pixels) so your full commercial proposition and brand name display cleanly without ellipsis truncation on desktop or mobile."
+    },
+    {
+      "q": "Do meta descriptions directly affect Google ranking positions?",
+      "a": "Meta descriptions are not a direct ranking algorithm factor, yet compelling, keyword-matched descriptions boost organic click-through rate and protect snippet control."
+    },
+    {
+      "q": "Why should every URL on a website have a unique title and description?",
+      "a": "Duplicate titles confuse search engines about which page should rank for a query and trigger quality warnings across large programmatic or e-commerce catalogs."
+    },
+    {
+      "q": "How does this tool handle double quotes inside meta descriptions?",
+      "a": "The generated HTML snippet automatically escapes double quotes as &quot; so pasting into templates never breaks HTML attributes."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/tools/schema-markup-generator", "tag": "Tool", "label": "JSON-LD Schema Generator", "note": "Pair clean titles with rich structured data" },
+    { "to": "/tools/hreflang-tag-generator", "tag": "Tool", "label": "Hreflang Tag Generator", "note": "Map regional title & URL clusters cleanly" },
+    { "to": "/services/search-engine-optimization", "tag": "Service", "label": "Search Engine Optimization", "note": "On-page architecture & CTR optimization" },
+    { "to": "/services/technical-seo", "tag": "Service", "label": "Technical SEO Audits", "note": "Eliminate duplicate metadata & crawl bloat" }
+  ]
+}

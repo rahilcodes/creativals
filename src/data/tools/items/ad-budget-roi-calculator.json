@@ -1,0 +1,101 @@
+{
+  "slug": "ad-budget-roi-calculator",
+  "route": "/tools/ad-budget-roi-calculator",
+  "category": "ROI & Budget",
+  "applicationCategory": "BusinessApplication",
+  "primaryKeyword": "ad budget roi calculator",
+  "title": "Ad Budget ROI Calculator — Forecast ROAS | Creativals",
+  "metaTitle": "Ad Budget ROI Calculator — Forecast ROAS | Creativals",
+  "description": "Free ad budget ROI calculator for Google Search, Meta, and LinkedIn campaigns. Model clicks, CPL, CAC, net contribution profit, and blended ROAS.",
+  "metaDesc": "Free ad budget ROI calculator for Google Search, Meta, and LinkedIn campaigns. Model clicks, CPL, CAC, net contribution profit, and blended ROAS.",
+  "eyebrow": "Paid Media Forecasting Tool",
+  "h1": "Ad Budget ROI Calculator",
+  "h1Accent": "from click cost to net profit.",
+  "heroSub": "Model monthly ad spend across Google Search, Meta, and LinkedIn before launching campaigns. Project clicks, cost per lead, customer acquisition cost, and contribution profit after gross margin.",
+  "calculatorTitle": "Paid Media Funnel & Return Simulator",
+  "badges": ["Google Ads", "Meta & LinkedIn", "Multi-Currency", "Shareable Scenarios"],
+  "stats": [
+    { "value": "5", "label": "Currencies Supported" },
+    { "value": "4", "label": "Funnel Stages Modeled" },
+    { "value": "0", "label": "Email Gates" }
+  ],
+  "defaultGoal": "Google Ads & Paid Social Scale",
+  "sections": [
+    {
+      "id": "funnel-math",
+      "eyebrow": "Core Funnel Equation",
+      "heading": "How Paid Ad Spend Translates Into Net Contribution Profit",
+      "paragraphs": [
+        "Judging paid media strictly by vanity click volume or top-line ROAS hides whether campaigns actually generate cash. A campaign delivering 3.2x gross ROAS loses money if your gross margin sits at 25% because cost of goods sold consumes 75% of every rupee or dollar collected.",
+        "This ad budget ROI calculator chains four sequential conversion gates: paid clicks (budget divided by CPC), qualified leads (clicks multiplied by landing-page conversion rate), closed deals (leads multiplied by sales close rate), and net contribution profit (gross revenue times margin percentage minus ad spend)."
+      ],
+      "bullets": [
+        "Cost Per Lead (CPL) = Monthly Ad Spend ÷ Projected Leads, benchmarked against sales follow-up speed.",
+        "Customer Acquisition Cost (CAC) = Monthly Ad Spend ÷ Closed Deals, revealing true pipeline efficiency.",
+        "Net Contribution Profit = (Closed Revenue × Gross Margin %) − Monthly Ad Spend, showing cash left for overhead."
+      ]
+    },
+    {
+      "id": "channel-benchmarks",
+      "eyebrow": "Channel Calibration",
+      "heading": "Setting Realistic CPC and Conversion Assumptions by Channel",
+      "paragraphs": [
+        "High-intent Google Search clicks cost substantially more per click than Instagram feed impressions, yet Search visitors typically convert two to four times faster on dedicated landing pages because they already possess active buying intent.",
+        "When testing scenarios, avoid plugging aspirational 10% landing-page conversion rates into cold traffic models. Start with conservative baselines—2.5% to 4.5% on custom Search landing pages, and 1.2% to 2.8% on cold Meta lead flows—then inspect how a 5% lift in sales close rate changes payback."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Paid Acquisition Benchmark Ranges by Channel",
+    "subtitle": "Reference baselines used by Creativals performance pods when auditing new campaign budgets.",
+    "columns": ["Channel", "Typical LP CVR", "Lead-to-Close Rate", "Primary Bottleneck"],
+    "rows": [
+      ["Google Search (Commercial)", "3.5% – 7.5%", "15% – 30%", "Keyword match-type waste & slow forms"],
+      ["Meta Lead Ads / Social", "1.5% – 4.0%", "6% – 14%", "Creative fatigue & slow WhatsApp follow-up"],
+      ["LinkedIn B2B ABM", "2.0% – 5.0%", "10% – 22%", "High CPC requiring multi-touch nurture"],
+      ["Google Shopping / PMax", "1.8% – 3.8%", "Direct Checkout", "Feed title hygiene & low-margin SKU bleed"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Enter Verified Historical CPC",
+      "desc": "Pull your trailing 30-day average CPC from Google Ads Keyword Planner or Meta Ads Manager rather than guessing."
+    },
+    {
+      "title": "Separate LP Rate From Sales Close Rate",
+      "desc": "Keep landing-page form submission rate independent from your CRM deal-win rate to isolate marketing vs sales bottlenecks."
+    },
+    {
+      "title": "Apply True Gross Margin",
+      "desc": "Subtract product COGS, shipping, and payment fees before calculating profit so high-ROAS illusions do not drain working capital."
+    },
+    {
+      "title": "Test Downside Sensitivity",
+      "desc": "Increase CPC by 25% and trim close rate by 3 points to confirm your budget still clears break-even during auction spikes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a healthy ROAS multiple for paid search and social ads?",
+      "a": "A healthy ROAS depends entirely on gross margin. Businesses with 70% software or service margins can scale profitably at 2.5x–3.5x ROAS, whereas 40% margin e-commerce catalogs often require 4.0x+ ROAS after shipping and returns."
+    },
+    {
+      "q": "Should agency management fees be included in the monthly budget input?",
+      "a": "For strict P&L planning, yes—add your retainer fee to media spend or evaluate net contribution profit as the pool available to cover retainers and fixed team overhead."
+    },
+    {
+      "q": "Why does landing page conversion rate change CAC so dramatically?",
+      "a": "Doubling landing page conversion from 2% to 4% halves both CPL and CAC without lowering CPC by a single cent, which is why speed and message match outperform bid tweaks."
+    },
+    {
+      "q": "Can I share my ad budget calculation with our leadership team?",
+      "a": "Yes. Click Copy Shareable Link inside the calculator to generate a direct URL preserving your currency, channel, CPC, and margin assumptions."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/services/google-ads-ppc", "tag": "Service", "label": "Google Ads & PPC Management", "note": "Margin-first Search & Shopping execution" },
+    { "to": "/services/paid-social-ads", "tag": "Service", "label": "Meta & LinkedIn Paid Ads", "note": "Creative testing & lead qualification systems" },
+    { "to": "/tools/roas-breakeven-calculator", "tag": "Tool", "label": "ROAS Break-Even Calculator", "note": "Calculate minimum viable ROAS from SKU margins" },
+    { "to": "/tools/utm-campaign-builder", "tag": "Tool", "label": "UTM Campaign Builder", "note": "Tag every paid click cleanly for GA4" }
+  ]
+}

@@ -1,3 +1,6 @@
+# Branded 404 ErrorDocument served directly from dist/404.html with real HTTP 404 status
+ErrorDocument 404 /dist/404.html
+
 <IfModule mod_rewrite.c>
 RewriteEngine On
 
@@ -24,45 +27,32 @@ RewriteRule ^academy/?$ https://learn.creativals.com/ [R=301,L]
 # Pages removed until verified content exists (CLAUDE.md content policy)
 RewriteRule ^success-stories/?$ /results [R=301,L]
 RewriteRule ^client-reviews/?$ /results [R=301,L]
-RewriteRule ^(?:portfolio|work)/?$ /case-studies [R=301,L]
+RewriteRule ^(?:portfolio|work|websites-portfolio)/?$ /case-studies [R=301,L]
 RewriteRule ^case-studies/gmr-group-institutions/?$ /case-studies/cmr-group-institutions [R=301,L]
 
-# ── Audited GSC legacy 301 redirects (19 approved, Dec 2026) ─────────────────
-RewriteRule ^google-ads-management/?$ /services/google-ads-ppc [R=301,L]
-RewriteRule ^pay-per-click-ppc-marketing/?$ /services/google-ads-ppc [R=301,L]
-RewriteRule ^enterprise-ppc/?$ /services/google-ads-ppc [R=301,L]
+# ── Audited GSC legacy 301 redirects (restored legacy URLs moved to live pages) ──
 RewriteRule ^franchise-ppc/?$ /services/google-ads-ppc [R=301,L]
-RewriteRule ^youtube-ads-management/?$ /services/direct-response-video [R=301,L]
-RewriteRule ^enterprise-seo-audit/?$ /services/search-engine-optimization [R=301,L]
 RewriteRule ^seo-audits/?$ /services/search-engine-optimization [R=301,L]
 RewriteRule ^enterprise-seo/?$ /services/search-engine-optimization [R=301,L]
-RewriteRule ^franchise-seo-audit/?$ /services/search-engine-optimization [R=301,L]
-RewriteRule ^technical-seo/?$ /services/search-engine-optimization [R=301,L]
-RewriteRule ^google-page-experience-guide/?$ /blog/speed-and-conversion-flaws-mobile-traffic [R=301,L]
-RewriteRule ^cro-services/?$ /services/conversion-optimization [R=301,L]
+RewriteRule ^technical-seo/?$ /services/technical-seo [R=301,L]
 RewriteRule ^user-behavior-analytics/?$ /services/conversion-optimization [R=301,L]
 RewriteRule ^web-design-development/?$ /services/custom-websites [R=301,L]
 RewriteRule ^digital-marketing/?$ /services [R=301,L]
 RewriteRule ^enterprise-digital-marketing/?$ /services [R=301,L]
 RewriteRule ^media-production/?$ /services/photography [R=301,L]
-RewriteRule ^review-generation/?$ /services/local-maps-gbp [R=301,L]
 RewriteRule ^who-we-are/?$ /about-us [R=301,L]
 
-# ── Additional recovered legacy agency URLs (38 verified from GSC, Dec 2026) ─
-RewriteRule ^request-for-proposal-rfp-templates/?$ /pricing [R=301,L]
-RewriteRule ^franchise-marketing-guide/?$ /services/local-maps-gbp [R=301,L]
-RewriteRule ^haro-link-building/?$ /services/search-engine-optimization [R=301,L]
-RewriteRule ^what-is-digital-pr-and-how-can-it-impact-my-business/?$ /services/search-engine-optimization [R=301,L]
+# ── Additional recovered legacy agency URLs (verified from GSC, Dec 2026) ────
 RewriteRule ^digital-marketing-2/?$ /services [R=301,L]
 RewriteRule ^survey-campaign-management/?$ /services/conversion-optimization [R=301,L]
 RewriteRule ^digital-pr-outreach/?$ /services/search-engine-optimization [R=301,L]
 RewriteRule ^content-marketing/?$ /services/copywriting-scripts [R=301,L]
 RewriteRule ^branding-services/?$ /services/brand-identity [R=301,L]
 RewriteRule ^video-production/?$ /services/direct-response-video [R=301,L]
-RewriteRule ^websites-portfolio/?$ /case-studies [R=301,L]
+RewriteRule ^contact-us/?$ /contact [R=301,L]
 RewriteRule ^link-building/?$ /services/search-engine-optimization [R=301,L]
 RewriteRule ^website-hosting/?$ /services/hosting-server-ops [R=301,L]
-RewriteRule ^generative-engine-optimization/?$ /services/search-engine-optimization [R=301,L]
+RewriteRule ^generative-engine-optimization/?$ /services/ai-seo-geo [R=301,L]
 RewriteRule ^seo-buyers-guide/?$ /services/search-engine-optimization [R=301,L]
 RewriteRule ^why-choose-us/?$ /about-us [R=301,L]
 RewriteRule ^search-engine-optimization-seo/?$ /services/search-engine-optimization [R=301,L]

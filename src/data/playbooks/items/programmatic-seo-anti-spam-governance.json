@@ -1,0 +1,169 @@
+{
+  "slug": "programmatic-seo-anti-spam-governance",
+  "category": "Programmatic SEO",
+  "metaTitle": "Programmatic SEO Anti-Spam & Quality Governance | Creativals",
+  "metaDesc": "Production SOP for scaling unique landing pages safely using Jaccard similarity gates, thin-content checks, sitemap indexing, and strict claim QA.",
+  "primaryKeyword": "programmatic seo anti spam governance",
+  "keywords": "programmatic seo anti spam, scaled content abuse prevention, jaccard similarity pseo check",
+  "eyebrow": "pSEO Engineering SOP",
+  "h1": "Programmatic SEO Anti-Spam Governance",
+  "h1Accent": "scaling helpful hubs without doorway penalties.",
+  "heroSub": "How we enforce automated build-time quality gates—unique keyword ownership, pairwise 5-gram Jaccard checks, verified proof constraints, and dynamic noindex hubs—so scaled pages earn durable organic trust.",
+  "stats": [
+    {
+      "v": "< 0.40",
+      "l": "Max Pairwise 5-Gram Jaccard"
+    },
+    {
+      "v": ">= 650",
+      "l": "Minimum <main> Word Floor"
+    },
+    {
+      "v": "0 Dupes",
+      "l": "Title, Desc & Keyword Cap"
+    },
+    {
+      "v": "CI Gate",
+      "l": "Build-Blocking Validator"
+    }
+  ],
+  "badges": [
+    "Scaled Content Safety",
+    "Jaccard Checks",
+    "Build Validation"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "why-naive-pseo-gets-deindexed",
+      "eyebrow": "Algorithmic Risk",
+      "heading": "How Cookie-Cutter Mad-Libs Templates Trigger Scaled Content Abuse",
+      "paragraphs": [
+        "Naive programmatic SEO takes one 450-word paragraph template, swaps {city} or {service} variables 300 times, and floods an XML sitemap overnight. Google’s Scaled Content Abuse and doorway spam classifiers spot identical sentence skeletons within days—suppressing crawl rates across the entire domain rather than just the spam folder.",
+        "Legitimate programmatic expansion treats every generated route like an authoritative specialist reference: distinct vertical compliance rules, genuinely different comparison matrices, verified regional/industry context, original formulas or interactive tools, and clear internal links connecting sibling and parent capabilities."
+      ],
+      "bullets": [
+        "Never spin up location or industry pages for verticals where your company has zero verified expertise or proof.",
+        "Auto-noindex collection hubs while empty (0 items) so Google never crawls thin \"Coming Soon\" shells.",
+        "Run deterministic build-time scripts validating every JSON item and rendered dist/ HTML snapshot before deployment."
+      ]
+    },
+    {
+      "id": "automated-ci-validator-design",
+      "eyebrow": "Engineering Gate",
+      "heading": "Inside a Production Pre-Build & Post-Build Validator",
+      "paragraphs": [
+        "Manual spreadsheet spot-checks fail once a site passes 150 pages. Wiring a Node validator directly into npm prebuild and postbuild hooks turns SEO hygiene into automated unit testing: enforcing <=60-char unique titles, <=155-char unique meta descriptions, single <h1> tags, exact primaryKeyword uniqueness, banned-claim regex checks, and pairwise 5-gram Jaccard similarity (<0.40) across all sibling <main> bodies.",
+        "If any contributor accidentally introduces a duplicate keyword or boilerplate paragraph, the build halts cleanly with exact file and route diagnostics."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Enforcing Automated Quality Gates Before Every Production Publish",
+      "paragraphs": [
+        "Safe scaled publishing relies on hard code-level gates rather than editorial willpower alone. Require every generated page to pass unique metadata length limits, single-H1 checks, zero keyword cannibalization across the entire router map, minimum substantive main-body word thresholds excluding shared navigation chrome, and pairwise 5-gram Jaccard similarity checks below 0.40. Release collections in verifiable batches and expand only after Search Console confirms strong crawl and indexation health."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Automated pSEO Build-Blocking Quality Gates",
+    "subtitle": "Mandatory assertions enforced before any scaled release ships.",
+    "columns": [
+      "Validation Check",
+      "Threshold / Rule",
+      "Stage Checked",
+      "Failure Action"
+    ],
+    "rows": [
+      [
+        "Primary Keyword Uniqueness",
+        "0 cannibalized primaryKeywords across all items",
+        "prebuild (source)",
+        "Block build + report conflicting routes"
+      ],
+      [
+        "Title & Meta Description",
+        "Unique; title <= 60 chars, description <= 155 chars",
+        "source + dist HTML",
+        "Block build + print exact char lengths"
+      ],
+      [
+        "Substance Word Floor",
+        ">= 650 <main> words (>= 400 + interactive state for tools)",
+        "source + dist <main>",
+        "Block build + print thin URLs"
+      ],
+      [
+        "Pairwise 5-Gram Jaccard",
+        "Max similarity < 0.40 across sibling collection items",
+        "source + dist <main>",
+        "Block build + highlight colliding pair"
+      ],
+      [
+        "Forbidden Claim / Domain Linter",
+        "0 fabricated proofs, guarantees, or dead external hrefs",
+        "source + dist HTML",
+        "Block build + list offending file/line"
+      ]
+    ]
+  },
+  "checklistTitle": "Safe pSEO Rollout Steps",
+  "steps": [
+    {
+      "title": "Validate Entity & Proof Eligibility First",
+      "desc": "Approve only industries, tools, and geographies backed by genuine team competence and verified case context."
+    },
+    {
+      "title": "Engineer Distinct Data Schemas Per Collection",
+      "desc": "Give comparisons matrices, tools live calculators, glossary entries DefinedTerm schemas, and locations local economic context."
+    },
+    {
+      "title": "Enforce Pre-Build & Dist Automated Validation",
+      "desc": "Gate every Vite/SSR production build behind automated Jaccard, word-count, canonical, and sitemap checks."
+    },
+    {
+      "title": "Monitor Search Console Indexation Cohorts",
+      "desc": "Submit segmented child sitemaps and track \"Indexed\" vs \"Crawled - not indexed\" ratios weekly per template."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is 5-gram Jaccard similarity and why target under 0.40?",
+      "a": "It measures the overlap of unique 5-word sequences between two pages. Keeping pairwise Jaccard strictly under 0.40 (ideally under 0.25) ensures pages share minimal boilerplate phrasing."
+    },
+    {
+      "q": "How many programmatic pages can a healthy site launch safely at once?",
+      "a": "Publishing 50 to 250 genuinely distinct, pre-validated, well-interlinked pages across segmented sitemaps indexes smoothly when domain authority and crawl speed are solid."
+    },
+    {
+      "q": "Why keep empty hub pages out of sitemaps with noindex?",
+      "a": "Indexing an empty /tools or /playbooks page signals thin low-value content to search engines—dynamically flipping noindex off once items exist keeps quality spotless."
+    },
+    {
+      "q": "Does Creativals build governed programmatic SEO architectures?",
+      "a": "Yes. We engineer custom SSR routes, automated prebuild validators, segmented XML sitemaps, and genuinely differentiated content collections."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/search-engine-optimization",
+      "tag": "SEO Systems",
+      "label": "Scalable Organic Growth",
+      "note": "High-substance programmatic & BOFU SEO architectures."
+    },
+    {
+      "to": "/services/technical-seo",
+      "tag": "Governance",
+      "label": "Technical SEO & Sitemaps",
+      "note": "Build-gated canonicals, SSR parity, and crawl hygiene."
+    },
+    {
+      "to": "/services/custom-websites",
+      "tag": "Engineering",
+      "label": "SSR & Build Pipelines",
+      "note": "Fast static prerendering with automated QA scripts."
+    }
+  ],
+  "route": "/playbooks/programmatic-seo-anti-spam-governance"
+}

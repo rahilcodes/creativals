@@ -1,0 +1,184 @@
+{
+  "slug": "kolkata",
+  "route": "/locations/kolkata",
+  "locationName": "Kolkata",
+  "regionType": "india-metro",
+  "category": "Indian Commercial Metro",
+  "areaServed": "Kolkata, West Bengal",
+  "areaServedType": "City",
+  "tags": [
+    "metro",
+    "india",
+    "kolkata",
+    "salt-lake",
+    "bengali",
+    "saas"
+  ],
+  "metaTitle": "Kolkata Sector V Web, SEO & D2C Studio | Creativals",
+  "metaDesc": "Custom React/WordPress builds, Bengali-English SEO, healthcare Map Pack growth, and New Town real estate funnels for Kolkata businesses.",
+  "primaryKeyword": "kolkata sector v technical seo and web development",
+  "eyebrow": "Kolkata Commercial Metro · Salt Lake Sector V–New Town–Park Street · INR (₹)",
+  "h1": "Technical SEO & Web Craft",
+  "h1Accent": "for Kolkata Enterprises",
+  "heroSub": "Partnering with Salt Lake Sector V software exporters, EM Bypass and South Kolkata hospitals, New Town Rajarhat WBHIRA residential projects, and Park Street D2C/hospitality brands to build fast, compounding organic engines.",
+  "stats": [
+    {
+      "v": "Sector V",
+      "l": "IT & SaaS Core"
+    },
+    {
+      "v": "Bengali+EN",
+      "l": "Dual Search Reach"
+    },
+    {
+      "v": "EM Bypass",
+      "l": "Healthcare SEO"
+    }
+  ],
+  "badges": [
+    "Sector V Tech & SaaS",
+    "EM Bypass Medical SEO",
+    "New Town Real Estate",
+    "Heritage Retail D2C"
+  ],
+  "primaryCtaLabel": "Request Kolkata Scope →",
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Corridor Intel",
+      "heading": "Active Commercial Corridors Within Kolkata",
+      "paragraphs": [
+        "Growth-minded teams across Kolkata serve buyers concentrated in Salt Lake Sector V & New Town Rajarhat IT/real estate corridors, EM Bypass tertiary hospital strip, Park Street-Camac Street-Ballygunge commercial/D2C core, and Gariahat-Salt Lake City Centre retail zones.",
+        "Consolidating frontend code quality, regional Map Pack signals, and instant enquiry alerts prevents silent drop-offs across Salt Lake Sector V & New Town Rajarhat IT/real estate corridors."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Vertical Systems",
+      "heading": "Proven Vertical Frameworks for Kolkata",
+      "paragraphs": [
+        "Our Kolkata vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "Salt Lake Sector V SaaS & IT Consultancies: Tech teams serving US and UK accounts replace slow corporate WordPress themes with sub-1.4s Next.js builds and BOFU comparison SEO.",
+        "EM Bypass Multi-Specialty Hospitals & Dental Clinics: Kolkata serves patients across eastern India and Bangladesh. Multilingual-ready treatment hubs and verified doctor schemas drive direct OPD appointments.",
+        "New Town & Rajarhat Residential Developments: Tech-park housing projects qualify serious homebuyers and NRI investors via structured floorplan sites and automated WhatsApp follow-ups.",
+        "Heritage Tea, Apparel, Books & Dining Brands: Iconic Kolkata consumer labels modernize online ordering on Shopify and capture Park Street/Ballygunge diners via local Map Pack SEO."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Discovery & Speed",
+      "heading": "Local Language Discovery & Page Speed",
+      "paragraphs": [
+        "Kolkata blends intellectual English search across Sector V software, publishing, and B2B advisory with warm Bengali and Banglish queries across consumer dining, healthcare, and education.",
+        "Cleaning up legacy technical debt (broken canonicals, slow shared hosting, unoptimized hero scripts) produces fast ranking gains across Kolkata's under-optimized commercial niches.",
+        "Prioritizing Sector V Tech & SaaS, EM Bypass Medical SEO, New Town Real Estate, Heritage Retail D2C alongside clean Kolkata, West Bengal structured data helps organizations around Salt Lake Sector V & New Town Rajarhat IT/real estate corridors convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Commercial Terms",
+      "heading": "Transparent Delivery & Milestone Pricing",
+      "paragraphs": [
+        "Full IST workday overlap (10:00–19:00 Mon–Sat) from Kondapur, Hyderabad HQ — zero fake Sector V coworking pins — starting at ₹25,000/month. Kolkata engagements are staffed out of our single Telangana headquarters with direct senior engineer access.",
+        "Backed by live SaaS platforms (Learniz, Mailpro Solutions), education e-commerce (Karthikeya Book Distributors), and PropTech search UX (NexHouz). Drawing from 18 flagship case studies and 43 verified client domains in our 192+ portfolio, Kolkata teams receive production-tested patterns."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Kolkata Performance & Funnel Matrix",
+    "subtitle": "Practical benchmarks guiding Kolkata website, SEO, and CRM deployments.",
+    "columns": [
+      "Track",
+      "Commercial Goal",
+      "Core Guardrail"
+    ],
+    "rows": [
+      [
+        "Salt Lake Sector V SaaS & IT Consultancies",
+        "Salt Lake Sector V & New Town Rajarhat IT/real estate corridors buyers",
+        "Sector V Tech & SaaS with GA4 tracking"
+      ],
+      [
+        "EM Bypass Multi-Specialty Hospitals & Dental Clinics",
+        "EM Bypass tertiary hospital strip demand",
+        "EM Bypass Medical SEO + schema clarity"
+      ],
+      [
+        "New Town & Rajarhat Residential Developments",
+        "Regional Kolkata intent",
+        "New Town Real Estate eliminating aggregator fees"
+      ],
+      [
+        "Heritage Tea, Apparel, Books & Dining Brands",
+        "Growth-stage Kolkata teams",
+        "Heritage Retail D2C with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Step-by-Step Deployment in Kolkata",
+  "steps": [
+    {
+      "title": "Baseline Telemetry · Kolkata",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Salt Lake Sector V & New Town Rajarhat IT/real estate corridors while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Frontend Rebuild · Salt Lake Sector V SaaS & IT Consultancies",
+      "desc": "Ship sub-1.5s mobile pages and Sector V Tech & SaaS tailored to Kolkata device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Intent Capture · EM Bypass Multi-Specialty Hospitals & Dental Clinics",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Kolkata phrasing."
+    },
+    {
+      "title": "Lead Qualification · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Kolkata sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is there a Creativals branch address in Kolkata?",
+      "a": "No — we deliberately avoid synthetic branch listings in Kolkata. Kolkata engagements are staffed out of our single Telangana headquarters with direct senior engineer access."
+    },
+    {
+      "q": "What live proof supports Creativals for Kolkata organizations?",
+      "a": "Backed by live SaaS platforms (Learniz, Mailpro Solutions), education e-commerce (Karthikeya Book Distributors), and PropTech search UX (NexHouz). Across Kolkata, those patterns translate cleanly into Salt Lake Sector V SaaS & IT Consultancies, EM Bypass Multi-Specialty Hospitals & Dental Clinics, and New Town & Rajarhat Residential Developments."
+    },
+    {
+      "q": "Why do mobile speed and technical hygiene matter specifically in Kolkata?",
+      "a": "Cleaning up legacy technical debt (broken canonicals, slow shared hosting, unoptimized hero scripts) produces fast ranking gains across Kolkata's under-optimized commercial niches. Combining compressed WebP media with clean semantic HTML keeps mobile abandonment low across Salt Lake Sector V & New Town Rajarhat IT/real estate corridors."
+    },
+    {
+      "q": "What do Kolkata website builds and monthly growth retainers cost?",
+      "a": "Full IST workday overlap (10:00–19:00 Mon–Sat) from Kondapur, Hyderabad HQ — zero fake Sector V coworking pins — starting at ₹25,000/month. Fixed-milestone quotes are issued after a 30-minute scope review with zero hidden retainer markups."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/locations/west-bengal",
+      "label": "West Bengal State Hub",
+      "tag": "State",
+      "note": "Siliguri, Durgapur & statewide coverage"
+    },
+    {
+      "to": "/industries/b2b-enterprise",
+      "label": "B2B & Enterprise",
+      "tag": "Vertical",
+      "note": "Technical SEO & global pipeline funnels"
+    },
+    {
+      "to": "/industries/healthcare",
+      "label": "Healthcare Marketing",
+      "tag": "Vertical",
+      "note": "EM Bypass & regional patient acquisition"
+    },
+    {
+      "to": "/services/wordpress-development",
+      "label": "WordPress Engineering",
+      "tag": "Service",
+      "note": "Gutenberg builds without builder bloat"
+    }
+  ]
+}

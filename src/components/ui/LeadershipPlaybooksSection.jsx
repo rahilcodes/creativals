@@ -23,7 +23,7 @@ export default function LeadershipPlaybooksSection({ name, subtitle, intro, guid
         <Reveal delay={60}>
           <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
             Systems overseen<br />
-            <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>{subtitle}</span>
+            <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>{subtitle}</span>
           </h2>
         </Reveal>
         <Reveal delay={100}>
@@ -38,7 +38,7 @@ export default function LeadershipPlaybooksSection({ name, subtitle, intro, guid
                 className="cx-card"
                 style={{ display: 'block', textDecoration: 'none', color: '#17151A', height: '100%', boxSizing: 'border-box', padding: 26 }}
               >
-                <div style={mono({ fontSize: 10.5, fontWeight: 600, letterSpacing: '.12em', color: '#4F46E5', marginBottom: 10 })}>
+                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.12em', color: 'var(--indigo)', marginBottom: 10 })}>
                   {g.tag}
                 </div>
                 <div style={{ fontWeight: 800, fontSize: 18, lineHeight: 1.3, marginBottom: 10 }}>{g.title}</div>

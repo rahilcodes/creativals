@@ -1,0 +1,179 @@
+{
+  "slug": "dofollow-vs-nofollow",
+  "route": "/glossary/dofollow-vs-nofollow",
+  "category": "Off-Page SEO",
+  "tags": [
+    "Off-Page SEO",
+    "Link Attributes",
+    "Glossary"
+  ],
+  "metaTitle": "Dofollow vs Nofollow Links Explained | Creativals",
+  "metaDesc": "Clear Dofollow vs Nofollow Links guide: HTML rel attributes signaling whether an outbound link passes normal endorsement credit (dofollow/standard) or",
+  "primaryKeyword": "dofollow vs nofollow links seo",
+  "keywords": "dofollow vs nofollow links seo, what is dofollow vs nofollow links, dofollow vs nofollow links off-page seo",
+  "eyebrow": "Off-Page SEO Glossary",
+  "title": "Dofollow vs Nofollow Links",
+  "h1": "Dofollow vs Nofollow Links",
+  "h1Accent": "link attributes guide.",
+  "heroSub": "HTML rel attributes signaling whether an outbound link passes normal endorsement credit (dofollow/standard) or carries qualification hints (nofollow, sponsored, ugc).",
+  "stats": [
+    {
+      "v": "Natural Mix",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Link Attributes",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Off-Page SEO",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Off-Page SEO",
+    "Link Attributes",
+    "Natural Mix"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Link Attributes",
+      "heading": "What Dofollow vs Nofollow Links Covers",
+      "paragraphs": [
+        "HTML rel attributes signaling whether an outbound link passes normal endorsement credit (dofollow/standard) or carries qualification hints (nofollow, sponsored, ugc). Authoritative nofollow directory links still deliver brand verification, direct buyer clicks, and strong third-party grounding for AI search.",
+        "Off-Page SEO teams rely on Dofollow vs Nofollow Links as a verifiable yardstick for link attributes discipline. Credible editorial mentions, verified business directories, and consensual client credits build durable trust far beyond automated link blasts."
+      ],
+      "bullets": [
+        "Dofollow vs Nofollow Links Category: Off-Page SEO (Link Attributes).",
+        "Dofollow vs Nofollow Links Target: Natural Mix.",
+        "Optimal Signal: Healthy: Balanced Natural."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Dofollow vs Nofollow Links",
+      "paragraphs": [
+        "Production teams stabilize Dofollow vs Nofollow Links reliably through disciplined execution: Aim for a natural editorial balance combining client/PR dofollow links with high-trust nofollow directory citations (DesignRush, GoodFirms, LinkedIn, Crunchbase) driving real referral traffic and AI mentions.",
+        "Ignoring Dofollow vs Nofollow Links forces off-page seo investments to underperform: Obsessing purely over dofollow ratios by paying for shady link swaps while neglecting reputable nofollow profiles that real buyers actually check."
+      ],
+      "bullets": [
+        "Risk Signal (Skewed: Bought Dofollow): review implementation priorities.",
+        "Critical Signal (Weak: Zero Citations): pause scaling until fixed.",
+        "Primary Check: Inspecting anchor rel attributes inside referring-domain exports and tracking qualified referral visits inside GA4."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Dofollow vs Nofollow Links After Releases",
+      "paragraphs": [
+        "Audit pass/fail thresholds empirically using: Inspecting anchor rel attributes inside referring-domain exports and tracking qualified referral visits inside GA4.",
+        "Record exact Dofollow vs Nofollow Links baseline values (Healthy: Balanced Natural vs Skewed: Bought Dofollow vs Weak: Zero Citations) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in link attributes outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Dofollow vs Nofollow Links",
+      "paragraphs": [
+        "Real Audit Case: Combining verified nofollow agency directories (GoodFirms, DesignRush, The Manifest) with live dofollow client build credits created an organic balanced link profile grounded in real projects.",
+        "Primary Owner: Off-Page Strategist. Key Practical Trade-Off: Never reject high-trust editorial mentions solely because they apply rel=\"nofollow\"—real buyer traffic and brand validation convert directly."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Off-Page SEO technical audits.",
+        "Accountable Role: Off-Page Strategist.",
+        "Decision Rule: Never reject high-trust editorial mentions solely because they apply rel=\"nofollow\"—real buyer traffic and brand validation convert directly."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Dofollow vs Nofollow Links Reference Bands",
+    "subtitle": "Diagnostic tiers covering link attributes performance inside off-page seo.",
+    "columns": [
+      "Tier",
+      "Dofollow vs Nofollow Links State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Healthy: Balanced Natural",
+        "Keep Dofollow vs Nofollow Links monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Skewed: Bought Dofollow",
+        "Schedule targeted link attributes tuning."
+      ],
+      [
+        "Red",
+        "Weak: Zero Citations",
+        "Remediate Dofollow vs Nofollow Links root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Dofollow vs Nofollow Links Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Dofollow vs Nofollow Links",
+      "desc": "Inspecting anchor rel attributes inside referring-domain exports and tracking qualified referral visits inside GA4."
+    },
+    {
+      "title": "Spot Dofollow vs Nofollow Links Pitfalls",
+      "desc": "Obsessing purely over dofollow ratios by paying for shady link swaps while neglecting reputable nofollow profiles that real buyers actually check."
+    },
+    {
+      "title": "Apply Dofollow vs Nofollow Links Fix",
+      "desc": "Aim for a natural editorial balance combining client/PR dofollow links with high-trust nofollow directory citations (DesignRush, GoodFirms, LinkedIn, Crunchbase) driving real referral traffic and AI mentions."
+    },
+    {
+      "title": "Confirm Natural Mix",
+      "desc": "Verify \"Healthy: Balanced Natural\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Dofollow vs Nofollow Links?",
+      "a": "Aim for \"Healthy: Balanced Natural\" (Natural Mix) and escalate investigations whenever readings approach \"Weak: Zero Citations\"."
+    },
+    {
+      "q": "Which mistake breaks Dofollow vs Nofollow Links most frequently?",
+      "a": "Obsessing purely over dofollow ratios by paying for shady link swaps while neglecting reputable nofollow profiles that real buyers actually check."
+    },
+    {
+      "q": "How should teams measure Dofollow vs Nofollow Links reliably?",
+      "a": "Inspecting anchor rel attributes inside referring-domain exports and tracking qualified referral visits inside GA4."
+    },
+    {
+      "q": "When should Off-Page SEO teams prioritize Dofollow vs Nofollow Links?",
+      "a": "Prioritize Dofollow vs Nofollow Links whenever diagnostics slip out of target (Natural Mix) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Technical Seo Vs Link Building so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Dofollow vs Nofollow Links monitoring after launch?",
+      "a": "Assign clear review ownership across Search Engine Optimization and technical QA rather than leaving Dofollow vs Nofollow Links unchecked post-launch. Primary Check: Inspecting anchor rel attributes inside referring-domain exports and tracking qualified referral visits inside GA4. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/search-engine-optimization",
+      "tag": "Off-Page SEO",
+      "label": "Search Engine Optimization",
+      "note": "Engineering support covering Dofollow vs Nofollow Links."
+    },
+    {
+      "to": "/compare/technical-seo-vs-link-building",
+      "tag": "Related",
+      "label": "Technical Seo Vs Link Building",
+      "note": "Companion guide or tool for Dofollow vs Nofollow Links."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Off-Page SEO and SEO term."
+    }
+  ]
+}

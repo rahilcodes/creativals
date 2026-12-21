@@ -1,0 +1,173 @@
+{
+  "slug": "n8n-lead-routing-webhook-playbook",
+  "category": "n8n Automation",
+  "metaTitle": "n8n Lead Routing & Webhook Dedup Playbook | Creativals",
+  "metaDesc": "Production n8n workflow SOP: webhook validation, E.164 phone normalization, HubSpot/Zoho deduplication, WhatsApp dispatch, and error queues.",
+  "primaryKeyword": "n8n lead routing webhook playbook",
+  "keywords": "n8n lead routing playbook, n8n webhook deduplication, n8n crm whatsapp workflow",
+  "eyebrow": "n8n Engineering SOP",
+  "h1": "n8n Lead Routing & Deduplication Playbook",
+  "h1Accent": "zero dropped leads, zero double texts.",
+  "heroSub": "How we architect production self-hosted n8n workflows that ingest web/ad leads, sanitize payloads, prevent duplicate CRM deals, notify reps in Slack, and trigger WhatsApp follow-ups reliably.",
+  "stats": [
+    {
+      "v": "Docker + PG",
+      "l": "Persistent n8n Runtime"
+    },
+    {
+      "v": "E.164",
+      "l": "Phone Normalization Rule"
+    },
+    {
+      "v": "Redis Queue",
+      "l": "Traffic Burst Resilience"
+    },
+    {
+      "v": "Error Flow",
+      "l": "Zero Silent Failures"
+    }
+  ],
+  "badges": [
+    "n8n Self-Hosted",
+    "Idempotent Webhooks",
+    "RevOps"
+  ],
+  "defaultGoal": "AI, WhatsApp & CRM Automation",
+  "sections": [
+    {
+      "id": "payload-sanitization-and-dedup",
+      "eyebrow": "Node Architecture",
+      "heading": "Sanitizing Messy Form & Ad Payloads Before Touching Your CRM",
+      "paragraphs": [
+        "Raw form submissions from WordPress, custom React forms, and Meta Lead Ads arrive with chaotic formatting: 10-digit Indian phone numbers missing +91, leading spaces in emails, uppercase UTM strings, and double-click duplicate POSTs fired 400 milliseconds apart. Pushing uncleaned payloads directly into Zoho or HubSpot creates duplicate contacts and misfired WhatsApp blasts.",
+        "Our standard n8n ingestion pipeline places a lightweight JavaScript Code node immediately after the Webhook trigger: trimming strings, lowercasing emails and UTMs, normalizing local numbers to strict E.164 format, computing a deterministic deduplication hash (email + date_hour or leadgen_id), and validating spam honeypot fields before calling any downstream API."
+      ],
+      "bullets": [
+        "Return HTTP 200 immediately to the frontend form after basic signature/schema verification, then process heavier CRM/WhatsApp nodes asynchronously so UI submit spinners finish under 300ms.",
+        "Use n8n’s Redis/PostgreSQL cache or CRM search-by-email/phone upsert logic so returning visitors update existing deal timelines instead of spawning duplicate leads.",
+        "Store all API bearer tokens exclusively inside encrypted n8n Credentials—never hardcoded inside HTTP Request JSON bodies."
+      ]
+    },
+    {
+      "id": "error-handling-and-replay",
+      "eyebrow": "Production Resilience",
+      "heading": "Building Dedicated Error Workflows and Rate-Limit Backoffs",
+      "paragraphs": [
+        "Third-party CRMs and WhatsApp APIs occasionally return 429 Too Many Requests or transient 502 timeouts during morning campaign bursts. Leaving default n8n error settings silently drops failed executions until a sales manager notices missing leads three days later.",
+        "Enable \"Retry On Fail\" (3 attempts with 5,000ms wait) on external HTTP nodes, attach a global Error Trigger workflow posting the failed workflow name, execution URL, and payload summary straight into a monitoring Slack/WhatsApp alert channel, and push unrecoverable items into a Postgres/Google Sheet dead-letter queue for 1-click replay."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Production n8n Lead Ingestion Node Sequence",
+    "subtitle": "Standard 7-node blueprint deployed across Creativals client stacks.",
+    "columns": [
+      "Node #",
+      "Node Type",
+      "Responsibility",
+      "Guardrail"
+    ],
+    "rows": [
+      [
+        "1",
+        "Webhook Trigger",
+        "Receive HTTPS POST with shared secret header",
+        "Reject missing/invalid X-Webhook-Token (401)"
+      ],
+      [
+        "2",
+        "Code (JavaScript)",
+        "Trim, lowercase UTMs, format E.164 phone, check honeypot",
+        "Drop bot submissions quietly before CRM calls"
+      ],
+      [
+        "3",
+        "CRM Search / Upsert",
+        "Query HubSpot/Zoho by normalized email & phone",
+        "Prevent duplicate Contact/Deal creation"
+      ],
+      [
+        "4",
+        "IF / Switch Router",
+        "Branch by market (IN / US / UK) or service budget tier",
+        "Explicit fallback branch for unmapped values"
+      ],
+      [
+        "5",
+        "HTTP Request (WhatsApp)",
+        "Dispatch approved Cloud API template with retry enabled",
+        "Log delivery status & catch invalid WA numbers"
+      ],
+      [
+        "6",
+        "Slack / Email Alert",
+        "Notify assigned desk rep with direct CRM & WA links",
+        "Include original UTM source & landing page URL"
+      ],
+      [
+        "7",
+        "Global Error Trigger",
+        "Catch any unhandled execution exception across workflows",
+        "Instant ops alert + payload snapshot for replay"
+      ]
+    ]
+  },
+  "checklistTitle": "n8n Production Deployment Steps",
+  "steps": [
+    {
+      "title": "Deploy Behind HTTPS With PostgreSQL Persistence",
+      "desc": "Never run production n8n on default SQLite; back it with Postgres, automated daily pg_dump backups, and reverse-proxy TLS."
+    },
+    {
+      "title": "Export & Commit Workflow JSON to Git",
+      "desc": "Version-control sanitized workflow JSON exports inside a private Git repo after every tested change."
+    },
+    {
+      "title": "Enable Execution Pruning",
+      "desc": "Configure EXECUTIONS_DATA_MAX_AGE (e.g., 168–336 hours) so execution logs never fill VPS SSD storage."
+    },
+    {
+      "title": "Test Replay With Edge-Case Payloads",
+      "desc": "Run malformed phone numbers, empty optional fields, and rapid double-clicks through staging before going live."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many leads can a modest $12/month VPS running n8n handle?",
+      "a": "A single 2 vCPU / 4 GB RAM Docker VPS running n8n with PostgreSQL comfortably processes tens of thousands of daily lead and webhook executions."
+    },
+    {
+      "q": "What happens if our n8n server restarts mid-workflow?",
+      "a": "Running n8n in queue mode backed by Redis and PostgreSQL preserves pending job state cleanly across container restarts."
+    },
+    {
+      "q": "Can n8n integrate with custom PHP/Node backends without native plugins?",
+      "a": "Yes. Standard Webhook triggers and HTTP Request nodes allow n8n to orchestrate any REST or GraphQL API cleanly."
+    },
+    {
+      "q": "Does Creativals set up and maintain self-hosted n8n servers for clients?",
+      "a": "Yes. We provision hardened Docker n8n infrastructure, build custom lead/WhatsApp/CRM workflows, configure error alerting, and transfer full ownership."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/workflow-automations",
+      "tag": "n8n Pod",
+      "label": "n8n Workflow Engineering",
+      "note": "Production webhooks, deduplication, and zero task tax."
+    },
+    {
+      "to": "/services/api-integrations",
+      "tag": "APIs",
+      "label": "Custom API Integrations",
+      "note": "Two-way sync across payment gateways, ERPs, and portals."
+    },
+    {
+      "to": "/services/crm-management",
+      "tag": "CRM",
+      "label": "CRM Pipeline Architecture",
+      "note": "Keep HubSpot and Zoho data clean automatically."
+    }
+  ],
+  "route": "/playbooks/n8n-lead-routing-webhook-playbook"
+}

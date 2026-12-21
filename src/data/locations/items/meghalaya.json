@@ -1,0 +1,184 @@
+{
+  "slug": "meghalaya",
+  "route": "/locations/meghalaya",
+  "locationName": "Meghalaya",
+  "regionType": "state",
+  "category": "Indian State",
+  "areaServed": "Meghalaya, India",
+  "areaServedType": "State",
+  "tags": [
+    "state",
+    "india",
+    "northeast",
+    "shillong",
+    "cherrapunji",
+    "hospitality"
+  ],
+  "metaTitle": "Meghalaya Tourism, Stay & Web Agency | Creativals",
+  "metaDesc": "Direct-booking resort sites, travel SEO, and custom web platforms for Shillong, Sohra (Cherrapunji), Dawki, and Tura hospitality & schools.",
+  "primaryKeyword": "meghalaya shillong hospitality and education web agency",
+  "eyebrow": "Meghalaya Hub · Shillong–Sohra–Dawki · English-First Search",
+  "h1": "Hospitality & Digital Craft",
+  "h1Accent": "for Meghalaya Brands",
+  "heroSub": "Helping Shillong boutique stays, Sohra eco-resorts, Meghalaya tour curators, and legacy educational campuses capture high-intent domestic and international travelers directly online.",
+  "stats": [
+    {
+      "v": "0% OTA",
+      "l": "Direct Stay Funnels"
+    },
+    {
+      "v": "EN-First",
+      "l": "High-Intent Copy"
+    },
+    {
+      "v": "Shillong",
+      "l": "Ed & Health Hub"
+    }
+  ],
+  "badges": [
+    "Shillong & Sohra Stays",
+    "Adventure Tour Funnels",
+    "Legacy School Portals",
+    "Cafes & Music Culture"
+  ],
+  "primaryCtaLabel": "Request Meghalaya Scope →",
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Regional Clusters",
+      "heading": "Mapping Commercial Clusters Around Meghalaya",
+      "paragraphs": [
+        "Organizations operating in Meghalaya compete primarily across Shillong (Police Bazar, Laitumkhrah cafe and college district, Malki, Umiam Lake resort strip), Sohra (Cherrapunji) eco-tourism zone, Dawki-Mawlynnong day-circuit operators, and Tura Garo Hills commercial center.",
+        "Teams expanding out of Shillong (Police Bazar gain durable margin when organic search authority compounds alongside fast landing pages rather than burning monthly ad budgets alone."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Vertical Execution",
+      "heading": "Sector-Specific Digital Bottlenecks in Meghalaya",
+      "paragraphs": [
+        "Our Meghalaya vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "Umiam, Shillong & Sohra Boutique Stays: Monsoon and autumn visitors from Guwahati, Kolkata, and Bengaluru search months ahead. Fast direct-booking sites with room walkthroughs and WhatsApp availability checks beat 25% OTA cuts.",
+        "Curated Northeast Expedition & Tour Operators: Travelers booking multi-day Meghalaya loops need transparent pricing tiers, seasonal waterfall/caving guides, and instant WhatsApp itinerary booking.",
+        "Schools, Colleges & Healthcare in Laitumkhrah: Shillong's esteemed schools and regional hospitals serve students and patients across all seven sister states. Modern admissions and OPD portals streamline parent and patient intake.",
+        "Specialty Coffee, Honey & Artisan Cafes: Meghalaya's vibrant cafe culture and Lakadong turmeric / wild honey D2C sellers scale nationwide with crisp Shopify storefronts and local Map Pack authority."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Language & CWV",
+      "heading": "Language Nuances & Performance Engineering",
+      "paragraphs": [
+        "Meghalaya features English-first formal education and search behavior across Shillong and Laitumkhrah, paired with Khasi, Garo, and Pnar community familiarity plus pan-India traveler queries in English and Hinglish.",
+        "Combining editorial photography with lightweight responsive WebP srcsets ensures misty mountain resorts look rich on desktop while loading smoothly on hill-road mobile data.",
+        "Prioritizing Shillong & Sohra Stays, Adventure Tour Funnels, Legacy School Portals, Cafes & Music Culture alongside clean Meghalaya, India structured data helps organizations around Shillong (Police Bazar convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Pricing & Overlap",
+      "heading": "Time-Zone Overlap & Budget Structure",
+      "paragraphs": [
+        "Full IST workday collaboration (Mon–Sat 10:00–19:00) from Kondapur, Hyderabad HQ — zero fake Shillong branch addresses — with INR milestone scopes and ₹25,000/month retainers. Zero branch-office pretense: Meghalaya partners work straight with senior pods in Kondapur, Hyderabad.",
+        "Applies our verified Glampinn Valley direct-stay playbook, Tour Hyderabad travel showcase UX, and Brewed Roots Coffee D2C merchandising. Every Meghalaya engagement applies battle-tested architecture refined across 43 audited live client websites and 192+ brand deployments."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Capability Matrix Across Meghalaya",
+    "subtitle": "Matching verified Creativals engineering and growth modules to Meghalaya goals.",
+    "columns": [
+      "Capability",
+      "Regional Trigger",
+      "Measurement Anchor"
+    ],
+    "rows": [
+      [
+        "Umiam, Shillong & Sohra Boutique Stays",
+        "Shillong (Police Bazar buyers",
+        "Shillong & Sohra Stays with GA4 tracking"
+      ],
+      [
+        "Curated Northeast Expedition & Tour Operators",
+        "Laitumkhrah cafe and college district demand",
+        "Adventure Tour Funnels + schema clarity"
+      ],
+      [
+        "Schools, Colleges & Healthcare in Laitumkhrah",
+        "Regional Meghalaya intent",
+        "Legacy School Portals eliminating aggregator fees"
+      ],
+      [
+        "Specialty Coffee, Honey & Artisan Cafes",
+        "Growth-stage Meghalaya teams",
+        "Cafes & Music Culture with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Delivery Roadmap for Meghalaya Operators",
+  "steps": [
+    {
+      "title": "Market Mapping · Meghalaya",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Shillong (Police Bazar while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Architecture Setup · Umiam, Shillong & Sohra Boutique Stays",
+      "desc": "Ship sub-1.5s mobile pages and Shillong & Sohra Stays tailored to Meghalaya device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Traffic Compounding · Curated Northeast Expedition & Tour Operators",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Meghalaya phrasing."
+    },
+    {
+      "title": "Automated Routing · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Meghalaya sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do teams in Meghalaya collaborate day-to-day with Kondapur HQ?",
+      "a": "Full IST workday collaboration (Mon–Sat 10:00–19:00) from Kondapur, Hyderabad HQ — zero fake Shillong branch addresses — with INR milestone scopes and ₹25,000/month retainers. Zero branch-office pretense: Meghalaya partners work straight with senior pods in Kondapur, Hyderabad."
+    },
+    {
+      "q": "Which verticals in Meghalaya do you focus on versus decline?",
+      "a": "We concentrate strictly on verified Creativals sectors — such as Umiam, Shillong & Sohra Boutique Stays, Curated Northeast Expedition & Tour Operators, Schools, Colleges & Healthcare in Laitumkhrah, and Specialty Coffee, Honey & Artisan Cafes — and transparently decline unsupported categories."
+    },
+    {
+      "q": "Can Creativals manage web engineering, SEO, and CRM automation together for Meghalaya?",
+      "a": "Yes. One senior engineering, search, and automation pod ships Shillong & Sohra Stays, Adventure Tour Funnels, Legacy School Portals inside a unified GA4 and CRM pipeline for Meghalaya growth teams."
+    },
+    {
+      "q": "Do you promise fixed number-one rankings for Meghalaya keywords?",
+      "a": "No ethical agency promises artificial ranking guarantees controlled by third-party search algorithms. Instead, Meghalaya clients receive weekly execution logs, Core Web Vitals accountability, and measurable lead attribution."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/industries/travel-tourism",
+      "label": "Travel & Tourism Agency",
+      "tag": "Vertical",
+      "note": "Direct itinerary & tour lead capture"
+    },
+    {
+      "to": "/industries/hotels-resorts",
+      "label": "Hotels & Resorts Growth",
+      "tag": "Vertical",
+      "note": "Replace OTA fees with direct stays"
+    },
+    {
+      "to": "/locations/assam",
+      "label": "Assam State Hub",
+      "tag": "Transit Link",
+      "note": "Guwahati arrival-to-Shillong traveler funnels"
+    },
+    {
+      "to": "/services/shopify-development",
+      "label": "Shopify Storefronts",
+      "tag": "Service",
+      "note": "Specialty food & D2C commerce"
+    }
+  ]
+}

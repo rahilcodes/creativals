@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react';
-import { Reveal, SecNum, WA_INDIA } from '../ui/primitives';
+import { Reveal, SecNum, WA_INDIA, mono } from '../ui/primitives';
 
 const STEPS = [
   { n: '01', title: 'Targeted ads', tag: 'Attract', body: 'Meta & Google campaigns aimed at your exact customer — by location, intent, and behaviour. No guesswork, no boosting posts.' },
@@ -9,10 +9,7 @@ const STEPS = [
   { n: '05', title: 'Revenue, not reports', tag: 'Close ROI', close: true, body: 'You receive warm, ready-to-buy leads — not traffic metrics that only look good in a PDF.' },
 ];
 
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
-
-/* Scroll-driven rail: a yellow line fills as the section crosses the viewport;
-   step numbers light up as the "lead" travels past them. */
+/* Scroll-driven rail: crisp solid yellow fill without decorative glow. */
 const SystemMethod = () => {
   const wrapRef = useRef(null);
   const fillRef = useRef(null);
@@ -33,8 +30,7 @@ const SystemMethod = () => {
         rowRefs.current.forEach((el, i) => {
           if (!el) return;
           const on = p * 5 >= i + 0.45;
-          el.style.color = on ? '#FFD84D' : 'rgba(244,242,236,.28)';
-          el.style.textShadow = on ? '0 0 28px rgba(255,216,77,.5)' : 'none';
+          el.style.color = on ? '#FFD84D' : 'rgba(244,242,236,.62)';
         });
       });
     };
@@ -44,41 +40,41 @@ const SystemMethod = () => {
   }, []);
 
   return (
-    <section id="system" style={{ background: '#17151A', color: '#F4F2EC' }}>
+    <section id="system" data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
+      {/* ── CAPABILITIES + PROCESS INTRO — ink ── */}
       <div className="cx-wrap cx-section">
-        <Reveal><SecNum n="03" label="The method" dark /></Reveal>
+        <Reveal><SecNum n="04" label="Our working process" dark /></Reveal>
         <Reveal delay={60}>
-          <h2 className="cx-display cx-h2" style={{ marginBottom: 16, lineHeight: .92 }}>
-            Most agencies run ads.<br />
-            <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>We build machines.</span>
+          <h2 className="cx-display cx-h2" style={{ marginBottom: 16 }}>
+            How strategy, design &amp; ads<br />
+            <span style={{ color: '#FFD84D' }}>turn clicks into customers.</span>
           </h2>
         </Reveal>
         <Reveal delay={120}>
-          <p className="cx-lead cx-lead-light" style={{ margin: '0 0 64px', maxWidth: 560, color: 'rgba(244,242,236,.7)' }}>
-            A growth system connects search and paid traffic, fast conversion pages, CRM tracking, and 24/7 automation
-            into five coordinated layers operating across timezones. Watch the lead travel as you scroll.
+          <p className="cx-lead cx-lead-light" style={{ margin: '0 0 46px', maxWidth: 620, color: 'rgba(244,242,236,.88)' }}>
+            We connect targeted acquisition, fast conversion destinations, brand clarity, CRM capture, and 24/7 WhatsApp/email automation into one measurable system.
           </p>
         </Reveal>
 
-        <div ref={wrapRef} style={{ display: 'flex', flexDirection: 'column', position: 'relative', paddingLeft: 36 }}>
-          <div style={{ position: 'absolute', left: 10, top: 0, bottom: 0, width: 2, background: 'rgba(244,242,236,.14)' }} />
-          <div ref={fillRef} style={{ position: 'absolute', left: 10, top: 0, height: '0%', width: 2, background: '#FFD84D', transition: 'height .25s linear' }}>
-            <div style={{ position: 'absolute', bottom: -6, left: -5, width: 12, height: 12, borderRadius: '50%', background: '#FFD84D', boxShadow: '0 0 18px rgba(255,216,77,.9)' }} />
+        <div ref={wrapRef} style={{ display: 'flex', flexDirection: 'column', position: 'relative', paddingLeft: 32 }}>
+          <div style={{ position: 'absolute', left: 9, top: 0, bottom: 0, width: 2, background: 'rgba(244,242,236,.18)' }} />
+          <div ref={fillRef} style={{ position: 'absolute', left: 9, top: 0, height: '0%', width: 2, background: '#FFD84D', transition: 'height .22s linear' }}>
+            <div style={{ position: 'absolute', bottom: -5, left: -4, width: 10, height: 10, borderRadius: 2, background: '#FFD84D' }} />
           </div>
 
           {STEPS.map((s, i) => (
-            <Reveal key={s.n} delay={i * 70} className="cx-sysrow">
-              <div ref={(el) => { rowRefs.current[i] = el; }} style={{ fontWeight: 900, fontSize: 46, fontStretch: '120%', color: 'rgba(244,242,236,.28)', transition: 'color .3s,text-shadow .3s' }}>
+            <Reveal key={s.n} delay={i * 50} className="cx-sysrow">
+              <div ref={(el) => { rowRefs.current[i] = el; }} style={{ fontWeight: 900, fontSize: 44, fontStretch: '112%', color: 'rgba(244,242,236,.62)', transition: 'color .25s ease-out' }}>
                 {s.n}
               </div>
-              <div style={{ fontWeight: 800, fontSize: 25, letterSpacing: '-0.01em' }}>{s.title}</div>
-              <div className="cx-sysdesc" style={{ fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.65)' }}>{s.body}</div>
+              <div style={{ fontWeight: 800, fontSize: 24, letterSpacing: '-0.01em' }}>{s.title}</div>
+              <div className="cx-sysdesc" style={{ fontSize: 15.5, lineHeight: 1.58, color: 'rgba(244,242,236,.88)' }}>{s.body}</div>
               <div
                 className="cx-systag"
                 style={mono(
                   s.close
-                    ? { fontSize: 11, fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '9px 15px', whiteSpace: 'nowrap' }
-                    : { fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', border: '1px solid rgba(244,242,236,.35)', borderRadius: 999, padding: '8px 14px', whiteSpace: 'nowrap' }
+                    ? { fontSize: 11, fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '6px 11px', whiteSpace: 'nowrap' }
+                    : { fontSize: 11, letterSpacing: '.06em', textTransform: 'uppercase', color: '#F4F2EC', border: '1px solid rgba(244,242,236,.42)', borderRadius: 4, padding: '6px 11px', whiteSpace: 'nowrap' }
                 )}
               >
                 {s.tag}
@@ -88,9 +84,9 @@ const SystemMethod = () => {
         </div>
 
         <Reveal>
-          <div style={{ marginTop: 52, display: 'flex', alignItems: 'center', gap: 24, flexWrap: 'wrap' }}>
+          <div style={{ marginTop: 48, display: 'flex', alignItems: 'center', gap: 22, flexWrap: 'wrap' }}>
             <a href={WA_INDIA} target="_blank" rel="noreferrer" data-track-location="system_method" className="cx-btn cx-btn-lg cx-btn-cream">Build this for my business →</a>
-            <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .8 })}>FREE AUDIT · NO COMMITMENT · REPLY IN 2 HRS</span>
+            <span style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: 'rgba(244,242,236,.82)' })}>FREE AUDIT · NO COMMITMENT · REPLY IN 2 HRS</span>
           </div>
         </Reveal>
       </div>

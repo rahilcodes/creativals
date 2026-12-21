@@ -14,7 +14,7 @@ const HyderabadHqBand = ({ secNum = '03', contextNote }) => (
       <div className="cx-grid2" style={{ alignItems: 'stretch' }}>
         <Reveal>
           <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: 18 }}>
-            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.16em', color: '#4F46E5' })}>
+            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.16em', color: 'var(--indigo)' })}>
               OFFICIAL HEADQUARTERS — HYDERABAD
             </div>
             <h2 className="cx-display cx-h2" style={{ margin: 0 }}>Meet the team in Kondapur.</h2>

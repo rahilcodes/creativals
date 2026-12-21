@@ -1,0 +1,179 @@
+{
+  "slug": "entity-graph-schema",
+  "route": "/glossary/entity-graph-schema",
+  "category": "AI Search (GEO)",
+  "tags": [
+    "AI Search (GEO)",
+    "Structured Data",
+    "Glossary"
+  ],
+  "metaTitle": "Entity Graph & @id Schema Explained | Creativals",
+  "metaDesc": "Clear Entity Graph & @id Schema guide: Linked JSON-LD architecture using persistent @id URI references to tie Organization, WebSite, Service, Person,",
+  "primaryKeyword": "entity graph id schema json ld",
+  "keywords": "entity graph id schema json ld, what is entity graph & @id schema, entity graph & @id schema ai search (geo)",
+  "eyebrow": "AI Search (GEO) Glossary",
+  "title": "Entity Graph & @id Schema",
+  "h1": "Entity Graph & @id Schema",
+  "h1Accent": "structured data guide.",
+  "heroSub": "Linked JSON-LD architecture using persistent @id URI references to tie Organization, WebSite, Service, Person, CreativeWork, and DefinedTerm nodes into one coherent graph.",
+  "stats": [
+    {
+      "v": "Connected Nodes",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Structured Data",
+      "l": "Focus Area"
+    },
+    {
+      "v": "AI Search (GEO)",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "AI Search (GEO)",
+    "Structured Data",
+    "Connected Nodes"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Structured Data",
+      "heading": "Entity Graph & @id Schema: Operational Definition",
+      "paragraphs": [
+        "Linked JSON-LD architecture using persistent @id URI references to tie Organization, WebSite, Service, Person, CreativeWork, and DefinedTerm nodes into one coherent graph. Consistent @id graphs remove ambiguity when both Google’s Knowledge Graph and LLM systems reconcile multi-page brand entities.",
+        "Practitioners treat Entity Graph & @id Schema as an essential ai search (geo) control point affecting structured data. Answer engines extract self-contained factual statements, tables, and cross-referenced brand profiles rather than decorative slogans."
+      ],
+      "bullets": [
+        "Entity Graph & @id Schema Category: AI Search (GEO) (Structured Data).",
+        "Entity Graph & @id Schema Target: Connected Nodes.",
+        "Optimal Signal: Connected: Stable @id."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Entity Graph & @id Schema",
+      "paragraphs": [
+        "Fixing Entity Graph & @id Schema systematically starts with clean, verifiable rollout steps: Anchor global organization identity at /#organization and reference it cleanly across child pages rather than repeating disconnected conflicting company descriptions everywhere.",
+        "Ignoring Entity Graph & @id Schema forces ai search (geo) investments to underperform: Emitting duplicate standalone Organization snippets with mismatched phone numbers or adding unverified AggregateRating schema violating Google review guidelines."
+      ],
+      "bullets": [
+        "Risk Signal (Fragmented: Dup Nodes): review implementation priorities.",
+        "Critical Signal (Invalid: Syntax/Policy): pause scaling until fixed.",
+        "Primary Check: Schema Markup Validator parsing checks confirming resolved @id edges and zero syntax warnings inside raw prerendered HTML."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Entity Graph & @id Schema After Releases",
+      "paragraphs": [
+        "Validate live production parity before closing tickets using: Schema Markup Validator parsing checks confirming resolved @id edges and zero syntax warnings inside raw prerendered HTML.",
+        "Record exact Entity Graph & @id Schema baseline values (Connected: Stable @id vs Fragmented: Dup Nodes vs Invalid: Syntax/Policy) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in structured data outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Entity Graph & @id Schema",
+      "paragraphs": [
+        "Real Audit Case: Linking Service, CreativeWork, DefinedTerm, and WebApplication JSON-LD back to a canonical /#organization @id unified multi-template structured data without duplicating address blocks.",
+        "Primary Owner: Technical SEO Architect. Key Practical Trade-Off: Re-validate serialized JSON-LD directly from static HTML output after bundler upgrades so escaped quotes or stray tags never break parsing."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during AI Search (GEO) technical audits.",
+        "Accountable Role: Technical SEO Architect.",
+        "Decision Rule: Re-validate serialized JSON-LD directly from static HTML output after bundler upgrades so escaped quotes or stray tags never break parsing."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Entity Graph & @id Schema Reference Bands",
+    "subtitle": "Diagnostic tiers covering structured data performance inside ai search (geo).",
+    "columns": [
+      "Tier",
+      "Entity Graph & @id Schema State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Connected: Stable @id",
+        "Keep Entity Graph & @id Schema monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Fragmented: Dup Nodes",
+        "Schedule targeted structured data tuning."
+      ],
+      [
+        "Red",
+        "Invalid: Syntax/Policy",
+        "Remediate Entity Graph & @id Schema root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Entity Graph & @id Schema Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Entity Graph & @id Schema",
+      "desc": "Schema Markup Validator parsing checks confirming resolved @id edges and zero syntax warnings inside raw prerendered HTML."
+    },
+    {
+      "title": "Spot Entity Graph & @id Schema Pitfalls",
+      "desc": "Emitting duplicate standalone Organization snippets with mismatched phone numbers or adding unverified AggregateRating schema violating Google review guidelines."
+    },
+    {
+      "title": "Apply Entity Graph & @id Schema Fix",
+      "desc": "Anchor global organization identity at /#organization and reference it cleanly across child pages rather than repeating disconnected conflicting company descriptions everywhere."
+    },
+    {
+      "title": "Confirm Connected Nodes",
+      "desc": "Verify \"Connected: Stable @id\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Entity Graph & @id Schema?",
+      "a": "Aim for \"Connected: Stable @id\" (Connected Nodes) and escalate investigations whenever readings approach \"Invalid: Syntax/Policy\"."
+    },
+    {
+      "q": "Which mistake breaks Entity Graph & @id Schema most frequently?",
+      "a": "Emitting duplicate standalone Organization snippets with mismatched phone numbers or adding unverified AggregateRating schema violating Google review guidelines."
+    },
+    {
+      "q": "How should teams measure Entity Graph & @id Schema reliably?",
+      "a": "Schema Markup Validator parsing checks confirming resolved @id edges and zero syntax warnings inside raw prerendered HTML."
+    },
+    {
+      "q": "When should AI Search (GEO) teams prioritize Entity Graph & @id Schema?",
+      "a": "Prioritize Entity Graph & @id Schema whenever diagnostics slip out of target (Connected Nodes) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Schema Graph Entity Linking Playbook so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Entity Graph & @id Schema monitoring after launch?",
+      "a": "Assign clear review ownership across Ai Seo Geo and technical QA rather than leaving Entity Graph & @id Schema unchecked post-launch. Primary Check: Schema Markup Validator parsing checks confirming resolved @id edges and zero syntax warnings inside raw prerendered HTML. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/ai-seo-geo",
+      "tag": "AI Search (GEO)",
+      "label": "Ai Seo Geo",
+      "note": "Engineering support covering Entity Graph & @id Schema."
+    },
+    {
+      "to": "/playbooks/schema-graph-entity-linking-playbook",
+      "tag": "Related",
+      "label": "Schema Graph Entity Linking Playbook",
+      "note": "Companion guide or tool for Entity Graph & @id Schema."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every AI Search (GEO) and SEO term."
+    }
+  ]
+}

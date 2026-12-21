@@ -1,0 +1,101 @@
+{
+  "slug": "robots-txt-generator",
+  "route": "/tools/robots-txt-generator",
+  "category": "Technical SEO",
+  "applicationCategory": "DeveloperApplication",
+  "primaryKeyword": "robots txt generator ai bots",
+  "title": "Robots.txt Generator With AI Crawler Controls | Creativals",
+  "metaTitle": "Robots.txt Generator With AI Crawler Controls | Creativals",
+  "description": "Create a clean robots.txt file with presets for React, WordPress, and Shopify plus explicit GPTBot, ClaudeBot, PerplexityBot, and sitemap rules.",
+  "metaDesc": "Create a clean robots.txt file with presets for React, WordPress, and Shopify plus explicit GPTBot, ClaudeBot, PerplexityBot, and sitemap rules.",
+  "eyebrow": "Crawl Budget & AI Bot Control",
+  "h1": "Robots.txt Generator",
+  "h1Accent": "manage search & AI crawlers cleanly.",
+  "heroSub": "Configure crawl rules for Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot, and CCBot in seconds. Prevent crawl-budget waste on cart, admin, and parameter URLs while linking your XML sitemap.",
+  "calculatorTitle": "Robots.txt Directive & AI Crawler Configurator",
+  "badges": ["CMS Presets", "GPTBot & ClaudeBot", "Sitemap Pointer", "Download robots.txt"],
+  "stats": [
+    { "value": "4", "label": "Stack Presets" },
+    { "value": "4", "label": "AI Bot Toggles" },
+    { "value": "UTF-8", "label": "Root-Ready File" }
+  ],
+  "defaultGoal": "Technical SEO & Crawl Hygiene",
+  "sections": [
+    {
+      "id": "crawl-budget-hygiene",
+      "eyebrow": "Crawl Architecture",
+      "heading": "Why Misconfigured Robots.txt Files Silently Break SEO and AI Discovery",
+      "paragraphs": [
+        "A single misplaced Disallow line inside robots.txt can de-index an entire storefront or block Googlebot from rendering JavaScript and CSS bundles required to evaluate mobile usability. Conversely, leaving internal search parameters, faceted filter loops, cart endpoints, and staging APIs open wastes crawl budget on thousands of zero-value URLs.",
+        "This robots.txt generator ships with vetted presets for custom React/Next.js builds, WordPress/WooCommerce, Shopify, and B2B SaaS apps, alongside explicit user-agent toggles for modern AI search crawlers."
+      ],
+      "bullets": [
+        "Never block /assets/, /_next/static/, or CSS/JS files needed by Googlebot to render your pages.",
+        "Remember that robots.txt controls crawling, not indexing—use meta noindex tags when a linked page must stay out of search results.",
+        "Always place your absolute HTTPS Sitemap directive at the bottom of robots.txt so crawlers discover sitemapindex updates rapidly."
+      ]
+    },
+    {
+      "id": "ai-crawler-strategy",
+      "eyebrow": "Generative Engine Policy",
+      "heading": "Deciding How to Configure GPTBot, ClaudeBot, PerplexityBot, and CCBot",
+      "paragraphs": [
+        "Brands seeking citation visibility inside ChatGPT Search, Perplexity, and Claude answers generally allow GPTBot, ClaudeBot, and PerplexityBot on public marketing and documentation pages while optionally disallowing bulk archive scrapers like CCBot or gating private customer portals."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Common Crawler User-Agents & Recommended Policy",
+    "subtitle": "How commercial websites and B2B publishers handle search vs AI training bots.",
+    "columns": ["User-Agent", "Operator / Purpose", "Typical Commercial Setting", "Notes"],
+    "rows": [
+      ["* (Wildcard)", "Googlebot, Bingbot & standard crawlers", "Allow: / (block /api/ & /cart/)", "Keep JS, CSS & fonts crawlable"],
+      ["GPTBot", "OpenAI search & model retrieval", "Allow on public commercial pages", "Supports ChatGPT citation visibility"],
+      ["ClaudeBot", "Anthropic web indexing", "Allow on docs, guides & tools", "Helps surface accurate brand specs"],
+      ["PerplexityBot", "Perplexity AI answer engine", "Allow on public pages", "Drives direct referral clicks via citations"],
+      ["CCBot", "Common Crawl public dataset", "Optional Disallow", "Separates archival scraping from answer bots"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Pick Your CMS Stack Preset",
+      "desc": "Load safe baseline disallow rules tailored for React, WordPress, Shopify, or SaaS web apps."
+    },
+    {
+      "title": "Add Custom Parameter or Admin Paths",
+      "desc": "Include internal search, API endpoints, or staging routes that offer zero organic value."
+    },
+    {
+      "title": "Set AI Search Bot Preferences",
+      "desc": "Toggle GPTBot, ClaudeBot, PerplexityBot, and CCBot explicitly according to your GEO strategy."
+    },
+    {
+      "title": "Upload to Domain Root & Test",
+      "desc": "Deploy the downloaded file to https://yourdomain.com/robots.txt and verify inside Google Search Console."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Disallow in robots.txt remove an already-indexed page from Google?",
+      "a": "No. Blocking a URL in robots.txt prevents Googlebot from reading a noindex meta tag on that page. To remove a page from search results, allow crawling and serve a noindex tag or HTTP 410/301."
+    },
+    {
+      "q": "Where must the robots.txt file live on my server?",
+      "a": "It must be served at the exact root path of each subdomain or protocol—for example https://creativals.com/robots.txt—returning HTTP 200 plain text."
+    },
+    {
+      "q": "Should we block GPTBot or allow it for AI SEO (GEO)?",
+      "a": "If your goal is appearing as a cited brand in ChatGPT Search and Perplexity responses, allowing GPTBot and PerplexityBot on public service, tool, and guide pages is essential."
+    },
+    {
+      "q": "Can I list a sitemapindex URL inside robots.txt?",
+      "a": "Yes. Pointing Sitemap: https://yourdomain.com/sitemap.xml to a valid XML sitemapindex automatically guides crawlers to all segmented child sitemaps."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/tools/llms-txt-generator", "tag": "Tool", "label": "llms.txt Generator", "note": "Give AI crawlers a clean Markdown directory" },
+    { "to": "/tools/schema-markup-generator", "tag": "Tool", "label": "JSON-LD Schema Generator", "note": "Add machine-readable entity markup" },
+    { "to": "/services/technical-seo", "tag": "Service", "label": "Technical SEO Audits", "note": "Crawl budget & index bloat remediation" },
+    { "to": "/services/ai-seo-geo", "tag": "Service", "label": "AI Search Visibility (GEO)", "note": "Optimize brand citations across answer engines" }
+  ]
+}

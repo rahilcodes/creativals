@@ -322,6 +322,64 @@ const extraServices = [
       metaTitle: 'AI Search & GEO Optimization Agency | Creativals',
       metaDesc: 'Generative Engine Optimization (GEO) for ChatGPT Search, Perplexity & Google AI Overviews. Build entity authority, schema & verified citations.',
     }),
+
+  s('international-seo', 'International SEO', 'Marketing & Growth',
+    'Scale across borders.\nRank in every market.',
+    'International SEO & multi-region search engineering: hreflang architecture, ccTLD vs subfolder strategy, localized commercial pages, and cross-border authority across US, UK, UAE, CA & APAC.',
+    [{ value: 'Hreflang', label: 'Clean x-default & Locale Tags' }, { value: '7+', label: 'Markets Proven in Portfolio' }, { value: 'Dual', label: 'Google + AI Cross-Border' }],
+    [
+      { title: 'Duplicate Country Cannibalization', desc: 'Launching /us, /uk, and /au pages with identical copy and missing hreflang causes Google to rank the wrong currency or drop pages.' },
+      { title: 'Broken Hreflang Return Tags', desc: 'Mismatched ISO codes (like invalid state tags) or missing self-referential canonicals invalidate international signals.' },
+      { title: 'Zero Regional Market Localization', desc: 'Simply swapping spelling fails when buyers search with different pricing currencies, compliance terms, and local proof.' },
+    ],
+    'Market & domain audit → URL architecture (ccTLD vs subfolder) → hreflang & canonical matrix → localized content & authority.',
+    [
+      { step: 'Domain & Market Strategy', desc: 'Choose subfolder, subdomain, or ccTLD structure based on domain authority, dev overhead, and target countries.' },
+      { step: 'Hreflang & Canonical Engineering', desc: 'Deploy reciprocal ISO language-region tags, x-default fallbacks, and clean XML sitemap hreflang annotations.' },
+      { step: 'Localized Commercial Copy', desc: 'Adapt currency framing (USD, GBP, AED, CAD, AUD, INR), compliance context, and regional case proof per market.' },
+      { step: 'Cross-Border Authority & GEO', desc: 'Build region-relevant directory profiles, PR citations, and market-specific Google Search Console property tracking.' },
+    ],
+    [
+      { name: 'B2B SaaS & Tech', result: 'US, UK & APAC demo search capture' },
+      { name: 'D2C E-Commerce', result: 'Multi-currency Shopify collection SEO' },
+      { name: 'Real Estate & Advisory', result: 'Cross-border NRI & investor search' },
+    ],
+    [],
+    [
+      'ccTLD vs subfolder architecture blueprint',
+      'Validated hreflang & x-default implementation',
+      'Market-localized commercial keyword mapping',
+      'Multi-currency & compliance page adaptation',
+      'Country-segmented GSC & GA4 reporting',
+    ],
+    'Expanding into the US, UK, UAE, Canada, or Australia requires more than duplicating English pages. Search engines reward reciprocal hreflang engineering, localized buyer vocabulary, and verifiable regional proof.',
+    [
+      { q: 'Should we use subfolders (/us, /uk) or country domains (.co.uk, .com.au)?', a: 'For most growing B2B and D2C brands, subfolders consolidate domain authority onto one root domain while keeping maintenance lean. ccTLDs make sense only when you have dedicated regional teams and link-building budgets.' },
+      { q: 'How do you prevent duplicate content across English-speaking markets?', a: 'We combine strict reciprocal hreflang annotations with genuinely differentiated market copy — local currency tiers, regional client proof, regulatory context, and timezone collaboration details.' },
+      { q: 'Can Creativals handle technical hreflang inside React, Next.js, WordPress, or Shopify?', a: 'Yes. We configure hreflang cleanly in SSR/static HTML heads, XML sitemaps, and Shopify Markets without conflicting canonical tags.' },
+      { q: 'Which international markets does Creativals actively serve?', a: 'Our portfolio spans live client builds across India, the USA, UK, Canada, UAE, Australia, Malaysia, and Guyana.' },
+    ],
+    ['search-engine-optimization', 'technical-seo', 'ai-seo-geo'],
+    {
+      metaTitle: 'International SEO & Hreflang Agency | Creativals',
+      metaDesc: 'Global international SEO agency engineering hreflang tags, multi-country subfolder architecture, and localized rankings across US, UK, UAE, CA & AU.',
+      deepDive: {
+        heading: 'Cross-Border SEO Architecture Without Duplicate-Content Penalties',
+        intro: 'Companies expanding from India or scaling globally into North America, Europe, and GCC markets frequently split their own rankings with unlocalized clones. We build unified international search architectures backed by verified multi-country experience.',
+        blocks: [
+          { title: 'ISO-Compliant Hreflang & Canonical Hygiene', body: 'Prevent cross-country SERP swaps with automated reciprocal hreflang links, clean x-default routing, and strict self-referencing canonicals.' },
+          { title: 'Localized Buyer & Currency Framing', body: 'Align titles, pricing tables, and value propositions to local buyer expectations in USD, GBP, CAD, AED, AUD, and INR.' },
+          { title: 'Region-Specific Proof & Case Anchors', body: 'Pair each target country hub with verified regional deployments and timezone-aligned delivery workflows.' },
+          { title: 'International AI Search & Entity Signals', body: 'Strengthen cross-border brand citations across Clutch, GoodFirms, DesignRush, and regional directories for LLM recommendations.' },
+        ],
+        links: [
+          { to: '/us', label: 'United States Market Hub' },
+          { to: '/uk', label: 'United Kingdom Market Hub' },
+          { to: '/ae', label: 'UAE & Dubai Market Hub' },
+          { to: '/services/technical-seo', label: 'Technical SEO Engineering' },
+        ],
+      },
+    }),
 ];
 
 export default extraServices;

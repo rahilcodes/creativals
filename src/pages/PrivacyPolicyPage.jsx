@@ -30,17 +30,18 @@ const SECTIONS = [
   },
   {
     n: '04',
-    title: 'Data Security & Retention',
+    title: 'Data Security, International Transfers & UK / EU GDPR',
     body: [
-      'Access to client websites, ad accounts, hosting panels, and analytics properties is handled using role-based access or encrypted secret storage. Project inquiry records are retained only as long as needed for client communication, contractual compliance, or statutory accounting requirements.',
+      'When serving clients across the United Kingdom (UK GDPR), European Economic Area (EU GDPR), United States, Canada, UAE, and India (DPDP Act), Creativals processes business inquiry contact data under legitimate business interest or pre-contractual inquiry necessity. All client websites, hosting panels, and analytics properties operate under role-based credentials and encrypted configuration storage.',
+      'Inquiry records are kept strictly for project scoping, service delivery, and statutory accounting compliance—never sold or shared with third-party data brokers. Custom written Data Processing Addendums (DPAs) are available on request for enterprise and UK/EU agency partnerships.',
     ],
   },
   {
     n: '05',
-    title: 'Your Rights & Privacy Requests',
+    title: 'Your Privacy Rights & Data Requests (Access / Erasure)',
     body: [
-      'Regardless of whether you engage us from India, the United States, the United Kingdom, the UAE, or elsewhere, you may request access to, correction of, or deletion of personal contact data you have shared with Creativals.',
-      'To submit a privacy or data-deletion request, write to hello@creativals.com with the subject line "Privacy Request". We respond within 5 business days.',
+      'Regardless of whether you contact us from India, the United Kingdom, the EU, the United States, Canada, or the UAE, you hold the right to request access to, rectification of, restriction of, or erasure of personal contact information shared with Creativals.',
+      'Submit any GDPR / UK GDPR or privacy request directly to hello@creativals.com with the subject line "Privacy Request". All requests are acknowledged and processed within 5 business days.',
     ],
   },
 ];
@@ -54,7 +55,7 @@ const PrivacyPolicyPage = () => {
 
   return (
     <>
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>
             <div
@@ -68,7 +69,6 @@ const PrivacyPolicyPage = () => {
                 marginBottom: 28,
               })}
             >
-              <span className="cx-dot" />
               Legal &amp; Compliance · Updated Dec 2026
             </div>
           </Reveal>
@@ -99,7 +99,7 @@ const PrivacyPolicyPage = () => {
                       fontWeight: 600,
                       letterSpacing: '.14em',
                       textTransform: 'uppercase',
-                      color: '#4F46E5',
+                      color: 'var(--indigo)',
                       marginBottom: 8,
                     })}
                   >
@@ -130,7 +130,7 @@ const PrivacyPolicyPage = () => {
               <p style={{ margin: '0 0 14px', fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.82)' }}>
                 {'Creativals · Kondapur, Hyderabad, Telangana 500084, India'}
                 <br />
-                {'Email: '}<a href="mailto:hello@creativals.com" style={{ color: '#4F46E5', fontWeight: 600 }}>hello@creativals.com</a>{' · Phone: '}<a href="tel:+917997001700" style={{ color: '#4F46E5', fontWeight: 600 }}>+91 7997001700</a>
+                {'Email: '}<a href="mailto:hello@creativals.com" style={{ color: 'var(--indigo)', fontWeight: 600 }}>hello@creativals.com</a>{' · Phone: '}<a href="tel:+917997001700" style={{ color: 'var(--indigo)', fontWeight: 600 }}>+91 7997001700</a>
               </p>
               <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
                 <Link to="/terms-of-service" className="cx-btn cx-btn-sm cx-btn-outline-ink">

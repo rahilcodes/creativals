@@ -1,0 +1,173 @@
+{
+  "slug": "technical-seo-audit-guide-2026",
+  "category": "Technical SEO",
+  "metaTitle": "Technical SEO Audit Guide 2026: 7-Layer SOP | Creativals",
+  "metaDesc": "Complete 2026 technical SEO audit guide: crawlability, JS SSR rendering, canonicals, orphan pages, XML sitemap indexes, schema, and log checks.",
+  "primaryKeyword": "technical seo audit guide 2026",
+  "keywords": "technical seo audit guide 2026, technical seo checklist, site crawl audit sop",
+  "eyebrow": "Search Engineering SOP",
+  "h1": "Technical SEO Audit Guide (2026 Edition)",
+  "h1Accent": "seven architectural layers that govern rankings.",
+  "heroSub": "How senior search engineers audit crawl efficiency, JavaScript rendering parity, canonical signals, internal link depth, and AI crawler readiness without drowning in noisy cloud scores.",
+  "stats": [
+    {
+      "v": "7 Layers",
+      "l": "Full Technical Audit Scope"
+    },
+    {
+      "v": "0 Orphans",
+      "l": "Internal Link Mesh Target"
+    },
+    {
+      "v": "100% SSR",
+      "l": "Raw HTML Parity"
+    },
+    {
+      "v": "1-Hop",
+      "l": "Max Redirect Depth"
+    }
+  ],
+  "badges": [
+    "Crawl Governance",
+    "Indexation QA",
+    "Schema Graphs"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "crawl-index-and-render-layers",
+      "eyebrow": "Layers 1 to 3",
+      "heading": "Crawling, Rendering, and Indexation Hygiene First",
+      "paragraphs": [
+        "Every technical audit begins with one non-negotiable question: can search and AI crawlers reach, render, and cleanly index your highest-margin pages without wasting budget on junk URLs? Reviewing robots.txt, segmented XML sitemap indexes, HTTP status distribution, and Search Console’s \"Crawled - currently not indexed\" buckets reveals structural leakage immediately.",
+        "On modern React, Vue, or Next.js sites, comparing raw HTTP HTML against Chromium-rendered DOM is mandatory. If core copy, H1 tags, canonical links, or internal navigation anchors only appear after client-side JavaScript runs, search engines delay indexing and LLM retrieval bots often see blank shells."
+      ],
+      "bullets": [
+        "Verify robots.txt never blocks JS/CSS chunks needed for rendering while excluding internal search, cart, and admin paths.",
+        "Confirm every indexable URL self-canonicalizes cleanly with matching protocol (https) and trailing-slash convention.",
+        "Ensure zero noindex pages leak into any child sitemap XML file—sitemaps and meta robots directives must never contradict each other."
+      ]
+    },
+    {
+      "id": "architecture-schema-and-equity",
+      "eyebrow": "Layers 4 to 7",
+      "heading": "Click Depth, Redirect Chains, Schema Graphs & Log Telemetry",
+      "paragraphs": [
+        "Pages buried five clicks from the homepage—or completely orphaned with zero contextual internal links—lose crawl frequency and internal PageRank regardless of content quality. Flatten site hierarchies via curated HTML hub pages so critical revenue URLs sit within 3 clicks of root.",
+        "Finally, validate JSON-LD syntax and semantic entity linkage (Organization -> Service / Product / Article -> FAQPage) and eliminate multi-hop 301/302 redirect chains so authority flows cleanly from external backlinks straight to canonical destinations."
+      ]
+    }
+  ],
+  "table": {
+    "title": "The 7-Layer 2026 Technical SEO Audit Framework",
+    "subtitle": "Prioritized diagnostic sequence used by Creativals search engineers.",
+    "columns": [
+      "Audit Layer",
+      "Primary Diagnostic Tool",
+      "Critical Failure Mode",
+      "Target Standard"
+    ],
+    "rows": [
+      [
+        "1. Crawl & Sitemap Hygiene",
+        "GSC Coverage + Screaming Frog",
+        "Noindex URLs inside sitemaps; parameter crawl traps",
+        "Clean <sitemapindex>, zero blocked core hubs"
+      ],
+      [
+        "2. JS Rendering & SSR Parity",
+        "View-Source / curl vs Chromium DOM",
+        "Empty root div; delayed client titles & canonicals",
+        "100% H1, copy, canonical & JSON-LD in raw HTML"
+      ],
+      [
+        "3. Status Codes & Redirects",
+        "Crawl Export + List Mode",
+        "Internal links pointing to 301/302 chains or 404s",
+        "All internal links resolve 200; legacy URLs 1-hop 301"
+      ],
+      [
+        "4. Canonical & Duplication",
+        "Screaming Frog + 5-Gram Check",
+        "Competing trailing-slash variants or near-duplicate pages",
+        "Single canonical URL; Jaccard similarity < 0.40"
+      ],
+      [
+        "5. Internal Link Graph",
+        "Crawl Depth & Inlinks Report",
+        "Orphan commercial pages with <= 1 inbound link",
+        "Zero orphans; core money pages <= 3 clicks from root"
+      ],
+      [
+        "6. Core Web Vitals (CrUX)",
+        "Search Console CrUX + DevTools",
+        "Slow origin TTFB, uncropped hero media, INP JS lag",
+        "Mobile LCP <= 2.5s, INP <= 200ms, CLS <= 0.10"
+      ],
+      [
+        "7. Structured Data & GEO",
+        "Schema Validator + llms.txt Check",
+        "Broken JSON-LD syntax or disconnected brand entities",
+        "Valid connected @id graph + matching visible text"
+      ]
+    ]
+  },
+  "checklistTitle": "Post-Audit Execution Sequence",
+  "steps": [
+    {
+      "title": "Fix Indexation & Rendering Blockers Immediately",
+      "desc": "Resolve accidental noindex directives, raw-HTML SSR omissions, and 5xx server errors before touching copy."
+    },
+    {
+      "title": "Clean Internal Links & Redirect Chains",
+      "desc": "Update internal navigation and body links directly to final 200 OK canonical URLs instead of relying on 301 hops."
+    },
+    {
+      "title": "Consolidate or Prune Thin Index Bloat",
+      "desc": "Noindex or merge empty tag archives, filter combinations, and overlapping low-value posts."
+    },
+    {
+      "title": "Automate Regression Checks in Pre-Build",
+      "desc": "Add automated title, meta description, H1, canonical, and sitemap checks to prevent future deploys from breaking SEO."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How often does a growing commercial website need a technical SEO audit?",
+      "a": "Run a comprehensive audit prior to any redesign/migration, quarterly on fast-publishing marketing sites, and after major CMS or framework upgrades."
+    },
+    {
+      "q": "What is the difference between a software audit export and an engineering audit?",
+      "a": "Automated tools flag hundreds of cosmetic warnings indiscriminately; an engineering audit prioritizes root-cause architectural fixes weighted by actual crawl and revenue impact."
+    },
+    {
+      "q": "Do broken external links or redirect chains hurt SEO badly?",
+      "a": "Excessive internal 404s and multi-hop redirect chains waste crawl budget, slow mobile page transitions, and dilute internal PageRank across key landing pages."
+    },
+    {
+      "q": "Can Creativals execute the technical fixes directly in our codebase?",
+      "a": "Yes. We audit WordPress, Shopify, React, and Next.js repositories and implement the exact fixes via pull requests or staging releases."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "Engineering",
+      "label": "Technical SEO Audits & Fixes",
+      "note": "Full 7-layer crawl, rendering, CWV, and schema implementation."
+    },
+    {
+      "to": "/services/ai-seo-geo",
+      "tag": "GEO",
+      "label": "AI Search Readiness Audit",
+      "note": "Prepare crawlable HTML and entity graphs for LLM retrieval."
+    },
+    {
+      "to": "/services/search-engine-optimization",
+      "tag": "Growth",
+      "label": "SEO Strategy & Execution",
+      "note": "Turn clean technical foundations into compounding pipeline."
+    }
+  ],
+  "route": "/guides/technical-seo-audit-guide-2026"
+}

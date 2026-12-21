@@ -1,0 +1,113 @@
+{
+  "slug": "improve-google-rankings",
+  "route": "/guides/improve-google-rankings",
+  "category": "SEO Execution",
+  "primaryKeyword": "how to improve google rankings",
+  "keywords": "how to improve google rankings, increase organic clicks google search console, rank page 1 google, technical and on page seo guide",
+  "metaTitle": "How to Improve Google Rankings in 2026 | Creativals",
+  "metaDesc": "Practical engineering & content playbook to improve Google rankings: crawl hygiene, search-intent mapping, internal linking, CTR titles, and authority.",
+  "eyebrow": "Search Engineering Playbook",
+  "h1": "A Practical Engineering & Content System to Improve Google Rankings",
+  "h1Accent": "Move pages from position 12–40 into compounding Page-1 clicks.",
+  "heroSub": "Publishing random weekly blog posts no longer moves commercial rankings. Sustainable ranking gains come from fixing crawl & canonical friction, eliminating keyword cannibalization, and matching exact search intent.",
+  "lastmod": "2026-12-20",
+  "badges": [
+    "GSC Strike-Zone Method",
+    "Technical + On-Page + Authority",
+    "Zero Spam Link Schemes",
+    "Google + AI Overview Ready"
+  ],
+  "stats": [
+    { "value": "Pos 8–25", "label": "Fastest Strike-Zone Gains" },
+    { "value": "1 Intent", "label": "Per Indexable Target URL" },
+    { "value": "<1.8s", "label": "Mobile Core Web Vitals Goal" },
+    { "value": "0", "label": "Cannibalized Commercial Pages" }
+  ],
+  "sections": [
+    {
+      "id": "seo-foundation-first",
+      "eyebrow": "Phase 1 · Technical & index hygiene",
+      "heading": "Fix Crawlability, Cannibalization, and Stale Legacy Redirects Before Writing Content",
+      "paragraphs": [
+        "Most domains already have pages sitting on positions 10 through 35 inside Google Search Console—meaning Google understands the topic, yet suppresses the URL due to thin copy, poor title relevance, slow mobile speed, or internal competition.",
+        "Before commissioning new articles, export your last 90 days of Search Console queries and pages. Look for cannibalization where two URLs split impressions for the same commercial keyword, legacy high-impression URLs carelessly 301-redirected to mismatched generic targets, and client-side JavaScript routes returning empty shells before hydration."
+      ],
+      "bullets": [
+        "Enforce Static/SSR HTML Delivery: Ensure Googlebot and AI crawlers receive complete <h1>, body copy, canonical tags, and JSON-LD schema on initial HTTP 200 response.",
+        "Eliminate Cannibalized URLs: Assign one clear primary keyword cluster per URL and consolidate or differentiate overlapping pages.",
+        "Clean Up XML Sitemaps & Noindex Hygiene: Strip thin placeholder routes, 301 chains, and query-parameter duplicates out of sitemapindex files.",
+        "Check Edge Caching & Bot Access: Verify your CDN does not serve 403/429 challenges to crawlers or stall HTML TTFB."
+      ]
+    },
+    {
+      "id": "seo-content-links",
+      "eyebrow": "Phase 2 · Intent, links & authority",
+      "heading": "Build Decision-Stage Depth, Hub-and-Spoke Links, and Verifiable Brand Proof",
+      "paragraphs": [
+        "Once technical hygiene is clean, ranking gains depend on information gain and authority. Generic 400-word filler articles rewritten from top SERP results rarely survive Helpful Content and core ranking systems. Buyers and search engines reward concrete comparison tables, transparent pricing ranges, real implementation checklists, and verifiable domain proof.",
+        "Pair every commercial service or industry page with descriptive internal anchor links from supporting guides and case studies—keeping every indexable page within three clicks of the homepage. Finally, earn clean off-site trust via verified industry directories, digital PR citations, and genuine client portfolio attributions rather than risky PBN link blasts."
+      ],
+      "bullets": [
+        "Optimize Titles for Organic CTR: Keep <title> tags under 60 characters, front-load the primary intent phrase, and pair specificity with credibility.",
+        "Add Structured Schema Without Spam: Deploy valid Organization, Service, Article, FAQPage, and BreadcrumbList JSON-LD matching visible page content.",
+        "Build Contextual Internal Link Clusters: Connect guides, comparisons, and client proof directly upward to priority commercial URLs.",
+        "Pursue Clean Off-Site Authority: Maintain consistent NAP and verified profiles across Clutch, GoodFirms, The Manifest, DesignRush, and Google Business Profile."
+      ]
+    }
+  ],
+  "table": {
+    "title": "90-Day Ranking Improvement Priority Order",
+    "subtitle": "Sequence engineering and content work by speed-to-impact on an active commercial domain.",
+    "columns": ["Priority Tier", "Target Signal", "Specific Action", "Typical Signal Window"],
+    "rows": [
+      ["Tier 1 (Week 1–2)", "Positions 8–25 in GSC", "Expand thin sections, align H1/title, add FAQs & internal links", "2–6 weeks after recrawl"],
+      ["Tier 2 (Week 2–4)", "Technical & Core Web Vitals", "Fix JS prerendering, hero LCP, broken 301s & duplicate canonicals", "2–8 weeks via index refresh"],
+      ["Tier 3 (Month 1–3)", "Unbuilt BOFU Gaps", "Launch dedicated comparison, guide, solution & geo hubs", "6–14 weeks to establish rankings"],
+      ["Tier 4 (Ongoing)", "Domain Authority & Trust", "Digital PR, directory consensus & client credit backlinks", "Compounding 3–6+ month lift"]
+    ]
+  },
+  "checklistTitle": "Weekly Search Console Optimization Checklist",
+  "steps": [
+    {
+      "title": "Audit Index Coverage & Canonical Mismatches",
+      "desc": "Inspect 'Crawled - currently not indexed' and 'Duplicate without user-selected canonical' reports for thin or overlapping routes."
+    },
+    {
+      "title": "Refresh Top Strike-Zone Pages (Pos 8–20)",
+      "desc": "Add missing subtopics buyers search, tighten title tags for higher CTR, and link from 3–5 relevant sibling pages."
+    },
+    {
+      "title": "Validate Structured Data & Mobile Rendering",
+      "desc": "Test updated templates in Rich Results Test and confirm single H1, clean meta descriptions, and <2s mobile paint."
+    },
+    {
+      "title": "Track Non-Branded Clicks Separate From Brand",
+      "desc": "Filter out brand name queries in GSC monthly so you measure genuine net-new market capture."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to see Google ranking improvements after fixing technical SEO?",
+      "a": "Resolving index blocks, broken redirects, or missing SSR HTML can improve impressions within 2–4 weeks of recrawl, while competitive commercial keywords typically compound over 3–6 months alongside fresh content and authority."
+    },
+    {
+      "q": "Why did my rankings drop after a website redesign?",
+      "a": "Most post-redesign drops come from unmapped URL changes (404s instead of 301s), stripped copy/headings, missing canonicals, or heavy page-builder templates slowing mobile Core Web Vitals."
+    },
+    {
+      "q": "Do I need hundreds of backlinks to rank for niche commercial keywords?",
+      "a": "Not always. On low-to-medium difficulty commercial, comparison, and local queries, clean site architecture, deep intent-matched copy, strong internal linking, and 10–30 authoritative relevant citations frequently outrank bloated generalist sites."
+    },
+    {
+      "q": "Can Creativals manage both technical code changes and SEO content?",
+      "a": "Yes—our engineers implement prerendering, schema, speed, and redirect fixes directly in code alongside search-intent copywriting and clean digital PR."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/services/search-engine-optimization", "tag": "Service", "label": "Enterprise & Organic SEO", "note": "Compounding non-paid growth engine" },
+    { "to": "/services/technical-seo", "tag": "Engineering", "label": "Technical SEO & Audits", "note": "Crawlability, schema & CWV fixes" },
+    { "to": "/services/ai-seo-geo", "tag": "AI Search", "label": "AI Search & GEO Optimization", "note": "Rank in AI Overviews & ChatGPT" },
+    { "to": "/compare/seo-vs-paid-advertising", "tag": "Strategy", "label": "SEO vs. Paid Advertising", "note": "How to sequence budget for ROI" }
+  ],
+  "defaultGoal": "SEO & Organic Search Growth"
+}

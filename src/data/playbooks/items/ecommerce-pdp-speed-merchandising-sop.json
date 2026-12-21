@@ -1,0 +1,158 @@
+{
+  "slug": "ecommerce-pdp-speed-merchandising-sop",
+  "category": "Shopify CRO",
+  "metaTitle": "E-Commerce PDP Speed & Merchandising SOP | Creativals",
+  "metaDesc": "Execution SOP for high-converting Product Detail Pages: variant swatch latency, gallery WebP sizing, trust stack layout, and SKU structured data.",
+  "primaryKeyword": "ecommerce pdp speed merchandising sop",
+  "keywords": "ecommerce pdp optimization playbook, product page cro speed sop, shopify pdp checklist",
+  "eyebrow": "Merchandising & Speed SOP",
+  "h1": "Product Detail Page (PDP) Speed & Merchandising SOP",
+  "h1Accent": "where 80% of D2C ad spend lands.",
+  "heroSub": "Engineering fast, high-trust Product Detail Pages across Shopify and WooCommerce—balancing rich gallery visuals, instant variant switching, shipping clarity, and Product JSON-LD.",
+  "stats": [
+    {
+      "v": "< 1.8s",
+      "l": "Target Mobile PDP LCP"
+    },
+    {
+      "v": "< 60ms",
+      "l": "Variant Swatch Switch"
+    },
+    {
+      "v": "8%–14%",
+      "l": "Healthy Add-to-Cart Rate"
+    },
+    {
+      "v": "Product LD",
+      "l": "Merchant Center Parity"
+    }
+  ],
+  "badges": [
+    "PDP Merchandising",
+    "Swatch Speed",
+    "Product Schema"
+  ],
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "variant-switching-and-gallery-lcp",
+      "eyebrow": "PDP Engineering",
+      "heading": "Eliminating Gallery Lag and Variant-Switch Stalls on Mobile",
+      "paragraphs": [
+        "Paid social and Google Shopping ads send 85%+ of D2C clicks straight onto Product Detail Pages rather than your homepage. Yet standard themes often preload 12 full-resolution 2500px product gallery photos simultaneously—or re-fetch entire HTML fragments over slow networks when a shopper taps a different color swatch.",
+        "Configure PDP galleries cleanly: mark strictly the primary variant hero image eager with fetchpriority=\"high\" sized appropriately for mobile viewports (800px–1000px WebP), lazy-load secondary gallery slides until swiped, and embed lightweight variant JSON upfront in the template so price, SKU availability, and swatch imagery update instantaneously in under 50 milliseconds."
+      ],
+      "bullets": [
+        "Keep exact price, stock status, GTIN/SKU, and currency inside Product JSON-LD matching visible HTML identically so Google Shopping Merchant Center automated item updates never disapprove SKUs.",
+        "Display concrete fulfillment signals directly below the Add-to-Cart button: estimated delivery window, free shipping threshold, and easy return window.",
+        "Use concise scannable accordion tabs for technical specs, fabric/ingredients, and care instructions rather than 1,500-word walls of tiny text."
+      ]
+    },
+    {
+      "id": "merchandising-above-the-fold",
+      "eyebrow": "Conversion Hierarchy",
+      "heading": "Structuring Visual Proof, Bundles & Cross-Sells Without Clutter",
+      "paragraphs": [
+        "High-performing PDPs communicate product differentiation through visual callout badges inside the first three gallery slides—showing dimensions, texture close-ups, and real-world scale—because mobile shoppers swipe photos far more reliably than they read long bottom descriptions.",
+        "Place volume bundle tiers (\"Buy 2 Save 15%\") cleanly above the primary Add-to-Cart button to lift Average Order Value naturally without hijacking checkout."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Protecting Mobile Merchandising Clarity Without Bloating Scripts",
+      "paragraphs": [
+        "Every pop-up wheel, redundant review carousel, and unoptimized lifestyle GIF quietly taxes mobile interaction latency on product detail pages. Standardize hero gallery images into sized WebP assets with clean srcSet breakpoints, render price, variants, shipping ETA, and Add to Cart above the fold immediately, and trim overlapping third-party storefront scripts every quarter so conversion gains compound alongside organic shopping visibility."
+      ]
+    }
+  ],
+  "table": {
+    "title": "PDP Anatomy & Speed Specification Matrix",
+    "subtitle": "Balancing visual storytelling against mobile Core Web Vitals budgets.",
+    "columns": [
+      "PDP Element",
+      "UX / Merchandising Standard",
+      "Performance Rule"
+    ],
+    "rows": [
+      [
+        "Primary Gallery Slide",
+        "Clean studio shot + 2 benefit/dimension callout slides",
+        "WebP < 95 KB, eager load + fetchpriority=\"high\""
+      ],
+      [
+        "Variant / Size Selectors",
+        "Clear out-of-stock strikethrough + inline size guide",
+        "Client-side JSON state swap (< 50ms INP)"
+      ],
+      [
+        "Price & Value Stack",
+        "Inclusive GST/tax clarity + bundle/UPI offer badge",
+        "Zero layout shift when switching variants (fixed height)"
+      ],
+      [
+        "Reviews & UGC Block",
+        "Filterable verified buyer photos near bottom half",
+        "Lazy-loaded below fold with explicit container min-height"
+      ]
+    ]
+  },
+  "checklistTitle": "PDP Release QA Steps",
+  "steps": [
+    {
+      "title": "Test Every Variant Switch on 4G Mobile",
+      "desc": "Tap colors and sizes on a real phone to confirm zero page jumps, fast image updates, and accurate stock warnings."
+    },
+    {
+      "title": "Validate Product + Offer JSON-LD",
+      "desc": "Confirm Rich Results Test shows clean Product price, availability, and brand matching Google Merchant Center feeds."
+    },
+    {
+      "title": "Check Sticky Add-to-Cart Ergonomics",
+      "desc": "Ensure mobile sticky bottom ATC bars never overlap WhatsApp/chat bubbles or obscure variant labels."
+    },
+    {
+      "title": "Compress Gallery & UGC Media Strictly",
+      "desc": "Cap PDP photos under 100 KB WebP and mute/lazy-load embedded product demonstration clips."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do Google Shopping campaigns disapprove products for price mismatch?",
+      "a": "When visible PDP HTML or Product JSON-LD shows a different currency, variant default price, or sale discount than your Merchant Center XML feed, Google flags mismatches automatically."
+    },
+    {
+      "q": "Should out-of-stock product pages be deleted or 404ed?",
+      "a": "Keep permanently stocked seasonal or temporarily out-of-stock URLs live with \"Back in Stock Notify Me\" WhatsApp/email capture plus similar product recommendations to preserve accumulated SEO equity."
+    },
+    {
+      "q": "How many photos should a high-converting D2C product page have?",
+      "a": "Five to seven purposeful slides (studio front, angle/texture detail, lifestyle scale, key spec infographic, unboxing/size reference) outperform 18 repetitive angles."
+    },
+    {
+      "q": "Does Creativals redesign slow Shopify or WooCommerce PDPs?",
+      "a": "Yes. We refactor PDP Liquid/React templates for instant swatch speed, clean merchandising hierarchy, and higher Add-to-Cart conversion."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/shopify-development",
+      "tag": "Shopify PDP",
+      "label": "Shopify Store Engineering",
+      "note": "Fast custom PDP sections built without slow app bloat."
+    },
+    {
+      "to": "/services/conversion-optimization",
+      "tag": "CRO",
+      "label": "E-Commerce CRO Sprints",
+      "note": "Lift Add-to-Cart and AOV across flagship SKUs."
+    },
+    {
+      "to": "/services/photography",
+      "tag": "Visuals",
+      "label": "Product & Brand Photography",
+      "note": "Studio and lifestyle assets built for mobile swipe clarity."
+    }
+  ],
+  "route": "/playbooks/ecommerce-pdp-speed-merchandising-sop"
+}

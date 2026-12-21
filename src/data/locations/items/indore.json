@@ -1,0 +1,185 @@
+{
+  "slug": "indore",
+  "route": "/locations/indore",
+  "locationName": "Indore",
+  "regionType": "india-metro",
+  "category": "Indian Commercial Metro",
+  "areaServed": "Indore, Madhya Pradesh",
+  "areaServedType": "City",
+  "tags": [
+    "metro",
+    "india",
+    "indore",
+    "vijay-nagar",
+    "hindi",
+    "saas",
+    "edtech"
+  ],
+  "metaTitle": "Indore Web Engineering, EdTech & D2C Agency | Creativals",
+  "metaDesc": "Custom React/Shopify websites, Hindi-English SEO, Google Ads, and WhatsApp CRM automation for Vijay Nagar, Super Corridor & Bhawarkua teams.",
+  "primaryKeyword": "indore vijay nagar web engineering and edtech seo",
+  "eyebrow": "Indore Commercial Metro · Vijay Nagar–Super Corridor–Bhawarkua · INR (₹)",
+  "h1": "Web, EdTech & D2C Growth",
+  "h1Accent": "for Indore Founders",
+  "heroSub": "Serving Vijay Nagar SaaS and IT startups, Super Corridor housing developers, Bhawarkua coaching powerhouses, and Indore food/retail D2C brands with fast custom engineering and compounding organic growth.",
+  "stats": [
+    {
+      "v": "Tech Hub",
+      "l": "Vijay Nagar & IT Park"
+    },
+    {
+      "v": "Hindi+EN",
+      "l": "Malwa Search Fit"
+    },
+    {
+      "v": "Full Pod",
+      "l": "Web + SEO + CRM"
+    }
+  ],
+  "badges": [
+    "IT Park & SaaS Websites",
+    "Coaching & EdTech Portals",
+    "Namkeen & Food D2C",
+    "Super Corridor Real Estate"
+  ],
+  "primaryCtaLabel": "Request Indore Scope →",
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Zone Profile",
+      "heading": "Commercial Zones & Sector Demand in Indore",
+      "paragraphs": [
+        "Competitive search demand in Indore flows directly from Vijay Nagar-AB Road commercial, IT and hospital hub, Super Corridor emerging tech and residential belt, Bhawarkua-Geeta Bhawan coaching and student cluster, and Rajwada-Sarafa culinary retail.",
+        "Replacing slow multi-plugin builders with semantic HTML lifts both organic crawl efficiency and ad landing quality scores across Indore."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Growth Tracks",
+      "heading": "High-Impact Digital Tracks for Indore",
+      "paragraphs": [
+        "Our Indore vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "Vijay Nagar IT Services & B2B SaaS Startups: Indore's booming engineering agencies and SaaS teams elevate international pitch credibility with crisp Next.js sites and BOFU comparison content.",
+        "Food, Namkeen, Wellness & Lifestyle D2C Brands: Iconic Indore food and consumer labels scale pan-India through fast Shopify/WooCommerce stores, subscription bundles, and WhatsApp reorder campaigns.",
+        "Bhawarkua Coaching, Colleges & K-12 Schools: Attracting students across Madhya Pradesh requires fast admission landing pages, online scholarship forms, and automated WhatsApp counselor routing.",
+        "Vijay Nagar Clinics & Super Corridor Real Estate: Multi-specialty hospitals and MP-RERA housing projects capture high-intent searchers via Map Pack SEO and budget-filtered enquiry workflows."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Language & Speed",
+      "heading": "Multilingual Search Habits & Speed Targets",
+      "paragraphs": [
+        "Indore software founders and enterprise buyers operate in fluent English, whereas student coaching, clinic, and local retail queries across Malwa lean strongly into Hindi and Hinglish voice search.",
+        "Replacing slow multi-plugin WordPress setups with lean, schema-rich builds lets Indore startups outrank sluggish legacy competitors in both national and local SERPs.",
+        "Prioritizing IT Park & SaaS Websites, Coaching & EdTech Portals, Namkeen & Food D2C, Super Corridor Real Estate alongside clean Indore, Madhya Pradesh structured data helps organizations around Vijay Nagar-AB Road commercial convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Remote Governance",
+      "heading": "Remote Pod Sync & Transparent Investment",
+      "paragraphs": [
+        "Full IST workday overlap (10:00–19:00 Mon–Sat) directly from Kondapur, Hyderabad HQ with INR fixed-milestone builds and ₹25,000/month retainers. Delivering into Indore from one accountable Kondapur, Hyderabad hub with zero rented virtual storefronts.",
+        "Backed by EdTech platform engineering (Learniz), food/beverage Shopify UX (Brewed Roots Coffee), and B2B consulting sites (BeSURE). Drawing from 18 flagship case studies and 43 verified client domains in our 192+ portfolio, Indore teams receive production-tested patterns."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Indore Market Alignment Table",
+    "subtitle": "Connecting Indore commercial channels with reliable technical execution.",
+    "columns": [
+      "Channel Area",
+      "Buyer Expectation",
+      "Delivered System"
+    ],
+    "rows": [
+      [
+        "Vijay Nagar IT Services & B2B SaaS Startups",
+        "Vijay Nagar-AB Road commercial buyers",
+        "IT Park & SaaS Websites with GA4 tracking"
+      ],
+      [
+        "Food, Namkeen, Wellness & Lifestyle D2C Brands",
+        "IT and hospital hub demand",
+        "Coaching & EdTech Portals + schema clarity"
+      ],
+      [
+        "Bhawarkua Coaching, Colleges & K-12 Schools",
+        "Regional Indore intent",
+        "Namkeen & Food D2C eliminating aggregator fees"
+      ],
+      [
+        "Vijay Nagar Clinics & Super Corridor Real Estate",
+        "Growth-stage Indore teams",
+        "Super Corridor Real Estate with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Launch Sequence for Indore",
+  "steps": [
+    {
+      "title": "Signal Audit · Indore",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Vijay Nagar-AB Road commercial while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Speed Engineering · Vijay Nagar IT Services & B2B SaaS Startups",
+      "desc": "Ship sub-1.5s mobile pages and IT Park & SaaS Websites tailored to Indore device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Search & Ad Sync · Food, Namkeen, Wellness & Lifestyle D2C Brands",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Indore phrasing."
+    },
+    {
+      "title": "Automation Handover · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Indore sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is there a Creativals branch address in Indore?",
+      "a": "No — we deliberately avoid synthetic branch listings in Indore. Delivering into Indore from one accountable Kondapur, Hyderabad hub with zero rented virtual storefronts."
+    },
+    {
+      "q": "What live proof supports Creativals for Indore organizations?",
+      "a": "Backed by EdTech platform engineering (Learniz), food/beverage Shopify UX (Brewed Roots Coffee), and B2B consulting sites (BeSURE). Across Indore, those patterns translate cleanly into Vijay Nagar IT Services & B2B SaaS Startups, Food, Namkeen, Wellness & Lifestyle D2C Brands, and Bhawarkua Coaching, Colleges & K-12 Schools."
+    },
+    {
+      "q": "Why do mobile speed and technical hygiene matter specifically in Indore?",
+      "a": "Replacing slow multi-plugin WordPress setups with lean, schema-rich builds lets Indore startups outrank sluggish legacy competitors in both national and local SERPs. Combining compressed WebP media with clean semantic HTML keeps mobile abandonment low across Vijay Nagar-AB Road commercial."
+    },
+    {
+      "q": "What do Indore website builds and monthly growth retainers cost?",
+      "a": "Full IST workday overlap (10:00–19:00 Mon–Sat) directly from Kondapur, Hyderabad HQ with INR fixed-milestone builds and ₹25,000/month retainers. Fixed-milestone quotes are issued after a 30-minute scope review with zero hidden retainer markups."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/locations/madhya-pradesh",
+      "label": "Madhya Pradesh State Hub",
+      "tag": "State",
+      "note": "Bhopal, Jabalpur & Ujjain coverage"
+    },
+    {
+      "to": "/industries/schools-colleges",
+      "label": "EdTech & Coaching",
+      "tag": "Vertical",
+      "note": "High-conversion student intake funnels"
+    },
+    {
+      "to": "/industries/ecommerce-brands",
+      "label": "D2C & E-Commerce",
+      "tag": "Vertical",
+      "note": "Scale pan-India consumer food & retail"
+    },
+    {
+      "to": "/services/custom-websites",
+      "label": "Custom Web Builds",
+      "tag": "Service",
+      "note": "Sub-1.5s React & Gutenberg engineering"
+    }
+  ]
+}

@@ -1,11 +1,12 @@
-// Pricing configuration with strict non-fabrication safeguards.
-// Keep verified India baseline anchors; display scope-based international framing
-// until founder confirms exact USD / AED / GBP retainer minimums.
+// Pricing configuration across 5 regional currency contexts with strict non-fabrication safeguards.
+// Preserves verified India INR anchors and provides clear milestone/retainer scopes across US, UK, CA, and UAE.
 
 export const CURRENCIES = [
-  { id: 'global', code: 'USD / Global', label: 'International (USD $ / GBP £)' },
+  { id: 'global', code: 'USD $', label: 'USA & Global (USD $)' },
   { id: 'india', code: 'INR ₹', label: 'India (INR ₹)' },
-  { id: 'uae', code: 'AED / GCC', label: 'UAE & Middle East (AED)' },
+  { id: 'uk', code: 'GBP £', label: 'United Kingdom (GBP £)' },
+  { id: 'canada', code: 'CAD $', label: 'Canada (CAD $)' },
+  { id: 'uae', code: 'AED', label: 'UAE & GCC (AED)' },
 ];
 
 export const PRICING_BY_MARKET = {
@@ -66,31 +67,29 @@ export const PRICING_BY_MARKET = {
       },
     ],
   },
-  // [PENDING FOUNDER PRICING FLOORS] International currency mode hides ₹25K SMB anchoring
-  // and scopes international engagements honestly after discovery until official USD/AED tiers are confirmed.
   global: {
-    intro: 'Engagements for USA, UK, Canada, and Australian partners are scoped transparently in USD, GBP, or CAD based on deliverables, SLA velocity, and pod capacity.',
+    intro: 'US & Global engagements are scoped transparently in USD around fixed engineering milestones, sprint velocity, and Day-1 code & ad account ownership.',
     tiers: [
       {
         name: 'Web & Conversion Sprint',
-        price: 'Scoped in USD/GBP',
-        period: 'Fixed-Milestone Build + Care',
-        desc: 'Custom React/Vite, Shopify, or clean WordPress websites built for sub-2s speed and pipeline capture.',
+        price: 'Fixed USD Scope',
+        period: 'Milestone Build + Care',
+        desc: 'Custom React/Vite, Shopify, or clean Gutenberg WordPress websites built for <1.5s speed and lead capture.',
         badge: 'High Velocity',
         popular: false,
         features: [
-          'Conversion Architecture, Figma UI/UX & Responsive System',
+          'Conversion Architecture, UI/UX & Responsive System',
           'Technical SEO Migration Safety & Schema Built-In',
           'Core Web Vitals Engineering (LCP <= 1.8s target)',
           'CRM Webhook + Calendly Lead Capture Flow',
           '100% Source Code & IP Ownership from Day 1',
         ],
-        cta: 'Request Web Build Quote',
-        scopeParam: 'Global Web & Conversion Sprint',
+        cta: 'Request US Web Quote',
+        scopeParam: 'US Web & Conversion Sprint (USD)',
       },
       {
         name: 'Growth & AI Visibility Retainer',
-        price: 'Custom Monthly Scope',
+        price: 'Scoped USD Retainer',
         period: 'No 12-Month Lock-In',
         desc: 'Unified Technical SEO, AI Search (GEO), Paid Search/Social, and CRO for B2B SaaS, D2C, and Service brands.',
         badge: 'Most Requested',
@@ -99,17 +98,17 @@ export const PRICING_BY_MARKET = {
           'Technical SEO + ChatGPT / Perplexity / AIO Optimization',
           'High-Intent Google Ads & Paid Social Acquisition',
           'GA4 / Server Attribution & Conversion Testing',
-          'Overlapping EST / PST / GMT Weekly Sprint Calls',
+          'Overlapping EST / PST Weekly Sprint Calls',
           'Post-Onboarding Month-to-Month Flexibility',
         ],
-        cta: 'Book Global Scope Review',
-        scopeParam: 'Global Growth & AI Retainer',
+        cta: 'Book US Scope Review',
+        scopeParam: 'US Growth & AI Retainer (USD)',
       },
       {
-        name: 'White-Label / Dedicated Engineering Pod',
+        name: 'Dedicated Partner Engineering Pod',
         price: 'Partner Retainer',
         period: 'NDA Fulfillment Pod',
-        desc: 'Dedicated React, WordPress, Shopify, Technical SEO, and n8n automation capacity for US/UK agencies & funded teams.',
+        desc: 'Dedicated React, WordPress, Shopify, Technical SEO, and n8n automation capacity for US agencies & funded teams.',
         badge: 'Agency Partner Track',
         popular: false,
         features: [
@@ -117,15 +116,119 @@ export const PRICING_BY_MARKET = {
           'n8n / Make / HubSpot / CRM Revenue Automation Systems',
           'QA-Tested Releases with Git & Staging Discipline',
           'Direct Slack / Notion / Jira Pod Integration',
-          'EST/GMT Morning Overlap Guarantee',
+          'EST Morning Overlap Guarantee',
         ],
         cta: 'Apply for Partner Pod',
-        scopeParam: 'White-Label Agency Partner Pod',
+        scopeParam: 'White-Label US Partner Pod',
+      },
+    ],
+  },
+  uk: {
+    intro: 'UK engagements are scoped in GBP (£) with dedicated 08:30–14:30 GMT/BST daily overlap, British English copy standards, and UK GDPR/PECR-aware tracking.',
+    tiers: [
+      {
+        name: 'UK Web & Technical Build',
+        price: 'Fixed GBP (£) Scope',
+        period: 'Milestone Website Delivery',
+        desc: 'Bespoke React, Shopify, or clean WordPress websites replacing bloated templates with fast, compliant architecture.',
+        badge: 'London GMT Overlap',
+        popular: false,
+        features: [
+          'Custom Responsive UI & Conversion Copywriting',
+          'Strict 301 Redirect Preservation & Schema JSON-LD',
+          'Consent-Friendly GA4 Event & Form Instrumentation',
+          'Day-1 Git Repository & Cloud Account Ownership',
+        ],
+        cta: 'Request UK Build Quote',
+        scopeParam: 'UK Bespoke Web Build (GBP)',
+      },
+      {
+        name: 'UK Search, GEO & CRO Pod',
+        price: 'Custom GBP Retainer',
+        period: 'Month-to-Month Post-Setup',
+        desc: 'Full technical SEO, AI search visibility, high-intent PPC/Meta management, and conversion rate optimisation.',
+        badge: 'Popular in UK',
+        popular: true,
+        features: [
+          'Technical CWV Hardening & Commercial Intent SEO',
+          'GEO Entity Optimisation for ChatGPT & AI Overviews',
+          'Landing Page A/B Optimisation & Lead Qualification',
+          '08:30–14:30 GMT/BST Weekly Sprint Cadence',
+        ],
+        cta: 'Scope UK Growth Pod',
+        scopeParam: 'UK Search & CRO Pod (GBP)',
+      },
+      {
+        name: 'UK Agency White-Label Pod',
+        price: 'Partner Retainer (£)',
+        period: 'NDA Capacity Desk',
+        desc: 'Reliable React, WordPress, Shopify, and n8n automation engineering backing UK digital & creative agencies.',
+        badge: 'Agency Track',
+        popular: false,
+        features: [
+          'Code-Reviewed Staging Releases & Lighthouse QA',
+          'Direct Slack / Jira Integration with UK Account Leads',
+          'Predictable Monthly Senior Capacity Without Headcount Overhead',
+        ],
+        cta: 'Book UK Partner Call',
+        scopeParam: 'UK White-Label Agency Pod',
+      },
+    ],
+  },
+  canada: {
+    intro: 'Canadian engagements are scoped in CAD ($) for Toronto, Vancouver, and pan-Canadian teams — aligned to EST/PST workdays and CASL-conscious lead flows.',
+    tiers: [
+      {
+        name: 'Local Web & Maps Launch',
+        price: 'Fixed CAD ($) Scope',
+        period: 'Website + Local SEO',
+        desc: 'Conversion-focused websites, suburb/city SEO clusters, and Google Business Profile optimization for Canadian service & retail teams.',
+        badge: 'BC & Ontario Ready',
+        popular: false,
+        features: [
+          'Custom Mobile-First Website & Booking Intake UX',
+          'Canadian City/Suburb Local SEO & Map Pack Alignment',
+          'CASL-Conscious Lead Forms synced to HubSpot / Zoho',
+          'Core Web Vitals Speed Engineering',
+        ],
+        cta: 'Request CAD Web Quote',
+        scopeParam: 'Canada Local Web & SEO (CAD)',
+      },
+      {
+        name: 'Canadian Shopify & Growth Retainer',
+        price: 'Custom CAD Retainer',
+        period: 'Flexible Monthly Cadence',
+        desc: 'Continuous Technical SEO, Google Ads, Shopify PDP conversion optimisation, and email/CRM retention flows.',
+        badge: 'High ROI',
+        popular: true,
+        features: [
+          'Commercial SEO + AI Search (GEO) Visibility',
+          'Google Search / Shopping Ads + Dedicated Landing Pages',
+          'GA4 Attribution & CRM Deal-Stage Sync',
+          'EST Morning Live Overlap & Clear Weekly Logs',
+        ],
+        cta: 'Scope Canada Growth',
+        scopeParam: 'Canada Growth Retainer (CAD)',
+      },
+      {
+        name: 'Custom Engineering & Automation',
+        price: 'Custom Proposal (CAD)',
+        period: 'Portals, APIs & RevOps',
+        desc: 'End-to-end React/Next.js web portals, custom booking engines, and production n8n/CRM integrations.',
+        badge: 'Custom Stack',
+        popular: false,
+        features: [
+          'Custom Web Apps, Multi-Branch Directories & APIs',
+          'Automated Booking, Billing & Notification Workflows',
+          'Full Source Code & Data Ownership',
+        ],
+        cta: 'Book Canada Tech Call',
+        scopeParam: 'Canada Custom Engineering (CAD)',
       },
     ],
   },
   uae: {
-    intro: 'Localized retainers and high-converting digital builds for Dubai & GCC Real Estate, Healthcare, Hospitality, and E-commerce teams (scoped in AED / USD).',
+    intro: 'Localized retainers and high-converting builds for Dubai & GCC Real Estate, Healthcare, Hospitality, and E-commerce teams (scoped cleanly in AED / USD).',
     tiers: [
       {
         name: 'Web + WhatsApp Lead System',
@@ -141,7 +244,7 @@ export const PRICING_BY_MARKET = {
           'Core Web Vitals & Mobile-First QA',
         ],
         cta: 'Request UAE Build Scope',
-        scopeParam: 'UAE Web + WhatsApp System',
+        scopeParam: 'UAE Web + WhatsApp System (AED)',
       },
       {
         name: 'UAE Growth Engine (SEO + Ads + CRM)',
@@ -157,7 +260,7 @@ export const PRICING_BY_MARKET = {
           'Bi-Weekly Gulf Hours Growth Reviews',
         ],
         cta: 'Scope UAE Growth Engine',
-        scopeParam: 'UAE Growth Engine',
+        scopeParam: 'UAE Growth Engine (AED)',
       },
       {
         name: 'Enterprise & Hospitality Transformation',
@@ -172,7 +275,7 @@ export const PRICING_BY_MARKET = {
           'Dedicated Engineering + Performance Media Pod',
         ],
         cta: 'Book Dubai Strategy Call',
-        scopeParam: 'UAE Enterprise Transformation',
+        scopeParam: 'UAE Enterprise Transformation (AED)',
       },
     ],
   },

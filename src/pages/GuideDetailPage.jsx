@@ -1,0 +1,83 @@
+import React from 'react';
+import { Link, useParams } from 'react-router-dom';
+import { useSEO } from '../hooks/useSEO';
+import { useProgrammaticItem } from '../hooks/useProgrammaticItem';
+import { articleSchema, faqSchema } from '../config/schema';
+import {
+  AuditConsultationBand,
+  ChecklistCardsSection,
+  ComparisonTableSection,
+  FAQSection,
+  NarrativeSections,
+  ProgrammaticHero,
+  RelatedLinksSection,
+} from '../components/ui/ProgrammaticSections';
+
+const GuideDetailPage = ({ slugOverride }) => {
+  const params = useParams();
+  const slug = slugOverride || params.slug || '';
+  const { item } = useProgrammaticItem('guides', slug);
+
+  useSEO({
+    title: item?.metaTitle || item?.title || 'Growth & Cost Guide | Creativals',
+    description:
+      item?.metaDesc ||
+      item?.description ||
+      item?.heroSub ||
+      'Operator-level digital marketing, web engineering, and conversion guide by Creativals.',
+    keywords: item?.keywords || item?.primaryKeyword || '',
+    ogType: 'article',
+    noindex: !item,
+    schema: item
+      ? [articleSchema({ ...item, slug, route: item.route || `/guides/${slug}` }, { basePath: '/guides' }), faqSchema(item.faqs)].filter(Boolean)
+      : undefined,
+  });
+
+  if (!item) {
+    return (
+      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
+        <div className="cx-wrap cx-section">
+          <h1 className="cx-display cx-h1">Guide Not Found</h1>
+          <p className="cx-lead" style={{ marginBottom: 24 }}>
+            This growth guide could not be found.
+          </p>
+          <Link to="/guides" className="cx-btn cx-btn-ink">Browse Guides →</Link>
+        </div>
+      </section>
+    );
+  }
+
+  return (
+    <div>
+      <ProgrammaticHero
+        eyebrow={item.eyebrow || 'Operator Growth Guide'}
+        h1={item.h1 || item.title}
+        h1Accent={item.h1Accent}
+        heroSub={item.heroSub}
+        stats={item.stats}
+        badges={item.badges}
+        primaryCtaLabel={item.primaryCtaLabel || 'Request Audit Brief →'}
+        primaryCtaTo={`/contact#service=${encodeURIComponent(item.h1 || item.title)}`}
+        waMessage={`Hi! I just read ${item.h1 || item.title} and want help implementing it.`}
+        breadcrumbBackTo="/guides"
+        breadcrumbBackLabel="← Back to All Guides"
+      />
+      <NarrativeSections sections={item.sections} surface="cream" startNum={1} />
+      {item.table && (
+        <ComparisonTableSection
+          title={item.table.title}
+          subtitle={item.table.subtitle}
+          columns={item.table.columns}
+          rows={item.table.rows}
+          secNum="03"
+        />
+      )}
+      <ChecklistCardsSection title={item.checklistTitle || 'Diagnostic Action Checklist'} items={item.steps || item.checklist} secNum="04" />
+      <FAQSection faqs={item.faqs} secNum="05" />
+      <RelatedLinksSection links={item.relatedLinks} collection="guides" currentSlug={slug} />
+      <AuditConsultationBand source={`guide:${slug}`} defaultGoal={item.defaultGoal || 'SEO & Organic Search Growth'} />
+    </div>
+  );
+};
+
+export default GuideDetailPage;

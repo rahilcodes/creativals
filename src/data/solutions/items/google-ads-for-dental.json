@@ -1,0 +1,201 @@
+{
+  "slug": "google-ads-for-dental",
+  "route": "/solutions/google-ads-for-dental",
+  "service": "google-ads",
+  "vertical": "dental",
+  "category": "Dental Practices",
+  "tags": [
+    "Google Ads PPC",
+    "Dental Practices"
+  ],
+  "metaTitle": "Google Ads for Dental Clinics & Implants | Creativals",
+  "metaDesc": "High-intent Google Search ads for dental implants, aligners, and emergency care—radius-targeted and tied to booked chair appointments.",
+  "primaryKeyword": "google ads for dental clinics",
+  "eyebrow": "Patient PPC Acquisition",
+  "title": "Google Ads for Dental Clinics",
+  "h1": "Google Ads for Dental Clinics",
+  "h1Accent": "filling chairs with high-LTV cases.",
+  "heroSub": "Stop paying high CPCs for students searching dental college courses or bargain hunters asking for ₹200 cleanings—focus paid search strictly on implants, aligners, crowns, and urgent local appointments.",
+  "stats": [
+    {
+      "v": "5–8 km",
+      "l": "Clinic Radius Bidding"
+    },
+    {
+      "v": "Call-First",
+      "l": "OPD Hour Ad Scheduling"
+    },
+    {
+      "v": "Zero Waste",
+      "l": "Dental School Negative Lists"
+    }
+  ],
+  "badges": [
+    "Implant & Aligner PPC",
+    "Call Assets",
+    "Conversion Attribution"
+  ],
+  "defaultGoal": "Digital Marketing & Paid Ads",
+  "proofSlugs": [
+    "dr-keertis-dental"
+  ],
+  "compliance": {
+    "framework": "Google Healthcare & Medicines Policy",
+    "title": "Avoiding Healthcare Ad Disapprovals & Remarketing Bans",
+    "summary": "Google strictly prohibits personalized remarketing lists based on medical conditions and restricts prescription-only drug terms. Our dental PPC campaigns stay compliant on Search while scaling high-intent local demand.",
+    "rules": [
+      "Zero personalized healthcare remarketing audiences that violate Google Personalized Advertising rules.",
+      "Strict exclusion of restricted pharmaceutical/anesthetic brand names from ad text.",
+      "Factual, non-exaggerated clinical copy focused on specialist consultation and transparent evaluation.",
+      "HIPAA/DPDP-safe conversion tracking excluding sensitive health symptoms from URL parameters."
+    ]
+  },
+  "sections": [
+    {
+      "id": "procedure-campaign-isolation",
+      "eyebrow": "Budget Allocation",
+      "heading": "Separating high-margin implants and aligners from low-margin checkups",
+      "paragraphs": [
+        "Running a single catch-all \"Dental Clinic\" Google Ads campaign lets cheap routine queries swallow daily budgets before an implant or orthodontic patient searches in the afternoon. Worse, broad match routinely triggers ads on \"BDS admission\", \"dental assistant jobs\", and \"government dental hospital\".",
+        "We isolate separate campaigns with tailored daily caps for Dental Implants, Clear Aligners/Braces, Emergency Toothache/RCT, and Cosmetic Smile Design—paired with 500+ dental negative keywords from day one."
+      ],
+      "bullets": [
+        "Dedicated Exact and Phrase Match ad groups for high-value implant, crown, and aligner searches.",
+        "Negative lists filtering academic/BDS queries, DIY home remedies, and free government clinics.",
+        "Ad scheduling synchronized with clinic reception hours so calls never ring unanswered."
+      ]
+    },
+    {
+      "id": "call-and-landing-experience",
+      "eyebrow": "Chairside Conversion UX",
+      "heading": "Mobile click-to-call and dedicated procedure landing pages",
+      "paragraphs": [
+        "Over 80% of local dental ad clicks occur on smartphones. Sending a prospective implant patient to a generic homepage forces them to hunt through dropdowns while sitting in traffic. Our dedicated procedure landing pages highlight the lead specialist, sterilization standards, transparent consultation process, and one-tap call or WhatsApp booking.",
+        "Call assets and location extensions surface directly inside mobile SERPs so urgent callers reach reception in one tap."
+      ],
+      "bullets": [
+        "One-tap mobile call extensions active strictly during staffed OPD hours.",
+        "Dedicated implant and orthodontic landing pages matching ad headline intent cleanly.",
+        "Automated missed-call SMS/WhatsApp instant text-back so busy front desks never drop leads."
+      ]
+    },
+    {
+      "id": "patient-show-up-tracking",
+      "eyebrow": "ROI Measurement",
+      "heading": "Tracking booked consultations rather than raw clicks",
+      "paragraphs": [
+        "Raw CPC and click-through rate mean little if inquiries fail to walk through the door. We configure GA4 call-click tracking, form-submit tags, and offline booked-appointment imports so clinic owners compare true acquisition cost against implant and orthodontic case value.",
+        "By auditing reception call outcomes weekly alongside search-term reports, we suppress bargain-hunting phrases and shift ad dollars exclusively toward high-acceptance restorative and orthodontic inquiries within your clinic’s immediate driving zone."
+      ],
+      "bullets": [
+        "Separate tracking for phone calls, WhatsApp bookings, and web slot submissions.",
+        "Weekly search-term pruning and suburb-radius bid adjustments.",
+        "Transparent monthly breakdown of spend by dental specialty.",
+        "Offline consultation show-up syncing to prevent smart bidding from chasing unverified form fills."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Google Ads Strategy by Dental Procedure Tier",
+    "subtitle": "Calibrating radius, match types, and conversion actions to procedure margin.",
+    "columns": [
+      "Procedure Campaign",
+      "Match & Radius",
+      "Landing Page Focus",
+      "Target Action"
+    ],
+    "rows": [
+      [
+        "Dental Implants",
+        "Exact/Phrase · 10–15 km radius",
+        "MDS Prosthodontist + CBCT + titanium/zirconia guide",
+        "Implant evaluation booking"
+      ],
+      [
+        "Clear Aligners / Braces",
+        "Exact/Phrase · 8–12 km radius",
+        "Orthodontist credentials + EMI & scan steps",
+        "3D scan / smile consult"
+      ],
+      [
+        "Emergency RCT / Pain",
+        "Call-heavy Search · 5 km radius",
+        "Same-day slot + pain management assurance",
+        "Immediate reception phone call"
+      ],
+      [
+        "Pediatric Dentistry",
+        "Phrase Search · 6–10 km family zones",
+        "Child-specialist bio + gentle care environment",
+        "Weekend parent slot booking"
+      ]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Negative Keyword & Radius Setup",
+      "desc": "Lock geographic radius around your clinic catchment and block student, job, and DIY search waste."
+    },
+    {
+      "title": "Procedure Landing Pages",
+      "desc": "Deploy focused pages for implants, aligners, and emergency care displaying doctor credentials and clear CTAs."
+    },
+    {
+      "title": "OPD Schedule & Tracking Wiring",
+      "desc": "Configure call extensions to reception hours and link GA4/Google Ads conversion tracking."
+    },
+    {
+      "title": "Weekly Bid & Search Term Optimization",
+      "desc": "Shift daily budget toward specialties producing confirmed chair consultations at sustainable acquisition cost."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why can’t dental clinics run standard retargeting banner ads on Google?",
+      "a": "Google’s healthcare policy prohibits personalized remarketing lists tied to medical conditions or procedures. Instead, we capture intent cleanly on Search, Maps, and compliant local awareness channels."
+    },
+    {
+      "q": "What happens when a patient calls from a Google Ad while our receptionist is busy?",
+      "a": "We pair Call Ads with automated WhatsApp/SMS missed-call follow-up so the patient receives an immediate booking message rather than calling the next clinic on Google."
+    },
+    {
+      "q": "Should we advertise discounted ₹499 checkup offers on Google Ads?",
+      "a": "Deeply discounted offers often attract low-retention bargain seekers. Highlighting specialist evaluation, digital X-ray clarity, or transparent implant/aligner consultations typically yields higher case acceptance."
+    },
+    {
+      "q": "How soon do dental Google Ads start producing appointments?",
+      "a": "Search campaigns typically generate qualified phone calls and WhatsApp bookings within the first 7 to 14 days once tracking and landing pages go live."
+    },
+    {
+      "q": "Can we pause specific procedure ads when our specialist is traveling?",
+      "a": "Yes. Because campaigns are segmented by specialty (implants, orthodontics, pediatric), we adjust daily budgets or pause individual chairs instantly without disrupting your emergency or general dentistry pipeline."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/google-ads-ppc",
+      "tag": "Core Service",
+      "label": "Google Ads & PPC Management"
+    },
+    {
+      "to": "/solutions/local-seo-for-dental",
+      "tag": "Organic Pair",
+      "label": "Local SEO & Maps for Dental"
+    },
+    {
+      "to": "/solutions/whatsapp-automation-for-dental",
+      "tag": "Conversion",
+      "label": "WhatsApp Automation for Dental"
+    },
+    {
+      "to": "/tools/ad-budget-roi-calculator",
+      "tag": "Free Calculator",
+      "label": "Ad Budget ROI Calculator"
+    },
+    {
+      "to": "/clients/dr-keertis-dental",
+      "tag": "Live Proof",
+      "label": "Dr. Keerti's Dental Profile"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "slug": "schema-graph-entity-linking-playbook",
+  "category": "AI Search GEO",
+  "metaTitle": "Schema Graph & Entity @id Linking Playbook | Creativals",
+  "metaDesc": "Technical SOP for building connected Schema.org @id graphs linking Organization, Person authors, Services, DefinedTerms, and WebApplications.",
+  "primaryKeyword": "schema graph entity linking playbook",
+  "keywords": "schema graph id linking, connected json ld seo playbook, entity seo schema architecture",
+  "eyebrow": "Structured Data SOP",
+  "h1": "Connected JSON-LD Entity Graph Playbook",
+  "h1Accent": "wiring @id relationships Google & LLMs trust.",
+  "heroSub": "Moving past fragmented Yoast/RankMath snippets to build a unified Schema.org knowledge graph linking your company, founders, services, tools, and glossary definitions via stable @id URIs.",
+  "stats": [
+    {
+      "v": "#organization",
+      "l": "Global Anchor @id"
+    },
+    {
+      "v": "#person",
+      "l": "Verified Author @id"
+    },
+    {
+      "v": "BreadcrumbList",
+      "l": "Sitewide Hierarchy"
+    },
+    {
+      "v": "Zero Warnings",
+      "l": "Schema.org Validation"
+    }
+  ],
+  "badges": [
+    "JSON-LD @graph",
+    "E-E-A-T Authors",
+    "Entity Linking"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "stable-uri-id-design",
+      "eyebrow": "Graph Foundations",
+      "heading": "Designing Stable @id URIs Across Every Template Family",
+      "paragraphs": [
+        "When an automated SEO plugin emits a fresh full Organization object inside every blog article, search crawlers parse repetitive bloat instead of a clean relational graph. Worse, if one template spells your brand name slightly differently or omits a street address, entity fragmentation creeps in.",
+        "Define canonical @id URI anchors once in a central schema builder: https://creativals.com/#organization for your company entity, https://creativals.com/#website for your web property, and explicit profile URLs like https://creativals.com/mohammed-rahil-azeez#person for named leadership authors. Subsequent templates simply reference { \"@id\": \"https://creativals.com/#organization\" } for provider or publisher properties—creating an unambiguous, low-byte semantic graph."
+      ],
+      "bullets": [
+        "Ensure every @id URL fragment resolves or belongs to a real canonical URL on your domain rather than broken 404 paths.",
+        "Attach areaServed arrays consistently using Schema.org Country, State, or City objects rather than free-text strings where regional hubs apply.",
+        "Include mainEntityOfPage referencing the exact canonical page URL on every Article and WebPage graph node."
+      ]
+    },
+    {
+      "id": "specialized-template-nodes",
+      "eyebrow": "Type Precision",
+      "heading": "Selecting Narrow Schema Subtypes for Tools, Glossary & Locations",
+      "paragraphs": [
+        "Generic WebPage or Article schemas miss opportunities to express exact machine intent. Free calculators should emit WebApplication with zero-price Offer metadata; glossary references should emit DefinedTerm linked to an authoritative inDefinedTermSet collection URL; and regional landing pages should emit ProfessionalService linked back to parentOrganization @id."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Auditing Cross-Page @id Graph Integrity After Template Refactors",
+      "paragraphs": [
+        "Treat structured data as a single connected knowledge graph rather than isolated copy-pasted JSON snippets on individual pages. Define stable global @id anchors for Organization, WebSite, and headquarters location, then reference those identifiers from Service, CreativeWork, DefinedTerm, BreadcrumbList, and Article nodes. Confirm static prerendered HTML outputs valid parsed JSON-LD free of syntax errors, duplicate competing entities, or unverified rating claims."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Canonical @id Entity Relationship Map",
+    "subtitle": "How every page template connects back to central brand authority.",
+    "columns": [
+      "Schema Node",
+      "Canonical @id Pattern",
+      "Outbound Relation",
+      "Target Anchor"
+    ],
+    "rows": [
+      [
+        "Organization",
+        "https://domain/#organization",
+        "hasOfferCatalog / sameAs",
+        "Core Services & Verified Directories"
+      ],
+      [
+        "Person (Author)",
+        "https://domain/author-slug#person",
+        "worksFor / sameAs",
+        "Organization @id & LinkedIn Profile"
+      ],
+      [
+        "Article / Guide",
+        "https://domain/guides/slug",
+        "author / publisher",
+        "Author #person & #organization"
+      ],
+      [
+        "DefinedTerm",
+        "https://domain/glossary/slug",
+        "inDefinedTermSet",
+        "https://domain/glossary"
+      ],
+      [
+        "WebApplication",
+        "https://domain/tools/slug",
+        "provider / offers",
+        "#organization + Free Offer ($0)"
+      ]
+    ]
+  },
+  "checklistTitle": "Entity Graph Implementation Steps",
+  "steps": [
+    {
+      "title": "Centralize Schema Builders in One Module",
+      "desc": "Keep all JSON-LD factory functions inside a single tested config module so templates never drift out of sync."
+    },
+    {
+      "title": "Verify Relocated <head> Injection During SSR",
+      "desc": "Render JSON-LD scripts cleanly inside static HTML <head> rather than appending them asynchronously after hydration."
+    },
+    {
+      "title": "Test Multi-Node @graph Resolution",
+      "desc": "Inspect pages in Schema Markup Validator to verify zero broken @id references or orphaned types."
+    },
+    {
+      "title": "Audit Strict No-Fabrication Rules",
+      "desc": "Never insert fake ratings, imaginary geo coordinates, or unverified awards into structured data. Confirm every telephone number, postal address, founding date, and external sameAs link matches visible rendered page content character for character before shipping, and document which team member signed off on each external entity claim."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is using @id references really better than repeating full Organization data on every page?",
+      "a": "Yes. Referencing a canonical @id keeps HTML payload sizes smaller, guarantees zero contradictory metadata across templates, and explicitly models entity relationships."
+    },
+    {
+      "q": "Can we link multiple authors or reviewers inside Article schema?",
+      "a": "Yes, Schema.org accepts an array of Person objects for author or reviewedBy, ideal for medical or technical articles reviewed by specialists."
+    },
+    {
+      "q": "Should every service page emit LocalBusiness schema?",
+      "a": "Keep full LocalBusiness/ProfessionalService markup on your homepage and dedicated regional/location hubs, while using Service schema referencing provider @id on capability pages."
+    },
+    {
+      "q": "How do we prevent React SPA routes from duplicating JSON-LD scripts on navigation?",
+      "a": "Manage head script tags deterministically by stable DOM element IDs (cleaning up stale tags on route change) and inject cleanly during SSR."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/ai-seo-geo",
+      "tag": "Entity GEO",
+      "label": "AI Search & Entity Optimization",
+      "note": "Build unmistakable brand graphs for search and LLMs."
+    },
+    {
+      "to": "/services/technical-seo",
+      "tag": "Schema QA",
+      "label": "Technical SEO Engineering",
+      "note": "Automated schema validation across hundreds of routes."
+    },
+    {
+      "to": "/services/custom-websites",
+      "tag": "SSR",
+      "label": "SSR Head & Schema Delivery",
+      "note": "Zero-duplication metadata and JSON-LD in first-byte HTML."
+    }
+  ],
+  "route": "/playbooks/schema-graph-entity-linking-playbook"
+}

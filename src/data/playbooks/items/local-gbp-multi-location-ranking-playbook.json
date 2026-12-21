@@ -1,0 +1,158 @@
+{
+  "slug": "local-gbp-multi-location-ranking-playbook",
+  "category": "Local SEO & GBP",
+  "metaTitle": "Multi-Location GBP Ranking Playbook | Creativals",
+  "metaDesc": "Step-by-step SOP for scaling Google Business Profile Map Pack visibility across multi-branch clinics, schools, and service outlets without suspensions.",
+  "primaryKeyword": "local gbp multi location ranking playbook",
+  "keywords": "google business profile multi location sop, local seo multiple branches playbook, gbp ranking checklist",
+  "eyebrow": "Local & Maps SOP",
+  "h1": "Multi-Location Google Business Profile Playbook",
+  "h1Accent": "scaling Map Pack visibility branch by branch.",
+  "heroSub": "How multi-branch healthcare groups, coaching institutes, restaurants, and regional service operators avoid GBP suspensions while ranking every physical branch in local 3-packs.",
+  "stats": [
+    {
+      "v": "1 Branch = 1 URL",
+      "l": "Dedicated Landing Rule"
+    },
+    {
+      "v": "UTM Tagged",
+      "l": "True GBP Traffic Split"
+    },
+    {
+      "v": "NAP 100%",
+      "l": "Citation Consistency"
+    },
+    {
+      "v": "Suspension-Safe",
+      "l": "Google Guidelines Parity"
+    }
+  ],
+  "badges": [
+    "Google Maps",
+    "Multi-Branch SEO",
+    "GBP Compliance"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "branch-url-and-utm-architecture",
+      "eyebrow": "Profile Architecture",
+      "heading": "Why Linking Every Branch GBP Pin to the Homepage Hurts Local Rankings",
+      "paragraphs": [
+        "Multi-city clinics and retail chains frequently point five separate Google Business Profile listings straight to their generic root homepage. That forces Google to guess which city, street landmarks, branch phone number, and local team apply to each map pin—weakening local relevance signals in competitive suburbs.",
+        "Every verified physical branch deserves a dedicated, fast-loading local branch page (e.g., /locations/kondapur-clinic or /branches/jubilee-hills) containing exact branch NAP matching GBP character-for-character, embedded parking/metro transit directions, branch-specific doctor or manager profiles, LocalBusiness JSON-LD, and a UTM-tagged GBP website link (?utm_source=google&utm_medium=organic&utm_campaign=gbp_kondapur)."
+      ],
+      "bullets": [
+        "Never stuff city names or service keywords into your Google Business Profile Business Name unless they are permanently printed on your legal storefront signage and GST registration—keyword stuffing triggers instant bulk suspensions.",
+        "Maintain one unified Google Business Profile Location Group (Organization folder) rather than scattering branch profiles across personal employee Gmail accounts.",
+        "Upload authentic branch storefront exterior signage photos and interior team shots for every branch to avoid video-verification rejections."
+      ]
+    },
+    {
+      "id": "ongoing-gbp-velocity-signals",
+      "eyebrow": "Behavioral Signals",
+      "heading": "Sustaining Reviews, Q&A Hygiene, and Accurate Service Catalogs",
+      "paragraphs": [
+        "Active profiles outperform stagnant listings. Populate itemized GBP Services under each primary/secondary category, seed honest real customer pre-visit FAQs in the GBP Q&A section, publish monthly event or seasonal offer updates, and respond promptly to every positive and critical review mentioning specific neighborhoods or services naturally.",
+        "Monitor suggested public edits weekly inside GBP Manager so competitors or automated scrapes never silently alter your opening hours or categories."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Standardizing Governance Across Multi-Branch Teams Without Suspensions",
+      "paragraphs": [
+        "Rapid bulk edits to business names, primary categories, or street addresses across multi-location Google Business Profiles routinely trigger automated re-verification holds. Document exact legal signage naming, dedicated local phone numbers, unique branch landing URLs, and distinct authentic storefront photos for every verified outlet before making updates. Audit suggested public edits weekly to prevent competitor keyword tampering or accidental temporary-closure flags."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Multi-Location GBP Configuration Standard",
+    "subtitle": "Preventing cannibalization and suspensions across branch rollouts.",
+    "columns": [
+      "GBP Field",
+      "Standard Rule",
+      "Multi-Branch Pitfall to Avoid"
+    ],
+    "rows": [
+      [
+        "Business Title",
+        "Exact legal signage name only",
+        "Appending \"| Best Clinic in Hyderabad\" (causes suspension)"
+      ],
+      [
+        "Website Link",
+        "Dedicated branch URL + UTM parameters",
+        "Pointing all 6 locations to root homepage without UTMs"
+      ],
+      [
+        "Phone Numbers",
+        "Unique local branch line (or call-tracking primary + branch secondary)",
+        "Sharing one generic call center number across 8 pins"
+      ],
+      [
+        "LocalBusiness Schema",
+        "Separate JSON-LD @id per branch matching exact GBP hours/address",
+        "Putting all 8 branch addresses inside one messy schema block"
+      ]
+    ]
+  },
+  "checklistTitle": "Multi-Branch Local SEO Steps",
+  "steps": [
+    {
+      "title": "Consolidate All Pins Under Company Location Group",
+      "desc": "Audit ownership so corporate email holds Primary Owner status across every branch profile."
+    },
+    {
+      "title": "Publish Unique Branch Landing Pages First",
+      "desc": "Launch crawlable, helpful branch pages with local team proof and transit context before updating GBP URLs."
+    },
+    {
+      "title": "Sync Core Directories & Apple/Bing Maps",
+      "desc": "Align NAP details across Apple Business Connect, Bing Places, Justdial/Practo/Yelp depending on country."
+    },
+    {
+      "title": "Track Calls & Directions per Branch UTM",
+      "desc": "Separate GBP Map Pack conversions from regular organic search inside GA4 landing-page reports."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we open a Google Business Profile in a city using a virtual coworking address?",
+      "a": "No. Google’s guidelines strictly prohibit unstaffed virtual offices or PO boxes—profiles without permanent signage and dedicated staff face rapid suspension."
+    },
+    {
+      "q": "Do UTM tags on the Google Business Profile website link hurt SEO?",
+      "a": "Not at all. Adding ?utm_source=google&utm_medium=organic&utm_campaign=gbp cleans up GA4 attribution (which otherwise misclassifies Maps mobile clicks as Direct traffic) while canonical tags keep indexing clean."
+    },
+    {
+      "q": "How should service-area businesses without walk-in offices configure GBP?",
+      "a": "Verify at your legitimate headquarters address, toggle off the public street address in GBP settings, and define realistic local service areas within 1–2 hours drive."
+    },
+    {
+      "q": "Does Creativals manage multi-location Local SEO across India, US, and Australia?",
+      "a": "Yes. We engineer branch landing page systems, citation cleanups, and GBP governance across single and multi-city brands."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/local-maps-gbp",
+      "tag": "Local SEO",
+      "label": "Local SEO & Google Maps",
+      "note": "Branch-level Map Pack growth and suspension-safe hygiene."
+    },
+    {
+      "to": "/services/technical-seo",
+      "tag": "Schema",
+      "label": "Multi-Branch Schema & URLs",
+      "note": "Clean LocalBusiness @id graphs for every physical branch."
+    },
+    {
+      "to": "/services/whatsapp-sms-marketing",
+      "tag": "Reviews",
+      "label": "Automated Review Requests",
+      "note": "Build steady post-visit review velocity ethically."
+    }
+  ],
+  "route": "/playbooks/local-gbp-multi-location-ranking-playbook"
+}

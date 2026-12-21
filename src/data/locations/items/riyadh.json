@@ -1,0 +1,185 @@
+{
+  "slug": "riyadh",
+  "route": "/locations/riyadh",
+  "locationName": "Riyadh",
+  "regionType": "global-metro",
+  "category": "Global Commercial Metro",
+  "areaServed": "Riyadh, Saudi Arabia",
+  "areaServedType": "City",
+  "tags": [
+    "metro",
+    "global",
+    "saudi-arabia",
+    "riyadh",
+    "kafd",
+    "arabic",
+    "gcc"
+  ],
+  "metaTitle": "Riyadh Bilingual Web, SEO & WhatsApp CRM Agency | Creativals",
+  "metaDesc": "Arabic-English RTL websites, Vision-2030 B2B digital platforms, clinic/hospitality SEO, and WhatsApp Business API systems for Riyadh & KAFD.",
+  "primaryKeyword": "riyadh kafd arabic english web and crm agency",
+  "eyebrow": "Riyadh Commercial Metro · KAFD–Olaya–Diriyah · AST (+03:00) Overlap",
+  "h1": "RTL Web & Growth Systems",
+  "h1Accent": "for Riyadh Enterprises",
+  "heroSub": "Supporting KAFD and Olaya B2B consultancies, Riyadh specialty medical and dental centers, hospitality ventures, and Saudi D2C Shopify stores with fast bilingual Arabic-English architecture just 2.5 hours behind Hyderabad HQ.",
+  "stats": [
+    {
+      "v": "2.5h",
+      "l": "IST–AST Overlap"
+    },
+    {
+      "v": "AR + EN",
+      "l": "True RTL Layout"
+    },
+    {
+      "v": "SAR / $",
+      "l": "Milestone Scopes"
+    }
+  ],
+  "badges": [
+    "KAFD Corporate Web",
+    "Saudi Clinics & Dental",
+    "Shopify + Tamara/Tabby",
+    "WhatsApp API Bots"
+  ],
+  "primaryCtaLabel": "Request Riyadh Scope →",
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Hub Geography",
+      "heading": "Growth Corridors Powering Riyadh",
+      "paragraphs": [
+        "Evaluating regional search intent in Riyadh starts with King Abdullah Financial District (KAFD) enterprise & consulting zone, Olaya-Tahlia commercial and retail spine, Diplomatic Quarter advisory practices, and North Riyadh (Al Malqa, Hittin) clinics, schools & luxury dining.",
+        "Fast mobile interactions and structured service pages let Riyadh brands capture demand without surrendering margin to aggregators."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "System Fit",
+      "heading": "Tailored Digital Systems Across Riyadh",
+      "paragraphs": [
+        "Our Riyadh vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "KAFD Consultancies, SaaS & B2B Service Firms: Fast bilingual Next.js websites with mirrored Arabic/English typography, clean case proof, and Calendly/HubSpot intake help Riyadh firms win enterprise contracts.",
+        "North Riyadh Aesthetic, Dental & Medical Clinics: High-growth residential districts demand trustworthy Arabic/English clinic pages, doctor bios, and instant WhatsApp booking automation.",
+        "Saudi D2C Fashion, Fragrance & Specialty Retail: Custom Shopify storefronts engineered for Mada, Apple Pay, Tamara/Tabby split payments, and Arabic WhatsApp order updates scale mobile checkout rates.",
+        "Hospitality, Fine Dining & Vision-2030 Tourism: Diriyah-area boutique stays, dining venues, and tour operators capture inbound domestic and international visitors directly online."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Query & Speed",
+      "heading": "Search Phrasing & Network Latency Realities",
+      "paragraphs": [
+        "Riyadh consumer and healthcare markets require authentic Modern Standard / Saudi-natural Arabic RTL interfaces alongside crisp corporate English for KAFD and international joint-venture partners.",
+        "True RTL engineering goes beyond CSS direction flips — typography pairing, bidirectional numbers, Arabic hreflang, and PDPL-aware enquiry forms must feel native.",
+        "Prioritizing KAFD Corporate Web, Saudi Clinics & Dental, Shopify + Tamara/Tabby, WhatsApp API Bots alongside clean Riyadh, Saudi Arabia structured data helps organizations around King Abdullah Financial District (KAFD) enterprise & consulting zone convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Pod & Pricing",
+      "heading": "Pod Collaboration & Financial Transparency",
+      "paragraphs": [
+        "Full AST (+03:00) workday overlap (08:30–16:30 Riyadh time) directly from Kondapur, Hyderabad HQ via our GCC line (+91 799 700 1700), quoted cleanly in USD or SAR equivalent. Full transparency for Riyadh partners: all strategy, code, and creative runs out of our Kondapur office.",
+        "Backed by D2C fragrance and fashion Shopify craft (Elixir Artistry, Lady Fauzia Co.), healthcare UX (Dr. Keerti's Dental), and B2B SaaS portals (Ansera AI). Across 192+ archived client engagements and 43 audited live profiles, our pod prioritizes verified shipping code over unbacked claims."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Riyadh Digital Readiness Breakdown",
+    "subtitle": "Aligning platform stack, search intent, and follow-up speed for Riyadh.",
+    "columns": [
+      "Component",
+      "Primary Challenge",
+      "Target Standard"
+    ],
+    "rows": [
+      [
+        "KAFD Consultancies, SaaS & B2B Service Firms",
+        "King Abdullah Financial District (KAFD) enterprise & consulting zone buyers",
+        "KAFD Corporate Web with GA4 tracking"
+      ],
+      [
+        "North Riyadh Aesthetic, Dental & Medical Clinics",
+        "Olaya-Tahlia commercial and retail spine demand",
+        "Saudi Clinics & Dental + schema clarity"
+      ],
+      [
+        "Saudi D2C Fashion, Fragrance & Specialty Retail",
+        "Regional Riyadh intent",
+        "Shopify + Tamara/Tabby eliminating aggregator fees"
+      ],
+      [
+        "Hospitality, Fine Dining & Vision-2030 Tourism",
+        "Growth-stage Riyadh teams",
+        "WhatsApp API Bots with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Execution Cadence Across Riyadh",
+  "steps": [
+    {
+      "title": "Site & Funnel Audit · Riyadh",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across King Abdullah Financial District (KAFD) enterprise & consulting zone while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Clean Code Launch · KAFD Consultancies, SaaS & B2B Service Firms",
+      "desc": "Ship sub-1.5s mobile pages and KAFD Corporate Web tailored to Riyadh device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Intent Expansion · North Riyadh Aesthetic, Dental & Medical Clinics",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Riyadh phrasing."
+    },
+    {
+      "title": "WhatsApp & CRM · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Riyadh sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Creativals maintain a physical office inside Riyadh?",
+      "a": "Full transparency for Riyadh partners: all strategy, code, and creative runs out of our Kondapur office. Full AST (+03:00) workday overlap (08:30–16:30 Riyadh time) directly from Kondapur, Hyderabad HQ via our GCC line (+91 799 700 1700), quoted cleanly in USD or SAR equivalent."
+    },
+    {
+      "q": "What industries in Riyadh fit Creativals' verified capabilities best?",
+      "a": "In Riyadh, our strongest verified vertical alignment covers KAFD Consultancies, SaaS & B2B Service Firms, North Riyadh Aesthetic, Dental & Medical Clinics, Saudi D2C Fashion, Fragrance & Specialty Retail, and Hospitality, Fine Dining & Vision-2030 Tourism. Every sector recommendation relies on live client systems rather than speculative vertical claims."
+    },
+    {
+      "q": "How do language preferences and local search habits shape Riyadh SEO?",
+      "a": "Riyadh consumer and healthcare markets require authentic Modern Standard / Saudi-natural Arabic RTL interfaces alongside crisp corporate English for KAFD and international joint-venture partners. True RTL engineering goes beyond CSS direction flips — typography pairing, bidirectional numbers, Arabic hreflang, and PDPL-aware enquiry forms must feel native."
+    },
+    {
+      "q": "How quickly can a Riyadh business launch a new website or growth retainer?",
+      "a": "Discovery and technical auditing begin within 48 hours of scoping. Most Riyadh retainers operate monthly without lock-in contracts, while custom React, WordPress, or Shopify builds ship against clear milestone dates."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/ae",
+      "label": "GCC & UAE Hub",
+      "tag": "Regional Anchor",
+      "note": "GCC delivery model & WhatsApp systems"
+    },
+    {
+      "to": "/locations/dubai",
+      "label": "Dubai Metro Hub",
+      "tag": "GCC Peer",
+      "note": "AI search GEO & Gulf conversion UX"
+    },
+    {
+      "to": "/services/whatsapp-sms-marketing",
+      "label": "WhatsApp Business API",
+      "tag": "Service",
+      "note": "24/7 Arabic/English customer intake"
+    },
+    {
+      "to": "/services/shopify-development",
+      "label": "Shopify Storefronts",
+      "tag": "Service",
+      "note": "High-speed GCC retail checkout CRO"
+    }
+  ]
+}

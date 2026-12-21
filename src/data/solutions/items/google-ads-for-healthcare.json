@@ -1,0 +1,202 @@
+{
+  "slug": "google-ads-for-healthcare",
+  "route": "/solutions/google-ads-for-healthcare",
+  "service": "google-ads",
+  "vertical": "healthcare",
+  "category": "Healthcare & Clinics",
+  "tags": [
+    "Google Ads PPC",
+    "Healthcare & Clinics"
+  ],
+  "metaTitle": "Google Ads for Hospitals & Clinics | Creativals",
+  "metaDesc": "Policy-compliant Google Search ads for specialty clinics, hospitals, and labs—capturing high-intent patient consultations safely.",
+  "primaryKeyword": "google ads for healthcare clinics",
+  "eyebrow": "Compliant Patient Acquisition",
+  "title": "Google Ads for Healthcare & Clinics",
+  "h1": "Google Ads for Healthcare & Clinics",
+  "h1Accent": "scaling OPD bookings cleanly.",
+  "heroSub": "Navigate Google’s strict healthcare advertising policies without account suspensions—capturing urgent specialist, surgery, and diagnostic searches within exact hospital catchment zones.",
+  "stats": [
+    {
+      "v": "Policy-Safe",
+      "l": "Zero Remarketing Violations"
+    },
+    {
+      "v": "Dept-Split",
+      "l": "Isolated Specialty Budgets"
+    },
+    {
+      "v": "OPD Sync",
+      "l": "Staffed-Hour Ad Delivery"
+    }
+  ],
+  "badges": [
+    "Healthcare Search PPC",
+    "LegitScript / Policy Aware",
+    "HIPAA-Safe Tracking"
+  ],
+  "defaultGoal": "Digital Marketing & Paid Ads",
+  "proofSlugs": [
+    "dr-keertis-dental",
+    "embun-teratai"
+  ],
+  "compliance": {
+    "framework": "Google Ads Healthcare & Personalized Advertising Policies",
+    "title": "Avoiding Policy Disapprovals & Privacy Leaks in Medical PPC",
+    "summary": "Healthcare advertisers routinely get flagged for unapproved remarketing pixels, restricted drug keywords, or speculative therapy claims. We engineer compliant Search campaigns and zero-PII conversion tracking.",
+    "rules": [
+      "Strict exclusion of personalized medical remarketing lists and Customer Match uploads using health records.",
+      "Compliance review of ad copy against Google restricted medical terms, stem-cell, and pharmacy rules.",
+      "Server/GTM filtering ensuring Google Ads tags never receive symptom URLs or patient PII.",
+      "Accurate representation of doctor qualifications and cashless insurance partnerships."
+    ]
+  },
+  "sections": [
+    {
+      "id": "specialty-search-segmentation",
+      "eyebrow": "High-Intent Capture",
+      "heading": "Directing ad spend strictly toward high-value consultations and diagnostics",
+      "paragraphs": [
+        "Broad healthcare campaigns waste huge budgets on medical students looking up anatomy definitions, nursing job queries, and symptom readers with zero intent to book a specialist visit. Worse, mixing maternity, cardiology, and dermatology inside one budget hides which clinical department actually yields positive ROI.",
+        "We structure isolated Exact and Phrase Match campaigns per department—Orthopedics, Gynecology, Dermatology, Diagnostics, or Confinement Care—backed by extensive medical-job, academic, and home-remedy negative keyword lists."
+      ],
+      "bullets": [
+        "Department-level daily budgets protecting high-ticket surgical and specialist inquiries.",
+        "Curated negative lists blocking MBBS/NEET study terms, hospital careers, and free government schemes.",
+        "Location targeting calibrated around realistic patient travel times (10–25 km for OPD, metro/regional for tertiary care)."
+      ]
+    },
+    {
+      "id": "compliant-landing-funnels",
+      "eyebrow": "Post-Click Confidence",
+      "heading": "Dedicated treatment landing pages built for anxious patients and families",
+      "paragraphs": [
+        "A family searching \"knee replacement surgeon near me\" or \"postnatal care packages\" bounces immediately from cluttered hospital portals requiring five clicks to locate OPD timings. Our dedicated PPC landing pages present the consulting specialist’s credentials, hospital accreditation badges, insurance acceptance summary, and one-tap call or WhatsApp slot booking.",
+        "Every element stays factual and calm, lifting consultation conversion rates without resorting to sensational medical promises."
+      ],
+      "bullets": [
+        "Specialist credential cards, consultation fee clarity, and OPD shift timings visible above the fold.",
+        "Click-to-call buttons gated to live reception hours to prevent unanswered evening calls.",
+        "Lightweight mobile layouts loading cleanly on hospital-corridor 4G connections."
+      ]
+    },
+    {
+      "id": "privacy-safe-attribution",
+      "eyebrow": "Closed-Loop Analytics",
+      "heading": "Tracking confirmed appointments without exposing protected patient data",
+      "paragraphs": [
+        "Standard third-party ad pixels can inadvertently transmit sensitive condition page URLs or form fields, creating serious compliance exposure. We configure clean GTM containers sending anonymized department-level conversion events alongside offline OPD attendance imports.",
+        "Weekly search-term reviews eliminate non-patient academic traffic while rebalancing daily ad spend toward clinical departments with immediate specialist slot availability and strongest patient retention."
+      ],
+      "bullets": [
+        "Anonymized conversion events tracking booked OPD slots without sensitive health parameters.",
+        "Call-duration thresholds separating real consultation inquiries from 8-second wrong numbers.",
+        "Monthly department ROI reviews aligning ad spend directly with surgical and OPD volume.",
+        "Separate emergency casualty call extensions ensuring urgent trauma queries never skew elective CPA."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Healthcare Google Ads Architecture Across Specialties",
+    "subtitle": "How keyword match types, geo radius, and compliance rules adapt by clinical vertical.",
+    "columns": [
+      "Clinical Vertical",
+      "Keyword & Geo Focus",
+      "Landing Page Focus",
+      "Compliant Conversion Action"
+    ],
+    "rows": [
+      [
+        "Specialty Clinics (Ortho/ENT/Derm)",
+        "Procedure + suburb · 10 km radius",
+        "Consultant MD/MS bio + OPD timings",
+        "Direct call or slot booking"
+      ],
+      [
+        "Diagnostic & Lab Centers",
+        "Test/scan name + home pickup · 8 km",
+        "NABL badge + report turnaround SLA",
+        "Home collection / scan slot"
+      ],
+      [
+        "Maternity & Postnatal Care",
+        "Facility tour & delivery/recovery queries",
+        "Suite gallery + nursing care protocols",
+        "Facility walkthrough booking"
+      ],
+      [
+        "Multi-Specialty Hospitals",
+        "Dept-specific Search + Brand Defense",
+        "NABH accreditation + cashless panel list",
+        "Specialist OPD callback"
+      ]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Policy & Negative Keyword Scrubbing",
+      "desc": "Audit existing ad copy for restricted medical terms and install academic/job negative keyword filters."
+    },
+    {
+      "title": "Department Landing Page Launch",
+      "desc": "Deploy fast, trustworthy specialty pages pairing specialist credentials with one-tap booking actions."
+    },
+    {
+      "title": "Zero-PII Tagging & OPD Scheduling",
+      "desc": "Implement privacy-safe conversion events and sync ad schedules with staffed reception desks."
+    },
+    {
+      "title": "Weekly Search-Term & Call QA",
+      "desc": "Prune non-patient queries weekly and shift budget toward specialties generating confirmed OPD visits."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do healthcare Google Ads accounts get hit with \"Personalized Advertising\" warnings?",
+      "a": "Google prohibits targeting or remarketing users based on health conditions. Warnings typically happen when standard remarketing tags or audience lists stay active on medical pages—which we disable cleanly."
+    },
+    {
+      "q": "Can diagnostic centers run Google Ads for full-body health checkup packages?",
+      "a": "Yes. Health screening packages perform strongly on local Search when paired with transparent test counts, NABL accreditation badges, and morning home-collection booking."
+    },
+    {
+      "q": "How do you handle calls when patients want emergency ambulance or casualty care?",
+      "a": "We separate 24/7 emergency casualty call extensions from elective specialist OPD campaigns so high-urgency calls route cleanly without inflating elective consultation metrics."
+    },
+    {
+      "q": "What budget should a single-city specialty clinic start with on Google Ads?",
+      "a": "Most single-location clinics begin by concentrating budget on one or two highest-margin procedures within an 8–12 km radius rather than spreading thin across every department."
+    },
+    {
+      "q": "Can multi-location hospitals control budgets separately by city branch?",
+      "a": "Yes. Separate geo-fenced campaigns route each branch’s search clicks to its local phone desk and branch landing page without overlapping spend."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/google-ads-ppc",
+      "tag": "Core Service",
+      "label": "Google Ads & PPC Management"
+    },
+    {
+      "to": "/solutions/cro-for-healthcare",
+      "tag": "Landing UX",
+      "label": "Conversion Optimization for Healthcare"
+    },
+    {
+      "to": "/solutions/local-seo-for-healthcare",
+      "tag": "Organic Pair",
+      "label": "Local SEO & Maps for Healthcare"
+    },
+    {
+      "to": "/tools/ad-budget-roi-calculator",
+      "tag": "Free Calculator",
+      "label": "Ad Budget ROI Calculator"
+    },
+    {
+      "to": "/industries/healthcare",
+      "tag": "Industry Hub",
+      "label": "Healthcare Growth Overview"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "slug": "assam",
+  "route": "/locations/assam",
+  "locationName": "Assam",
+  "regionType": "state",
+  "category": "Indian State",
+  "areaServed": "Assam, India",
+  "areaServedType": "State",
+  "tags": [
+    "state",
+    "india",
+    "northeast",
+    "guwahati",
+    "assamese",
+    "dibrugarh"
+  ],
+  "metaTitle": "Assam SEO, Web Design & Growth Agency | Creativals",
+  "metaDesc": "Custom websites, D2C Shopify stores, healthcare SEO, and WhatsApp CRM automation for Guwahati, Dibrugarh, Silchar, and Jorhat businesses.",
+  "primaryKeyword": "assam digital growth and ecommerce web agency",
+  "eyebrow": "Assam State Hub · Assamese, Bengali & English Markets · INR (₹)",
+  "h1": "Custom Web & Organic Growth",
+  "h1Accent": "for Assam Enterprises",
+  "heroSub": "Serving Guwahati commercial headquarters, Kaziranga hospitality retreats, Dibrugarh clinics, and Assam specialty tea D2C brands with high-speed web platforms, Map Pack SEO, and automated WhatsApp customer pipelines.",
+  "stats": [
+    {
+      "v": "NE Gateway",
+      "l": "Guwahati Corridor"
+    },
+    {
+      "v": "COD + UPI",
+      "l": "D2C Checkout UX"
+    },
+    {
+      "v": "100%",
+      "l": "Day-1 Code Ownership"
+    }
+  ],
+  "badges": [
+    "Guwahati Healthcare SEO",
+    "Specialty Tea D2C Stores",
+    "Kaziranga Direct Stays",
+    "Assamese/Hindi/EN Ready"
+  ],
+  "primaryCtaLabel": "Request Assam Scope →",
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Corridor Analysis",
+      "heading": "Where Buyer Intent Concentrates in Assam",
+      "paragraphs": [
+        "Active demand across Assam concentrates along Guwahati (GS Road, Zoo Road, Dispur, Jalukbari educational belt), Dibrugarh medical and tea commerce zone, Silchar Barak Valley retail hub, Jorhat heritage hospitality, and Kaziranga-Tezpur tourism corridor.",
+        "Instead of treating web engineering, organic SEO, and CRM routing as separate silos, unifying them inside one pod protects conversion rates across Assam."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Proof-Backed Sectors",
+      "heading": "High-Leverage Verticals Serving Assam",
+      "paragraphs": [
+        "Our Assam vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "Specialty Tea, Spices & Artisanal D2C Brands: Assam estate teas and GI-tagged wellness brands often sell only via marketplaces. Dedicated Shopify storefronts with subscription bundles, Razorpay UPI, and WhatsApp reorder triggers protect gross margins.",
+        "Hospitals, Dental Centers & Diagnostic Labs: Patients travelling from across the Northeast into Guwahati GS Road and Dibrugarh hospitals search specialist credentials online first. Treatment-specific SEO pages capture urgent consultations directly.",
+        "River Cruises, Kaziranga Lodges & Tour Operators: Peak winter wildlife and heritage travel demand requires fast seasonal landing pages, curated itinerary comparisons, and instant WhatsApp availability checks.",
+        "Private Schools, Coaching & Professional Firms: Engineering, medical coaching, and K-12 campuses around Guwahati and Jorhat convert parent enquiries cleanly using structured fee/campus portals and automated counselor follow-ups."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Mobile & Language",
+      "heading": "Multilingual Search & Conversion Speed",
+      "paragraphs": [
+        "Guwahati and Upper Assam combine English commercial search with Assamese, Hindi, and Bengali queries (especially in Barak Valley). Local Map Pack listings, bilingual WhatsApp quick-replies, and region-aware delivery messaging cut bounce rates.",
+        "Pan-India D2C shipping from Guwahati involves longer transit times, making WhatsApp order verification and COD-to-prepaid incentives critical to keeping return-to-origin (RTO) rates low.",
+        "Prioritizing Guwahati Healthcare SEO, Specialty Tea D2C Stores, Kaziranga Direct Stays, Assamese/Hindi/EN Ready alongside clean Assam, India structured data helps organizations around Guwahati (GS Road convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Delivery Governance",
+      "heading": "Single-HQ Accountability & Scoping",
+      "paragraphs": [
+        "Collaborate synchronously in IST (10:00–19:00 Mon–Sat) with our Kondapur, Hyderabad engineering desk — zero virtual GS Road addresses. Monthly retainers begin at ₹25,000/month with transparent milestone web builds. Work for Assam is engineered transparently in Kondapur, Telangana rather than behind synthetic virtual mailboxes.",
+        "Backed by verified D2C storefronts (Motoysss, Brewed Roots Coffee), hospital/dental web craft (Dr. Keerti's Dental), and direct-booking hospitality architecture (Hotel Sky International). Drawing from 18 flagship case studies and 43 verified client domains in our 192+ portfolio, Assam teams receive production-tested patterns."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Assam Channel & Stack Comparison",
+    "subtitle": "Aligning web architecture and lead routing with Assam commercial realities.",
+    "columns": [
+      "Workstream",
+      "Operational Need",
+      "Shipped Outcome"
+    ],
+    "rows": [
+      [
+        "Specialty Tea, Spices & Artisanal D2C Brands",
+        "Guwahati (GS Road buyers",
+        "Guwahati Healthcare SEO with GA4 tracking"
+      ],
+      [
+        "Hospitals, Dental Centers & Diagnostic Labs",
+        "Zoo Road demand",
+        "Specialty Tea D2C Stores + schema clarity"
+      ],
+      [
+        "River Cruises, Kaziranga Lodges & Tour Operators",
+        "Regional Assam intent",
+        "Kaziranga Direct Stays eliminating aggregator fees"
+      ],
+      [
+        "Private Schools, Coaching & Professional Firms",
+        "Growth-stage Assam teams",
+        "Assamese/Hindi/EN Ready with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Implementation Sequence for Assam Teams",
+  "steps": [
+    {
+      "title": "Technical Triage · Assam",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Guwahati (GS Road while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "UX & Copy Sprint · Specialty Tea, Spices & Artisanal D2C Brands",
+      "desc": "Ship sub-1.5s mobile pages and Guwahati Healthcare SEO tailored to Assam device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Organic & Paid Push · Hospitals, Dental Centers & Diagnostic Labs",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Assam phrasing."
+    },
+    {
+      "title": "Pipeline Automation · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Assam sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is there a Creativals branch address in Assam?",
+      "a": "No — we deliberately avoid synthetic branch listings in Assam. Work for Assam is engineered transparently in Kondapur, Telangana rather than behind synthetic virtual mailboxes."
+    },
+    {
+      "q": "What live proof supports Creativals for Assam organizations?",
+      "a": "Backed by verified D2C storefronts (Motoysss, Brewed Roots Coffee), hospital/dental web craft (Dr. Keerti's Dental), and direct-booking hospitality architecture (Hotel Sky International). Across Assam, those patterns translate cleanly into Specialty Tea, Spices & Artisanal D2C Brands, Hospitals, Dental Centers & Diagnostic Labs, and River Cruises, Kaziranga Lodges & Tour Operators."
+    },
+    {
+      "q": "Why do mobile speed and technical hygiene matter specifically in Assam?",
+      "a": "Pan-India D2C shipping from Guwahati involves longer transit times, making WhatsApp order verification and COD-to-prepaid incentives critical to keeping return-to-origin (RTO) rates low. Combining compressed WebP media with clean semantic HTML keeps mobile abandonment low across Guwahati (GS Road."
+    },
+    {
+      "q": "What do Assam website builds and monthly growth retainers cost?",
+      "a": "Collaborate synchronously in IST (10:00–19:00 Mon–Sat) with our Kondapur, Hyderabad engineering desk — zero virtual GS Road addresses. Monthly retainers begin at ₹25,000/month with transparent milestone web builds. Fixed-milestone quotes are issued after a 30-minute scope review with zero hidden retainer markups."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/locations/west-bengal",
+      "label": "West Bengal Hub",
+      "tag": "Eastern Link",
+      "note": "Siliguri & Kolkata commercial trade corridor"
+    },
+    {
+      "to": "/services/shopify-development",
+      "label": "Shopify Store Engineering",
+      "tag": "Service",
+      "note": "Subscription & D2C checkout optimization"
+    },
+    {
+      "to": "/industries/healthcare",
+      "label": "Healthcare Marketing",
+      "tag": "Vertical",
+      "note": "Hospital & diagnostic patient growth"
+    },
+    {
+      "to": "/locations",
+      "label": "All Indian States & Metros",
+      "tag": "Directory",
+      "note": "Browse 69 regional markets"
+    }
+  ]
+}

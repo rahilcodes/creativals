@@ -1,0 +1,168 @@
+{
+  "slug": "wordpress-vs-custom-php-portals",
+  "category": "Platform & Stack",
+  "metaTitle": "WordPress vs Custom Web Portals 2026 | Creativals",
+  "metaDesc": "WordPress vs custom React/Node/PHP enterprise portals compared for multi-role permissions, database queries, security surface, and TCO.",
+  "primaryKeyword": "wordpress vs custom php portals",
+  "keywords": "wordpress vs custom portal, custom web portal vs wordpress, enterprise portal architecture",
+  "eyebrow": "Portal & Web App Architecture",
+  "h1": "WordPress vs Custom Enterprise Portals",
+  "h1Accent": "editorial CMS vs relational web apps.",
+  "heroSub": "Avoiding the costly mistake of forcing multi-role student dashboards, hospital booking consoles, or dealer portals inside WordPress post-meta tables.",
+  "stats": [
+    {
+      "v": "EAV Trap",
+      "l": "wp_postmeta Query Bottleneck"
+    },
+    {
+      "v": "RBAC",
+      "l": "Granular Role Permissions"
+    },
+    {
+      "v": "18+ Plugins",
+      "l": "Typical WP Security Bloat"
+    },
+    {
+      "v": "SQL Joins",
+      "l": "Relational Speed at Scale"
+    }
+  ],
+  "badges": [
+    "Portal Architecture",
+    "Database Design",
+    "Security"
+  ],
+  "defaultGoal": "Website & E-Commerce Development",
+  "table": {
+    "title": "WordPress vs Custom Portal Engineering Matrix",
+    "subtitle": "Evaluating performance, data integrity, and security for logged-in multi-user systems.",
+    "columns": [
+      "System Requirement",
+      "WordPress + Membership/LMS Plugins",
+      "Custom Portal (React + Node/Laravel/PostgreSQL)"
+    ],
+    "rows": [
+      [
+        "Database Schema",
+        "Key-value wp_postmeta / wp_usermeta EAV tables",
+        "Normalized relational tables with indexed foreign keys"
+      ],
+      [
+        "Concurrent Logged-In Users",
+        "Object cache breaks on dynamic per-user states; CPU spikes fast",
+        "Stateless JWT/session APIs scale cleanly with connection pooling"
+      ],
+      [
+        "Role & Permission Control",
+        "Coarse roles often bypassed or conflicted across plugins",
+        "Explicit RBAC policies enforced at database & API middleware"
+      ],
+      [
+        "Security & Patch Surface",
+        "Vulnerabilities in third-party form, LMS, or ACF plugins",
+        "Minimal audited dependencies; strict input schemas & CSRF protection"
+      ],
+      [
+        "API & Mobile App Readiness",
+        "Clunky REST overrides requiring heavy custom endpoints",
+        "Clean OpenAPI/REST endpoints shared seamlessly with iOS/Android"
+      ],
+      [
+        "Best Technical Fit",
+        "Marketing blogs, brochure sites, simple gated resource libraries",
+        "Admissions portals, booking consoles, SaaS dashboards, B2B dealer hubs"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "wp-postmeta-bottleneck",
+      "eyebrow": "Database Reality",
+      "heading": "Why WordPress Chokes on Relational Workflows and Concurrent Dashboards",
+      "paragraphs": [
+        "WordPress was architected as a publishing system where articles, pages, and custom fields live inside generalized wp_posts and wp_postmeta key-value tables. That abstraction works brilliantly for public editorial sites cached at Cloudflare’s edge—because 99% of visitors receive the exact same static HTML.",
+        "Once 300 students, clinic staff, or franchise dealers log in simultaneously to filter relational bookings, export GST invoices, or update live statuses, page caching turns off. Complex JOIN queries against millions of unindexed wp_postmeta rows lock MySQL threads and crash shared or mid-tier VPS servers."
+      ],
+      "bullets": [
+        "Separate your public marketing website (WordPress or Vite SSR on www) from your authenticated application portal (custom stack on app or portal path).",
+        "Never store financial ledgers, multi-branch inventory, or sensitive patient records inside generic WordPress plugin meta tables.",
+        "Custom relational schemas enforce database-level foreign keys so orphan records and inconsistent status states cannot occur."
+      ]
+    },
+    {
+      "id": "security-and-ownership",
+      "eyebrow": "Risk Governance",
+      "heading": "Eliminating Plugin Chain-Reaction Failures",
+      "paragraphs": [
+        "Building a portal out of twelve WordPress plugins—one for login, one for roles, one for PDF export, one for calendar slots, and one for payment webhooks—creates fragile upgrade dependencies. Updating WooCommerce or PHP routinely breaks an unmaintained membership add-on, leaving mission-critical operations stalled.",
+        "A custom React + Node or modern Laravel/PostgreSQL portal compiles cleanly with automated integration tests, typed API contracts, and zero third-party plugin licensing traps."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Long-Term Security and Maintenance Reality Check",
+      "paragraphs": [
+        "Content-heavy marketing blogs thrive on lean Gutenberg WordPress setups, whereas multi-tenant booking systems, SaaS dashboards, and heavy API integrations stay far safer and faster on custom version-controlled application codebases."
+      ]
+    }
+  ],
+  "checklistTitle": "Portal Build Decision Rules",
+  "steps": [
+    {
+      "title": "Audit Read vs Write Ratio",
+      "desc": "If 95% of traffic reads public marketing content, keep WordPress or static SSR; if users continuously write, filter, and approve records, build custom."
+    },
+    {
+      "title": "Decouple Public Marketing From Auth Apps",
+      "desc": "Keep marketing pages optimized for SEO speed while routing logged-in workflows to a clean relational backend."
+    },
+    {
+      "title": "Map Role Permissions Before Coding",
+      "desc": "Document exact create/read/update/delete permissions for admins, branch managers, and end-customers upfront."
+    },
+    {
+      "title": "Mandate Automated Backups & Audit Logs",
+      "desc": "Log every sensitive status change and financial mutation with actor ID and timestamp in an immutable audit table."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can we keep our marketing website on WordPress while building the portal custom?",
+      "a": "Yes—this decoupled architecture is ideal. Your marketing team retains fast editorial control for blogs while your operations run on a rock-solid custom web application."
+    },
+    {
+      "q": "How long does a custom B2B or institutional portal take to ship?",
+      "a": "A focused MVP portal (authentication, RBAC roles, core CRUD workflows, notifications, and exports) typically ships in 6 to 10 weeks."
+    },
+    {
+      "q": "Is custom PHP (Laravel) or Node.js/React better for portals?",
+      "a": "Both excel. React + Node/PostgreSQL shares TypeScript/JavaScript across frontend and backend, while Laravel offers rapid structured CRUD, queues, and Blade/Inertia admin tooling."
+    },
+    {
+      "q": "What happens to existing WordPress users if we migrate a portal?",
+      "a": "We migrate user tables cleanly via scripted ETL pipelines with bcrypt/argon2 password rehash support or magic-link onboarding so users experience zero lockouts."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/portal-development",
+      "tag": "Portals",
+      "label": "Enterprise Portal Engineering",
+      "note": "Custom multi-role booking, institutional, and dealer consoles."
+    },
+    {
+      "to": "/services/web-app-development",
+      "tag": "Web Apps",
+      "label": "Custom Web Applications",
+      "note": "Relational databases, clean APIs, and modern React interfaces."
+    },
+    {
+      "to": "/services/wordpress-development",
+      "tag": "WordPress",
+      "label": "Clean WordPress Marketing Sites",
+      "note": "Bloat-free Gutenberg builds reserved for editorial and brand presence."
+    }
+  ],
+  "route": "/compare/wordpress-vs-custom-php-portals"
+}

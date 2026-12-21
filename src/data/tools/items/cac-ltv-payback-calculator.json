@@ -1,0 +1,101 @@
+{
+  "slug": "cac-ltv-payback-calculator",
+  "route": "/tools/cac-ltv-payback-calculator",
+  "category": "ROI & Budget",
+  "applicationCategory": "FinanceApplication",
+  "primaryKeyword": "cac ltv payback calculator",
+  "title": "CAC to LTV & Payback Period Calculator | Creativals",
+  "metaTitle": "CAC to LTV & Payback Period Calculator | Creativals",
+  "description": "Calculate Customer Acquisition Cost (CAC), Gross-Margin Lifetime Value (LTV), LTV:CAC ratio, and payback months for SaaS and retainer businesses.",
+  "metaDesc": "Calculate Customer Acquisition Cost (CAC), Gross-Margin Lifetime Value (LTV), LTV:CAC ratio, and payback months for SaaS and retainer businesses.",
+  "eyebrow": "Subscription & Retainer Unit Economics",
+  "h1": "CAC, LTV & Payback Calculator",
+  "h1Accent": "measure capital efficiency clearly.",
+  "heroSub": "Evaluate whether your customer acquisition engine compounds cash or strains working capital. Compute blended CAC, gross-margin LTV, LTV-to-CAC ratio, and months to recover acquisition spend.",
+  "calculatorTitle": "SaaS & Retainer Cohort Payback Model",
+  "badges": ["Gross-Margin LTV", "Payback Months", "Churn Sensitivity", "Board-Ready Ratios"],
+  "stats": [
+    { "value": "3x–5x", "label": "Healthy LTV:CAC Zone" },
+    { "value": "<12 Mo", "label": "Capital-Efficient Payback" },
+    { "value": "Gross", "label": "Margin-Adjusted LTV" }
+  ],
+  "defaultGoal": "B2B & SaaS Pipeline Growth",
+  "sections": [
+    {
+      "id": "gross-margin-ltv",
+      "eyebrow": "Finance Accuracy",
+      "heading": "Why Gross Margin Must Always Sit Inside Your LTV Formula",
+      "paragraphs": [
+        "Many early-stage pitch decks calculate LTV simply as monthly price divided by churn rate. That inflates perceived customer value because it ignores cloud hosting, onboarding labor, support staff, and payment processing required to service each account.",
+        "This calculator multiplies monthly recurring revenue (ARPA) by your gross margin percentage before dividing by monthly churn. Combined with CAC payback months, you immediately see how long cash remains tied up before each newly acquired customer turns cash-flow positive."
+      ],
+      "bullets": [
+        "Blended CAC = Total Monthly Sales & Marketing Spend ÷ New Customers Acquired.",
+        "Gross-Margin LTV = (Monthly ARPA × Gross Margin %) ÷ Monthly Churn Rate.",
+        "CAC Payback Period (Months) = Blended CAC ÷ Monthly Gross Profit per Account."
+      ]
+    },
+    {
+      "id": "payback-velocity",
+      "eyebrow": "Scaling Thresholds",
+      "heading": "Balancing LTV:CAC Ratio Against Cash Payback Speed",
+      "paragraphs": [
+        "A 4.5x LTV-to-CAC ratio looks strong on paper, yet if payback stretches to 22 months you will run out of operating cash long before cohorts mature unless you raise outside capital. Conversely, a 6-month payback window lets growth teams reinvest gross profits directly into Google Search, SEO, and outbound pipelines twice per year.",
+        "Improving monthly churn by just 1.5 percentage points or introducing annual upfront billing often improves payback velocity faster than squeezing ad CPCs."
+      ]
+    }
+  ],
+  "table": {
+    "title": "B2B SaaS & Agency Retainer Efficiency Benchmarks",
+    "subtitle": "Operational guardrails across bootstrapped, growth-stage, and enterprise revenue models.",
+    "columns": ["Metric", "Warning Zone", "Healthy Target", "Aggressive Scale Signal"],
+    "rows": [
+      ["LTV : CAC Ratio", "Below 2.5x", "3.0x – 5.0x", "Above 5.0x (increase acquisition spend)"],
+      ["CAC Payback Window", "Over 15 months", "6 – 12 months", "Under 6 months (self-funding growth)"],
+      ["Monthly Logo Churn", "Above 6% / mo", "2.0% – 4.0% / mo", "Under 1.5% / mo with net expansion"],
+      ["Gross Margin", "Below 60%", "70% – 82% (SaaS)", "82%+ automated productized delivery"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Include Full Acquisition Payroll",
+      "desc": "Add SDR commissions, content retainers, and ad software fees alongside paid media spend for an honest blended CAC."
+    },
+    {
+      "title": "Use Trailing 6-Month Realized Churn",
+      "desc": "Avoid extrapolating 30-day churn spikes; measure steady-state logo or net revenue churn across mature cohorts."
+    },
+    {
+      "title": "Test Annual Prepay Impact",
+      "desc": "Compare how offering annual plans or quarterly upfront retainers eliminates payback lag."
+    },
+    {
+      "title": "Pair Paid CAC With Organic SEO",
+      "desc": "Shift high-intent comparison searches onto owned organic pages to pull blended CAC down over four quarters."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the ideal LTV to CAC ratio for B2B and SaaS businesses?",
+      "a": "An LTV:CAC ratio between 3.0x and 5.0x is widely regarded as healthy. Below 3.0x signals leaky retention or expensive acquisition; above 5.0x often means you are under-investing in capture channels."
+    },
+    {
+      "q": "Why does CAC payback period matter more than LTV for bootstrapped companies?",
+      "a": "LTV is a multi-year theoretical projection, whereas payback months measure real cash recovery. Bootstrapped teams generally aim for 6 to 10 months payback so growth stays self-funded."
+    },
+    {
+      "q": "Should we calculate LTV on gross revenue or gross profit?",
+      "a": "Always use gross profit (ARPA times gross margin percentage). Using top-line revenue overstates LTV and causes teams to overpay for marginal ad channels."
+    },
+    {
+      "q": "How can marketing reduce CAC payback without cutting ad spend?",
+      "a": "Improve landing page conversion rates, target bottom-of-funnel comparison keywords, and deploy automated CRM onboarding that lowers early 90-day churn."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/industries/b2b-enterprise", "tag": "Vertical", "label": "B2B & Enterprise Lead Gen", "note": "Pipeline engineering & LinkedIn ABM" },
+    { "to": "/services/crm-management", "tag": "Service", "label": "CRM Architecture & Attribution", "note": "Connect ad spend directly to closed LTV" },
+    { "to": "/tools/ad-budget-roi-calculator", "tag": "Tool", "label": "Ad Budget ROI Calculator", "note": "Forecast monthly CPL & deal close volume" },
+    { "to": "/tools/seo-roi-calculator", "tag": "Tool", "label": "SEO ROI Calculator", "note": "Lower blended CAC with compounding organic demand" }
+  ]
+}

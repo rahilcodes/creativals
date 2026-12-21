@@ -1,0 +1,179 @@
+{
+  "slug": "nap-consistency",
+  "route": "/glossary/nap-consistency",
+  "category": "Local SEO",
+  "tags": [
+    "Local SEO",
+    "Citations",
+    "Glossary"
+  ],
+  "metaTitle": "NAP Consistency: Definition & Thresholds | Creativals",
+  "metaDesc": "Clear NAP Consistency guide: Standardization of exact business Name, street Address, and Phone number across your website footer, schema ma",
+  "primaryKeyword": "nap consistency local seo",
+  "keywords": "nap consistency local seo, what is nap consistency, nap consistency local seo",
+  "eyebrow": "Local SEO Glossary",
+  "title": "NAP Consistency",
+  "h1": "NAP Consistency",
+  "h1Accent": "citations guide.",
+  "heroSub": "Standardization of exact business Name, street Address, and Phone number across your website footer, schema markup, Google Business Profile, and third-party directories.",
+  "stats": [
+    {
+      "v": "Exact Match",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Citations",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Local SEO",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Local SEO",
+    "Citations",
+    "Exact Match"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Citations",
+      "heading": "NAP Consistency: Operational Definition",
+      "paragraphs": [
+        "Standardization of exact business Name, street Address, and Phone number across your website footer, schema markup, Google Business Profile, and third-party directories. Centralizing NAP inside code config prevents silent regressions whenever office suites or official desk phone lines evolve.",
+        "Practitioners treat NAP Consistency as an essential local seo control point affecting citations. Proximity, category accuracy, consistent NAP citations, and authentic customer reviews combine to determine regional Map Pack visibility."
+      ],
+      "bullets": [
+        "NAP Consistency Category: Local SEO (Citations).",
+        "NAP Consistency Target: Exact Match.",
+        "Optimal Signal: Clean: 100% Aligned."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing NAP Consistency",
+      "paragraphs": [
+        "Engineering remediation focuses squarely on practical production changes: Drive every website address render from one single config constant and audit Justdial, IndiaMART, Clutch, GoodFirms, DesignRush, Bing Places, and Apple Maps to remove stale phone numbers or old unit numbers.",
+        "Unresolved NAP Consistency flaws compound quietly over releases whenever sites exhibit: Listing an outdated coworking address on legacy directories, mixing toll-free and mobile numbers randomly, or abbreviating legal company names inconsistently."
+      ],
+      "bullets": [
+        "Risk Signal (Drift: Legacy Numbers): review implementation priorities.",
+        "Critical Signal (Broken: Multi-Address): pause scaling until fixed.",
+        "Primary Check: Citation audit spreadsheets verifying character-level alignment across top local and B2B industry directories."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing NAP Consistency After Releases",
+      "paragraphs": [
+        "Validate live production parity before closing tickets using: Citation audit spreadsheets verifying character-level alignment across top local and B2B industry directories.",
+        "Record exact NAP Consistency baseline values (Clean: 100% Aligned vs Drift: Legacy Numbers vs Broken: Multi-Address) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in citations outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for NAP Consistency",
+      "paragraphs": [
+        "Real Audit Case: Centralizing street address and official phone lines into a single organization.js config file prevented mismatched footer phone numbers across 150+ prerendered marketing pages.",
+        "Primary Owner: Frontend Lead + Local SEO. Key Practical Trade-Off: Log every external citation URL, login owner, and phone format inside a shared master sheet so future office moves propagate in one sweep."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Local SEO technical audits.",
+        "Accountable Role: Frontend Lead + Local SEO.",
+        "Decision Rule: Log every external citation URL, login owner, and phone format inside a shared master sheet so future office moves propagate in one sweep."
+      ]
+    }
+  ],
+  "table": {
+    "title": "NAP Consistency Reference Bands",
+    "subtitle": "Diagnostic tiers covering citations performance inside local seo.",
+    "columns": [
+      "Tier",
+      "NAP Consistency State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Clean: 100% Aligned",
+        "Keep NAP Consistency monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Drift: Legacy Numbers",
+        "Schedule targeted citations tuning."
+      ],
+      [
+        "Red",
+        "Broken: Multi-Address",
+        "Remediate NAP Consistency root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "NAP Consistency Quick Audit",
+  "steps": [
+    {
+      "title": "Measure NAP Consistency",
+      "desc": "Citation audit spreadsheets verifying character-level alignment across top local and B2B industry directories."
+    },
+    {
+      "title": "Spot NAP Consistency Pitfalls",
+      "desc": "Listing an outdated coworking address on legacy directories, mixing toll-free and mobile numbers randomly, or abbreviating legal company names inconsistently."
+    },
+    {
+      "title": "Apply NAP Consistency Fix",
+      "desc": "Drive every website address render from one single config constant and audit Justdial, IndiaMART, Clutch, GoodFirms, DesignRush, Bing Places, and Apple Maps to remove stale phone numbers or old unit numbers."
+    },
+    {
+      "title": "Confirm Exact Match",
+      "desc": "Verify \"Clean: 100% Aligned\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy NAP Consistency?",
+      "a": "Aim for \"Clean: 100% Aligned\" (Exact Match) and escalate investigations whenever readings approach \"Broken: Multi-Address\"."
+    },
+    {
+      "q": "Which mistake breaks NAP Consistency most frequently?",
+      "a": "Listing an outdated coworking address on legacy directories, mixing toll-free and mobile numbers randomly, or abbreviating legal company names inconsistently."
+    },
+    {
+      "q": "How should teams measure NAP Consistency reliably?",
+      "a": "Citation audit spreadsheets verifying character-level alignment across top local and B2B industry directories."
+    },
+    {
+      "q": "When should Local SEO teams prioritize NAP Consistency?",
+      "a": "Prioritize NAP Consistency whenever diagnostics slip out of target (Exact Match) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Local Gbp Multi Location Ranking Playbook so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing NAP Consistency monitoring after launch?",
+      "a": "Assign clear review ownership across Local Maps Gbp and technical QA rather than leaving NAP Consistency unchecked post-launch. Primary Check: Citation audit spreadsheets verifying character-level alignment across top local and B2B industry directories. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/local-maps-gbp",
+      "tag": "Local SEO",
+      "label": "Local Maps Gbp",
+      "note": "Engineering support covering NAP Consistency."
+    },
+    {
+      "to": "/playbooks/local-gbp-multi-location-ranking-playbook",
+      "tag": "Related",
+      "label": "Local Gbp Multi Location Ranking Playbook",
+      "note": "Companion guide or tool for NAP Consistency."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Local SEO and SEO term."
+    }
+  ]
+}

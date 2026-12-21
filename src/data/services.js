@@ -7,7 +7,7 @@ const services = [
     slug: 'paid-social-ads',
     title: 'Paid Social Ads',
     category: 'Marketing & Growth',
-    metaTitle: 'Paid Social Ads & Performance Agency | Creativals',
+    metaTitle: 'Meta, Instagram & LinkedIn Ads Agency | Creativals',
     metaDesc: 'Stop wasting ad spend. Creativals is a global digital agency building Meta, Instagram, and LinkedIn paid social lead systems that convert.',
     heroHeadline: 'Your ads aren\'t failing.\nYour system is.',
     heroSub: 'We build paid social systems that turn ad spend into qualified leads globally — not vanity likes or empty impressions.',

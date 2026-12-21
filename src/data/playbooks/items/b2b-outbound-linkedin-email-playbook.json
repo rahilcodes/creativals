@@ -1,0 +1,158 @@
+{
+  "slug": "b2b-outbound-linkedin-email-playbook",
+  "category": "B2B Outbound",
+  "metaTitle": "B2B Cold Email & LinkedIn Outbound Playbook | Creativals",
+  "metaDesc": "Deliverability-safe B2B outbound SOP: secondary domains, SPF/DKIM/DMARC alignment, inbox warmup, signal-based copy, and CRM reply routing.",
+  "primaryKeyword": "b2b outbound linkedin email playbook",
+  "keywords": "b2b cold email deliverability playbook, linkedin email outbound sop, spf dkim dmarc cold email",
+  "eyebrow": "B2B Pipeline SOP",
+  "h1": "B2B Cold Email & LinkedIn Outbound Playbook",
+  "h1Accent": "inbox placement first, relevance second.",
+  "heroSub": "How we protect primary corporate domains while running multi-inbox B2B outbound sequences backed by strict DNS authentication, human-verified ICP lists, and trigger-based messaging.",
+  "stats": [
+    {
+      "v": "0 Risk",
+      "l": "Primary Domain Isolation"
+    },
+    {
+      "v": "SPF+DKIM+DMARC",
+      "l": "Mandatory DNS Auth"
+    },
+    {
+      "v": "21 Days",
+      "l": "Minimum Inbox Warmup"
+    },
+    {
+      "v": "< 35/day",
+      "l": "Safe Sends Per Mailbox"
+    }
+  ],
+  "badges": [
+    "Email Deliverability",
+    "ICP Targeting",
+    "B2B Meetings"
+  ],
+  "defaultGoal": "Google & Meta Paid Advertising",
+  "sections": [
+    {
+      "id": "domain-and-dns-isolation",
+      "eyebrow": "Deliverability Infrastructure",
+      "heading": "Never Send Cold Outbound From Your Primary Corporate Domain",
+      "paragraphs": [
+        "The fastest way to break password resets, client invoices, and proposal emails for your entire company is blasting cold outreach from your main @company.com domain. Once Gmail and Microsoft 365 spam filters flag a primary domain’s reputation, even warm sales replies land in spam folders for months.",
+        "Always provision 2 to 4 dedicated lookalike sending domains (for example, getbrand.com or brandlabs.co), configure strict 301 redirects from those lookalikes back to your main website so curious prospects inspect your real brand, authenticate SPF, 2048-bit DKIM, DMARC, and custom tracking domains, and warm mailboxes gradually for 21 days before launching live sequences."
+      ],
+      "bullets": [
+        "Cap daily cold sends strictly at 25–35 emails per inbox—scale volume horizontally across multiple verified mailboxes rather than blasting 200/day from one account.",
+        "Verify every prospect email through multi-step SMTP validation (ZeroBounce/MillionVerifier) immediately prior to upload so hard bounce rates stay below 1.5%.",
+        "Send plain-text emails without heavy HTML banners, tracking pixels, or multiple external links in Touch 1 to clear enterprise corporate firewalls."
+      ]
+    },
+    {
+      "id": "signal-based-messaging-and-linkedin",
+      "eyebrow": "Relevance & Multi-Touch",
+      "heading": "Pairing Trigger Signals With LinkedIn Profile Touchpoints",
+      "paragraphs": [
+        "Generic \"I saw your company is growing—can we hop on 15 minutes?\" templates get deleted instantly by VPs and founders. Anchor every sequence to a concrete public trigger: hiring a specific role, launching a new product line, failing mobile Core Web Vitals, or running Google Ads to a slow homepage.",
+        "Coordinate light LinkedIn profile views and concise connection notes 24 hours after Email #1 so your name feels familiar rather than invasive, and route every positive reply straight into HubSpot/Zoho with instant Slack alerts."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Deliverability Safeguards Before Increasing Daily Send Volume",
+      "paragraphs": [
+        "Outbound campaigns collapse permanently when operators skip warm-up ramps or send identical sales pitches from their primary corporate domain. Isolate cold prospecting onto dedicated secondary domains configured with strict SPF, DKIM, and DMARC policies, verify every recipient email prior to queuing, enforce plain-text conversational brevity under 90 words, and monitor bounce plus spam-complaint ratios daily to stay well inside safe mailbox reputation thresholds."
+      ]
+    }
+  ],
+  "table": {
+    "title": "B2B Outbound Deliverability & Cadence Guardrails",
+    "subtitle": "Non-negotiable infrastructure rules before pressing Send on any B2B campaign.",
+    "columns": [
+      "Layer",
+      "Exact Configuration Standard",
+      "Failure Threshold (Pause Immediately)"
+    ],
+    "rows": [
+      [
+        "Sending Domains",
+        "Isolated lookalike domains with 301 web redirect to main site",
+        "Any outbound campaign sent from primary domain"
+      ],
+      [
+        "DNS Authentication",
+        "SPF + 2048-bit DKIM + DMARC (p=none/quarantine) passing 100%",
+        "Missing DKIM or unaligned Return-Path"
+      ],
+      [
+        "List Hygiene",
+        "Valid catch-all filtered + role addresses excluded",
+        "Bounce rate > 2.0% triggers immediate pause"
+      ],
+      [
+        "Daily Volume",
+        "20–35 emails/day/inbox + 15–20 LinkedIn touches/day",
+        "Sudden 3x volume spike or spam complaint > 0.1%"
+      ]
+    ]
+  },
+  "checklistTitle": "Outbound Launch Sequence",
+  "steps": [
+    {
+      "title": "Provision Secondary Domains & Google/MS Workspaces",
+      "desc": "Set up diverse Google Workspace and Outlook inboxes with real sender headshots and authentic signatures."
+    },
+    {
+      "title": "Configure SPF, DKIM, DMARC & Warmup",
+      "desc": "Run 3 weeks of gradual automated peer warmup alongside real human replies before any campaign starts."
+    },
+    {
+      "title": "Build Tight 500-Account Signal Lists",
+      "desc": "Filter ICPs cleanly by headcount, tech stack, hiring signals, and geography rather than scraping 20,000 raw rows."
+    },
+    {
+      "title": "Sync Positive Replies Directly Into CRM",
+      "desc": "Trigger instant Slack pings and Calendly scheduling links the moment an interested prospect asks for info."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do plain-text cold emails outperform HTML newsletter templates?",
+      "a": "HTML wrappers, logos, and open-tracking pixels trigger Promotions tabs and corporate spam gateways; plain-text messages read like genuine 1-to-1 founder notes."
+    },
+    {
+      "q": "How many follow-ups should a respectful B2B sequence contain?",
+      "a": "Three to four concise, value-adding touches spaced over 14–18 days maximize reply rates without burning market goodwill."
+    },
+    {
+      "q": "Should we include unsubscribe text in B2B outreach?",
+      "a": "Yes—a low-friction plain opt-out line (\"Let me know if this isn’t a priority right now and I won’t follow up\") respects recipients and prevents spam-button clicks."
+    },
+    {
+      "q": "How does outbound pair with Creativals’ inbound SEO & web work?",
+      "a": "Linking prospects to fast, verifiable case studies, interactive ROI tools, or a clean audit tear-down triples reply-to-meeting conversion rates."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/lead-generation-funnels",
+      "tag": "Pipeline",
+      "label": "B2B Lead Generation Systems",
+      "note": "Convert outbound replies on fast proof-rich landing pages."
+    },
+    {
+      "to": "/services/crm-management",
+      "tag": "RevOps",
+      "label": "CRM Sync & Attribution",
+      "note": "Track outbound replies alongside inbound search pipeline."
+    },
+    {
+      "to": "/services/email-marketing",
+      "tag": "Deliverability",
+      "label": "Email Infrastructure & Lifecycle",
+      "note": "SPF/DKIM/DMARC hygiene and automated nurture."
+    }
+  ],
+  "route": "/playbooks/b2b-outbound-linkedin-email-playbook"
+}

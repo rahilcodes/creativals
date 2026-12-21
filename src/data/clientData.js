@@ -29,7 +29,7 @@ export const INDUSTRY_COLORS = {
   'Coworking':            '#64748B',
   'Media & News':         '#94A3B8',
   'Non-Profit':           '#4ADE80',
-  'B2B & Services':       '#7C3AED',
+  'B2B & Services':       '#4338CA',
 };
 
 export const SERVICE_LABEL_COLORS = {
@@ -412,7 +412,7 @@ export const HERO_CASE_STUDIES = [
 
 // ─── Aggregate Numbers ────────────────────────────────────────────────────────
 export const AGGREGATE_STATS = [
-  { value: 192,  suffix: '+',    label: 'Reconciled Clients',       color: '#A855F7' },
+  { value: 192,  suffix: '+',    label: 'Brands Served',            color: '#A855F7' },
   { value: 7,    suffix: '',     label: 'Countries',                color: '#38BDF8' },
   { value: 22,   suffix: '+',    label: 'Industries',               color: '#22C55E' },
   { value: 100,  suffix: '+',    label: 'Live Sites Audited',       color: '#EC4899' },

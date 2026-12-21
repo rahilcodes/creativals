@@ -1,10 +1,37 @@
 import React, { useEffect, useState, useSyncExternalStore } from 'react';
-import { useLocation, useSearchParams } from 'react-router-dom';
+import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { contactPageSchema } from '../config/schema';
-import { ORG, DESKS, CHANNELS, FULL_ADDRESS, MAPS_DIRECTIONS_URL, MAPS_EMBED_URL } from '../config/organization';
+import { ORG, DESKS, CHANNELS, FULL_ADDRESS, MAPS_DIRECTIONS_URL, MAPS_EMBED_URL, PROOF_FACTS } from '../config/organization';
 import { Reveal, SecNum, WA_INDIA, WA_USA, CALENDLY_URL, CONTACT_EMAIL, waLink, trackEvent, mono } from '../components/ui/primitives';
 import { buildBriefMailto, getSubmissionUiState, submitLeadToPipeline } from '../utils/leadPipeline';
+import DirectoryTrustBadges from '../components/ui/DirectoryTrustBadges';
+
+const SERVICE_NEEDED_OPTIONS = [
+  'Full-Service Growth Partner (Multiple Services)',
+  'Website & E-Commerce Development',
+  'SEO & Organic Growth (Technical / Local / AI GEO)',
+  'Digital Marketing & Paid Advertising (Google / Meta)',
+  'Branding, UI/UX & Creative Design',
+  'AI, WhatsApp & CRM Automation',
+  'Website Maintenance & Speed Support',
+];
+
+const BUDGET_OPTIONS = [
+  'Prefer to discuss on call',
+  'India Retainer (₹25,000 – ₹55,000+/mo)',
+  'Fixed Website / E-Commerce Project',
+  'International Monthly Retainer ($1,500 – $5,000+/mo)',
+  'Dedicated Partner Pod / Custom Enterprise',
+];
+
+const DESK_LEADS = [
+  { name: 'Mohammed Rahil Azeez', role: 'Founder & Growth', img: '/rahil.webp', to: '/mohammed-rahil-azeez' },
+  { name: 'Mohammed Rian Azeez', role: 'Engineering Lead', img: '/rian.webp', to: '/mohammed-rian-azeez' },
+  { name: 'Syed Ahmed', role: 'SEO & Paid Growth', img: '/ahmed.webp', to: '/syed-ahmed' },
+  { name: 'Mohammed Farhan Azeez', role: 'Creative Director', img: '/farhan.webp', to: '/mohammed-farhan-azeez' },
+  { name: 'Syed Ahmed Ali Shadab', role: 'CMO & Lifecycle', img: '/shadab.webp', to: '/syed-ahmed-ali-shadab' },
+];
 
 const CONTACT_SCHEMA = contactPageSchema();
 
@@ -48,7 +75,7 @@ const ContactPage = () => {
   const { hash } = useLocation();
   const isHydrated = useSyncExternalStore(subscribeEmpty, getClientTrue, getServerFalse);
   const [marketOverride, setMarketOverride] = useState(null);
-  const [form, setForm] = useState({ name: '', business: '', email: '', phone: '', msg: null, hpWebsite: '' });
+  const [form, setForm] = useState({ name: '', business: '', email: '', phone: '', serviceType: SERVICE_NEEDED_OPTIONS[0], budget: BUDGET_OPTIONS[0], msg: null, hpWebsite: '' });
   const [errors, setErrors] = useState({});
   const [submission, setSubmission] = useState(null);
   const [submitting, setSubmitting] = useState(false);
@@ -115,10 +142,17 @@ const ContactPage = () => {
     e.preventDefault();
     const er = {};
     if (!form.name.trim()) er.name = 'Your name is required.';
-    if (!form.business.trim()) er.business = 'Your business name or website URL is required.';
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) er.email = 'Please enter a valid work email address.';
     setErrors(er);
     if (Object.keys(er).length > 0) return;
+
+    const cleanBusiness = form.business.trim() || 'New Business / No Website Yet';
+    const scopeLabel = prefillTopic || form.serviceType || 'General Growth Diagnostic';
+    const combinedNotes = [
+      `Primary Service: ${form.serviceType}`,
+      `Budget Range: ${form.budget}`,
+      displayMsg ? `Notes: ${displayMsg}` : null,
+    ].filter(Boolean).join('\n');
 
     setSubmitting(true);
     const result = await submitLeadToPipeline({
@@ -127,22 +161,22 @@ const ContactPage = () => {
       name: form.name,
       email: form.email,
       phone: form.phone,
-      website: form.business,
+      website: cleanBusiness,
       market,
-      scope: prefillTopic || 'General Growth Diagnostic',
-      notes: displayMsg,
+      scope: scopeLabel,
+      notes: combinedNotes,
       hp_website: form.hpWebsite,
     });
     trackEvent('generate_lead', {
       location: 'contact_page',
-      business: form.business.trim(),
+      business: cleanBusiness,
       market,
-      topic: prefillTopic || 'general',
+      topic: scopeLabel,
       email_dispatched: result.emailDispatched,
       server_delivered: result.serverDelivered,
       webhook_delivered: result.webhookDelivered,
     });
-    trackEvent('lead_form_submit', { location: 'contact_page', business: form.business.trim(), market, topic: prefillTopic || 'general' });
+    trackEvent('lead_form_submit', { location: 'contact_page', business: cleanBusiness, market, topic: scopeLabel });
     setSubmitting(false);
     setSubmission(result);
   };
@@ -155,11 +189,11 @@ const ContactPage = () => {
   return (
     <div>
       {/* ── HERO (indigo) ──────────────────────────────────────── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
-        <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 80 }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
+        <div className="cx-wrap" style={{ paddingTop: 'clamp(52px, 6vw, 76px)', paddingBottom: 'clamp(48px, 6vw, 68px)' }}>
           <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              <span className="cx-dot" suppressHydrationWarning style={{ background: isOnline ? '#3DDC84' : '#FFD84D' }} />
+            <div style={mono({ fontSize: 11.5, letterSpacing: '.1em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 10, marginBottom: 22, lineHeight: 1.4 })}>
+              <span className="cx-dot" suppressHydrationWarning style={{ background: isOnline ? '#3DDC84' : '#FFD84D', flex: 'none' }} />
               <span suppressHydrationWarning>{isOnline ? 'Desks online — EST / GMT / GST / IST overlap' : 'Submit brief 24/7 or pick a live calendar slot'}</span>
             </div>
           </Reveal>
@@ -197,7 +231,7 @@ const ContactPage = () => {
           <Reveal>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 52 }}>
               One brief.<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Zero dropped leads.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Zero dropped leads.</span>
             </h2>
           </Reveal>
 
@@ -206,7 +240,7 @@ const ContactPage = () => {
             <form id="audit-form" data-qa="contact-audit-form" data-qa-state={uiState} onSubmit={handleSubmit} noValidate className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 18, scrollMarginTop: 90 }}>
               {prefillTopic && (
                 <div style={{ background: '#FFF8E0', border: '2px solid #17151A', borderRadius: 10, padding: '10px 14px' }}>
-                  <span style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: '#4F46E5' })}>
+                  <span style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--indigo)' })}>
                     {`Selected Scope: ${prefillTopic}`}
                   </span>
                 </div>
@@ -224,23 +258,24 @@ const ContactPage = () => {
                       ].map((opt) => {
                         const active = market === opt.id;
                         return (
-                          <button
-                            key={opt.id}
-                            type="button"
-                            onClick={() => setMarketOverride(opt.id)}
-                            aria-pressed={active}
-                            style={{
-                              ...mono({ fontSize: 10.5, fontWeight: 700, letterSpacing: '.05em', textTransform: 'uppercase' }),
-                              padding: '10px 8px',
-                              borderRadius: 10,
-                              border: '2px solid #17151A',
-                              cursor: 'pointer',
-                              background: active ? '#FFD84D' : '#F4F2EC',
-                              color: '#17151A',
-                            }}
-                          >
-                            {opt.label}
-                          </button>
+                      <button
+                        key={opt.id}
+                        type="button"
+                        onClick={() => setMarketOverride(opt.id)}
+                        aria-pressed={active}
+                        style={{
+                          ...mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.04em', textTransform: 'uppercase' }),
+                          padding: '10px 8px',
+                          minHeight: 44,
+                          borderRadius: 6,
+                          border: '1.5px solid #17151A',
+                          cursor: 'pointer',
+                          background: active ? '#FFD84D' : '#F4F2EC',
+                          color: '#17151A',
+                        }}
+                      >
+                        {opt.label}
+                      </button>
                         );
                       })}
                     </div>
@@ -248,27 +283,46 @@ const ContactPage = () => {
                   <div className="cx-grid2" style={{ gap: 14 }}>
                     <div>
                       <label className="cx-label" htmlFor="ct-name">Your full name *</label>
-                      <input id="ct-name" className="cx-input" type="text" value={form.name} onChange={setField('name')} placeholder="Full name" aria-invalid={!!errors.name} />
+                      <input id="ct-name" className="cx-input" type="text" autoComplete="name" value={form.name} onChange={setField('name')} placeholder="Full name" aria-invalid={!!errors.name} />
                       {errors.name && <span style={errStyle}>{errors.name}</span>}
                     </div>
                     <div>
                       <label className="cx-label" htmlFor="ct-email">Work email *</label>
-                      <input id="ct-email" className="cx-input" type="email" value={form.email} onChange={setField('email')} placeholder="you@company.com" aria-invalid={!!errors.email} />
+                      <input id="ct-email" className="cx-input" type="email" autoComplete="email" value={form.email} onChange={setField('email')} placeholder="you@company.com" aria-invalid={!!errors.email} />
                       {errors.email && <span style={errStyle}>{errors.email}</span>}
                     </div>
                   </div>
-                  <div>
-                    <label className="cx-label" htmlFor="ct-business">Business name &amp; website URL *</label>
-                    <input id="ct-business" className="cx-input" type="text" value={form.business} onChange={setField('business')} placeholder="https://yourcompany.com" aria-invalid={!!errors.business} />
-                    {errors.business && <span style={errStyle}>{errors.business}</span>}
+                  <div className="cx-grid2" style={{ gap: 14 }}>
+                    <div>
+                      <label className="cx-label" htmlFor="ct-service">Service Needed</label>
+                      <select id="ct-service" className="cx-input" value={form.serviceType} onChange={setField('serviceType')} style={{ cursor: 'pointer' }}>
+                        {SERVICE_NEEDED_OPTIONS.map((opt) => (
+                          <option key={opt} value={opt}>{opt}</option>
+                        ))}
+                      </select>
+                    </div>
+                    <div>
+                      <label className="cx-label" htmlFor="ct-budget">Estimated Budget Range (Optional)</label>
+                      <select id="ct-budget" className="cx-input" value={form.budget} onChange={setField('budget')} style={{ cursor: 'pointer' }}>
+                        {BUDGET_OPTIONS.map((opt) => (
+                          <option key={opt} value={opt}>{opt}</option>
+                        ))}
+                      </select>
+                    </div>
+                  </div>
+                  <div className="cx-grid2" style={{ gap: 14 }}>
+                    <div>
+                      <label className="cx-label" htmlFor="ct-business">Business Name or Website URL (Optional)</label>
+                      <input id="ct-business" className="cx-input" type="text" autoComplete="organization" value={form.business} onChange={setField('business')} placeholder="https://yourcompany.com" />
+                    </div>
+                    <div>
+                      <label className="cx-label" htmlFor="ct-phone">Phone / WhatsApp (Optional for global email-first)</label>
+                      <input id="ct-phone" className="cx-input" type="tel" autoComplete="tel" value={form.phone} onChange={setField('phone')} placeholder="+1 / +44 / +971 / +91..." />
+                    </div>
                   </div>
                   <div>
-                    <label className="cx-label" htmlFor="ct-phone">Phone / WhatsApp (Optional for global email-first)</label>
-                    <input id="ct-phone" className="cx-input" type="tel" value={form.phone} onChange={setField('phone')} placeholder="+1 / +44 / +971 / +91..." />
-                  </div>
-                  <div>
-                    <label className="cx-label" htmlFor="ct-msg">What do you want to achieve? (Optional)</label>
-                    <textarea id="ct-msg" className="cx-input" rows={3} value={displayMsg} onChange={setField('msg')} placeholder="Website redesign, technical SEO/GEO, Google Ads, n8n/CRM automation..." style={{ resize: 'vertical' }} />
+                    <label className="cx-label" htmlFor="ct-msg">Project Goals &amp; Timeline (Optional)</label>
+                    <textarea id="ct-msg" className="cx-input" rows={3} value={displayMsg} onChange={setField('msg')} placeholder="New website/Shopify build, SEO & AI search visibility, paid ads, branding, or CRM automation..." style={{ resize: 'vertical' }} />
                   </div>
                   <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, overflow: 'hidden' }}>
                     <label htmlFor="ct-hp-web">Company Website Mirror</label>
@@ -277,6 +331,12 @@ const ContactPage = () => {
                   <button type="submit" disabled={submitting} className="cx-btn cx-btn-lg cx-btn-yellow" style={{ width: '100%' }}>
                     {submitting ? 'Sending to hello@creativals.com…' : 'Send Scope to Creativals →'}
                   </button>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
+                    <span style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)' })}>
+                      {`${PROOF_FACTS.replySla} (IST) · Direct delivery to hello@creativals.com`}
+                    </span>
+                    <DirectoryTrustBadges compact />
+                  </div>
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
                     <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="contact_form_calendly" className="cx-btn cx-btn-sm cx-btn-outline-ink" style={{ padding: '12px 10px', fontSize: 11 }}>
                       Book 30-Min Call →
@@ -347,13 +407,13 @@ const ContactPage = () => {
 
             {/* RIGHT — what happens next + direct contact */}
             <div>
-              <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 20 })}>
+              <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 20 })}>
                 What happens next
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 16, marginBottom: 40 }}>
                 {STEPS.map((s) => (
                   <div key={s.n} style={{ border: '2px solid #17151A', borderRadius: 16, padding: '22px 24px', background: '#FFFFFF', display: 'flex', gap: 20, alignItems: 'flex-start' }}>
-                    <div style={{ fontWeight: 900, fontSize: 36, fontStretch: '120%', color: '#4F46E5', lineHeight: 1, flex: 'none' }}>{s.n}</div>
+                    <div style={{ fontWeight: 900, fontSize: 36, fontStretch: '120%', color: 'var(--indigo)', lineHeight: 1, flex: 'none' }}>{s.n}</div>
                     <div>
                       <div style={{ fontWeight: 800, fontSize: 18, marginBottom: 6 }}>{s.title}</div>
                       <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.8)' }}>{s.body}</p>
@@ -362,7 +422,7 @@ const ContactPage = () => {
                 ))}
               </div>
 
-              <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: '#4F46E5', marginBottom: 20 })}>
+              <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 20 })}>
                 Direct regional desks
               </div>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14 }}>
@@ -376,7 +436,7 @@ const ContactPage = () => {
                     className="cx-card"
                     style={{ display: 'block', textDecoration: 'none', color: 'inherit', padding: '20px', height: '100%', boxSizing: 'border-box' }}
                   >
-                    <div style={mono({ fontSize: 10.5, letterSpacing: '.1em', textTransform: 'uppercase', color: 'rgba(23,21,26,.76)', marginBottom: 8 })}>{c.label}</div>
+                    <div style={mono({ fontSize: 11, letterSpacing: '.1em', textTransform: 'uppercase', color: 'rgba(23,21,26,.76)', marginBottom: 8 })}>{c.label}</div>
                     <div style={{ fontWeight: 800, fontSize: 15, wordBreak: 'break-word' }}>{c.value}</div>
                   </a>
                 ))}
@@ -387,7 +447,7 @@ const ContactPage = () => {
       </section>
 
       {/* ── 02 · GLOBAL MARKETS & HQ (ink) ────────────────────────── */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="02" label="Global footprint & HQ" dark /></Reveal>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 40, flexWrap: 'wrap' }}>
@@ -397,7 +457,7 @@ const ContactPage = () => {
             </h2>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', maxWidth: 620 }}>
               {GLOBAL_MARKETS.map((city) => (
-                <span key={city} className="cx-office-pill" style={mono({ fontSize: 11.5, fontWeight: 600, letterSpacing: '.08em', border: '1px solid rgba(244,242,236,.3)', borderRadius: 999, padding: '9px 16px' })}>
+                <span key={city} className="cx-office-pill" style={mono({ fontSize: 11.5, fontWeight: 600, letterSpacing: '.08em', border: '1px solid rgba(244,242,236,.3)', borderRadius: 4, padding: '9px 16px' })}>
                   {city}
                 </span>
               ))}
@@ -445,6 +505,27 @@ const ContactPage = () => {
                 </div>
               </div>
             )}
+          </div>
+
+          <div style={{ marginTop: 40, borderTop: '1px solid rgba(244,242,236,.18)', paddingTop: 28 }}>
+            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 16 })}>
+              YOU SPEAK DIRECTLY WITH THE SENIOR LEADS HANDLING DELIVERY
+            </div>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(195px, 1fr))', gap: 12 }}>
+              {DESK_LEADS.map((dl) => (
+                <Link
+                  key={dl.to}
+                  to={dl.to}
+                  style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '10px 12px', borderRadius: 12, border: '1px solid rgba(244,242,236,.24)', background: 'rgba(255,255,255,.04)', textDecoration: 'none', color: '#F4F2EC' }}
+                >
+                  <img src={dl.img} alt={`${dl.name} — ${dl.role}`} width={48} height={48} loading="lazy" style={{ width: 48, height: 48, borderRadius: 10, objectFit: 'cover', border: '1.5px solid #FFD84D', flex: 'none' }} />
+                  <div>
+                    <div style={{ fontWeight: 800, fontSize: 13.5, color: '#FFD84D' }}>{dl.name}</div>
+                    <div style={mono({ fontSize: 11, opacity: .78, marginTop: 2 })}>{dl.role}</div>
+                  </div>
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
       </section>

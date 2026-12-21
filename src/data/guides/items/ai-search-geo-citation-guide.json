@@ -1,0 +1,163 @@
+{
+  "slug": "ai-search-geo-citation-guide",
+  "category": "AI Search & GEO",
+  "metaTitle": "AI Search & GEO Citation Guide 2026: Get Cited | Creativals",
+  "metaDesc": "How to earn citations in Google AI Overviews, ChatGPT Search, and Perplexity: entity corroboration, answer-first tables, llms.txt, and SSR HTML.",
+  "primaryKeyword": "ai search geo citation guide",
+  "keywords": "geo citation guide, optimize for chatgpt perplexity, generative engine optimization 2026",
+  "eyebrow": "Generative Engine Optimization",
+  "h1": "AI Search & GEO Citation Guide (2026)",
+  "h1Accent": "becoming the verified source LLMs cite.",
+  "heroSub": "Practical engineering and editorial steps to make your brand, pricing benchmarks, and technical expertise reliably extractable by Google AI Overviews, ChatGPT, and Perplexity.",
+  "stats": [
+    {
+      "v": "SSR HTML",
+      "l": "Zero JS Retrieval Blind Spots"
+    },
+    {
+      "v": "Answer-First",
+      "l": "50-Word Extractable Blocks"
+    },
+    {
+      "v": "sameAs",
+      "l": "Cross-Web Entity Trust"
+    },
+    {
+      "v": "llms.txt",
+      "l": "Curated AI Index File"
+    }
+  ],
+  "badges": [
+    "GEO Playbook",
+    "LLM Citations",
+    "Entity Trust"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "how-ai-retrieval-reads-pages",
+      "eyebrow": "Retrieval Anatomy",
+      "heading": "Designing Pages for Machine Extraction Without Compromising Human Craft",
+      "paragraphs": [
+        "When ChatGPT Search, Perplexity, or Google’s Gemini-powered AI Overviews evaluate a user query, retrieval pipelines score passages based on topical precision, factual specificity, semantic structure, and source trustworthiness. Fluffy narrative introductions force retrieval models to discard your page in favor of a competitor offering crisp comparative tables, unambiguous formulas, and explicit price or SLA figures.",
+        "Structuring H2 headings as specific questions or decisions, opening each section with a clear declarative thesis, and backing claims with concrete tables turns every commercial guide into effortless citation fuel."
+      ],
+      "bullets": [
+        "Never hide critical specifications, pricing tiers, or product comparisons inside canvas graphics or unrendered JavaScript modals.",
+        "Cite only verifiable, consistent metrics across your site—contradictory brand counts (\"192+\" on one page, inflated placeholder figures on another) erode entity confidence.",
+        "Maintain clean, verified directory profiles (GoodFirms, The Manifest, DesignRush, LinkedIn, Clutch) linked via Organization sameAs schema so external consensus backs your domain."
+      ]
+    },
+    {
+      "id": "crawler-access-and-llms-txt",
+      "eyebrow": "Technical Readiness",
+      "heading": "Crawler Permissions, llms.txt Governance & Referral Tracking",
+      "paragraphs": [
+        "Overzealous Cloudflare bot rules or WordPress security plugins frequently block OAI-SearchBot and PerplexityBot silently while letting spam scrapers pass. Audit server logs and robots.txt explicitly so search-citation user agents reach your static prerendered HTML cleanly.",
+        "Publishing a concise, structured /llms.txt file at your domain root acts like a curated executive table of contents—pointing answer engines directly toward canonical service descriptions, verified client proof, and transparent pricing frameworks."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Measuring Brand Citations Across Answer Engines Without Guesswork",
+      "paragraphs": [
+        "Traditional rank trackers only inspect ten blue links, missing whether ChatGPT Search, Perplexity, Gemini, or Google AI Overviews actually recommend your business inside synthesized responses. Build a monthly prompt benchmark sheet covering 25 high-intent buyer questions—problem statements, vendor comparisons, pricing benchmarks, and regional shortlist queries—and log whether your domain is cited as a primary source, mentioned without a link, or omitted completely."
+      ],
+      "bullets": [
+        "Pair every factual claim on your money pages with verifiable dates, methodology notes, or structured HTML comparison tables.",
+        "Audit server logs and CDN firewalls to confirm legitimate AI search crawler user agents and IP ranges receive clean HTTP 200 HTML.",
+        "Keep entity facts (founding year, headquarters, service scope, pricing bands) identical across your website, llms.txt, and external directories."
+      ]
+    }
+  ],
+  "table": {
+    "title": "GEO Citation Readiness Matrix",
+    "subtitle": "Technical and editorial levers separating cited authorities from invisible sites.",
+    "columns": [
+      "GEO Lever",
+      "What Fails in Retrieval",
+      "What Earns Citations"
+    ],
+    "rows": [
+      [
+        "HTML Delivery",
+        "Client-side SPA returning empty #root shell",
+        "Prerendered / SSR static HTML with full <main> copy"
+      ],
+      [
+        "Content Formatting",
+        "Long generic intros with zero quantitative data",
+        "Direct answer blocks, spec tables, and explicit ranges"
+      ],
+      [
+        "Entity Identity",
+        "Missing Organization @id or conflicting brand facts",
+        "Unified Organization + sameAs directory corroboration"
+      ],
+      [
+        "Discovery Index",
+        "Buried PDFs and cluttered multi-level menus",
+        "Clean /llms.txt + <sitemapindex> + contextual hub links"
+      ]
+    ]
+  },
+  "checklistTitle": "GEO Optimization Action Steps",
+  "steps": [
+    {
+      "title": "Verify Raw HTML Crawlability for Key Bots",
+      "desc": "Test commercial URLs with JavaScript disabled (curl) to ensure 100% of text, tables, and schema render immediately."
+    },
+    {
+      "title": "Standardize Brand Facts Across Every Surface",
+      "desc": "Keep founding year, Kondapur HQ address, verified portfolio counts, and service titles identical across site, GBP, and directories."
+    },
+    {
+      "title": "Publish Original Comparison & Cost Matrices",
+      "desc": "Create unbiased side-by-side tables and real INR/USD benchmarks that LLMs rely on when answering buyer prompts."
+    },
+    {
+      "title": "Track AI Search Referrals in GA4",
+      "desc": "Create a custom GA4 channel/filter grouping chatgpt.com, perplexity.ai, claude.ai, and copilot.microsoft.com to monitor conversion quality."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does GEO require completely separate pages from regular Google SEO?",
+      "a": "No. Clean semantic HTML, strong technical SEO, factual depth, and credible external citations lift performance across both traditional Google rankings and generative AI answers."
+    },
+    {
+      "q": "Can we block AI training scrapers while allowing AI search citations?",
+      "a": "Yes—you can selectively allow search-retrieval user agents (like OAI-SearchBot and PerplexityBot) in robots.txt while disallowing pure model-training crawlers if desired."
+    },
+    {
+      "q": "Why does an agency’s third-party directory profile affect AI citations?",
+      "a": "Answer engines cross-check claims against independent third-party sources; verified listings on GoodFirms, The Manifest, and DesignRush validate service credibility beyond self-written claims."
+    },
+    {
+      "q": "How fast can GEO improvements impact brand visibility in AI tools?",
+      "a": "Search-connected engines like Perplexity and ChatGPT Search pick up prerendered HTML updates and clean llms.txt changes within days to weeks."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/ai-seo-geo",
+      "tag": "GEO Service",
+      "label": "AI Search Visibility (GEO)",
+      "note": "Entity architecture, schema graphs, and LLM citation readiness."
+    },
+    {
+      "to": "/services/technical-seo",
+      "tag": "Rendering",
+      "label": "SSR & Technical SEO Audits",
+      "note": "Eliminate JS-rendering blind spots for search and AI crawlers."
+    },
+    {
+      "to": "/services/search-engine-optimization",
+      "tag": "Content",
+      "label": "BOFU Commercial SEO",
+      "note": "High-trust comparison and pricing hubs built for buyer shortlists."
+    }
+  ],
+  "route": "/guides/ai-search-geo-citation-guide"
+}

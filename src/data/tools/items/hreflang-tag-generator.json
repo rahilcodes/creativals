@@ -1,0 +1,101 @@
+{
+  "slug": "hreflang-tag-generator",
+  "route": "/tools/hreflang-tag-generator",
+  "category": "Campaign & UTM",
+  "applicationCategory": "DeveloperApplication",
+  "primaryKeyword": "hreflang tag generator",
+  "title": "Hreflang Tag Generator (HTML & XML Sitemap) | Creativals",
+  "metaTitle": "Hreflang Tag Generator (HTML & XML Sitemap) | Creativals",
+  "description": "Generate validated hreflang alternate link tags for HTML head or XML sitemaps across multi-country markets (en-IN, en-US, en-GB, en-CA, en-AE, x-default).",
+  "metaDesc": "Generate validated hreflang alternate link tags for HTML head or XML sitemaps across multi-country markets (en-IN, en-US, en-GB, en-CA, en-AE, x-default).",
+  "eyebrow": "International SEO Engineering",
+  "h1": "Hreflang Tag Generator",
+  "h1Accent": "multi-market search precision.",
+  "heroSub": "Generate error-free hreflang annotations in HTML head or XML sitemap format. Validate ISO 639-1 language and ISO 3166-1 country codes, catch invalid regional tags, and configure x-default fallbacks.",
+  "calculatorTitle": "International Hreflang HTML & XML Builder",
+  "badges": ["HTML & XML Modes", "x-default Fallback", "ISO Code Validator", "Multi-Market SEO"],
+  "stats": [
+    { "value": "ISO", "label": "Language-Region Check" },
+    { "value": "2", "label": "Output Formats" },
+    { "value": "x-def", "label": "Global Fallback Support" }
+  ],
+  "defaultGoal": "International SEO & Multi-Market Hubs",
+  "sections": [
+    {
+      "id": "hreflang-rules",
+      "eyebrow": "Cross-Border Indexing",
+      "heading": "Preventing Regional English Pages From Cannibalizing Each Other",
+      "paragraphs": [
+        "When an agency or SaaS brand publishes dedicated pages for India (INR), the United States (USD), the United Kingdom (GBP), Canada (CAD), and the UAE (AED) in English, Google treats nearly identical English copy as duplicate variations unless reciprocal hreflang annotations explicitly map each regional URL.",
+        "Without clean hreflang return links and an x-default fallback, searchers in London frequently land on USD pricing pages or Indian INR pages, tanking conversion rates. This hreflang tag generator validates ISO language-region formatting and emits copy-ready HTML link rel=alternate tags or XML sitemap xhtml:link blocks."
+      ],
+      "bullets": [
+        "Reciprocal Return Links: Every listed regional page must reference itself and every sibling locale in the cluster.",
+        "Valid ISO Region Codes Only: Use recognized ISO 3166-1 Alpha-2 country codes (US, GB, IN, CA, AE, AU)—never sub-national state codes like en-FL or invalid en-UK.",
+        "Self-Canonical Alignment: Each regional URL must point its rel=canonical tag to itself, never across to another country page."
+      ]
+    },
+    {
+      "id": "html-vs-xml",
+      "eyebrow": "Implementation Choice",
+      "heading": "Choosing Between HTML Head Tags and XML Sitemap Hreflang Blocks",
+      "paragraphs": [
+        "For five to ten country hubs, injecting link rel=alternate tags inside HTML head keeps templates simple and transparent. Once a multi-regional store exceeds twenty locales across thousands of product URLs, shifting hreflang mappings into XML sitemaps avoids bloating HTML document size."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Common Hreflang ISO Codes & Validation Pitfalls",
+    "subtitle": "Avoid silent crawler rejections caused by non-standard country abbreviations.",
+    "columns": ["Target Market", "Correct Hreflang Code", "Common Invalid Mistake", "Currency / Notes"],
+    "rows": [
+      ["India (English)", "en-IN", "en-IND", "INR domestic market"],
+      ["United States", "en-US", "en-FL or us-EN", "USD market (never use state codes)"],
+      ["United Kingdom", "en-GB", "en-UK", "ISO code for UK is GB, not UK"],
+      ["United Arab Emirates", "en-AE or ar-AE", "en-DXB", "Country code is AE, not city code"],
+      ["Global Fallback", "x-default", "en-ALL", "Routes unmatched regions cleanly"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "List All Equivalent Locale URLs",
+      "desc": "Enter one hreflang | https://url pair per line using full canonical HTTPS addresses."
+    },
+    {
+      "title": "Check Validation Warnings",
+      "desc": "Fix any flagged non-ISO region codes (such as en-UK instead of en-GB) before exporting."
+    },
+    {
+      "title": "Enable x-default Directive",
+      "desc": "Point x-default to your primary global homepage or language selector page."
+    },
+    {
+      "title": "Deploy Reciprocally on Every Page",
+      "desc": "Ensure every page in the cluster includes the full self-referencing tag set and points canonical to itself."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I use en-UK or en-GB for United Kingdom pages?",
+      "a": "Always use en-GB. Google follows ISO 3166-1 Alpha-2 country codes, where GB represents the United Kingdom; en-UK is silently ignored by search crawlers."
+    },
+    {
+      "q": "Can I create hreflang tags for US states like en-FL or cities like en-DXB?",
+      "a": "No. Hreflang supports language plus country-level ISO codes only. State or city targeting is handled via localized page copy, URL hierarchy, and LocalBusiness/Service schema."
+    },
+    {
+      "q": "Do hreflang pages require self-referencing tags?",
+      "a": "Yes. Each page in an alternate cluster must list both its sibling locales and its own URL with its own hreflang code."
+    },
+    {
+      "q": "Does x-default replace canonical tags?",
+      "a": "No. Every regional URL keeps a self-referencing link rel=canonical tag while x-default acts solely as the fallback hreflang target for unmatched browsers."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/in", "tag": "Hub", "label": "Creativals India Hub", "note": "en-IN regional architecture & INR scopes" },
+    { "to": "/uk", "tag": "Hub", "label": "Creativals UK Hub", "note": "en-GB regional architecture & GBP scopes" },
+    { "to": "/tools/meta-title-serp-preview", "tag": "Tool", "label": "Meta Title & SERP Preview", "note": "Localize titles per country hub" },
+    { "to": "/services/technical-seo", "tag": "Service", "label": "Technical SEO Engineering", "note": "International hreflang & canonical audits" }
+  ]
+}

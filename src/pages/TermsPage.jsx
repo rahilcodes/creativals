@@ -53,7 +53,7 @@ const TermsPage = () => {
 
   return (
     <>
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>
             <div
@@ -67,7 +67,6 @@ const TermsPage = () => {
                 marginBottom: 28,
               })}
             >
-              <span className="cx-dot" />
               Service Agreement · Updated Dec 2026
             </div>
           </Reveal>
@@ -98,7 +97,7 @@ const TermsPage = () => {
                       fontWeight: 600,
                       letterSpacing: '.14em',
                       textTransform: 'uppercase',
-                      color: '#4F46E5',
+                      color: 'var(--indigo)',
                       marginBottom: 8,
                     })}
                   >
@@ -127,7 +126,7 @@ const TermsPage = () => {
             <div className="cx-card" style={{ padding: '24px 32px', background: '#EDEAE0' }}>
               <h2 style={{ margin: '0 0 10px', fontSize: 20, fontWeight: 800 }}>Questions About Terms?</h2>
               <p style={{ margin: '0 0 14px', fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.82)' }}>
-                {'Reach out to '}<a href="mailto:hello@creativals.com" style={{ color: '#4F46E5', fontWeight: 600 }}>hello@creativals.com</a>{' or review our transparent '}<Link to="/pricing" style={{ color: '#4F46E5', fontWeight: 600 }}>pricing models</Link>{' before onboarding.'}
+                {'Reach out to '}<a href="mailto:hello@creativals.com" style={{ color: 'var(--indigo)', fontWeight: 600 }}>hello@creativals.com</a>{' or review our transparent '}<Link to="/pricing" style={{ color: 'var(--indigo)', fontWeight: 600 }}>pricing models</Link>{' before onboarding.'}
               </p>
               <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
                 <Link to="/privacy-policy" className="cx-btn cx-btn-sm cx-btn-outline-ink">

@@ -1,0 +1,179 @@
+{
+  "slug": "total-blocking-time-tbt",
+  "route": "/glossary/total-blocking-time-tbt",
+  "category": "Core Web Vitals",
+  "tags": [
+    "Core Web Vitals",
+    "Lab Proxy",
+    "Glossary"
+  ],
+  "metaTitle": "Total Blocking Time (TBT) Explained | Creativals",
+  "metaDesc": "Clear Total Blocking Time (TBT) guide: Sums every millisecond beyond 50ms spent inside long main-thread tasks between FCP and Time to Interactive dur",
+  "primaryKeyword": "total blocking time tbt",
+  "keywords": "total blocking time tbt, what is total blocking time (tbt), total blocking time (tbt) core web vitals",
+  "eyebrow": "Core Web Vitals Glossary",
+  "title": "Total Blocking Time (TBT)",
+  "h1": "Total Blocking Time (TBT)",
+  "h1Accent": "lab proxy guide.",
+  "heroSub": "Sums every millisecond beyond 50ms spent inside long main-thread tasks between FCP and Time to Interactive during lab loading.",
+  "stats": [
+    {
+      "v": "Under 200ms",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Lab Proxy",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Core Web Vitals",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Core Web Vitals",
+    "Lab Proxy",
+    "Under 200ms"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Lab Proxy",
+      "heading": "Total Blocking Time (TBT): Operational Definition",
+      "paragraphs": [
+        "Sums every millisecond beyond 50ms spent inside long main-thread tasks between FCP and Time to Interactive during lab loading. Because TBT runs deterministically in lab CI builds, it serves as the strongest pre-deploy proxy for preventing field INP regressions.",
+        "Practitioners treat Total Blocking Time (TBT) as an essential core web vitals control point affecting lab proxy. Real-user mobile metrics from CrUX determine pass/fail UX eligibility independently of fast office Wi-Fi tests on developer laptops."
+      ],
+      "bullets": [
+        "Total Blocking Time (TBT) Category: Core Web Vitals (Lab Proxy).",
+        "Total Blocking Time (TBT) Target: Under 200ms.",
+        "Optimal Signal: Good: ≤ 200ms."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Total Blocking Time (TBT)",
+      "paragraphs": [
+        "To reach Under 200ms, prioritize these implementation mechanics: Split heavy route bundles via dynamic imports, defer Google Tag Manager and chat widgets past initial user interaction or timeout, and avoid shipping monolithic JSON datasets inside entry chunks.",
+        "Most revenue leakage tied to Total Blocking Time (TBT) traces back to avoidable technical debt: Bundling entire CMS catalogs or analytics SDKs into initial index.js, loading unused polyfills, and triggering eager animation engines during first paint."
+      ],
+      "bullets": [
+        "Risk Signal (Needs Work: 200–600ms): review implementation priorities.",
+        "Critical Signal (Poor: > 600ms): pause scaling until fixed.",
+        "Primary Check: Lighthouse desktop/mobile CPU-throttled lab audits plus Vite/Rollup bundle visualizer chunk breakdowns."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Total Blocking Time (TBT) After Releases",
+      "paragraphs": [
+        "Validate live production parity before closing tickets using: Lighthouse desktop/mobile CPU-throttled lab audits plus Vite/Rollup bundle visualizer chunk breakdowns.",
+        "Record exact Total Blocking Time (TBT) baseline values (Good: ≤ 200ms vs Needs Work: 200–600ms vs Poor: > 600ms) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in lab proxy outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Total Blocking Time (TBT)",
+      "paragraphs": [
+        "Real Audit Case: Splitting monolithic service/blog JSON catalogs into lazy per-slug dynamic imports slashed initial entry JS overhead, preventing synchronous main-thread stalls during route hydration.",
+        "Primary Owner: Frontend Engineer + CI Owner. Key Practical Trade-Off: Aim to enforce automated TBT regression alerts during pull-request previews rather than catching sluggish JS bloat weeks after launch."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Core Web Vitals technical audits.",
+        "Accountable Role: Frontend Engineer + CI Owner.",
+        "Decision Rule: Aim to enforce automated TBT regression alerts during pull-request previews rather than catching sluggish JS bloat weeks after launch."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Total Blocking Time (TBT) Reference Bands",
+    "subtitle": "Diagnostic tiers covering lab proxy performance inside core web vitals.",
+    "columns": [
+      "Tier",
+      "Total Blocking Time (TBT) State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Good: ≤ 200ms",
+        "Keep Total Blocking Time (TBT) monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Needs Work: 200–600ms",
+        "Schedule targeted lab proxy tuning."
+      ],
+      [
+        "Red",
+        "Poor: > 600ms",
+        "Remediate Total Blocking Time (TBT) root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Total Blocking Time (TBT) Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Total Blocking Time (TBT)",
+      "desc": "Lighthouse desktop/mobile CPU-throttled lab audits plus Vite/Rollup bundle visualizer chunk breakdowns."
+    },
+    {
+      "title": "Spot Total Blocking Time (TBT) Pitfalls",
+      "desc": "Bundling entire CMS catalogs or analytics SDKs into initial index.js, loading unused polyfills, and triggering eager animation engines during first paint."
+    },
+    {
+      "title": "Apply Total Blocking Time (TBT) Fix",
+      "desc": "Split heavy route bundles via dynamic imports, defer Google Tag Manager and chat widgets past initial user interaction or timeout, and avoid shipping monolithic JSON datasets inside entry chunks."
+    },
+    {
+      "title": "Confirm Under 200ms",
+      "desc": "Verify \"Good: ≤ 200ms\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Total Blocking Time (TBT)?",
+      "a": "Aim for \"Good: ≤ 200ms\" (Under 200ms) and escalate investigations whenever readings approach \"Poor: > 600ms\"."
+    },
+    {
+      "q": "Which mistake breaks Total Blocking Time (TBT) most frequently?",
+      "a": "Bundling entire CMS catalogs or analytics SDKs into initial index.js, loading unused polyfills, and triggering eager animation engines during first paint."
+    },
+    {
+      "q": "How should teams measure Total Blocking Time (TBT) reliably?",
+      "a": "Lighthouse desktop/mobile CPU-throttled lab audits plus Vite/Rollup bundle visualizer chunk breakdowns."
+    },
+    {
+      "q": "When should Core Web Vitals teams prioritize Total Blocking Time (TBT)?",
+      "a": "Prioritize Total Blocking Time (TBT) whenever diagnostics slip out of target (Under 200ms) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Core Web Vitals Lcp Inp Playbook so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Total Blocking Time (TBT) monitoring after launch?",
+      "a": "Assign clear review ownership across Custom Websites and technical QA rather than leaving Total Blocking Time (TBT) unchecked post-launch. Primary Check: Lighthouse desktop/mobile CPU-throttled lab audits plus Vite/Rollup bundle visualizer chunk breakdowns. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/custom-websites",
+      "tag": "Core Web Vitals",
+      "label": "Custom Websites",
+      "note": "Engineering support covering Total Blocking Time (TBT)."
+    },
+    {
+      "to": "/playbooks/core-web-vitals-lcp-inp-playbook",
+      "tag": "Related",
+      "label": "Core Web Vitals Lcp Inp Playbook",
+      "note": "Companion guide or tool for Total Blocking Time (TBT)."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Core Web Vitals and SEO term."
+    }
+  ]
+}

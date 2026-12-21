@@ -1,0 +1,179 @@
+{
+  "slug": "http-301-redirect",
+  "route": "/glossary/http-301-redirect",
+  "category": "Technical SEO",
+  "tags": [
+    "Technical SEO",
+    "Migrations",
+    "Glossary"
+  ],
+  "metaTitle": "HTTP 301 Permanent Redirect Explained | Creativals",
+  "metaDesc": "Clear HTTP 301 Permanent Redirect guide: Permanent server status code instructing browsers and search engines that a resource moved definitively to a n",
+  "primaryKeyword": "http 301 permanent redirect",
+  "keywords": "http 301 permanent redirect, what is http 301 permanent redirect, http 301 permanent redirect technical seo",
+  "eyebrow": "Technical SEO Glossary",
+  "title": "HTTP 301 Permanent Redirect",
+  "h1": "HTTP 301 Permanent Redirect",
+  "h1Accent": "migrations guide.",
+  "heroSub": "Permanent server status code instructing browsers and search engines that a resource moved definitively to a new canonical URL destination.",
+  "stats": [
+    {
+      "v": "Single Hop",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Migrations",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Technical SEO",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Technical SEO",
+    "Migrations",
+    "Single Hop"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Migrations",
+      "heading": "Defining HTTP 301 Permanent Redirect in Practice",
+      "paragraphs": [
+        "Permanent server status code instructing browsers and search engines that a resource moved definitively to a new canonical URL destination. Keep legacy 301 rules active indefinitely when old external backlinks or bookmarks continue sending referral crawls.",
+        "Inside modern technical seo architecture, HTTP 301 Permanent Redirect directly shapes migrations quality. Search crawlers parse raw HTTP status codes, head tags, and semantic HTML structure first—never assume client JavaScript alone compensates for broken foundations."
+      ],
+      "bullets": [
+        "HTTP 301 Permanent Redirect Category: Technical SEO (Migrations).",
+        "HTTP 301 Permanent Redirect Target: Single Hop.",
+        "Optimal Signal: Clean: 1-Hop Match."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing HTTP 301 Permanent Redirect",
+      "paragraphs": [
+        "Fixing HTTP 301 Permanent Redirect systematically starts with clean, verifiable rollout steps: Map retired URLs 1-to-1 to topically matched replacement pages, eliminate intermediate redirect chains (A→B→C becomes A→C), and update internal links to target final destinations directly.",
+        "Unresolved HTTP 301 Permanent Redirect flaws compound quietly over releases whenever sites exhibit: Mass-redirecting dozens of deleted service pages onto the homepage (creating soft-404 signals) or leaving temporary 302 codes active across permanent URL migrations."
+      ],
+      "bullets": [
+        "Risk Signal (Weak: 2+ Hop Chain): review implementation priorities.",
+        "Critical Signal (Bad: All to Home): pause scaling until fixed.",
+        "Primary Check: Automated redirect matrix curl tests asserting HTTP 301 and exact single-hop Location headers against every legacy GSC URL."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing HTTP 301 Permanent Redirect After Releases",
+      "paragraphs": [
+        "Confirm outcomes cleanly after every release via: Automated redirect matrix curl tests asserting HTTP 301 and exact single-hop Location headers against every legacy GSC URL.",
+        "Record exact HTTP 301 Permanent Redirect baseline values (Clean: 1-Hop Match vs Weak: 2+ Hop Chain vs Bad: All to Home) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in migrations outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for HTTP 301 Permanent Redirect",
+      "paragraphs": [
+        "Real Audit Case: Recovering legacy high-impression agency pages revealed that redirecting /franchise-seo-audit to a broad service hub dropped top-15 checklist visibility; restoring focused intent recaptured ranking alignment.",
+        "Primary Owner: SEO Strategist + Backend Dev. Key Practical Trade-Off: Audit redirect chains twice yearly following rebrands or CMS moves to flatten lingering two- and three-hop chains into clean single jumps."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Technical SEO technical audits.",
+        "Accountable Role: SEO Strategist + Backend Dev.",
+        "Decision Rule: Audit redirect chains twice yearly following rebrands or CMS moves to flatten lingering two- and three-hop chains into clean single jumps."
+      ]
+    }
+  ],
+  "table": {
+    "title": "HTTP 301 Permanent Redirect Reference Bands",
+    "subtitle": "Diagnostic tiers covering migrations performance inside technical seo.",
+    "columns": [
+      "Tier",
+      "HTTP 301 Permanent Redirect State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Clean: 1-Hop Match",
+        "Keep HTTP 301 Permanent Redirect monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Weak: 2+ Hop Chain",
+        "Schedule targeted migrations tuning."
+      ],
+      [
+        "Red",
+        "Bad: All to Home",
+        "Remediate HTTP 301 Permanent Redirect root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "HTTP 301 Permanent Redirect Quick Audit",
+  "steps": [
+    {
+      "title": "Measure HTTP 301 Permanent Redirect",
+      "desc": "Automated redirect matrix curl tests asserting HTTP 301 and exact single-hop Location headers against every legacy GSC URL."
+    },
+    {
+      "title": "Spot HTTP 301 Permanent Redirect Pitfalls",
+      "desc": "Mass-redirecting dozens of deleted service pages onto the homepage (creating soft-404 signals) or leaving temporary 302 codes active across permanent URL migrations."
+    },
+    {
+      "title": "Apply HTTP 301 Permanent Redirect Fix",
+      "desc": "Map retired URLs 1-to-1 to topically matched replacement pages, eliminate intermediate redirect chains (A→B→C becomes A→C), and update internal links to target final destinations directly."
+    },
+    {
+      "title": "Confirm Single Hop",
+      "desc": "Verify \"Clean: 1-Hop Match\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy HTTP 301 Permanent Redirect?",
+      "a": "Aim for \"Clean: 1-Hop Match\" (Single Hop) and escalate investigations whenever readings approach \"Bad: All to Home\"."
+    },
+    {
+      "q": "Which mistake breaks HTTP 301 Permanent Redirect most frequently?",
+      "a": "Mass-redirecting dozens of deleted service pages onto the homepage (creating soft-404 signals) or leaving temporary 302 codes active across permanent URL migrations."
+    },
+    {
+      "q": "How should teams measure HTTP 301 Permanent Redirect reliably?",
+      "a": "Automated redirect matrix curl tests asserting HTTP 301 and exact single-hop Location headers against every legacy GSC URL."
+    },
+    {
+      "q": "When should Technical SEO teams prioritize HTTP 301 Permanent Redirect?",
+      "a": "Prioritize HTTP 301 Permanent Redirect whenever diagnostics slip out of target (Single Hop) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Website Migration 301 Preservation Sop so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing HTTP 301 Permanent Redirect monitoring after launch?",
+      "a": "Assign clear review ownership across Website Redesign and technical QA rather than leaving HTTP 301 Permanent Redirect unchecked post-launch. Primary Check: Automated redirect matrix curl tests asserting HTTP 301 and exact single-hop Location headers against every legacy GSC URL. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/website-redesign",
+      "tag": "Technical SEO",
+      "label": "Website Redesign",
+      "note": "Engineering support covering HTTP 301 Permanent Redirect."
+    },
+    {
+      "to": "/playbooks/website-migration-301-preservation-sop",
+      "tag": "Related",
+      "label": "Website Migration 301 Preservation Sop",
+      "note": "Companion guide or tool for HTTP 301 Permanent Redirect."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Technical SEO and SEO term."
+    }
+  ]
+}

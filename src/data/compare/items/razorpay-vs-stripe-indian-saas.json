@@ -1,0 +1,160 @@
+{
+  "slug": "razorpay-vs-stripe-indian-saas",
+  "category": "E-Commerce & SaaS",
+  "metaTitle": "Razorpay vs Stripe for Indian SaaS & Web 2026 | Creativals",
+  "metaDesc": "Compare Razorpay vs Stripe in India: invite-only Stripe onboarding reality, UPI Autopay, international USD/GBP cards, RBI e-mandates, and fees.",
+  "primaryKeyword": "razorpay vs stripe indian saas",
+  "keywords": "razorpay vs stripe india, best payment gateway indian saas, stripe india invite only alternative",
+  "eyebrow": "Payments & SaaS Billing",
+  "h1": "Razorpay vs Stripe for Indian SaaS & D2C",
+  "h1Accent": "domestic UPI power vs global billing polish.",
+  "heroSub": "Navigating India’s RBI recurring payment mandates, Stripe’s onboarding constraints, UPI Autopay acceptance, and international USD card settlement for Indian software and commerce teams.",
+  "stats": [
+    {
+      "v": "2% + GST",
+      "l": "Standard Indian Domestic MDR"
+    },
+    {
+      "v": "UPI / RuPay",
+      "l": "80%+ Indian Checkout Share"
+    },
+    {
+      "v": "RBI Rules",
+      "l": "Recurring Card Tokenization"
+    },
+    {
+      "v": "Multi-GW",
+      "l": "Dual Domestic + Global Split"
+    }
+  ],
+  "badges": [
+    "SaaS Billing",
+    "RBI Compliance",
+    "Cross-Border"
+  ],
+  "defaultGoal": "Website & E-Commerce Development",
+  "table": {
+    "title": "Razorpay vs Stripe: Indian Business & SaaS Matrix",
+    "subtitle": "Updated for current Indian onboarding constraints, UPI Autopay, and global USD collection.",
+    "columns": [
+      "Payment Factor",
+      "Razorpay",
+      "Stripe (India / Global Entity)"
+    ],
+    "rows": [
+      [
+        "India Onboarding Access",
+        "Open self-serve KYC for Indian proprietorships & Pvt Ltds",
+        "India entity onboarding restricted/invite-only; open via US LLC/Stripe Atlas"
+      ],
+      [
+        "Domestic UPI & Netbanking",
+        "Best-in-class UPI Intent, QR, RuPay, and 50+ Indian banks",
+        "Limited domestic Indian bank/UPI breadth compared to Razorpay"
+      ],
+      [
+        "International USD/GBP Cards",
+        "Supports 100+ currencies (~3%–3.5% + FX fees after activation)",
+        "Industry-leading global card acceptance, Apple Pay, SEPA, and Link"
+      ],
+      [
+        "SaaS Subscriptions (India)",
+        "Native UPI Autopay & RBI-compliant e-mandate flows",
+        "World-class Stripe Billing UX, strong for US/EU/UK recurring cards"
+      ],
+      [
+        "Developer Experience",
+        "Solid REST APIs & webhooks; dashboard occasionally cluttered",
+        "Gold-standard SDKs, typed webhooks, customer billing portal, & Stripe Tax"
+      ],
+      [
+        "Recommended Setup",
+        "Mandatory primary gateway for INR customers in India",
+        "Ideal for Indian founders billing US/global users via foreign entity"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "indian-onboarding-and-upi",
+      "eyebrow": "Domestic Checkout",
+      "heading": "Why Domestic Indian Checkouts Still Need Razorpay (or Cashfree)",
+      "paragraphs": [
+        "For any product billing customers inside India in INR, conversion hinges on frictionless mobile UPI Intent (jumping straight to Google Pay, PhonePe, or Paytm) and RBI-compliant e-mandates. Stripe’s India domestic operations have faced prolonged invite-only onboarding limits for new Indian merchants, leaving local startups unable to rely on Stripe alone for domestic INR launch timelines.",
+        "Razorpay handles Indian KYC, GST invoicing integrations, UPI Intent, EMI options, and Magic Checkout cleanly—making it the practical default for Indian D2C stores, edtech cohorts, and INR SaaS tiers."
+      ],
+      "bullets": [
+        "Test UPI Intent timeout recovery explicitly in your webhook handler so delayed NPCI bank callbacks never leave paid orders stuck in \"Pending\".",
+        "Never skip RBI e-mandate pre-debit notification compliance for recurring INR subscriptions above mandate thresholds.",
+        "Implement signature verification (HMAC-SHA256) on every payment webhook before provisioning user access or shipping labels."
+      ]
+    },
+    {
+      "id": "cross-border-saas-split",
+      "eyebrow": "Global SaaS Pattern",
+      "heading": "The Dual-Gateway Architecture for Global-Selling Indian Founders",
+      "paragraphs": [
+        "Indian SaaS teams selling predominantly to US, UK, Canadian, or Australian customers often lose 5% to 12% of checkout conversions when foreign cards get flagged by Indian acquiring banks’ 3D Secure rules. Incorporating a US Delaware LLC or UK entity paired with Stripe unlocks Apple Pay, Link, local currency settlement, and Stripe Tax compliance.",
+        "Smart multi-market products detect billing country cleanly: routing Indian INR users through Razorpay UPI/cards and routing international USD/GBP/EUR subscribers through Stripe under one unified subscription database."
+      ]
+    }
+  ],
+  "checklistTitle": "Payment Architecture Rules",
+  "steps": [
+    {
+      "title": "Match Gateway to Primary Customer Geography",
+      "desc": "Use Razorpay for INR-first businesses; pair Stripe (via global entity or approved merchant account) when 60%+ of revenue comes from US/UK/EU."
+    },
+    {
+      "title": "Verify Webhook Idempotency",
+      "desc": "Store processed payment_id or event_id keys so duplicate gateway retries never double-credit SaaS seats or duplicate orders."
+    },
+    {
+      "title": "Separate Test and Production Keys Cleanly",
+      "desc": "Keep webhook secrets in environment variables off-repo and monitor failed signature alerts."
+    },
+    {
+      "title": "Automate Failed Payment Dunning",
+      "desc": "Trigger WhatsApp and email recovery links automatically on soft card declines or expired UPI mandates."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an Indian Pvt Ltd company open a new Stripe India account right now?",
+      "a": "Stripe India onboarding has remained restricted/invite-only for many merchant categories, so domestic Indian teams typically launch on Razorpay or Cashfree while global SaaS teams often use Stripe via a US/UK entity."
+    },
+    {
+      "q": "Does Razorpay support international USD credit cards?",
+      "a": "Yes, once international payments are approved on your Razorpay account after shipping/compliance review, you can accept Visa/Mastercard in USD, GBP, EUR, and AED."
+    },
+    {
+      "q": "Which gateway has lower domestic transaction fees in India?",
+      "a": "Both cluster near 2% + GST for standard domestic cards and netbanking, while UPI fees vary by merchant category and regulatory structure."
+    },
+    {
+      "q": "Can a single React or WordPress app use both Razorpay and Stripe?",
+      "a": "Yes. Abstracting your checkout endpoint behind a clean payment adapter lets INR buyers pay via Razorpay UPI and USD buyers pay via Stripe seamlessly."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/api-integrations",
+      "tag": "Payments",
+      "label": "Payment & Webhook Engineering",
+      "note": "Idempotent Razorpay, Stripe, and subscription billing pipelines."
+    },
+    {
+      "to": "/services/web-app-development",
+      "tag": "SaaS",
+      "label": "SaaS Web App Development",
+      "note": "Multi-tenant portals, billing, and automated onboarding."
+    },
+    {
+      "to": "/services/ecommerce-development",
+      "tag": "Commerce",
+      "label": "E-Commerce Checkout Systems",
+      "note": "High-conversion INR and international payment flows."
+    }
+  ],
+  "route": "/compare/razorpay-vs-stripe-indian-saas"
+}

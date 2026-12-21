@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "ad-budget-roi-calculator",
+    "route": "/tools/ad-budget-roi-calculator",
+    "title": "Ad Budget ROI Calculator — Forecast ROAS | Creativals",
+    "h1": "Ad Budget ROI Calculator",
+    "eyebrow": "Paid Media Forecasting Tool",
+    "heroSub": "Model monthly ad spend across Google Search, Meta, and LinkedIn before launching campaigns. Project clicks, cost per lead, customer acquisition cost, and contribution profit after gross margin.",
+    "category": "ROI & Budget",
+    "tags": [],
+    "primaryKeyword": "ad budget roi calculator"
+  },
+  {
+    "slug": "cac-ltv-payback-calculator",
+    "route": "/tools/cac-ltv-payback-calculator",
+    "title": "CAC to LTV & Payback Period Calculator | Creativals",
+    "h1": "CAC, LTV & Payback Calculator",
+    "eyebrow": "Subscription & Retainer Unit Economics",
+    "heroSub": "Evaluate whether your customer acquisition engine compounds cash or strains working capital. Compute blended CAC, gross-margin LTV, LTV-to-CAC ratio, and months to recover acquisition spend.",
+    "category": "ROI & Budget",
+    "tags": [],
+    "primaryKeyword": "cac ltv payback calculator"
+  },
+  {
+    "slug": "d2c-cod-rto-margin-calculator",
+    "route": "/tools/d2c-cod-rto-margin-calculator",
+    "title": "D2C COD & RTO Margin Calculator (India) | Creativals",
+    "h1": "D2C COD & RTO Margin Calculator",
+    "eyebrow": "Indian E-Commerce P&L Utility",
+    "heroSub": "Quantify how unverified Cash-on-Delivery orders erode Indian D2C profitability. Model delivered net revenue, forward plus reverse courier burn, wasted CAC, and WhatsApp OTP verification upside.",
+    "category": "ROI & Budget",
+    "tags": [],
+    "primaryKeyword": "d2c cod rto margin calculator"
+  },
+  {
+    "slug": "hreflang-tag-generator",
+    "route": "/tools/hreflang-tag-generator",
+    "title": "Hreflang Tag Generator (HTML & XML Sitemap) | Creativals",
+    "h1": "Hreflang Tag Generator",
+    "eyebrow": "International SEO Engineering",
+    "heroSub": "Generate error-free hreflang annotations in HTML head or XML sitemap format. Validate ISO 639-1 language and ISO 3166-1 country codes, catch invalid regional tags, and configure x-default fallbacks.",
+    "category": "Campaign & UTM",
+    "tags": [],
+    "primaryKeyword": "hreflang tag generator"
+  },
+  {
+    "slug": "llms-txt-generator",
+    "route": "/tools/llms-txt-generator",
+    "title": "llms.txt Generator — AI Search Markdown | Creativals",
+    "h1": "llms.txt Generator",
+    "eyebrow": "Generative Engine Optimization (GEO)",
+    "heroSub": "Create a clean, structured Markdown /llms.txt file for your root domain so large language models and AI answer engines accurately read your services, pricing docs, and canonical URLs.",
+    "category": "Technical SEO",
+    "tags": [],
+    "primaryKeyword": "llms txt generator"
+  },
+  {
+    "slug": "meta-title-serp-preview",
+    "route": "/tools/meta-title-serp-preview",
+    "title": "Meta Title & Google SERP Preview Tool | Creativals",
+    "h1": "Meta Title & SERP Preview",
+    "eyebrow": "On-Page SERP Engineering",
+    "heroSub": "Test title tags and meta descriptions against Google's desktop and mobile pixel width thresholds before publishing. Catch awkward truncation, missing keywords, and copy clean HTML tags.",
+    "category": "Technical SEO",
+    "tags": [],
+    "primaryKeyword": "meta title serp preview tool"
+  },
+  {
+    "slug": "page-speed-revenue-leak-calculator",
+    "route": "/tools/page-speed-revenue-leak-calculator",
+    "title": "Page Speed Revenue Leak Calculator (LCP) | Creativals",
+    "h1": "Page Speed Revenue Leak Calculator",
+    "eyebrow": "Core Web Vitals Business Case",
+    "heroSub": "Translate mobile Largest Contentful Paint (LCP) lag into concrete lost orders and gross profit. Build an evidence-backed engineering business case for speed optimization without increasing ad spend.",
+    "category": "Cost Estimators",
+    "tags": [],
+    "primaryKeyword": "page speed revenue leak calculator"
+  },
+  {
+    "slug": "roas-breakeven-calculator",
+    "route": "/tools/roas-breakeven-calculator",
+    "title": "Break-Even ROAS Calculator — Margin Guard | Creativals",
+    "h1": "ROAS Break-Even Calculator",
+    "eyebrow": "Unit Economics Guardrail",
+    "heroSub": "Strip away GST or VAT, landed COGS, fulfillment costs, payment gateway fees, and refund reserves to calculate your exact break-even ROAS and maximum allowable CPA per order.",
+    "category": "ROI & Budget",
+    "tags": [],
+    "primaryKeyword": "roas breakeven calculator"
+  },
+  {
+    "slug": "robots-txt-generator",
+    "route": "/tools/robots-txt-generator",
+    "title": "Robots.txt Generator With AI Crawler Controls | Creativals",
+    "h1": "Robots.txt Generator",
+    "eyebrow": "Crawl Budget & AI Bot Control",
+    "heroSub": "Configure crawl rules for Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot, and CCBot in seconds. Prevent crawl-budget waste on cart, admin, and parameter URLs while linking your XML sitemap.",
+    "category": "Technical SEO",
+    "tags": [],
+    "primaryKeyword": "robots txt generator ai bots"
+  },
+  {
+    "slug": "schema-markup-generator",
+    "route": "/tools/schema-markup-generator",
+    "title": "JSON-LD Schema Markup Generator | Creativals",
+    "h1": "Schema Markup Generator",
+    "eyebrow": "Structured Data Builder",
+    "heroSub": "Build valid Schema.org JSON-LD blocks for FAQPage, LocalBusiness / ProfessionalService, Organization, and Service pages. Copy ready-to-deploy script tags without installing heavy WordPress SEO plugins.",
+    "category": "Technical SEO",
+    "tags": [],
+    "primaryKeyword": "json ld schema markup generator"
+  },
+  {
+    "slug": "seo-roi-calculator",
+    "route": "/tools/seo-roi-calculator",
+    "title": "SEO ROI Calculator — 12-Month Organic Forecast | Creativals",
+    "h1": "SEO ROI Calculator",
+    "eyebrow": "Organic Growth Modeling",
+    "heroSub": "Forecast 12-month search visibility, quarter-by-quarter pipeline revenue, cumulative break-even timing, and equivalent Google Ads CPC savings from technical SEO and content hubs.",
+    "category": "ROI & Budget",
+    "tags": [],
+    "primaryKeyword": "seo roi calculator"
+  },
+  {
+    "slug": "shopify-vs-woocommerce-tco-calculator",
+    "route": "/tools/shopify-vs-woocommerce-tco-calculator",
+    "title": "Shopify vs WooCommerce 3-Year TCO Calculator | Creativals",
+    "h1": "Shopify vs WooCommerce TCO",
+    "eyebrow": "E-Commerce Platform Economics",
+    "heroSub": "Look past the ₹0 WooCommerce plugin sticker price and Shopify monthly plan fee. Model 3-year total cost across GMV-based gateway surcharges, app subscriptions, cloud hosting, and monthly developer maintenance.",
+    "category": "Cost Estimators",
+    "tags": [],
+    "primaryKeyword": "shopify vs woocommerce tco calculator"
+  },
+  {
+    "slug": "utm-campaign-builder",
+    "route": "/tools/utm-campaign-builder",
+    "title": "UTM Campaign URL Builder for GA4 Attribution | Creativals",
+    "h1": "UTM Campaign Builder",
+    "eyebrow": "Analytics & Attribution Hygiene",
+    "heroSub": "Generate standardized UTM campaign links that map predictably into Google Analytics 4 Default Channel Groups. Eliminate case-sensitivity duplicates and preview exact channel classification live.",
+    "category": "Campaign & UTM",
+    "tags": [],
+    "primaryKeyword": "utm campaign builder ga4"
+  },
+  {
+    "slug": "website-cost-estimator-global",
+    "route": "/tools/website-cost-estimator-global",
+    "title": "Global Website Cost Estimator (US/UK/CA/AU/UAE) | Creativals",
+    "h1": "Global Website Cost Estimator",
+    "eyebrow": "International Scope & Offshore Benchmark",
+    "heroSub": "Compare local onshore agency quotes in USD, GBP, CAD, AUD, and AED against a senior hybrid engineering pod. Scope conversion websites, Shopify stores, headless Next.js builds, and compliance packs.",
+    "category": "Cost Estimators",
+    "tags": [],
+    "primaryKeyword": "website cost estimator global"
+  },
+  {
+    "slug": "website-cost-estimator-india",
+    "route": "/tools/website-cost-estimator-india",
+    "title": "Website Cost Estimator India (2026 INR) | Creativals",
+    "h1": "Website Cost Estimator India",
+    "eyebrow": "India Engineering Scope Estimator",
+    "heroSub": "Scope realistic 2026 engineering budgets in Indian Rupees across business sites, WordPress CMS, Shopify stores, custom React/Next.js builds, and client portals—complete with timeline and maintenance baselines.",
+    "category": "Cost Estimators",
+    "tags": [],
+    "primaryKeyword": "website cost estimator india"
+  },
+  {
+    "slug": "whatsapp-link-generator",
+    "route": "/tools/whatsapp-link-generator",
+    "title": "WhatsApp Link Generator (wa.me + HTML CTA) | Creativals",
+    "h1": "WhatsApp Link Generator",
+    "eyebrow": "Conversational Lead Capture",
+    "heroSub": "Build clean wa.me links with international dial codes and pre-populated buyer intent messages. Test links live in one click and copy clean HTML CTA buttons for landing pages, Instagram bios, and Google Ads.",
+    "category": "Campaign & UTM",
+    "tags": [],
+    "primaryKeyword": "whatsapp link generator"
+  }
+]

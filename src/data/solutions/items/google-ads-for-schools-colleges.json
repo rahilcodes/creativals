@@ -1,0 +1,198 @@
+{
+  "slug": "google-ads-for-schools-colleges",
+  "route": "/solutions/google-ads-for-schools-colleges",
+  "service": "google-ads",
+  "vertical": "schools-colleges",
+  "category": "Schools & Colleges",
+  "tags": [
+    "Google Ads PPC",
+    "Schools & Colleges"
+  ],
+  "metaTitle": "Google Ads for Schools & Colleges | Creativals",
+  "metaDesc": "Geo-fenced Google Search and YouTube admission ads for schools and colleges—filtering junk clicks and routing qualified parent leads.",
+  "primaryKeyword": "google ads for schools and colleges",
+  "eyebrow": "Paid Admission Capture",
+  "title": "Google Ads for Schools & Colleges",
+  "h1": "Google Ads for Schools & Colleges",
+  "h1Accent": "maximizing enrolled seat ROI.",
+  "heroSub": "Stop wasting seasonal admission budgets on broad coaching keywords, student job-seekers, and unverified aggregator clicks—capture active parents inside exact radius and stream targets.",
+  "stats": [
+    {
+      "v": "Radius",
+      "l": "Exact Pin-Code Bidding"
+    },
+    {
+      "v": "Offline",
+      "l": "Enrollment CAPI Sync"
+    },
+    {
+      "v": "Negative",
+      "l": "Job & Free-PDF Filtering"
+    }
+  ],
+  "badges": [
+    "Search & YouTube Ads",
+    "Admission Landing Pages",
+    "Meritto / Zoho Sync"
+  ],
+  "defaultGoal": "Digital Marketing & Paid Ads",
+  "proofSlugs": [
+    "aakash-institute",
+    "saadhya-global-school",
+    "student-first-overseas"
+  ],
+  "compliance": {
+    "framework": "Google Ads Education Policy & Misrepresentation Rules",
+    "title": "Compliant Admission Claims & Minor-Safe Targeting",
+    "summary": "Education advertisers face strict Google policy reviews around guaranteed job placements, misleading university affiliation claims, and age-restricted personalized targeting. We structure ad copy and audience segments cleanly from day one.",
+    "rules": [
+      "Prohibition of personalized audience targeting toward users under 18—campaigns target parents and adult learners.",
+      "Accurate representation of board affiliation (CBSE, ICSE, IB) and statutory university approvals.",
+      "No deceptive \"100% placement guarantee\" ad headlines that risk Google Ads account suspension.",
+      "Transparent scholarship terms and fee asterisks aligned cleanly with landing-page disclosures."
+    ]
+  },
+  "sections": [
+    {
+      "id": "search-intent-segmentation",
+      "eyebrow": "Precision Keyword Architecture",
+      "heading": "Separating admission buyers from syllabus and career-advice traffic",
+      "paragraphs": [
+        "Default Performance Max and broad-match Search campaigns burn education budgets rapidly on irrelevant student searches: past question papers, teacher vacancy queries, free NCERT PDFs, and rival college login portals. Without aggressive negative-keyword sculpting, up to half of an admissions budget disappears before a real parent clicks.",
+        "Informed by our regional campaign execution for Aakash Institute branches and Student First Overseas, we isolate high-intent admission terms—curriculum queries, fee inquiries, campus open-house searches, and regional entrance counseling—into tightly controlled ad groups backed by curated negative lists updated weekly."
+      ],
+      "bullets": [
+        "Dedicated campaign tiers for Brand Defense, Local K-12 Admissions, Degree/Stream Intent, and Competitor Comparison.",
+        "Strict negative-keyword governance blocking jobs, recruitment, hall tickets, results portals, and syllabus PDF queries.",
+        "Dayparting schedules boosting bids when admissions counselors are actively seated to return calls within 5 minutes."
+      ]
+    },
+    {
+      "id": "dedicated-admission-landers",
+      "eyebrow": "Post-Click Architecture",
+      "heading": "Why sending Google Ads to a college homepage kills conversion rate",
+      "paragraphs": [
+        "Institutional homepages bury admission forms beneath principal messages, circular tickers, and alumni galleries. A parent clicking a \"CBSE admissions Kondapur\" ad wants immediate answers on grade availability, campus distance, safety protocols, and a two-step tour booking widget.",
+        "We deploy fast, distraction-free admission landing pages matched one-to-one to each ad group—loading under 1.5 seconds on 4G mobile connections and routing validated phone numbers straight to your counselor desk."
+      ],
+      "bullets": [
+        "Stream-matched headlines mirroring the exact board, entrance track, or study-abroad destination searched.",
+        "OTP or structured grade/intake selectors preventing spam bots and wrong-grade inquiries.",
+        "Click-to-call and WhatsApp prospectus handoffs synchronized with GA4 and Google Ads conversion tags."
+      ]
+    },
+    {
+      "id": "offline-enrollment-bidding",
+      "eyebrow": "Closed-Loop Optimization",
+      "heading": "Teaching Google Ads to optimize for campus visits, not cheap forms",
+      "paragraphs": [
+        "Optimizing strictly for raw form submissions rewards Google for finding low-commitment browsers. By uploading GCLID-matched campus visit completions and paid fee enrollments back into Google Ads Offline Conversion Tracking, smart bidding shifts spend toward pin codes and search queries that actually enroll.",
+        "Admissions committees gain weekly visibility into Cost per Qualified Lead, Cost per Campus Tour, and Projected Seat ROI by academic stream."
+      ],
+      "bullets": [
+        "GCLID capture inside hidden form fields synced automatically to Zoho CRM, HubSpot, or Meritto.",
+        "Secondary micro-conversions tracked separately from primary paid-visit and application milestones.",
+        "YouTube campus-tour retargeting sequences nurturing undecided families across 21-day evaluation windows."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Google Ads Campaign Blueprint by Education Segment",
+    "subtitle": "Matching campaign networks, geo-fencing, and negative filtering to student acquisition goals.",
+    "columns": [
+      "Segment",
+      "Campaign Mix",
+      "Geo-Fence Strategy",
+      "Primary Conversion Milestone"
+    ],
+    "rows": [
+      [
+        "CBSE / IB Day Schools",
+        "Exact Search + Maps Local + YouTube Shorts",
+        "8–15 km radius around campus & IT hubs",
+        "Confirmed campus tour booking"
+      ],
+      [
+        "Engineering / MBA Colleges",
+        "Stream Search + Brand Defense + Remarketing",
+        "Statewide + Tier-2 feeder districts",
+        "Counseling slot & application fee"
+      ],
+      [
+        "NEET / JEE Coaching",
+        "Branch Search + Competitor + YouTube Hooks",
+        "5–10 km around center + exam hubs",
+        "Scholarship test / demo class signup"
+      ],
+      [
+        "Study-Abroad Advisors",
+        "Country/Intake Search + Display Remarketing",
+        "Metro & affluent Tier-2 student clusters",
+        "1-on-1 profile evaluation call"
+      ]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Negative List & Account Hygiene Setup",
+      "desc": "Audit historical search-term waste, install 400+ education negative keywords, and configure parent-safe demographic layers."
+    },
+    {
+      "title": "Stream-Specific Landing Pages",
+      "desc": "Launch dedicated fast mobile landing pages per curriculum or course rather than dumping clicks onto cluttered homepages."
+    },
+    {
+      "title": "GCLID & Counselor CRM Integration",
+      "desc": "Pass Google Click IDs cleanly into your admissions CRM so paid campus tours and enrollments feed back into bidding."
+    },
+    {
+      "title": "Weekly Search Term & Bid Pruning",
+      "desc": "Cut non-converting pin codes, pause fatigue-prone video hooks, and reallocate daily caps during peak results windows."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should we run Performance Max for school or college admissions?",
+      "a": "Only after Search campaigns have proven conversion tracking and Offline Conversion imports in place. Launching PMax early on unverified form fills often floods counselors with low-quality Display app clicks."
+    },
+    {
+      "q": "How much budget does a school need for Google Search Ads?",
+      "a": "Budgets depend on city CPCs and seat targets, typically starting lean during early-bird inquiry months and scaling 2–3x during peak March–June admission windows while keeping CPA monitored via our Ad Budget ROI Calculator."
+    },
+    {
+      "q": "Can you block rival coaching students or job seekers from clicking our ads?",
+      "a": "Yes. We combine phrase/exact match keyword structure, comprehensive job/syllabus negative keyword lists, IP exclusions, and landing-page grade/course qualification."
+    },
+    {
+      "q": "Do you connect Google Ads leads directly to Meritto or Zoho CRM?",
+      "a": "Yes. Every form submission and Google Lead Form asset syncs via webhook or native connector with UTM campaign, ad group, and GCLID intact."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/google-ads-ppc",
+      "tag": "Core Service",
+      "label": "Google Ads & PPC Management"
+    },
+    {
+      "to": "/industries/schools-colleges",
+      "tag": "Industry Hub",
+      "label": "Schools & Colleges Marketing"
+    },
+    {
+      "to": "/solutions/whatsapp-automation-for-schools-colleges",
+      "tag": "Speed-to-Lead",
+      "label": "WhatsApp Admissions Nurture"
+    },
+    {
+      "to": "/tools/ad-budget-roi-calculator",
+      "tag": "Free Calculator",
+      "label": "Ad Budget ROI Calculator"
+    },
+    {
+      "to": "/tools/google-ads-cpc-bid-calculator",
+      "tag": "Free Calculator",
+      "label": "Google Ads CPC Bid Calculator"
+    }
+  ]
+}

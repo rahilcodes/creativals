@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "ai-seo-geo-entity-citation-playbook",
+    "route": "/playbooks/ai-seo-geo-entity-citation-playbook",
+    "title": "AI Search (GEO) Entity & Citation Playbook | Creativals",
+    "h1": "AI Search (GEO) Entity & Citation Playbook",
+    "eyebrow": "AI Search (GEO) SOP",
+    "heroSub": "Our internal runbook for aligning static SSR HTML, Schema.org entity graphs, verified directory consensus, and /llms.txt indexes so answer engines cite your brand accurately.",
+    "category": "AI Search GEO",
+    "tags": [],
+    "primaryKeyword": "ai seo geo entity citation playbook"
+  },
+  {
+    "slug": "b2b-outbound-linkedin-email-playbook",
+    "route": "/playbooks/b2b-outbound-linkedin-email-playbook",
+    "title": "B2B Cold Email & LinkedIn Outbound Playbook | Creativals",
+    "h1": "B2B Cold Email & LinkedIn Outbound Playbook",
+    "eyebrow": "B2B Pipeline SOP",
+    "heroSub": "How we protect primary corporate domains while running multi-inbox B2B outbound sequences backed by strict DNS authentication, human-verified ICP lists, and trigger-based messaging.",
+    "category": "B2B Outbound",
+    "tags": [],
+    "primaryKeyword": "b2b outbound linkedin email playbook"
+  },
+  {
+    "slug": "core-web-vitals-lcp-inp-playbook",
+    "route": "/playbooks/core-web-vitals-lcp-inp-playbook",
+    "title": "Core Web Vitals LCP & INP Remediation SOP | Creativals",
+    "h1": "LCP, INP & CLS Remediation Playbook",
+    "eyebrow": "Frontend Speed Playbook",
+    "heroSub": "Our developer runbook for diagnosing slow LCP sub-parts, hunting down long main-thread INP handlers in Chrome Performance traces, and locking mobile CLS at 0.00.",
+    "category": "Core Web Vitals",
+    "tags": [],
+    "primaryKeyword": "core web vitals lcp inp playbook"
+  },
+  {
+    "slug": "ecommerce-pdp-speed-merchandising-sop",
+    "route": "/playbooks/ecommerce-pdp-speed-merchandising-sop",
+    "title": "E-Commerce PDP Speed & Merchandising SOP | Creativals",
+    "h1": "Product Detail Page (PDP) Speed & Merchandising SOP",
+    "eyebrow": "Merchandising & Speed SOP",
+    "heroSub": "Engineering fast, high-trust Product Detail Pages across Shopify and WooCommerce—balancing rich gallery visuals, instant variant switching, shipping clarity, and Product JSON-LD.",
+    "category": "Shopify CRO",
+    "tags": [],
+    "primaryKeyword": "ecommerce pdp speed merchandising sop"
+  },
+  {
+    "slug": "ga4-server-side-conversion-tracking",
+    "route": "/playbooks/ga4-server-side-conversion-tracking",
+    "title": "GA4 Key Events & Attribution Governance SOP | Creativals",
+    "h1": "GA4 Key Events & Attribution Governance SOP",
+    "eyebrow": "Attribution Engineering SOP",
+    "heroSub": "How we instrument GA4 Key Events, persist first-touch UTM/GCLID parameters across multi-page browsing, isolate careers applications from commercial leads, and validate beacons before launch.",
+    "category": "Analytics & GA4",
+    "tags": [],
+    "primaryKeyword": "ga4 server side conversion tracking"
+  },
+  {
+    "slug": "google-ads-negative-keyword-sculpting",
+    "route": "/playbooks/google-ads-negative-keyword-sculpting",
+    "title": "Google Ads Negative Keyword Sculpting SOP | Creativals",
+    "h1": "Google Ads Negative Keyword Sculpting SOP",
+    "eyebrow": "Paid Search SOP",
+    "heroSub": "How performance media buyers mine Search Term Reports using n-gram waste aggregation, lock shared exclusion lists across campaigns, and route exact intent cleanly to high-converting ad groups.",
+    "category": "Paid Search",
+    "tags": [],
+    "primaryKeyword": "google ads negative keyword sculpting"
+  },
+  {
+    "slug": "hospitality-direct-booking-funnel-sop",
+    "route": "/playbooks/hospitality-direct-booking-funnel-sop",
+    "title": "Hospitality Direct Booking Funnel SOP | Creativals",
+    "h1": "Hospitality Direct Booking Funnel SOP",
+    "eyebrow": "Hospitality Execution SOP",
+    "heroSub": "How boutique resorts, glamping properties, and city hotels pair vertical experience reels, fast room availability pages, and instant WhatsApp concierge quoting to win direct margin.",
+    "category": "Industry Growth",
+    "tags": [],
+    "primaryKeyword": "hospitality direct booking funnel sop"
+  },
+  {
+    "slug": "hubspot-zoho-bi-directional-sync-sop",
+    "route": "/playbooks/hubspot-zoho-bi-directional-sync-sop",
+    "title": "CRM Bi-Directional Sync & Hygiene SOP (n8n) | Creativals",
+    "h1": "CRM Bi-Directional Sync & Data Hygiene SOP",
+    "eyebrow": "RevOps Sync SOP",
+    "heroSub": "How RevOps engineers sync deals, invoices, and subscription statuses across CRMs, Razorpay/Stripe, and web portals using source-of-truth field locking and echo-loop suppression.",
+    "category": "n8n Automation",
+    "tags": [],
+    "primaryKeyword": "hubspot zoho bi directional sync sop"
+  },
+  {
+    "slug": "llms-txt-ai-crawler-governance-sop",
+    "route": "/playbooks/llms-txt-ai-crawler-governance-sop",
+    "title": "llms.txt & AI Crawler Governance SOP 2026 | Creativals",
+    "h1": "llms.txt & AI Crawler Governance SOP",
+    "eyebrow": "AI Crawler Operations",
+    "heroSub": "How engineering teams deploy clean /llms.txt index files, separate search-citation bots from unauthorized bulk scrapers in robots.txt, and verify edge WAF rules do not block AI visibility.",
+    "category": "AI Search GEO",
+    "tags": [],
+    "primaryKeyword": "llms txt ai crawler governance sop"
+  },
+  {
+    "slug": "local-gbp-multi-location-ranking-playbook",
+    "route": "/playbooks/local-gbp-multi-location-ranking-playbook",
+    "title": "Multi-Location GBP Ranking Playbook | Creativals",
+    "h1": "Multi-Location Google Business Profile Playbook",
+    "eyebrow": "Local & Maps SOP",
+    "heroSub": "How multi-branch healthcare groups, coaching institutes, restaurants, and regional service operators avoid GBP suspensions while ranking every physical branch in local 3-packs.",
+    "category": "Local SEO & GBP",
+    "tags": [],
+    "primaryKeyword": "local gbp multi location ranking playbook"
+  },
+  {
+    "slug": "n8n-lead-routing-webhook-playbook",
+    "route": "/playbooks/n8n-lead-routing-webhook-playbook",
+    "title": "n8n Lead Routing & Webhook Dedup Playbook | Creativals",
+    "h1": "n8n Lead Routing & Deduplication Playbook",
+    "eyebrow": "n8n Engineering SOP",
+    "heroSub": "How we architect production self-hosted n8n workflows that ingest web/ad leads, sanitize payloads, prevent duplicate CRM deals, notify reps in Slack, and trigger WhatsApp follow-ups reliably.",
+    "category": "n8n Automation",
+    "tags": [],
+    "primaryKeyword": "n8n lead routing webhook playbook"
+  },
+  {
+    "slug": "programmatic-seo-anti-spam-governance",
+    "route": "/playbooks/programmatic-seo-anti-spam-governance",
+    "title": "Programmatic SEO Anti-Spam & Quality Governance | Creativals",
+    "h1": "Programmatic SEO Anti-Spam Governance",
+    "eyebrow": "pSEO Engineering SOP",
+    "heroSub": "How we enforce automated build-time quality gates—unique keyword ownership, pairwise 5-gram Jaccard checks, verified proof constraints, and dynamic noindex hubs—so scaled pages earn durable organic trust.",
+    "category": "Programmatic SEO",
+    "tags": [],
+    "primaryKeyword": "programmatic seo anti spam governance"
+  },
+  {
+    "slug": "real-estate-whatsapp-site-visit-rig",
+    "route": "/playbooks/real-estate-whatsapp-site-visit-rig",
+    "title": "Real Estate WhatsApp Site-Visit Automation Rig | Creativals",
+    "h1": "The Real Estate WhatsApp Site-Visit Closing Rig",
+    "eyebrow": "Property Sales SOP",
+    "heroSub": "Stop burning telecaller hours on cold, unreachable property leads. Deploy an automated WhatsApp Cloud API rig that delivers floorplans instantly, filters buyer budgets, and books weekend site visits.",
+    "category": "WhatsApp API",
+    "tags": [],
+    "primaryKeyword": "real estate whatsapp site visit rig"
+  },
+  {
+    "slug": "schema-graph-entity-linking-playbook",
+    "route": "/playbooks/schema-graph-entity-linking-playbook",
+    "title": "Schema Graph & Entity @id Linking Playbook | Creativals",
+    "h1": "Connected JSON-LD Entity Graph Playbook",
+    "eyebrow": "Structured Data SOP",
+    "heroSub": "Moving past fragmented Yoast/RankMath snippets to build a unified Schema.org knowledge graph linking your company, founders, services, tools, and glossary definitions via stable @id URIs.",
+    "category": "AI Search GEO",
+    "tags": [],
+    "primaryKeyword": "schema graph entity linking playbook"
+  },
+  {
+    "slug": "shopify-cro-checkout-recovery-playbook",
+    "route": "/playbooks/shopify-cro-checkout-recovery-playbook",
+    "title": "Shopify CRO & Checkout Recovery Playbook | Creativals",
+    "h1": "Shopify CRO & Checkout Recovery Playbook",
+    "eyebrow": "Shopify Growth SOP",
+    "heroSub": "Our technical runbook for auditing Shopify theme Liquid bottlenecks, building high-converting slide-out carts, cutting COD RTO losses, and automating multi-channel checkout recovery.",
+    "category": "Shopify CRO",
+    "tags": [],
+    "primaryKeyword": "shopify cro checkout recovery playbook"
+  },
+  {
+    "slug": "technical-seo-crawl-budget-sop",
+    "route": "/playbooks/technical-seo-crawl-budget-sop",
+    "title": "Technical SEO Crawl Budget Optimization SOP | Creativals",
+    "h1": "Crawl Budget & Indexation Governance SOP",
+    "eyebrow": "Technical SEO Playbook",
+    "heroSub": "How we eliminate millions of low-value parameter URLs, soft 404 archives, and redirect hops from server crawl budgets on mid-to-large commercial websites.",
+    "category": "Technical SEO",
+    "tags": [],
+    "primaryKeyword": "technical seo crawl budget sop"
+  },
+  {
+    "slug": "website-migration-301-preservation-sop",
+    "route": "/playbooks/website-migration-301-preservation-sop",
+    "title": "Zero-Loss Website Migration & 301 Redirect SOP | Creativals",
+    "h1": "Zero-Loss Website Migration & 301 Preservation SOP",
+    "eyebrow": "Migration Safety SOP",
+    "heroSub": "Our exact pre-launch, cutover-day, and 30-day post-launch engineering checklist for preserving 100% of Search Console equity across WordPress-to-React, WooCommerce-to-Shopify, and domain changes.",
+    "category": "Technical SEO",
+    "tags": [],
+    "primaryKeyword": "website migration 301 preservation sop"
+  },
+  {
+    "slug": "whatsapp-cloud-api-qualification-playbook",
+    "route": "/playbooks/whatsapp-cloud-api-qualification-playbook",
+    "title": "WhatsApp Cloud API Lead Qualification Playbook | Creativals",
+    "h1": "WhatsApp Cloud API Qualification Playbook",
+    "eyebrow": "Conversational Sales SOP",
+    "heroSub": "How we deploy Meta-approved WhatsApp Cloud API templates, interactive list menus, and branching qualification flows that filter junk inquiries and book Calendly/clinic slots automatically.",
+    "category": "WhatsApp API",
+    "tags": [],
+    "primaryKeyword": "whatsapp cloud api qualification playbook"
+  }
+]

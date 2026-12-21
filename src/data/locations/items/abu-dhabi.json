@@ -1,0 +1,184 @@
+{
+  "slug": "abu-dhabi",
+  "route": "/locations/abu-dhabi",
+  "locationName": "Abu Dhabi",
+  "regionType": "global-metro",
+  "category": "Global Commercial Metro",
+  "areaServed": "Abu Dhabi, United Arab Emirates",
+  "areaServedType": "City",
+  "tags": [
+    "metro",
+    "global",
+    "uae",
+    "abu-dhabi",
+    "adgm",
+    "arabic"
+  ],
+  "metaTitle": "Abu Dhabi Corporate Web, RTL SEO & CRM Agency | Creativals",
+  "metaDesc": "Enterprise Next.js builds, bilingual Arabic-English SEO, WhatsApp automation, and hospitality/clinic CRO for ADGM, Al Maryah, Yas & Saadiyat teams.",
+  "primaryKeyword": "abu dhabi adgm corporate web and bilingual seo",
+  "eyebrow": "Abu Dhabi Commercial Metro · ADGM–Al Maryah–Yas Island · AED / USD",
+  "h1": "Enterprise Web & Bilingual SEO",
+  "h1Accent": "for Abu Dhabi",
+  "heroSub": "Partnering with Al Maryah Island / ADGM corporate consultancies, Saadiyat and Yas Island hospitality venues, Abu Dhabi specialist medical centers, and Masdar/tech innovators with 1.5-hour GST sync from Hyderabad HQ.",
+  "stats": [
+    {
+      "v": "GST Sync",
+      "l": "Full Workday Match"
+    },
+    {
+      "v": "ADGM Fit",
+      "l": "Enterprise Security"
+    },
+    {
+      "v": "Arabic+EN",
+      "l": "RTL Architecture"
+    }
+  ],
+  "badges": [
+    "ADGM Corporate Portals",
+    "Yas & Saadiyat Stays",
+    "Abu Dhabi Clinic SEO",
+    "PDPL-Aware Lead Capture"
+  ],
+  "primaryCtaLabel": "Request Abu Dhabi Scope →",
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Economic Footprint",
+      "heading": "Understanding Abu Dhabi Commercial Hubs",
+      "paragraphs": [
+        "Digital discovery throughout Abu Dhabi revolves around Al Maryah Island (ADGM) financial and advisory center, Corniche-Al Bateen corporate & healthcare hubs, Saadiyat-Yas Island luxury hospitality & attractions, and Khalifa City-Al Reem residential/education belts.",
+        "Modernizing legacy sites across Corniche-Al Bateen corporate & healthcare hubs immediately separates credible operators from generic directory profiles."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Sector Leaks",
+      "heading": "Where Abu Dhabi Sectors Leak Enquiries",
+      "paragraphs": [
+        "Our Abu Dhabi vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "ADGM Advisory, Legal, Accounting & B2B Firms: Institutional buyers in the UAE capital vet digital credibility closely. Clean Next.js corporate portals with bilingual Arabic/English support and structured RFP intake earn executive confidence.",
+        "Al Reem & Khalifa City Clinics, Dental & Schools: Growing expat and Emirati family communities rely on Google Map Pack clarity, doctor credentials, and school admission portals.",
+        "Yas, Saadiyat & Corniche Hospitality and Tourism: Direct booking room showcases and WhatsApp concierge workflows reduce aggregator commission dependency during F1, winter leisure, and conference peaks.",
+        "Saadiyat & Al Reem Real Estate and Interior Firms: Investor-grade microsites with floorplan clarity and HubSpot/WhatsApp qualification convert regional and overseas property enquiries."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Language & Performance",
+      "heading": "Bilingual Intent & Sub-Two-Second Loads",
+      "paragraphs": [
+        "Abu Dhabi corporate tenders and ADGM advisory firms require formal Arabic and English bilingual web symmetry, accessible WCAG typography, and polite consultative WhatsApp/email response workflows.",
+        "Corporate and semi-government vendor evaluations prioritize static prerendered performance, clean SSL/CSP hygiene, and zero third-party script bloat.",
+        "Prioritizing ADGM Corporate Portals, Yas & Saadiyat Stays, Abu Dhabi Clinic SEO, PDPL-Aware Lead Capture alongside clean Abu Dhabi, United Arab Emirates structured data helps organizations around Al Maryah Island (ADGM) financial and advisory center convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Governance",
+      "heading": "Working Hours, Ownership & Retainer Clarity",
+      "paragraphs": [
+        "Full daily GST (+04:00) overlap from Kondapur, Hyderabad HQ via +91 799 700 1700 — honest single-HQ model with zero fake Corniche addresses — scoped cleanly in AED or USD. We serve Abu Dhabi honestly from Kondapur, Hyderabad — publishing our real street address and zero synthetic pins.",
+        "Backed by corporate B2B advisory sites (DG Consultancy, Quadri Law Firm), luxury hospitality UX (Glampinn Valley), and PropTech portals (NexHouz). Every Abu Dhabi engagement applies battle-tested architecture refined across 43 audited live client websites and 192+ brand deployments."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Abu Dhabi Execution Blueprint",
+    "subtitle": "Operational fit across industries, search behaviors, and collaboration windows in Abu Dhabi.",
+    "columns": [
+      "Dimension",
+      "Local Pattern",
+      "Creativals Approach"
+    ],
+    "rows": [
+      [
+        "ADGM Advisory, Legal, Accounting & B2B Firms",
+        "Al Maryah Island (ADGM) financial and advisory center buyers",
+        "ADGM Corporate Portals with GA4 tracking"
+      ],
+      [
+        "Al Reem & Khalifa City Clinics, Dental & Schools",
+        "Corniche-Al Bateen corporate & healthcare hubs demand",
+        "Yas & Saadiyat Stays + schema clarity"
+      ],
+      [
+        "Yas, Saadiyat & Corniche Hospitality and Tourism",
+        "Regional Abu Dhabi intent",
+        "Abu Dhabi Clinic SEO eliminating aggregator fees"
+      ],
+      [
+        "Saadiyat & Al Reem Real Estate and Interior Firms",
+        "Growth-stage Abu Dhabi teams",
+        "PDPL-Aware Lead Capture with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Structured Rollout for Abu Dhabi",
+  "steps": [
+    {
+      "title": "Telemetry Setup · Abu Dhabi",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Al Maryah Island (ADGM) financial and advisory center while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Conversion Rebuild · ADGM Advisory, Legal, Accounting & B2B Firms",
+      "desc": "Ship sub-1.5s mobile pages and ADGM Corporate Portals tailored to Abu Dhabi device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Local Visibility · Al Reem & Khalifa City Clinics, Dental & Schools",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Abu Dhabi phrasing."
+    },
+    {
+      "title": "CRM Integration · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Abu Dhabi sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do teams in Abu Dhabi collaborate day-to-day with Kondapur HQ?",
+      "a": "Full daily GST (+04:00) overlap from Kondapur, Hyderabad HQ via +91 799 700 1700 — honest single-HQ model with zero fake Corniche addresses — scoped cleanly in AED or USD. We serve Abu Dhabi honestly from Kondapur, Hyderabad — publishing our real street address and zero synthetic pins."
+    },
+    {
+      "q": "Which verticals in Abu Dhabi do you focus on versus decline?",
+      "a": "We concentrate strictly on verified Creativals sectors — such as ADGM Advisory, Legal, Accounting & B2B Firms, Al Reem & Khalifa City Clinics, Dental & Schools, Yas, Saadiyat & Corniche Hospitality and Tourism, and Saadiyat & Al Reem Real Estate and Interior Firms — and transparently decline unsupported categories."
+    },
+    {
+      "q": "Can Creativals manage web engineering, SEO, and CRM automation together for Abu Dhabi?",
+      "a": "Yes. One senior engineering, search, and automation pod ships ADGM Corporate Portals, Yas & Saadiyat Stays, Abu Dhabi Clinic SEO inside a unified GA4 and CRM pipeline for Abu Dhabi growth teams."
+    },
+    {
+      "q": "Do you promise fixed number-one rankings for Abu Dhabi keywords?",
+      "a": "No ethical agency promises artificial ranking guarantees controlled by third-party search algorithms. Instead, Abu Dhabi clients receive weekly execution logs, Core Web Vitals accountability, and measurable lead attribution."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/ae",
+      "label": "UAE National Market Hub",
+      "tag": "Country Hub",
+      "note": "GCC billing, overlap & architecture"
+    },
+    {
+      "to": "/locations/dubai",
+      "label": "Dubai Metro Hub",
+      "tag": "UAE Peer",
+      "note": "Dubai AI search GEO & WhatsApp CRO"
+    },
+    {
+      "to": "/industries/b2b-enterprise",
+      "label": "B2B & Enterprise",
+      "tag": "Vertical",
+      "note": "Corporate portals & pipeline automation"
+    },
+    {
+      "to": "/services/international-seo",
+      "label": "International & RTL SEO",
+      "tag": "Service",
+      "note": "Clean en-AE / ar-AE hreflang architecture"
+    }
+  ]
+}

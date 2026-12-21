@@ -1,0 +1,100 @@
+{
+  "slug": "whatsapp-link-generator",
+  "route": "/tools/whatsapp-link-generator",
+  "category": "Campaign & UTM",
+  "applicationCategory": "BusinessApplication",
+  "primaryKeyword": "whatsapp link generator",
+  "title": "WhatsApp Link Generator (wa.me + HTML CTA) | Creativals",
+  "metaTitle": "WhatsApp Link Generator (wa.me + HTML CTA) | Creativals",
+  "description": "Create custom wa.me click-to-chat links with pre-filled messages, international dial codes, and copy-ready HTML CTA buttons for websites and ads.",
+  "metaDesc": "Create custom wa.me click-to-chat links with pre-filled messages, international dial codes, and copy-ready HTML CTA buttons for websites and ads.",
+  "eyebrow": "Conversational Lead Capture",
+  "h1": "WhatsApp Link Generator",
+  "h1Accent": "pre-filled click-to-chat links.",
+  "heroSub": "Build clean wa.me links with international dial codes and pre-populated buyer intent messages. Test links live in one click and copy clean HTML CTA buttons for landing pages, Instagram bios, and Google Ads.",
+  "calculatorTitle": "wa.me URL & HTML Button Builder",
+  "badges": ["Pre-Filled Text", "7 Market Dial Codes", "HTML Snippet", "Zero URL Shortener"],
+  "stats": [
+    { "value": "wa.me", "label": "Official Meta Format" },
+    { "value": "1-Tap", "label": "Mobile Chat Launch" },
+    { "value": "HTML", "label": "Ready CTA Markup" }
+  ],
+  "defaultGoal": "WhatsApp & CRM Automation",
+  "sections": [
+    {
+      "id": "intent-routing",
+      "eyebrow": "Conversion Engineering",
+      "heading": "Why Pre-Filled WhatsApp Greetings Double Qualified Lead Speed",
+      "paragraphs": [
+        "Generic website forms force mobile buyers to type their name, email, and project details while waiting hours for a callback. By contrast, a properly formatted wa.me link opens WhatsApp immediately with a pre-filled message identifying the exact service, property, or SKU the visitor was viewing.",
+        "Our WhatsApp link generator strips spaces, hyphens, and leading plus symbols automatically into the official wa.me E.164 format, URL-encodes line breaks and punctuation safely, and generates both the raw click-to-chat URL and an accessible HTML anchor snippet."
+      ],
+      "bullets": [
+        "Tailor distinct pre-filled messages per landing page so sales desks or chatbots instantly know buyer context.",
+        "Enable lead attribution tags when routing Meta Click-to-WhatsApp ads or regional landing pages into CRM pipelines.",
+        "Avoid third-party link shorteners that break trust or strip query strings—official wa.me links never expire."
+      ]
+    },
+    {
+      "id": "crm-automation",
+      "eyebrow": "Scale Workflows",
+      "heading": "Connecting Website WhatsApp Clicks to CRM & n8n Automations",
+      "paragraphs": [
+        "For clinics, real estate teams, schools, and D2C stores handling dozens of daily chats, pairing wa.me entry points with WhatsApp Business API webhooks routes inquiries straight into HubSpot, Zoho, or Meritto with sub-60-second counselor alerts and GA4 conversion events."
+      ]
+    }
+  ],
+  "table": {
+    "title": "High-Converting Pre-Filled WhatsApp Message Templates",
+    "subtitle": "Proven opening prompts that boost reply completion without feeling robotic.",
+    "columns": ["Industry / Goal", "Recommended Pre-Filled Text", "Routing Benefit"],
+    "rows": [
+      ["Agency / B2B Audit", "Hi! I want a custom website & SEO scope brief for [Brand].", "Pre-qualifies service interest immediately"],
+      ["Real Estate Site Visit", "Hi! Share floor plans & pricing for [Project] (3BHK).", "Captures configuration intent upfront"],
+      ["Clinic Appointment", "Hi! I would like to book a consultation slot this week.", "Routes directly to front-desk scheduler"],
+      ["D2C Order Support", "Hi! Checking delivery status / bulk quote for my order.", "Separates support from new sales"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Select Country Dial Code",
+      "desc": "Pick India (+91), US/Canada (+1), UK (+44), UAE (+971), Australia (+61), Malaysia (+60), or Guyana (+592)."
+    },
+    {
+      "title": "Enter Clean Local Number",
+      "desc": "Type your WhatsApp Business number without leading zeros; non-digit characters are stripped automatically."
+    },
+    {
+      "title": "Craft Context-Rich Opening Text",
+      "desc": "Include the product, service, or campaign name inside the greeting so your team replies with zero back-and-forth."
+    },
+    {
+      "title": "Test & Embed on Landing Pages",
+      "desc": "Click Test Link in New Tab to confirm mobile and desktop WhatsApp Web handoff before copying the HTML snippet."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I include a plus (+) sign or leading zero in a wa.me link?",
+      "a": "No. Official WhatsApp wa.me links require digits only—country code followed immediately by the phone number without spaces, dashes, brackets, or leading zeros."
+    },
+    {
+      "q": "Can I track website WhatsApp link clicks in Google Analytics 4?",
+      "a": "Yes. Attach a data attribute or click listener on your HTML button to fire a custom GA4 event such as whatsapp_cta_click whenever visitors tap the link."
+    },
+    {
+      "q": "Do wa.me links work on both mobile apps and desktop browsers?",
+      "a": "Yes. On smartphones the link opens the native WhatsApp app directly; on laptops it routes seamlessly to WhatsApp Web or the desktop client."
+    },
+    {
+      "q": "Can Creativals automate replies and CRM sync for incoming WhatsApp leads?",
+      "a": "Yes. We build 24/7 WhatsApp Business API qualification bots synced with n8n, Zoho, HubSpot, and Google Sheets."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/services/whatsapp-sms-marketing", "tag": "Service", "label": "WhatsApp & SMS Automation", "note": "Official Business API & automated qualification" },
+    { "to": "/services/workflow-automations", "tag": "Service", "label": "n8n & Workflow Automations", "note": "Sync WhatsApp inquiries directly into CRM" },
+    { "to": "/tools/utm-campaign-builder", "tag": "Tool", "label": "UTM Campaign Builder", "note": "Tag ad links driving traffic to WhatsApp landing pages" },
+    { "to": "/services/lead-generation-funnels", "tag": "Service", "label": "Lead Generation Funnels", "note": "High-intent landing pages paired with WhatsApp" }
+  ]
+}

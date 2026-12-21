@@ -1,0 +1,179 @@
+{
+  "slug": "keyword-cannibalization",
+  "route": "/glossary/keyword-cannibalization",
+  "category": "Technical SEO",
+  "tags": [
+    "Technical SEO",
+    "On-Page SEO",
+    "Glossary"
+  ],
+  "metaTitle": "Keyword Cannibalization Explained | Creativals",
+  "metaDesc": "Clear Keyword Cannibalization guide: Condition where multiple pages on the same domain compete for the exact same primary search query and user int",
+  "primaryKeyword": "keyword cannibalization fix",
+  "keywords": "keyword cannibalization fix, what is keyword cannibalization, keyword cannibalization technical seo",
+  "eyebrow": "Technical SEO Glossary",
+  "title": "Keyword Cannibalization",
+  "h1": "Keyword Cannibalization",
+  "h1Accent": "on-page seo guide.",
+  "heroSub": "Condition where multiple pages on the same domain compete for the exact same primary search query and user intent, splitting internal links and rankings.",
+  "stats": [
+    {
+      "v": "1 URL / Intent",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "On-Page SEO",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Technical SEO",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Technical SEO",
+    "On-Page SEO",
+    "1 URL / Intent"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "On-Page SEO",
+      "heading": "Keyword Cannibalization: Operational Definition",
+      "paragraphs": [
+        "Condition where multiple pages on the same domain compete for the exact same primary search query and user intent, splitting internal links and rankings. Differentiated hubs targeting distinct intents reinforce one another through clean anchor links rather than competing blindly.",
+        "Practitioners treat Keyword Cannibalization as an essential technical seo control point affecting on-page seo. Search crawlers parse raw HTTP status codes, head tags, and semantic HTML structure first—never assume client JavaScript alone compensates for broken foundations."
+      ],
+      "bullets": [
+        "Keyword Cannibalization Category: Technical SEO (On-Page SEO).",
+        "Keyword Cannibalization Target: 1 URL / Intent.",
+        "Optimal Signal: Clean: 1 Owner Page."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Keyword Cannibalization",
+      "paragraphs": [
+        "Engineering remediation focuses squarely on practical production changes: Assign one unique primaryKeyword per URL inside a centralized registry, differentiate overlapping pages by distinct intent (e.g., pricing vs how-to vs agency hub), or consolidate duplicates via 301.",
+        "When audits uncover weak Keyword Cannibalization signals, the root cause usually stems from: Launching near-identical blog posts, service pages, and neighborhood pages all repeating the exact same title tag and H1 focus phrase."
+      ],
+      "bullets": [
+        "Risk Signal (Monitor: Split Minor): review implementation priorities.",
+        "Critical Signal (Issue: Rank Flipping): pause scaling until fixed.",
+        "Primary Check: Search Console query-to-page breakdowns revealing multiple URLs flipping impressions weekly for the same non-branded query."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Keyword Cannibalization After Releases",
+      "paragraphs": [
+        "Verification relies strictly on objective telemetry: Search Console query-to-page breakdowns revealing multiple URLs flipping impressions weekly for the same non-branded query.",
+        "Record exact Keyword Cannibalization baseline values (Clean: 1 Owner Page vs Monitor: Split Minor vs Issue: Rank Flipping) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in on-page seo outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Keyword Cannibalization",
+      "paragraphs": [
+        "Real Audit Case: Rewriting homepage anchor links toward the dedicated Kondapur/Hyderabad commercial hub prevented the root homepage from stealing local-intent rankings away from the richer city landing page.",
+        "Primary Owner: SEO Strategist. Key Practical Trade-Off: Maintain one authoritative keyword-to-URL registry enforced by automated prebuild checks blocking duplicate primaryKeyword declarations outright."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Technical SEO technical audits.",
+        "Accountable Role: SEO Strategist.",
+        "Decision Rule: Maintain one authoritative keyword-to-URL registry enforced by automated prebuild checks blocking duplicate primaryKeyword declarations outright."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Keyword Cannibalization Reference Bands",
+    "subtitle": "Diagnostic tiers covering on-page seo performance inside technical seo.",
+    "columns": [
+      "Tier",
+      "Keyword Cannibalization State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Clean: 1 Owner Page",
+        "Keep Keyword Cannibalization monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Monitor: Split Minor",
+        "Schedule targeted on-page seo tuning."
+      ],
+      [
+        "Red",
+        "Issue: Rank Flipping",
+        "Remediate Keyword Cannibalization root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Keyword Cannibalization Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Keyword Cannibalization",
+      "desc": "Search Console query-to-page breakdowns revealing multiple URLs flipping impressions weekly for the same non-branded query."
+    },
+    {
+      "title": "Spot Keyword Cannibalization Pitfalls",
+      "desc": "Launching near-identical blog posts, service pages, and neighborhood pages all repeating the exact same title tag and H1 focus phrase."
+    },
+    {
+      "title": "Apply Keyword Cannibalization Fix",
+      "desc": "Assign one unique primaryKeyword per URL inside a centralized registry, differentiate overlapping pages by distinct intent (e.g., pricing vs how-to vs agency hub), or consolidate duplicates via 301."
+    },
+    {
+      "title": "Confirm 1 URL / Intent",
+      "desc": "Verify \"Clean: 1 Owner Page\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Keyword Cannibalization?",
+      "a": "Aim for \"Clean: 1 Owner Page\" (1 URL / Intent) and escalate investigations whenever readings approach \"Issue: Rank Flipping\"."
+    },
+    {
+      "q": "Which mistake breaks Keyword Cannibalization most frequently?",
+      "a": "Launching near-identical blog posts, service pages, and neighborhood pages all repeating the exact same title tag and H1 focus phrase."
+    },
+    {
+      "q": "How should teams measure Keyword Cannibalization reliably?",
+      "a": "Search Console query-to-page breakdowns revealing multiple URLs flipping impressions weekly for the same non-branded query."
+    },
+    {
+      "q": "When should Technical SEO teams prioritize Keyword Cannibalization?",
+      "a": "Prioritize Keyword Cannibalization whenever diagnostics slip out of target (1 URL / Intent) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Improve Google Rankings so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Keyword Cannibalization monitoring after launch?",
+      "a": "Assign clear review ownership across Search Engine Optimization and technical QA rather than leaving Keyword Cannibalization unchecked post-launch. Primary Check: Search Console query-to-page breakdowns revealing multiple URLs flipping impressions weekly for the same non-branded query. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/search-engine-optimization",
+      "tag": "Technical SEO",
+      "label": "Search Engine Optimization",
+      "note": "Engineering support covering Keyword Cannibalization."
+    },
+    {
+      "to": "/guides/improve-google-rankings",
+      "tag": "Related",
+      "label": "Improve Google Rankings",
+      "note": "Companion guide or tool for Keyword Cannibalization."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Technical SEO and SEO term."
+    }
+  ]
+}

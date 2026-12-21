@@ -1,0 +1,155 @@
+{
+  "slug": "core-web-vitals-optimization-guide",
+  "category": "Technical SEO",
+  "metaTitle": "Core Web Vitals Guide 2026: LCP, INP & CLS | Creativals",
+  "metaDesc": "Engineering guide to passing Google Core Web Vitals on mobile: fixing Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and CLS.",
+  "primaryKeyword": "core web vitals optimization guide",
+  "keywords": "core web vitals optimization guide, fix lcp inp cls, google page experience guide 2026",
+  "eyebrow": "Performance Engineering",
+  "h1": "Core Web Vitals Optimization Guide (2026)",
+  "h1Accent": "engineering LCP, INP, and CLS under real 4G.",
+  "heroSub": "A practical code-level playbook for passing Google’s 28-day Chrome UX Report (CrUX) mobile field thresholds across React, WordPress, and Shopify builds.",
+  "stats": [
+    {
+      "v": "<= 2.5s",
+      "l": "Good LCP Target (Aim <= 1.8s)"
+    },
+    {
+      "v": "<= 200ms",
+      "l": "Good INP Target (Aim <= 100ms)"
+    },
+    {
+      "v": "<= 0.10",
+      "l": "Good CLS Target (Aim 0.00)"
+    },
+    {
+      "v": "75th %ile",
+      "l": "CrUX Real-User Pass Rule"
+    }
+  ],
+  "badges": [
+    "LCP <= 1.8s",
+    "INP <= 100ms",
+    "Zero CLS"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "field-data-vs-lab-lighthouse",
+      "eyebrow": "Telemetry Truth",
+      "heading": "Why Passing Local Lighthouse Fails Real-User CrUX Assessments",
+      "paragraphs": [
+        "A synthetic Lighthouse test runs on a fixed CPU profile with zero real cookie banners, real scroll clicks, or regional 4G jitter. Search Console’s Core Web Vitals report reflects the 75th percentile of actual Chrome visitors over 28 days—meaning mid-range Android devices on congested cellular networks clicking dropdowns, tapping accordions, and waiting for fonts determine whether your URLs pass or fail.",
+        "Each of the three vitals breaks for completely distinct engineering reasons: LCP fails from slow TTFB, render-blocking stylesheets, or lazy-loaded hero images; INP fails from bloated JavaScript event handlers and hydration stalls; CLS fails from unsized images, injected ad banners, and late-swapping custom webfonts."
+      ],
+      "bullets": [
+        "Break LCP into its four sub-parts: TTFB (<500ms), Resource Load Delay, Resource Load Duration, and Element Render Delay—fix the slowest bottleneck first.",
+        "Never apply loading=\"lazy\" to your above-the-fold hero image or logo; mark the hero LCP image fetchpriority=\"high\".",
+        "Self-host WOFF2 fonts with font-display: swap and explicit size-adjust fallbacks so headline reflow causes zero CLS jump."
+      ]
+    },
+    {
+      "id": "curing-inp-and-hydration-stalls",
+      "eyebrow": "Responsiveness",
+      "heading": "Conquering Interaction to Next Paint (INP) on Heavy Marketing Stacks",
+      "paragraphs": [
+        "Since replacing First Input Delay, INP measures the worst-case latency between a user’s tap/keypress and the browser painting the next visual frame across the entire page session. Third-party chat widgets, unthrottled scroll listeners, heavy React hydration bursts, and bloated page-builder DOM trees routinely push INP past 350ms on Android phones.",
+        "Deferring non-essential third-party embeds until idle/interaction, breaking long synchronous tasks (>50ms), and removing unnecessary nested DOM wrappers keeps mobile interactions crisp and responsive."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Core Web Vitals Engineering Remediation Matrix",
+    "subtitle": "Diagnosing and fixing each Google CrUX metric cleanly in production code.",
+    "columns": [
+      "Core Metric",
+      "Good Field Target",
+      "Top Root Causes",
+      "Production Engineering Fix"
+    ],
+    "rows": [
+      [
+        "Largest Contentful Paint (LCP)",
+        "<= 2.5s (target <= 1.8s)",
+        "Slow server TTFB, unoptimized hero PNG, render-blocking CSS",
+        "Edge caching/SSR HTML + <=100KB WebP hero + fetchpriority=\"high\""
+      ],
+      [
+        "Interaction to Next Paint (INP)",
+        "<= 200ms (target <= 100ms)",
+        "Heavy third-party pixels, huge DOM, main-thread hydration lock",
+        "Prune JS bundles, offload tags to sGTM, yield long tasks"
+      ],
+      [
+        "Cumulative Layout Shift (CLS)",
+        "<= 0.10 (target 0.00)",
+        "Missing img width/height, late webfont swap, dynamic top bars",
+        "Explicit aspect-ratio boxes, WOFF2 preload, reserved banner slots"
+      ],
+      [
+        "Time to First Byte (TTFB)",
+        "<= 800ms (target <= 200ms)",
+        "Shared hosting PHP/DB bottlenecks, uncached redirect chains",
+        "Static CDN / NVMe VPS + Redis + single-hop HTTPS redirects"
+      ]
+    ]
+  },
+  "checklistTitle": "Core Web Vitals Release Gate",
+  "steps": [
+    {
+      "title": "Inline Critical CSS & Preload Key Fonts",
+      "desc": "Eliminate render-blocking stylesheet chains in <head> and preload primary WOFF2 display/body subsets."
+    },
+    {
+      "title": "Reserve Dimensions on Every Media & Embed Slot",
+      "desc": "Set explicit width, height, or CSS aspect-ratio on images, iframes, and dynamic widgets before hydration."
+    },
+    {
+      "title": "Audit Third-Party Scripts Quarterly",
+      "desc": "Remove abandoned analytics, heatmap, and popup scripts silently dragging INP across every page."
+    },
+    {
+      "title": "Monitor 28-Day Search Console CrUX Trends",
+      "desc": "Verify mobile \"Poor\" and \"Needs Improvement\" URL groups drop steadily over 4 weeks post-deployment."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does passing Core Web Vitals boost Google rankings?",
+      "a": "Core Web Vitals acts as a tiebreaker and user-experience signal rather than overpowering relevance—yet failing mobile speed severely depresses Google Ads Quality Scores and organic conversion rates."
+    },
+    {
+      "q": "Why does PageSpeed Insights say \"No data available\" for our site?",
+      "a": "Low-traffic URLs lack sufficient real Chrome user samples in CrUX; inspect the \"Origin\" tab for site-wide field telemetry and use lab diagnostics to catch bottlenecks."
+    },
+    {
+      "q": "Can caching plugins fix poor INP on WordPress?",
+      "a": "Delaying JS execution helps initial load lab scores, but bloated themes still lag once users tap menus or accordions; clean HTML/CSS architecture is the permanent cure."
+    },
+    {
+      "q": "How fast can Creativals remediate Core Web Vitals on a live site?",
+      "a": "Most WordPress, Shopify, and React sites achieve passing mobile targets within a focused 2-to-3-week performance engineering sprint."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "CWV Sprint",
+      "label": "Technical SEO & Speed Engineering",
+      "note": "Fix LCP, INP, CLS, and TTFB in production code."
+    },
+    {
+      "to": "/services/custom-websites",
+      "tag": "Clean Code",
+      "label": "Sub-1.5s Custom Websites",
+      "note": "Zero page-builder bloat and instant static SSR HTML."
+    },
+    {
+      "to": "/services/hosting-server-ops",
+      "tag": "Infra",
+      "label": "Server & Cloudflare Optimization",
+      "note": "Eliminate slow origin TTFB bottlenecks."
+    }
+  ],
+  "route": "/guides/core-web-vitals-optimization-guide"
+}

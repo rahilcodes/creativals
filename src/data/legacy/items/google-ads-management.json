@@ -1,0 +1,112 @@
+{
+  "slug": "google-ads-management",
+  "route": "/google-ads-management",
+  "category": "Paid Search Execution",
+  "primaryKeyword": "google ads management services",
+  "keywords": "google ads management services, google ads campaign management, search ppc optimization, performance max management",
+  "metaTitle": "Google Ads Management & Campaign Optimization | Creativals",
+  "metaDesc": "Disciplined Google Ads management: exact-match intent clusters, weekly negative keyword shields, sub-2s landing pages & offline CRM conversion sync.",
+  "eyebrow": "Search & Performance Max Management",
+  "h1": "Google Ads Management Built Around Qualified Pipeline, Not Raw Clicks",
+  "h1Accent": "Stop paying Google's AI broad match to buy irrelevant searches.",
+  "heroSub": "Automated Performance Max and broad-match defaults spend budget fast on branded terms, job seekers, and competitor names. We engineer tightly segmented Google Ads accounts wired directly to CRM revenue.",
+  "lastmod": "2026-12-20",
+  "badges": [
+    "Exact & Phrase Intent Shields",
+    "Weekly Search-Term Pruning",
+    "Dedicated PPC Landing Pages",
+    "GCLID + Offline CRM Sync"
+  ],
+  "stats": [
+    { "value": "Weekly", "label": "Search Term & Negative Hygiene" },
+    { "value": "100%", "label": "Client Ad Account Ownership" },
+    { "value": "<1.8s", "label": "Ad Landing Page Speed SLA" },
+    { "value": "GCLID", "label": "Closed-Loop Pipeline Tracking" }
+  ],
+  "sections": [
+    {
+      "id": "gads-waste-audit",
+      "eyebrow": "Account hygiene",
+      "heading": "Where 30–55% of Typical Google Ads Budgets Leak Quietly",
+      "paragraphs": [
+        "Auditing inherited Google Ads accounts across healthcare, education, real estate, and B2B reveals the exact same structural failures. Agencies enable Google's auto-apply recommendations, leave Search Partners and Display Network expansion ticked inside Search campaigns, and dump twenty unrelated keywords into a single Responsive Search Ad group.",
+        "Without a weekly negative keyword cadence, commercial budgets silently pay for 'free template', 'career', 'salary', 'PDF download', and low-intent informational clicks—while Smart Bidding celebrates inflated conversion counts triggered by accidental phone taps or unverified form spam."
+      ],
+      "bullets": [
+        "Isolate Brand vs. Non-Branded Campaigns: Never let cheap branded searches mask an unprofitable non-branded acquisition campaign inside blended ROAS.",
+        "Turn Off Search Partners & Display Expansion on Pure Search: Keep high-intent Search budgets strictly on Google Search unless Display retargeting is explicitly segmented.",
+        "Build Negative Keyword Lists From Day 1: Block informational, student/job-seeker, DIY, and out-of-territory queries before launch and prune search terms every week.",
+        "Match Ad Groups to Message-Matched Landing Pages: Lift Quality Score and slash CPC by sending clicks to focused offer pages instead of cluttered homepages."
+      ]
+    },
+    {
+      "id": "gads-offline-sync",
+      "eyebrow": "Conversion quality",
+      "heading": "Teaching Smart Bidding to Optimize for Booked Revenue Instead of Junk Forms",
+      "paragraphs": [
+        "Google's bidding algorithms only optimize as intelligently as the conversion signals you feed them. If your pixel fires identically for a student looking for a brochure and a ready-to-buy enterprise director, automated Target CPA simply buys more low-intent clicks.",
+        "We capture GCLID parameters on every landing page form, sync lead qualification stages inside Zoho, HubSpot, or Salesforce, and upload verified 'Qualified SQL' or 'Site Visit Completed' events back into Google Ads Offline Conversions—aligning machine bidding with actual closed sales."
+      ],
+      "bullets": [
+        "Separate Primary vs. Secondary Conversions: Track micro-actions (scroll, page views) as Secondary so bidding optimizes strictly for verified enquiries and booked calls.",
+        "Click-to-Call & WhatsApp Attribution: Capture mobile call duration thresholds and UTM-tagged WhatsApp starts cleanly inside GA4 and Google Tag Manager.",
+        "RSA Pinning & Asset Testing: Structure clear headline variants testing price framing, turnaround SLA, and local trust rather than robotic keyword repetition."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Google Ads Campaign Architecture by Buyer Intent Tier",
+    "subtitle": "How Creativals structures Search, Shopping, and YouTube campaigns for transparent budget accountability.",
+    "columns": ["Campaign Type", "Primary Role", "Guardrail Controls", "Primary KPI"],
+    "rows": [
+      ["Non-Branded Exact/Phrase Search", "Capture active high-intent commercial buyers", "Strict negatives, location 'Presence' only, custom LP", "Cost per qualified enquiry / SQL"],
+      ["Brand Protection Search", "Defend brand name from competitor conquesting", "Low capped CPC, strict budget share (<15%)", "Impression share & low CPC"],
+      ["Google Shopping / Feed PMax", "Scale D2C e-commerce SKU revenue", "Margin-segmented feeds, brand exclusions, asset groups", "Blended MER & SKU contribution ROAS"],
+      ["RLSA & Display/YouTube Retargeting", "Re-engage high-intent site visitors", "Frequency caps, converted-user exclusion lists", "Assisted pipeline & cost per booked call"]
+    ]
+  },
+  "checklistTitle": "First 14 Days of Google Ads Account Onboarding",
+  "steps": [
+    {
+      "title": "Audit Wasted Spend & Conversion Pixels",
+      "desc": "Export 90-day search terms, geographic leaks ('Interest' vs 'Presence'), and duplicate conversion triggers inflating reported ROAS."
+    },
+    {
+      "title": "Deploy Dedicated Fast Landing Routes",
+      "desc": "Build or optimize sub-2s mobile campaign pages with GCLID hidden fields, clear proof strips, and qualified form steps."
+    },
+    {
+      "title": "Restructure Intent-Focused Ad Groups",
+      "desc": "Split campaigns cleanly by product line, geography, and buyer intent with fresh Responsive Search Ad copy and extensions."
+    },
+    {
+      "title": "Establish Weekly Search-Term & Bid Reviews",
+      "desc": "Prune wasted queries weekly, rotate ad copy losers monthly, and reconcile CRM lead quality with campaign spend."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who owns the Google Ads account and historical data when working with Creativals?",
+      "a": "You retain 100% admin ownership of your Google Ads account and billing method from Day 1. We connect via our MCC manager seat so every campaign, keyword, and conversion history remains yours permanently."
+    },
+    {
+      "q": "What minimum monthly ad spend makes sense for Google Ads management?",
+      "a": "For local Indian markets, starting around ₹25,000–₹40,000/month provides enough click volume to test keywords cleanly; competitive national or US/UK/UAE markets typically require $1,500–$3,000+/month depending on industry CPCs."
+    },
+    {
+      "q": "Why do our current Google Ads generate clicks from cities outside our service territory?",
+      "a": "Google defaults location targeting to 'Presence or interest', which serves ads to people outside your region who merely searched your city name. Switching strictly to 'Presence: People in or regularly in your targeted locations' stops out-of-area waste immediately."
+    },
+    {
+      "q": "Do you build the PPC landing pages too, or just manage bids?",
+      "a": "We handle both—engineering fast conversion landing pages, ad copywriting, GTM/GA4 tracking, and CRM webhook integration alongside daily bid optimization."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/services/google-ads-ppc", "tag": "Service", "label": "Google Ads & Search PPC Agency", "note": "Full-service Search & Shopping desk" },
+    { "to": "/services/landing-pages", "tag": "Funnel", "label": "High-Converting PPC Landing Pages", "note": "Sub-2s message-matched ad pages" },
+    { "to": "/pay-per-click-ppc-marketing", "tag": "Strategy", "label": "Pay-Per-Click Marketing Guide", "note": "Cross-channel PPC bidding playbook" },
+    { "to": "/enterprise-ppc", "tag": "Scale", "label": "Enterprise PPC Management", "note": "Multi-market governance & feeds" }
+  ],
+  "defaultGoal": "Paid Ads & Lead Generation"
+}

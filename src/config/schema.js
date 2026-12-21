@@ -1,11 +1,11 @@
 // ─── JSON-LD schema builders ─────────────────────────────────────────────────
 // All structured data is built from the central org config (organization.js).
-// Policy (CLAUDE.md): Organization + LocalBusiness(ProfessionalService) on the
-// homepage; Service on service pages; BreadcrumbList sitewide; FAQPage only
-// where a real FAQ block renders. NO Review/AggregateRating, NO Person schema
-// (both deferred until verified sources / founder sign-off exist).
+// Policy: Organization + LocalBusiness(ProfessionalService) on the homepage;
+// Service / WebApplication / DefinedTerm / Article on content pages; BreadcrumbList
+// sitewide; FAQPage only where a real FAQ block renders. NO fabricated
+// Review/AggregateRating; Person author references link to the founder profile.
 
-import { ORG } from './organization.js';
+import { ORG, MAPS_DIRECTIONS_URL } from './organization.js';
 
 const BASE = ORG.url;
 
@@ -22,6 +22,15 @@ export const orgSchema = () => {
     image: ORG.logo,
     description: ORG.description,
     foundingDate: ORG.foundingDate,
+    hasMap: MAPS_DIRECTIONS_URL,
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        opens: '10:00',
+        closes: '19:00',
+      },
+    ],
     address: { '@type': 'PostalAddress', ...ORG.address },
     areaServed: [
       { '@type': 'Country', name: 'India' },
@@ -31,26 +40,34 @@ export const orgSchema = () => {
       { '@type': 'Country', name: 'United Arab Emirates' },
       { '@type': 'Country', name: 'Australia' },
     ],
+    ...(ORG.geo
+      ? {
+          geo: {
+            '@type': 'GeoCoordinates',
+            latitude: ORG.geo.latitude,
+            longitude: ORG.geo.longitude,
+          },
+        }
+      : {}),
     sameAs: ORG.sameAs,
     knowsAbout: [
-      'Digital Marketing',
-      'Search Engine Optimization (SEO)',
-      'Custom Web Development',
-      'WordPress Development',
-      'Shopify E-commerce Development',
-      'Google Ads & Paid Acquisition',
-      'AI Chatbots & Workflow Automation',
+      'Website & E-Commerce Development',
+      'SEO & Organic Growth',
+      'Technical SEO & AI Search Optimization (GEO)',
+      'Google Ads & Paid Social Advertising',
+      'Branding & Creative Design',
+      'AI Chatbots, CRM & n8n Workflow Automation',
       'Conversion Rate Optimization',
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Creativals Digital Growth Systems',
+      name: 'Creativals Full-Service Digital Growth Categories',
       itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Search Engine Optimization (SEO)', url: `${BASE}/services/search-engine-optimization` } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Google Ads & PPC Management', url: `${BASE}/services/google-ads-ppc` } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Custom Website & WordPress Development', url: `${BASE}/services/wordpress-development` } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Shopify & E-commerce Development', url: `${BASE}/services/shopify-development` } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'AI Chatbots & Workflow Automations', url: `${BASE}/services/workflow-automations` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Website & E-Commerce Development (Custom, WordPress, Shopify)', url: `${BASE}/services/custom-websites` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'SEO & Organic Growth (Technical, Local & AI Search GEO)', url: `${BASE}/services/search-engine-optimization` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Digital Marketing & Paid Advertising (Google Ads, Meta Ads, CRO)', url: `${BASE}/services/google-ads-ppc` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Branding & Creative Services (Identity, UI/UX, Photography & Packaging)', url: `${BASE}/services/brand-identity` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'AI Automation & Business Systems (n8n, WhatsApp API & CRM)', url: `${BASE}/services/workflow-automations` } },
       ],
     },
   };
@@ -70,28 +87,31 @@ export const webSiteSchema = () => ({
   inLanguage: 'en',
 });
 
-export const serviceSchema = (service) => ({
-  '@context': 'https://schema.org',
-  '@type': 'Service',
-  name: service.title,
-  serviceType: service.title,
-  description: service.metaDesc || service.heroSub,
-  url: `${BASE}/services/${service.slug}`,
-  provider: {
-    '@type': 'Organization',
-    '@id': `${BASE}/#organization`,
-    name: ORG.name,
-    url: BASE,
-  },
-  areaServed: [
-    { '@type': 'Country', name: 'India' },
-    { '@type': 'Country', name: 'United States' },
-    { '@type': 'Country', name: 'United Kingdom' },
-    { '@type': 'Country', name: 'Canada' },
-    { '@type': 'Country', name: 'United Arab Emirates' },
-    { '@type': 'Country', name: 'Australia' },
-  ],
-});
+export const serviceSchema = (service, { basePath = '/services' } = {}) => {
+  const pathUrl = service.route || `${basePath}/${service.slug}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: service.title || service.h1,
+    serviceType: service.serviceType || service.title || service.h1,
+    description: service.metaDesc || service.description || service.heroSub,
+    url: pathUrl.startsWith('http') ? pathUrl : `${BASE}${pathUrl}`,
+    provider: {
+      '@type': 'Organization',
+      '@id': `${BASE}/#organization`,
+      name: ORG.name,
+      url: BASE,
+    },
+    areaServed: [
+      { '@type': 'Country', name: 'India' },
+      { '@type': 'Country', name: 'United States' },
+      { '@type': 'Country', name: 'United Kingdom' },
+      { '@type': 'Country', name: 'Canada' },
+      { '@type': 'Country', name: 'United Arab Emirates' },
+      { '@type': 'Country', name: 'Australia' },
+    ],
+  };
+};
 
 // items: [{ name, path }] — path is site-relative ('/services/seo')
 export const breadcrumbSchema = (items) => ({
@@ -140,7 +160,25 @@ export const localAgencySchema = ({
     logo: ORG.logo,
     image: ORG.logo,
     description,
+    hasMap: MAPS_DIRECTIONS_URL,
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        opens: '10:00',
+        closes: '19:00',
+      },
+    ],
     address: { '@type': 'PostalAddress', ...ORG.address },
+    ...(ORG.geo
+      ? {
+          geo: {
+            '@type': 'GeoCoordinates',
+            latitude: ORG.geo.latitude,
+            longitude: ORG.geo.longitude,
+          },
+        }
+      : {}),
     areaServed: [
       { '@type': 'City', name: 'Hyderabad' },
       { '@type': 'City', name: 'Secunderabad' },
@@ -154,6 +192,57 @@ export const localAgencySchema = ({
   if (ORG.phone) schema.telephone = ORG.phone;
   return schema;
 };
+
+export const countryHubSchema = (hub) => ({
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  '@id': `${BASE}${hub.path}#regionalhub`,
+  name: `${ORG.name} — ${hub.countryName}`,
+  url: `${BASE}${hub.path}`,
+  description: hub.metaDesc,
+  logo: ORG.logo,
+  image: ORG.logo,
+  areaServed: { '@type': 'Country', name: hub.countryName },
+  availableLanguage: ['English'],
+  address: { '@type': 'PostalAddress', ...ORG.address },
+  parentOrganization: { '@id': `${BASE}/#organization` },
+  sameAs: ORG.sameAs,
+  ...(ORG.email ? { email: ORG.email } : {}),
+  ...(hub.deskPhone ? { telephone: hub.deskPhone.replace(/\s+/g, '') } : {}),
+});
+
+export const clientProjectSchema = (client) => ({
+  '@context': 'https://schema.org',
+  '@type': 'CreativeWork',
+  '@id': `${BASE}/clients/${client.slug}#work`,
+  name: `${client.client} — ${client.industry} Project Profile`,
+  description: client.summary || client.overview,
+  url: `${BASE}/clients/${client.slug}`,
+  ...(client.desktopImg ? { image: `${BASE}${client.desktopImg}` } : {}),
+  creator: { '@id': `${BASE}/#organization` },
+  about: {
+    '@type': 'Organization',
+    name: client.client,
+    ...(client.linkable && client.liveUrl ? { url: client.liveUrl } : {}),
+  },
+});
+
+export const caseStudySchema = (cs) => ({
+  '@context': 'https://schema.org',
+  '@type': 'CreativeWork',
+  '@id': `${BASE}/case-studies/${cs.slug}#case-study`,
+  name: `${cs.client} — ${cs.industry} Case Study`,
+  headline: cs.headline,
+  description: cs.overview || cs.result,
+  url: `${BASE}/case-studies/${cs.slug}`,
+  ...(cs.screenshotUrl ? { image: `${BASE}${cs.screenshotUrl}` } : { image: `${BASE}/og-default.png` }),
+  creator: { '@id': `${BASE}/#organization` },
+  about: {
+    '@type': 'Organization',
+    name: cs.client,
+    ...(cs.liveUrl ? { url: cs.liveUrl } : {}),
+  },
+});
 
 // Returns null when there are no FAQs so callers can .filter(Boolean).
 export const faqSchema = (faqs) =>
@@ -169,28 +258,86 @@ export const faqSchema = (faqs) =>
       }
     : null;
 
-// Article schema for blog posts.
-export const articleSchema = (article) => ({
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: article.title,
-  description: article.metaDesc || article.excerpt,
-  image: article.image || `${BASE}/og-default.png`,
-  datePublished: article.date,
-  dateModified: article.date,
-  url: `${BASE}/blog/${article.slug}`,
-  mainEntityOfPage: { '@type': 'WebPage', '@id': `${BASE}/blog/${article.slug}` },
-  author: {
-    '@type': 'Person',
-    '@id': `${BASE}/mohammed-rahil-azeez#person`,
-    name: 'Mohammed Rahil Azeez',
-    url: `${BASE}/mohammed-rahil-azeez`,
-  },
-  publisher: {
-    '@type': 'Organization',
-    '@id': `${BASE}/#organization`,
-    name: ORG.name,
-    url: BASE,
-    logo: { '@type': 'ImageObject', url: ORG.logo },
-  },
-});
+// Article schema for blog posts, guides, comparisons & playbooks.
+export const articleSchema = (article, { basePath = '/blog' } = {}) => {
+  const pathUrl = article.route || `${basePath}/${article.slug}`;
+  const absUrl = pathUrl.startsWith('http') ? pathUrl : `${BASE}${pathUrl}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: article.h1 || article.title,
+    description: article.metaDesc || article.description || article.excerpt || article.heroSub,
+    image: article.image || `${BASE}/og-default.png`,
+    datePublished: article.date || article.lastmod || '2026-12-20',
+    dateModified: article.lastmod || article.date || '2026-12-20',
+    url: absUrl,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': absUrl },
+    author: {
+      '@type': 'Person',
+      '@id': `${BASE}/mohammed-rahil-azeez#person`,
+      name: 'Mohammed Rahil Azeez',
+      url: `${BASE}/mohammed-rahil-azeez`,
+    },
+    publisher: {
+      '@type': 'Organization',
+      '@id': `${BASE}/#organization`,
+      name: ORG.name,
+      url: BASE,
+      logo: { '@type': 'ImageObject', url: ORG.logo },
+    },
+  };
+};
+
+export const webApplicationSchema = (tool) => {
+  const pathUrl = tool.route || `/tools/${tool.slug}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: tool.h1 || tool.title,
+    description: tool.metaDesc || tool.description || tool.heroSub,
+    url: pathUrl.startsWith('http') ? pathUrl : `${BASE}${pathUrl}`,
+    applicationCategory: tool.applicationCategory || 'BusinessApplication',
+    operatingSystem: 'All',
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD',
+    },
+    provider: { '@id': `${BASE}/#organization` },
+  };
+};
+
+export const definedTermSchema = (term) => {
+  const pathUrl = term.route || `/glossary/${term.slug}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTerm',
+    name: term.term || term.h1 || term.title,
+    description: term.metaDesc || term.definition || term.description || term.heroSub,
+    url: pathUrl.startsWith('http') ? pathUrl : `${BASE}${pathUrl}`,
+    inDefinedTermSet: `${BASE}/glossary`,
+  };
+};
+
+export const locationServiceSchema = (loc) => {
+  const pathUrl = loc.route || `/locations/${loc.slug}`;
+  const absUrl = pathUrl.startsWith('http') ? pathUrl : `${BASE}${pathUrl}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ProfessionalService',
+    '@id': `${absUrl}#locationservice`,
+    name: `${ORG.name} — ${loc.locationName || loc.h1 || loc.title}`,
+    description: loc.metaDesc || loc.description || loc.heroSub,
+    url: absUrl,
+    logo: ORG.logo,
+    image: ORG.logo,
+    address: { '@type': 'PostalAddress', ...ORG.address },
+    areaServed: loc.areaServed
+      ? { '@type': loc.areaServedType || 'Place', name: loc.areaServed }
+      : { '@type': 'Place', name: loc.locationName || loc.h1 },
+    parentOrganization: { '@id': `${BASE}/#organization` },
+    sameAs: ORG.sameAs,
+    ...(ORG.email ? { email: ORG.email } : {}),
+    ...(ORG.phone ? { telephone: ORG.phone } : {}),
+  };
+};

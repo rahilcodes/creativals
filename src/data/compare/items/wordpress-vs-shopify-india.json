@@ -1,0 +1,160 @@
+{
+  "slug": "wordpress-vs-shopify-india",
+  "category": "E-Commerce & CMS",
+  "metaTitle": "WordPress vs Shopify India 2026: Full TCO & SEO | Creativals",
+  "metaDesc": "Compare WordPress WooCommerce vs Shopify in India across Razorpay fees, INR hosting costs, Core Web Vitals, GST billing, and SEO scalability.",
+  "primaryKeyword": "wordpress vs shopify india",
+  "keywords": "wordpress vs shopify india, woocommerce vs shopify cost india, indian ecommerce platform comparison",
+  "eyebrow": "India E-Commerce Stack Comparison",
+  "h1": "WordPress (WooCommerce) vs Shopify in India",
+  "h1Accent": "cost, speed, and checkout truth.",
+  "heroSub": "An engineering and unit-economics breakdown for Indian D2C brands weighing open-source WooCommerce against hosted Shopify across UPI checkout, COD verification, and organic search.",
+  "stats": [
+    {
+      "v": "2.0% + GST",
+      "l": "Shopify 3P Gateway Fee (Basic)"
+    },
+    {
+      "v": "₹0",
+      "l": "WooCommerce Plugin License"
+    },
+    {
+      "v": "< 1.8s",
+      "l": "Target Mobile LCP"
+    },
+    {
+      "v": "24 Months",
+      "l": "TCO Horizon"
+    }
+  ],
+  "badges": [
+    "INR Economics",
+    "Razorpay & Cashfree",
+    "Core Web Vitals"
+  ],
+  "defaultGoal": "Website & E-Commerce Development",
+  "table": {
+    "title": "WordPress WooCommerce vs Shopify: Indian D2C Matrix",
+    "subtitle": "Evaluated for stores doing ₹5L to ₹1Cr+ monthly GMV in India.",
+    "columns": [
+      "Dimension",
+      "WordPress + WooCommerce",
+      "Shopify (Basic / Grow)"
+    ],
+    "rows": [
+      [
+        "Monthly Base Cost",
+        "₹2,500–₹8,000 managed VPS hosting + CDN",
+        "₹1,994–₹7,447/mo platform subscription + apps"
+      ],
+      [
+        "Payment Gateway Fee",
+        "0% extra platform surcharge on Razorpay/PayU/Cashfree",
+        "0.6%–2.0% Shopify surcharge on third-party Indian gateways"
+      ],
+      [
+        "COD & RTO Controls",
+        "Requires custom plugins or Shiprocket/GoKwik webhooks",
+        "Native ecosystem apps (GoKwik, Razorpay Magic, Shiprocket)"
+      ],
+      [
+        "SEO & URL Control",
+        "Total URL, canonical, schema, and robots.txt control",
+        "Fixed /products/ and /collections/ URL prefixes"
+      ],
+      [
+        "Security & Patching",
+        "Team must manage PHP, plugin updates, and WAF rules",
+        "PCI-DSS Level 1 and server uptime managed by Shopify"
+      ],
+      [
+        "Best Revenue Fit",
+        "Content-heavy catalogs, B2B wholesale, custom pricing",
+        "Fast-scaling D2C apparel, beauty, food, and lifestyle SKUs"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "inr-unit-economics",
+      "eyebrow": "Payment & App Math",
+      "heading": "Why Indian Payment Gateway Fees Decide the 24-Month Winner",
+      "paragraphs": [
+        "Shopify Basic looks inexpensive on paper when billed annually in INR, yet Shopify Payments is unavailable in India. Every prepaid UPI, netbanking, or card order routed through Razorpay, Cashfree, or PayU triggers Shopify’s third-party transaction surcharge on top of your payment processor MDR. At ₹25 lakh monthly online volume, a 2% extra platform fee quietly drains ₹50,000 every month unless you upgrade to higher Shopify tiers or negotiate custom fee structures.",
+        "WooCommerce levies zero platform tax on Indian payment gateways. However, cheap shared hosting destroys that margin through slow database queries during Meta ad spikes and checkout timeouts. When WooCommerce runs on an isolated NVMe VPS with Redis object caching and Cloudflare edge rules, infrastructure costs stabilize around ₹4,500 per month while keeping full ownership of customer records and checkout logic."
+      ],
+      "bullets": [
+        "Audit prepaid versus Cash-on-Delivery ratio before choosing: high-COD brands benefit heavily from Shopify’s one-click GoKwik and Shopflo integrations.",
+        "Include annual renewals for WooCommerce table-rate shipping, GST invoice generation, and WP Rocket or NitroPack licenses in your true TCO sheet.",
+        "Test checkout latency on 4G mobile networks in Tier-2 cities where bloated cart scripts add 3+ seconds of abandonment delay."
+      ]
+    },
+    {
+      "id": "seo-and-editorial-depth",
+      "eyebrow": "Organic Search Architecture",
+      "heading": "Content Velocity, Faceted Filters & Schema Flexibility",
+      "paragraphs": [
+        "Brands winning high-volume informational and commercial keywords in India often rely on editorial buying guides, comparison hubs, and clean category URLs. WordPress gives SEO engineers unrestricted access to .htaccess redirects, custom post types, dynamic JSON-LD product graphs, and clean subdirectory architectures without mandatory /collections/ or /pages/ prefixes.",
+        "Shopify handles baseline e-commerce SEO cleanly out of the box—fast CDN delivery, automatic SSL, and structured product feeds—but creates duplicate URL traps through collection-scoped product links (/collections/shirt/products/blue-oxford) and rigid tag pages that consume crawl budget if left uncanonicalized."
+      ]
+    }
+  ],
+  "checklistTitle": "Platform Selection Rules for Indian Founders",
+  "steps": [
+    {
+      "title": "Pick Shopify for Rapid D2C Ad Scaling",
+      "desc": "Choose Shopify when Meta and Google Shopping drive over 65% of sales, you need plug-and-play Shiprocket/GoKwik RTO protection, and you have zero internal DevOps support."
+    },
+    {
+      "title": "Pick WooCommerce for Margin & Editorial SEO",
+      "desc": "Choose managed WooCommerce when content marketing drives organic customer acquisition, you sell complex configurable SKUs, or third-party gateway fees hurt thin gross margins."
+    },
+    {
+      "title": "Enforce Strict App & Plugin Caps",
+      "desc": "Cap Shopify third-party scripts to 8 vetted apps and cap WordPress plugins below 18 lightweight modules to keep mobile INP under 200ms."
+    },
+    {
+      "title": "Configure GST & Hreflang Early",
+      "desc": "Verify HSN code tax slabs, automated GST PDF invoicing, and multi-currency behavior before launching paid traffic campaigns."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which platform ranks faster on Google India: Shopify or WordPress?",
+      "a": "Neither platform holds an inherent ranking boost. WordPress offers deeper URL and technical schema control for content-led SEO, while Shopify delivers faster out-of-the-box global CDN speed without server tuning."
+    },
+    {
+      "q": "Can we migrate from WooCommerce to Shopify without losing SEO rankings?",
+      "a": "Yes, provided every old product, category, and blog URL is mapped 1-to-1 with permanent 301 redirects to Shopify’s /products/ and /collections/ paths and internal links are updated prior to DNS cutover."
+    },
+    {
+      "q": "How does Cash on Delivery verification differ between the two?",
+      "a": "Shopify integrates natively with Indian checkout enhancers like GoKwik and Razorpay Magic Checkout for OTP verification and RTO risk scoring. WooCommerce achieves similar workflows via WhatsApp Cloud API webhooks and custom plugin hooks."
+    },
+    {
+      "q": "What happens if our Indian store expands to US and UAE buyers?",
+      "a": "Shopify Markets simplifies multi-currency duties and international checkout. WordPress achieves clean regional storefronts using WPML or multisite subdirectories paired with explicit hreflang tags."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/shopify-development",
+      "tag": "E-Commerce",
+      "label": "Shopify Store Engineering",
+      "note": "High-converting D2C builds with clean Liquid and checkout CRO."
+    },
+    {
+      "to": "/services/woocommerce-development",
+      "tag": "WordPress",
+      "label": "WooCommerce Architecture",
+      "note": "Margin-friendly Indian and global stores on fast VPS stacks."
+    },
+    {
+      "to": "/services/search-engine-optimization",
+      "tag": "SEO",
+      "label": "E-Commerce SEO Growth",
+      "note": "Category taxonomy, schema, and commercial search scaling."
+    }
+  ],
+  "route": "/compare/wordpress-vs-shopify-india"
+}

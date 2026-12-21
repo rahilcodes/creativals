@@ -24,7 +24,7 @@ export const article7 = {
         <tbody>
           <tr><td><strong>Starter Growth System (from ₹25,000/mo)</strong></td><td>Foundational local SEO or focused single-channel ad management, conversion landing fixes, and WhatsApp lead tracking setup.</td><td>Clinics, local service firms, and growing SMEs validating lead cost.</td></tr>
           <tr><td><strong>Full Growth Engine (from ₹55,000/mo)</strong></td><td>Multi-channel SEO + Google/Meta campaigns, custom landing pages, creative iteration, CRM pipeline routing, and automated follow-up.</td><td>Established real estate, education, hospitality, and B2B teams scaling monthly volume.</td></tr>
-          <tr><td><strong>Custom Full Stack &amp; Web</strong></td><td>Custom websites, 300+ WP-experience WordPress/Shopify builds, web portals, AI chatbots, and enterprise performance retainers.</td><td>D2C brands, institutions, and multi-market companies.</td></tr>
+          <tr><td><strong>Custom Full Stack &amp; Web</strong></td><td>Custom websites, verified Gutenberg WordPress &amp; Shopify builds, web portals, AI chatbots, and enterprise performance retainers.</td><td>D2C brands, institutions, and multi-market companies.</td></tr>
         </tbody>
       </table>
       <p><strong>Ready to map exact deliverables to your stage?</strong> Compare live inclusions on our <a href="/pricing">transparent pricing page</a> or <a href="/contact#plan=Growth%20Engine">request a free written growth audit scope</a> tailored to your industry.</p>`,
@@ -72,14 +72,14 @@ export const article8 = {
   slug: 'wordpress-vs-custom-website-development-hyderabad',
   title: 'WordPress vs Custom Web Development in Hyderabad: What Scales Best?',
   metaTitle: 'WordPress vs Custom Web Dev Hyderabad | Creativals',
-  metaDesc: 'Compare custom React/Next.js builds vs Gutenberg WordPress across Core Web Vitals, security, SEO, and cost based on 300+ WordPress sites delivered.',
+  metaDesc: 'Compare custom React/Next.js builds vs Gutenberg WordPress across Core Web Vitals, security, SEO, and cost across 43+ verified builds and 192+ brands.',
   keywords: 'website development company in hyderabad, wordpress development company in hyderabad, custom web development hyderabad, react vs wordpress seo speed',
   category: 'Web Engineering',
   readTime: '8 min read',
   date: '2026-12-01',
   dateDisplay: 'December 2026',
   featured: false,
-  excerpt: 'Lessons from building 300+ WordPress client sites alongside custom React, Next.js, and Shopify applications — when to pick clean Gutenberg WordPress vs bespoke code.',
+  excerpt: 'Lessons from 43+ live verified builds and 192+ brand engagements across WordPress, React, Next.js, and Shopify — when to pick clean Gutenberg WordPress vs bespoke code.',
   sections: [
     {
       id: 'why-stack-choice-impacts-seo',
@@ -88,9 +88,9 @@ export const article8 = {
       <p>Bloated multipurpose themes bundle megabytes of unused CSS/JavaScript and stack dozens of third-party plugins just to render a basic contact form. On mobile, that turns simple service pages into 4-second render stalls, inflating both Paid Ads cost-per-lead and bounce rates.</p>`,
     },
     {
-      id: 'clean-wordpress-300-builds',
-      heading: 'When Custom Gutenberg WordPress Wins (Insights From 300+ Client Builds)',
-      body: `<p>Having engineered more than 300 WordPress client websites across healthcare, education, real estate, and corporate sectors, our <a href="/services/wordpress-development">WordPress development team in Hyderabad</a> relies on lean custom PHP templates and native Gutenberg blocks rather than heavy visual page builders.</p>
+      id: 'clean-wordpress-verified-builds',
+      heading: 'When Custom Gutenberg WordPress Wins (Insights From 43+ Verified Builds)',
+      body: `<p>Across 192+ brand engagements and 43+ live verified client websites spanning healthcare, education, real estate, and corporate sectors, our <a href="/services/wordpress-development">WordPress development team in Hyderabad</a> relies on lean custom PHP templates and native Gutenberg blocks rather than heavy visual page builders.</p>
       <ul>
         <li><strong>Content velocity:</strong> Marketing teams can publish case studies, city landing pages, and blog articles cleanly without waiting on a developer sprint.</li>
         <li><strong>Technical SEO hygiene:</strong> Clean permalink taxonomy, automated sitemaps, strict canonical tags, and fast WebP assets keep crawl budgets focused.</li>
@@ -152,7 +152,7 @@ export const article9 = {
     {
       id: 'hidden-leak-slow-followup',
       heading: 'The #1 Revenue Leak Most Marketing Budgets Ignore: Lead Response Time',
-      body: `<p>Across 160+ client audits, most businesses do not lose money purely because ads failed — they lose money between a visitor clicking Submit and a sales rep actually replying. When an enquiry sits unread in a shared spreadsheet for four hours, buyer intent drops sharply.</p>
+      body: `<p>Across 192+ brand engagements and audits, most businesses do not lose money purely because ads failed — they lose money between a visitor clicking Submit and a sales rep actually replying. When an enquiry sits unread in a shared spreadsheet for four hours, buyer intent drops sharply.</p>
       <p>Instead of hiring extra coordinator headcount solely for manual copy-pasting, practical <a href="/services/workflow-automations">workflow automation systems</a> capture, enrich, route, and follow up within seconds — 24 hours a day.</p>`,
     },
     {

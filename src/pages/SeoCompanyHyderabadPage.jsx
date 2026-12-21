@@ -5,7 +5,14 @@ import { localAgencySchema, faqSchema } from '../config/schema';
 import { Reveal, SecNum, WA_INDIA, CALENDLY_URL, waLink, mono } from '../components/ui/primitives';
 import QuickAuditBox from '../components/ui/QuickAuditBox';
 import HyderabadHqBand from '../components/hyderabad/HyderabadHqBand';
+import { FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
 import { ORG } from '../config/organization';
+
+const SEO_HYD_CASES = [
+  { slug: 'cmr-group-institutions', casePath: '/case-studies/cmr-group-institutions', client: 'CMR Group of Institutions', domain: 'cmrgroup.edu.in', country: 'India', industry: 'Education & Campuses', summary: 'Multi-campus institutional web ecosystem engineered for structured admissions visibility.', desktopImg: '/work/cmr-group-desktop.webp', mobileImg: '/work/cmr-group-mobile.webp', creditVerified: true },
+  { slug: 'saadhya-global-school', casePath: '/clients/saadhya-global-school', client: 'Saadhya Global School', domain: 'saadhyaglobalschool.com', country: 'India', industry: 'CBSE K-12', summary: 'Miyapur CBSE school web architecture paired with local Map Pack and parent admissions search.', desktopImg: '/work/saadhya-global-school-desktop.webp', mobileImg: '/work/saadhya-global-school-mobile.webp', creditVerified: false },
+  { slug: 'nexdesk', casePath: '/clients/nexdesk', client: 'NexDesk Coworking', domain: 'nexdesk.in', country: 'India', industry: 'Coworking · Kondapur', summary: 'Kondapur & Gachibowli local search storefront with verified Creativals footer credit.', desktopImg: '/work/nexdesk-desktop.webp', mobileImg: '/work/nexdesk-mobile.webp', creditVerified: true },
+];
 
 const SEO_PILLARS = [
   {
@@ -118,10 +125,10 @@ const SeoCompanyHyderabadPage = () => {
   return (
     <div>
       {/* ── HERO — indigo ─────────────────────────────────────────── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal immediate>
-            <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '8px 16px', marginBottom: 30 })}>
+            <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '8px 16px', marginBottom: 30 })}>
               <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />
               Kondapur HQ · Technical &amp; Local SEO · Telangana
             </div>
@@ -163,7 +170,7 @@ const SeoCompanyHyderabadPage = () => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 20, maxWidth: 920 }}>
               Search architecture built for<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>Google &amp; AI answers.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Google &amp; AI answers.</span>
             </h2>
           </Reveal>
           <Reveal delay={100}>
@@ -204,7 +211,7 @@ const SeoCompanyHyderabadPage = () => {
       </section>
 
       {/* ── 02 · CORRIDOR TARGETING & 6-MONTH HORIZON — ink ──────── */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="02" label="Telangana Coverage & Cadence" dark /></Reveal>
           <Reveal delay={60}>
@@ -237,6 +244,13 @@ const SeoCompanyHyderabadPage = () => {
             ))}
           </div>
 
+          <div style={{ marginTop: 42 }}>
+            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: '#FFD84D', textTransform: 'uppercase', marginBottom: 16 })}>
+              VERIFIED HYDERABAD WEBSITES BACKED BY CLEAN SEO ARCHITECTURE
+            </div>
+            <FeaturedProjectGrid items={SEO_HYD_CASES} dark columns={3} />
+          </div>
+
           <Reveal>
             <div style={{ marginTop: 40, display: 'flex', gap: 14, flexWrap: 'wrap' }}>
               <Link to="/digital-marketing-agency-hyderabad" className="cx-btn cx-btn-yellow">
@@ -265,7 +279,7 @@ const SeoCompanyHyderabadPage = () => {
               <Reveal delay={60}>
                 <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
                   Hyderabad SEO<br />
-                  <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>questions answered.</span>
+                  <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>questions answered.</span>
                 </h2>
               </Reveal>
               <Reveal delay={120}>
@@ -299,7 +313,7 @@ const SeoCompanyHyderabadPage = () => {
         </div>
       </section>
       {/* ── 05 · TECHNICAL & LOCAL SEO AUDIT — indigo ──────────── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="05" label="Technical SEO Audit" dark /></Reveal>
           <div className="cx-grid2" style={{ gap: 40, alignItems: 'start' }}>

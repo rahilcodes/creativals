@@ -1,0 +1,185 @@
+{
+  "slug": "perth",
+  "route": "/locations/perth",
+  "locationName": "Perth",
+  "regionType": "global-metro",
+  "category": "Global Commercial Metro",
+  "areaServed": "Perth, WA, Australia",
+  "areaServedType": "City",
+  "tags": [
+    "metro",
+    "global",
+    "australia",
+    "perth",
+    "wa",
+    "awst",
+    "aud"
+  ],
+  "metaTitle": "Perth WA Web Design, Suburb SEO & Trade CRO | Creativals",
+  "metaDesc": "Custom WordPress, React & Shopify websites and Perth suburb local SEO — proven live by Shield Lock & Key (shieldlockandkey.com.au) in Perth WA.",
+  "primaryKeyword": "perth wa suburb local seo and trade web design",
+  "eyebrow": "Perth & Western Australia · Only 2.5h Ahead of HQ · Live WA Proof",
+  "h1": "Proven Local Web & Suburb SEO",
+  "h1Accent": "for Perth & WA Brands",
+  "heroSub": "With Perth running just 2.5 hours ahead of our Hyderabad HQ and anchored by our verified live WA client Shield Lock & Key (shieldlockandkey.com.au), Creativals gives Perth trades, clinics, property teams, and retailers near-real-time digital delivery.",
+  "stats": [
+    {
+      "v": "2.5h",
+      "l": "IST–AWST Gap"
+    },
+    {
+      "v": "Live WA",
+      "l": "Shield Lock & Key"
+    },
+    {
+      "v": "AUD $",
+      "l": "Suburb SEO Ready"
+    }
+  ],
+  "badges": [
+    "Verified Perth .com.au Build",
+    "Suburb Service-Area SEO",
+    "Call-First Trade UX",
+    "2.5h Full-Day Sync"
+  ],
+  "primaryCtaLabel": "Request Perth Scope →",
+  "defaultGoal": "Website & E-Commerce Development",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Hub Geography",
+      "heading": "Growth Corridors Powering Perth",
+      "paragraphs": [
+        "Evaluating regional search intent in Perth starts with Perth CBD & West Perth corporate/advisory district, Subiaco-Claremont clinics and boutique retail, Joondalup-Wangara northern corridor trades & services, and Fremantle-Rockingham southern hospitality & coastal businesses.",
+        "Fast mobile interactions and structured service pages let Perth brands capture demand without surrendering margin to aggregators."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "System Fit",
+      "heading": "Tailored Digital Systems Across Perth",
+      "paragraphs": [
+        "Our Perth vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "Perth Emergency Trades, Automotive & Home Services: Proven directly via Shield Lock & Key (shieldlockandkey.com.au) — engineered on staging and launched cleanly on .com.au with Perth suburb service-area pages and 24/7 sticky click-to-call UX.",
+        "Subiaco, Joondalup & Fremantle Dental & Medical Clinics: AHPRA-aware treatment pages, practitioner bios, and Google Business Profile optimization across metro Perth corridors.",
+        "West Perth B2B Consultancies & Engineering Firms: Credible Next.js and WordPress corporate flagships built for WA enterprise and professional services.",
+        "WA Hospitality, Swan Valley Retreats & Shopify D2C: Direct booking hospitality UX and fast AUD e-commerce storefronts tailored for Western Australian shipping realities."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Query & Speed",
+      "heading": "Search Phrasing & Network Latency Realities",
+      "paragraphs": [
+        "Perth buyers across northern and southern suburbs search with strong suburb-level intent (\"emergency locksmith Joondalup\", \"dentist Subiaco\") and convert fastest via prominent click-to-call and mobile trust signals.",
+        "Perth's isolated geography makes fast edge caching, clean .com.au domain configuration, and suburb-specific schema decisive for local pack rankings.",
+        "Prioritizing Verified Perth .com.au Build, Suburb Service-Area SEO, Call-First Trade UX, 2.5h Full-Day Sync alongside clean Perth, WA, Australia structured data helps organizations around Perth CBD & West Perth corporate/advisory district convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Pod & Pricing",
+      "heading": "Pod Collaboration & Financial Transparency",
+      "paragraphs": [
+        "Because AWST (+08:00) sits only 2.5 hours ahead of IST (+05:30), Perth founders get 6+ hours of daily real-time overlap with our Kondapur HQ — billed cleanly in AUD ($). Full transparency for Perth partners: all strategy, code, and creative runs out of our Kondapur office.",
+        "Directly backed by our live Western Australian production case study Shield Lock & Key (shieldlockandkey.com.au) in Perth. Across 192+ archived client engagements and 43 audited live profiles, our pod prioritizes verified shipping code over unbacked claims."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Perth Digital Readiness Breakdown",
+    "subtitle": "Aligning platform stack, search intent, and follow-up speed for Perth.",
+    "columns": [
+      "Component",
+      "Primary Challenge",
+      "Target Standard"
+    ],
+    "rows": [
+      [
+        "Perth Emergency Trades, Automotive & Home Services",
+        "Perth CBD & West Perth corporate/advisory district buyers",
+        "Verified Perth .com.au Build with GA4 tracking"
+      ],
+      [
+        "Subiaco, Joondalup & Fremantle Dental & Medical Clinics",
+        "Subiaco-Claremont clinics and boutique retail demand",
+        "Suburb Service-Area SEO + schema clarity"
+      ],
+      [
+        "West Perth B2B Consultancies & Engineering Firms",
+        "Regional Perth intent",
+        "Call-First Trade UX eliminating aggregator fees"
+      ],
+      [
+        "WA Hospitality, Swan Valley Retreats & Shopify D2C",
+        "Growth-stage Perth teams",
+        "2.5h Full-Day Sync with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Execution Cadence Across Perth",
+  "steps": [
+    {
+      "title": "Site & Funnel Audit · Perth",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Perth CBD & West Perth corporate/advisory district while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Clean Code Launch · Perth Emergency Trades, Automotive & Home Services",
+      "desc": "Ship sub-1.5s mobile pages and Verified Perth .com.au Build tailored to Perth device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Intent Expansion · Subiaco, Joondalup & Fremantle Dental & Medical Clinics",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Perth phrasing."
+    },
+    {
+      "title": "WhatsApp & CRM · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Perth sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Creativals maintain a physical office inside Perth?",
+      "a": "Full transparency for Perth partners: all strategy, code, and creative runs out of our Kondapur office. Because AWST (+08:00) sits only 2.5 hours ahead of IST (+05:30), Perth founders get 6+ hours of daily real-time overlap with our Kondapur HQ — billed cleanly in AUD ($)."
+    },
+    {
+      "q": "What industries in Perth fit Creativals' verified capabilities best?",
+      "a": "In Perth, our strongest verified vertical alignment covers Perth Emergency Trades, Automotive & Home Services, Subiaco, Joondalup & Fremantle Dental & Medical Clinics, West Perth B2B Consultancies & Engineering Firms, and WA Hospitality, Swan Valley Retreats & Shopify D2C. Every sector recommendation relies on live client systems rather than speculative vertical claims."
+    },
+    {
+      "q": "How do language preferences and local search habits shape Perth SEO?",
+      "a": "Perth buyers across northern and southern suburbs search with strong suburb-level intent (\"emergency locksmith Joondalup\", \"dentist Subiaco\") and convert fastest via prominent click-to-call and mobile trust signals. Perth's isolated geography makes fast edge caching, clean .com.au domain configuration, and suburb-specific schema decisive for local pack rankings."
+    },
+    {
+      "q": "How quickly can a Perth business launch a new website or growth retainer?",
+      "a": "Discovery and technical auditing begin within 48 hours of scoping. Most Perth retainers operate monthly without lock-in contracts, while custom React, WordPress, or Shopify builds ship against clear milestone dates."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/case-studies/shield-lock-and-key",
+      "label": "Shield Lock & Key Case Study",
+      "tag": "Live Perth Proof",
+      "note": "Inspect our live WA .com.au build"
+    },
+    {
+      "to": "/au",
+      "label": "Australia Market Hub (/au)",
+      "tag": "Country Hub",
+      "note": "Full Australian service & AUD scoping"
+    },
+    {
+      "to": "/locations/sydney",
+      "label": "Sydney Metro Hub",
+      "tag": "AU Peer",
+      "note": "East Coast SaaS, clinics & Shopify"
+    },
+    {
+      "to": "/services/local-maps-gbp",
+      "label": "Suburb & Map Pack SEO",
+      "tag": "Service",
+      "note": "Structured non-doorway suburb architecture"
+    }
+  ]
+}

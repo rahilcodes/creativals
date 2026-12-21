@@ -1,0 +1,202 @@
+{
+  "slug": "google-ads-for-coworking",
+  "route": "/solutions/google-ads-for-coworking",
+  "service": "google-ads",
+  "vertical": "coworking",
+  "category": "Coworking Spaces",
+  "tags": [
+    "Google Ads PPC",
+    "Coworking Spaces"
+  ],
+  "metaTitle": "Google Ads for Coworking & Managed Offices | Creativals",
+  "metaDesc": "High-intent Google Search ads for coworking spaces, private cabins, and managed offices—beating aggregator brokers on tour cost.",
+  "primaryKeyword": "google ads for coworking spaces",
+  "eyebrow": "Commercial Workspace PPC",
+  "title": "Google Ads for Coworking Spaces",
+  "h1": "Google Ads for Coworking Spaces",
+  "h1Accent": "filling private cabins directly.",
+  "heroSub": "Outbid workspace aggregator marketplaces on exact-intent commercial searches—capturing 5-to-50-seat teams, remote founders, and corporate project offices directly on your tour calendar.",
+  "stats": [
+    {
+      "v": "Seat-Tier",
+      "l": "Cabin vs Day-Pass Split"
+    },
+    {
+      "v": "Radius",
+      "l": "Commercial Hub Bidding"
+    },
+    {
+      "v": "Direct",
+      "l": "Zero Broker Commission"
+    }
+  ],
+  "badges": [
+    "Managed Office PPC",
+    "Negative Broker Lists",
+    "Tour CAPI Sync"
+  ],
+  "defaultGoal": "Digital Marketing & Paid Ads",
+  "proofSlugs": [
+    "nexdesk",
+    "landlord-shares"
+  ],
+  "compliance": {
+    "framework": "Google Ads Commercial Claims & Pricing Clarity",
+    "title": "Accurate Seat Pricing & Trademark-Safe Competitor Bidding",
+    "summary": "Commercial workspace campaigns risk low Quality Scores or trademark takedowns when bidding sloppily on rival coworking brands or hiding mandatory setup/deposit terms. We keep ad copy compliant and transparent.",
+    "rules": [
+      "Dynamic brand-exclusion rules preventing accidental trademark usage inside ad headlines.",
+      "Clear alignment between advertised starting seat rates and actual on-page cabin tiers.",
+      "Accurate disclosure of minimum seat counts for managed enterprise suite offers.",
+      "GCLID offline conversion tracking respecting corporate inquiry privacy."
+    ]
+  },
+  "sections": [
+    {
+      "id": "separating-high-ltv-cabins",
+      "eyebrow": "Unit Economics Control",
+      "heading": "Protecting ad budgets from low-ticket day-pass and job-seeker clicks",
+      "paragraphs": [
+        "A single 12-month lease for a 15-seat private cabin generates far more annual revenue than two hundred single-day hot-desk inquiries. Yet unsegmented coworking Google Ads campaigns burn budgets disproportionately on broad \"office space\", \"study room\", \"free wifi cafe\", and \"work from home jobs\" searches.",
+        "We isolate separate campaigns with tailored bids for Private Team Cabins & Managed Offices, Hourly Conference Rooms, and Virtual Office / GST registrations—ensuring high-LTV multi-seat teams always receive priority impression share."
+      ],
+      "bullets": [
+        "Strict campaign isolation separating multi-seat cabin leases from single day-pass queries.",
+        "Curated negative keyword sets blocking library/study hall, job seeker, and residential flat searches.",
+        "Commercial-hub radius bidding targeting founders and office managers within surrounding business parks."
+      ]
+    },
+    {
+      "id": "message-matched-tour-pages",
+      "eyebrow": "Post-Click Conversion",
+      "heading": "Sending paid clicks straight into cabin calculators and instant tour slots",
+      "paragraphs": [
+        "When an operations lead searches \"10 seater office space in Kondapur\", landing on a generic homepage forces them to hunt for team capacity options. We route Search clicks to focused landing pages highlighting cabin floorplans, backup power, meeting credits, and a two-step tour scheduler or instant WhatsApp desk.",
+        "Call extensions run during staffed center hours so callers schedule same-day walkthroughs seamlessly."
+      ],
+      "bullets": [
+        "Team-size selectors (1–5, 6–15, 16–50+ seats) qualifying buyer scale before sales callbacks.",
+        "Walkthrough photo proofs showing real acoustic privacy and conference rooms.",
+        "Direct click-to-call and WhatsApp tour triggers capturing mobile commuters immediately."
+      ]
+    },
+    {
+      "id": "offline-tour-and-lease-sync",
+      "eyebrow": "ROAS Attribution",
+      "heading": "Optimizing smart bidding around confirmed walkthroughs and signed seats",
+      "paragraphs": [
+        "Connecting web form GCLIDs to HubSpot or Zoho lets operators feed actual walked-in tours and closed seat contracts back into Google Ads Offline Conversions—training bidding algorithms to favor multi-seat inquiries over single-day shoppers.",
+        "By auditing cost per walked-in team and seat contract value weekly, workspace operators scale commercial occupancy aggressively during quarterly lease turnovers without paying recurring broker finder fees."
+      ],
+      "bullets": [
+        "GCLID capture passed cleanly from landing page into center CRM pipeline.",
+        "Separate conversion weighting distinguishing day-pass inquiries from 10+ seat cabin tours.",
+        "Weekly search-term audits eliminating broker-comparison and irrelevant regional leaks.",
+        "Dayparting schedules boosting bids during Monday–Friday corporate leasing hours."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Coworking Google Ads Segmentation Matrix",
+    "subtitle": "Balancing CPC bids against expected contract length and seat LTV.",
+    "columns": [
+      "Campaign Track",
+      "Target Keyword Intent",
+      "Budget Priority",
+      "Qualification Step"
+    ],
+    "rows": [
+      [
+        "Private Cabins & Managed Suites",
+        "5–50 seat office / managed coworking",
+        "High (Top Impression Share)",
+        "Team size + move-in timeline"
+      ],
+      [
+        "Meeting & Boardrooms",
+        "Conference / training room hourly rent",
+        "Medium (Weekday Business Hours)",
+        "Date, guest count & AV need"
+      ],
+      [
+        "Virtual Office / GST",
+        "Business address for GST registration",
+        "Medium (Targeted Exact)",
+        "Entity type + city selection"
+      ],
+      [
+        "Hot Desks & Day Passes",
+        "Coworking day pass near me",
+        "Controlled / Off-Peak Boost",
+        "Instant pass or trial inquiry"
+      ]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Margin & Negative List Blueprint",
+      "desc": "Assign target CPA caps by seat tier and install negative lists filtering residential, library, and job queries."
+    },
+    {
+      "title": "Cabin & Floorplan Landing Pages",
+      "desc": "Launch fast tour pages featuring team-size qualification, amenity proof, and instant WhatsApp/calendar booking."
+    },
+    {
+      "title": "GCLID & CRM Tour Sync",
+      "desc": "Wire offline tour attendance and closed desk contracts back into Google Ads conversion reporting."
+    },
+    {
+      "title": "Weekly Bid & Hour Calibration",
+      "desc": "Reallocate daily spend toward weekday commercial hours and highest-converting cabin searches."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Google Ads beat coworking aggregators like Awfis/MyHQ/Coworkingers?",
+      "a": "Yes on local intent. When your ad highlights direct operator pricing with zero broker markup and routes to fast, transparent floorplan pages, founders frequently prefer booking tours directly with the operator."
+    },
+    {
+      "q": "Should we run Google Ads for single-day passes or save budget for private cabins?",
+      "a": "Allocate 70–80% of search budget to private cabins and managed suites where 6-to-12-month retention pays back CPC rapidly, keeping day passes on tight caps or organic Local SEO."
+    },
+    {
+      "q": "How do you handle inquiries from commercial real estate brokers clicking our ads?",
+      "a": "We add broker-related negative terms, exclude known aggregator placements, and add a direct \"Company vs Broker\" selector inside tour forms so center managers prioritize direct tenants."
+    },
+    {
+      "q": "What is the typical timeline to fill vacant cabins via Google Ads?",
+      "a": "Qualified tour bookings usually start within the first 7–14 days, while lease closings align with your local corporate notice periods (typically 2–6 weeks)."
+    },
+    {
+      "q": "Can we pause cabin ads when a specific floor reaches 95% occupancy?",
+      "a": "Yes. Because campaigns split cleanly by branch and inventory type, you can throttle cabin spend immediately and shift budget toward hourly conference rooms or upcoming expansions."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/google-ads-ppc",
+      "tag": "Core Service",
+      "label": "Google Ads & PPC Management"
+    },
+    {
+      "to": "/solutions/local-seo-for-coworking",
+      "tag": "Organic Pair",
+      "label": "Local SEO for Coworking Spaces"
+    },
+    {
+      "to": "/solutions/wordpress-for-coworking",
+      "tag": "Web Platform",
+      "label": "WordPress for Coworking"
+    },
+    {
+      "to": "/tools/ad-budget-roi-calculator",
+      "tag": "Free Calculator",
+      "label": "Ad Budget ROI Calculator"
+    },
+    {
+      "to": "/clients/nexdesk",
+      "tag": "Live Proof",
+      "label": "Nexdesk Coworking Profile"
+    }
+  ]
+}

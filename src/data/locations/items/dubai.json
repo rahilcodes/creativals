@@ -1,0 +1,185 @@
+{
+  "slug": "dubai",
+  "route": "/locations/dubai",
+  "locationName": "Dubai",
+  "regionType": "global-metro",
+  "category": "Global Commercial Metro",
+  "areaServed": "Dubai, United Arab Emirates",
+  "areaServedType": "City",
+  "tags": [
+    "metro",
+    "global",
+    "uae",
+    "dubai",
+    "arabic",
+    "whatsapp",
+    "geo"
+  ],
+  "metaTitle": "AI Search GEO & Performance Engineering Dubai | Creativals",
+  "metaDesc": "Bilingual RTL websites, AI search (GEO), WhatsApp Business API, and luxury hospitality/real estate CRO for DIFC, Downtown, Dubai Marina & Business Bay.",
+  "primaryKeyword": "ai search geo and performance engineering dubai",
+  "eyebrow": "Dubai Commercial Metro · GST (+04:00) Synergy · AED / USD Scoped",
+  "h1": "AI Search & Web Engineering",
+  "h1Accent": "for Dubai Brands",
+  "heroSub": "Just 1.5 hours behind Hyderabad HQ, Creativals builds bilingual Arabic-English RTL web platforms, AI search (GEO) citation systems, and WhatsApp Business API qualification flows for DIFC, Business Bay, Marina, and Palm Jumeirah leaders — complementing our strategic Dubai SEO page.",
+  "stats": [
+    {
+      "v": "1.5h",
+      "l": "IST–GST Sync"
+    },
+    {
+      "v": "RTL+EN",
+      "l": "Bilingual Web UX"
+    },
+    {
+      "v": "AED / $",
+      "l": "Flexible Billing"
+    }
+  ],
+  "badges": [
+    "Arabic/English RTL Sites",
+    "WhatsApp API Qualification",
+    "DIFC & Business Bay B2B",
+    "Aesthetic Clinic & RE UX"
+  ],
+  "primaryCtaLabel": "Request Dubai Scope →",
+  "defaultGoal": "AI, WhatsApp & CRM Automation",
+  "sections": [
+    {
+      "id": "corridors",
+      "eyebrow": "Corridor Intel",
+      "heading": "Active Commercial Corridors Within Dubai",
+      "paragraphs": [
+        "Growth-minded teams across Dubai serve buyers concentrated in DIFC financial and corporate advisory district, Downtown Dubai & Business Bay real estate/hospitality towers, Dubai Marina-JLT SaaS and aesthetic clinics, and Al Quoz/Jumeirah luxury D2C & interior showrooms.",
+        "Consolidating frontend code quality, regional Map Pack signals, and instant enquiry alerts prevents silent drop-offs across DIFC financial and corporate advisory district."
+      ]
+    },
+    {
+      "id": "verticals",
+      "eyebrow": "Vertical Systems",
+      "heading": "Proven Vertical Frameworks for Dubai",
+      "paragraphs": [
+        "Our Dubai vertical execution sticks strictly to capability areas validated by live Creativals deployments — never inflating claims into unsupported sectors."
+      ],
+      "bullets": [
+        "Off-Plan Developers, Brokerages & Turnkey Interiors: Dubai property CPCs are soaring. Sub-1.4s RTL-ready launch microsites, RERA/DLD clarity, and 24/7 WhatsApp Business API bots qualify investor budget and nationality before agents dial.",
+        "Jumeirah & Marina Dental, Aesthetic & Dermatology Clinics: Affluent medical tourists and residents compare doctor credentials, procedure galleries, and instant WhatsApp slot booking before choosing a clinic.",
+        "Boutique Hotels, Yacht/Travel & Fine Dining Venues: Direct booking hospitality UX and curated culinary showcase pages help Dubai hospitality brands capture higher-margin direct reservations.",
+        "DIFC B2B Consultancies, SaaS & Luxury Shopify D2C: Fast Next.js corporate flagships and Tabby/Tamara-ready Shopify storefronts elevate conversion across UAE mobile shoppers."
+      ]
+    },
+    {
+      "id": "vernacular-speed",
+      "eyebrow": "Discovery & Speed",
+      "heading": "Local Language Discovery & Page Speed",
+      "paragraphs": [
+        "Dubai's international buyer base searches predominantly in global English across DIFC, Marina, and expat verticals while Emirati and regional Arab audiences rely heavily on Arabic search and seamless Arabic/English WhatsApp concierge responses.",
+        "Serving both expat English and Arabic RTL journeys cleanly requires proper hreflang pairing, zero bloated WordPress page builders, and instant WhatsApp webhook sync.",
+        "Prioritizing Arabic/English RTL Sites, WhatsApp API Qualification, DIFC & Business Bay B2B, Aesthetic Clinic & RE UX alongside clean Dubai, United Arab Emirates structured data helps organizations around DIFC financial and corporate advisory district convert mobile visitors without sacrificing page speed or crawl clarity."
+      ]
+    },
+    {
+      "id": "delivery-pricing",
+      "eyebrow": "Commercial Terms",
+      "heading": "Transparent Delivery & Milestone Pricing",
+      "paragraphs": [
+        "Full GST (+04:00) daily overlap from our Kondapur, Hyderabad HQ via our GCC direct line (+91 799 700 1700 — zero fake UAE virtual landlines or synthetic Dubai office pins). Scoped transparently in AED or USD. Dubai engagements are staffed out of our single Telangana headquarters with direct senior engineer access.",
+        "Demonstrated through luxury hospitality builds (Glampinn Valley), residential interior estimators (Amego Home Studio), and Next.js PropTech architecture (NexHouz). Drawing from 18 flagship case studies and 43 verified client domains in our 192+ portfolio, Dubai teams receive production-tested patterns."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Dubai Performance & Funnel Matrix",
+    "subtitle": "Practical benchmarks guiding Dubai website, SEO, and CRM deployments.",
+    "columns": [
+      "Track",
+      "Commercial Goal",
+      "Core Guardrail"
+    ],
+    "rows": [
+      [
+        "Off-Plan Developers, Brokerages & Turnkey Interiors",
+        "DIFC financial and corporate advisory district buyers",
+        "Arabic/English RTL Sites with GA4 tracking"
+      ],
+      [
+        "Jumeirah & Marina Dental, Aesthetic & Dermatology Clinics",
+        "Downtown Dubai & Business Bay real estate/hospitality towers demand",
+        "WhatsApp API Qualification + schema clarity"
+      ],
+      [
+        "Boutique Hotels, Yacht/Travel & Fine Dining Venues",
+        "Regional Dubai intent",
+        "DIFC & Business Bay B2B eliminating aggregator fees"
+      ],
+      [
+        "DIFC B2B Consultancies, SaaS & Luxury Shopify D2C",
+        "Growth-stage Dubai teams",
+        "Aesthetic Clinic & RE UX with Day-1 IP control"
+      ]
+    ]
+  },
+  "checklistTitle": "Step-by-Step Deployment in Dubai",
+  "steps": [
+    {
+      "title": "Baseline Telemetry · Dubai",
+      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across DIFC financial and corporate advisory district while verifying clean GA4 and Search Console telemetry."
+    },
+    {
+      "title": "Frontend Rebuild · Off-Plan Developers, Brokerages & Turnkey Interiors",
+      "desc": "Ship sub-1.5s mobile pages and Arabic/English RTL Sites tailored to Dubai device and network conditions with full repo ownership."
+    },
+    {
+      "title": "Intent Capture · Jumeirah & Marina Dental, Aesthetic & Dermatology Clinics",
+      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Dubai phrasing."
+    },
+    {
+      "title": "Lead Qualification · CRM & Retention",
+      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Dubai sales desks respond within minutes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is there a Creativals branch address in Dubai?",
+      "a": "No — we deliberately avoid synthetic branch listings in Dubai. Dubai engagements are staffed out of our single Telangana headquarters with direct senior engineer access."
+    },
+    {
+      "q": "What live proof supports Creativals for Dubai organizations?",
+      "a": "Demonstrated through luxury hospitality builds (Glampinn Valley), residential interior estimators (Amego Home Studio), and Next.js PropTech architecture (NexHouz). Across Dubai, those patterns translate cleanly into Off-Plan Developers, Brokerages & Turnkey Interiors, Jumeirah & Marina Dental, Aesthetic & Dermatology Clinics, and Boutique Hotels, Yacht/Travel & Fine Dining Venues."
+    },
+    {
+      "q": "Why do mobile speed and technical hygiene matter specifically in Dubai?",
+      "a": "Serving both expat English and Arabic RTL journeys cleanly requires proper hreflang pairing, zero bloated WordPress page builders, and instant WhatsApp webhook sync. Combining compressed WebP media with clean semantic HTML keeps mobile abandonment low across DIFC financial and corporate advisory district."
+    },
+    {
+      "q": "What do Dubai website builds and monthly growth retainers cost?",
+      "a": "Full GST (+04:00) daily overlap from our Kondapur, Hyderabad HQ via our GCC direct line (+91 799 700 1700 — zero fake UAE virtual landlines or synthetic Dubai office pins). Scoped transparently in AED or USD. Fixed-milestone quotes are issued after a 30-minute scope review with zero hidden retainer markups."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/seo-agency-dubai",
+      "label": "Strategic Dubai SEO Agency",
+      "tag": "Flagship Hub",
+      "note": "Dedicated Dubai SEO & local visibility hub"
+    },
+    {
+      "to": "/ae",
+      "label": "UAE National Market Hub",
+      "tag": "Country Hub",
+      "note": "Full UAE & GCC delivery architecture"
+    },
+    {
+      "to": "/locations/abu-dhabi",
+      "label": "Abu Dhabi Metro Hub",
+      "tag": "UAE Peer",
+      "note": "ADGM corporate & Yas/Saadiyat hospitality"
+    },
+    {
+      "to": "/services/ai-seo-geo",
+      "label": "AI Search & GEO",
+      "tag": "Service",
+      "note": "Earn ChatGPT & Google AIO brand citations"
+    }
+  ]
+}

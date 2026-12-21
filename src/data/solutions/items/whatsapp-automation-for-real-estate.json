@@ -1,0 +1,199 @@
+{
+  "slug": "whatsapp-automation-for-real-estate",
+  "route": "/solutions/whatsapp-automation-for-real-estate",
+  "service": "whatsapp-automation",
+  "vertical": "real-estate",
+  "category": "Real Estate",
+  "tags": [
+    "WhatsApp API",
+    "Real Estate"
+  ],
+  "metaTitle": "WhatsApp Qualification for Real Estate | Creativals",
+  "metaDesc": "Pre-qualify property buyers by budget, BHK, and timeline on WhatsApp Business API—deliver brochures and book RERA site visits automatically.",
+  "primaryKeyword": "whatsapp automation for real estate",
+  "eyebrow": "Automated Buyer Qualification",
+  "title": "WhatsApp Automation for Real Estate",
+  "h1": "WhatsApp Automation for Real Estate",
+  "h1Accent": "pre-filtering budget before sales calls.",
+  "heroSub": "Stop sales executives from chasing cold ₹50L browsers on ₹2 Cr villa launches—automate instant brochure delivery, budget & corridor qualification, and weekend site-visit confirmations on official WhatsApp API.",
+  "stats": [
+    {
+      "v": "<15s",
+      "l": "Brochure & Pin Delivery"
+    },
+    {
+      "v": "Pre-Qual",
+      "l": "Budget & BHK Triage"
+    },
+    {
+      "v": "Weekend",
+      "l": "Tour Reminder Drops"
+    }
+  ],
+  "badges": [
+    "Official Meta WABA",
+    "n8n & Sell.Do Sync",
+    "NRI Timezone Concierge"
+  ],
+  "defaultGoal": "AI, WhatsApp & CRM Automation",
+  "proofSlugs": [
+    "nexhouz",
+    "bollineni-mycasa",
+    "one-nine-rezo"
+  ],
+  "compliance": {
+    "framework": "Meta WhatsApp Opt-In & TRAI / DPDP Consent Standards",
+    "title": "Zero-Spam Real Estate Messaging Without Number Bans",
+    "summary": "Real estate bulk blasting from unofficial SIM tools destroys brand reputation and triggers instant WhatsApp bans. Creativals runs verified Meta Business API workflows strictly with opt-in inquiry triggers.",
+    "rules": [
+      "Automated sequences trigger strictly after explicit user click, QR scan, or web form opt-in.",
+      "Instant opt-out (\"STOP\") handling updating CRM DND flags immediately.",
+      "RERA project registration IDs included cleanly inside digital brochure footers.",
+      "Centralized shared inbox retaining full buyer chat history under developer ownership rather than personal agent SIMs."
+    ]
+  },
+  "sections": [
+    {
+      "id": "budget-and-configuration-triage",
+      "eyebrow": "Lead Quality Firewall",
+      "heading": "Pre-qualifying configuration, budget, and purchase timeline in chat",
+      "paragraphs": [
+        "During active Meta and Google launches, real estate sales desks receive hundreds of inquiries every week. Without automated triage, senior relationship managers burn five hours daily calling prospects who assumed pricing was half the ticket size or wanted immediate ready-to-move possession on a 2028 launch.",
+        "Our official WhatsApp Business API bot greets every inbound ad click or web lead within seconds: delivering the project highlights card, confirming preferred BHK or villa layout, verifying realistic budget band and possession horizon, and routing hot qualified buyers straight to the top of your CRM queue."
+      ],
+      "bullets": [
+        "Interactive list replies capturing configuration (2/3/4 BHK, Villa, Commercial), budget tier, and timeline.",
+        "Instant delivery of curated floorplan PDFs, RERA summary, and showroom Google Maps pin.",
+        "Immediate priority alert to relationship managers when high-budget buyers request a callback."
+      ]
+    },
+    {
+      "id": "site-visit-show-up-automation",
+      "eyebrow": "Showroom Conversion",
+      "heading": "Automated weekend site-visit scheduling and reminder flows",
+      "paragraphs": [
+        "Even qualified buyers frequently drop Saturday site visits due to forgotten timings or unclear highway approach routes. Automated WhatsApp confirmation flows let buyers pick Saturday or Sunday slots directly in chat, receive an experience-center Google Maps link 24 hours and 2 hours before arrival, and notify reception if they need to reschedule.",
+        "For NRI investors in US or UAE timezones, conversational flows book video Zoom walkthroughs automatically around IST overlap windows."
+      ],
+      "bullets": [
+        "Two-tap weekend showroom slot confirmation syncing straight to sales coordinator calendars.",
+        "Automated 24h and 2h navigation reminders complete with landmark parking instructions.",
+        "Post-visit automated thank-you sharing unit availability and bank loan partner sheets."
+      ]
+    },
+    {
+      "id": "crm-and-dormant-nurture",
+      "eyebrow": "Pipeline Continuity",
+      "heading": "Syncing every chat into Sell.Do, Zoho, or Salesforce without leaks",
+      "paragraphs": [
+        "When agents leave a brokerage, personal WhatsApp chats walk out the door with them. Using an official WABA shared inbox wired via n8n to Zoho, HubSpot, Salesforce, or Sell.Do, every conversation, qualified budget tag, and UTM source logs permanently inside central company ownership.",
+        "Automated weekly re-engagement templates can also update opted-in prospects on new tower releases, sample-flat openings, or RERA possession milestones without violating Meta messaging limits."
+      ],
+      "bullets": [
+        "Bi-directional CRM sync updating lead stages automatically when site visits are confirmed.",
+        "Milestone-based opt-in updates (RERA slab progress, model flat opening) re-engaging warm prospects ethically.",
+        "Manager escalation alerts whenever qualified chats sit untouched for over 10 minutes.",
+        "Channel-partner phone checks preventing duplicate executive assignment on registered leads."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Real Estate WhatsApp Qualification & Tour Workflow",
+    "subtitle": "Automating early-stage triage so closers spend time only with qualified buyers.",
+    "columns": [
+      "Stage",
+      "Buyer Trigger",
+      "Automated Bot Action",
+      "CRM Outcome"
+    ],
+    "rows": [
+      [
+        "Instant Brochure",
+        "Ad click or website floorplan CTA",
+        "Sends highlights + asks BHK & budget",
+        "Logs UTM & phone verification"
+      ],
+      [
+        "Qualification Triage",
+        "Buyer selects ₹1.5 Cr+ & 3-mo horizon",
+        "Unlocks full PDF + offers tour slots",
+        "Flags Hot Lead to senior closer"
+      ],
+      [
+        "Showroom Reminder",
+        "24h & 2h before weekend site visit",
+        "Sends Maps pin, gate code & host name",
+        "Updates Tour Confirmed status"
+      ],
+      [
+        "NRI Video Tour",
+        "Overseas country code detected",
+        "Offers EST/GST Zoom tour slots",
+        "Assigns dedicated NRI desk"
+      ]
+    ]
+  },
+  "steps": [
+    {
+      "title": "WABA Setup & Shared Desk Architecture",
+      "desc": "Verify official developer/brokerage WhatsApp API number and configure team inbox permissions."
+    },
+    {
+      "title": "Qualification Tree & Brochure Flows",
+      "desc": "Design crisp button menus capturing configuration, budget band, timeline, and preferred tour slot."
+    },
+    {
+      "title": "n8n & Real Estate CRM Integration",
+      "desc": "Sync web forms, Meta Lead Ads, and WhatsApp transcripts straight into Sell.Do, Zoho, or Salesforce."
+    },
+    {
+      "title": "Site-Visit Reminder & CAPI Activation",
+      "desc": "Launch automated weekend reminders and push qualified milestones back to Meta/Google Ads."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will asking budget questions on WhatsApp scare away genuine homebuyers?",
+      "a": "No—when framed politely alongside instant floorplan and cost-sheet delivery (\"To send the exact unit plans matching your search, which layout and budget range do you prefer?\"), serious buyers appreciate saving time."
+    },
+    {
+      "q": "Can this integrate directly with Sell.Do, Zoho CRM, or Salesforce?",
+      "a": "Yes. Through n8n and official APIs, qualified buyer answers, transcripts, and UTM tags populate CRM fields automatically."
+    },
+    {
+      "q": "How do channel partners and internal sales teams avoid stepping on each other?",
+      "a": "Automated phone deduplication checks existing CRM ownership before routing inquiries—protecting channel-partner attribution rules cleanly."
+    },
+    {
+      "q": "Can we broadcast construction progress updates to existing opted-in inquiries?",
+      "a": "Yes. Pre-approved Meta utility or marketing templates can share milestone construction photos or model-flat openings strictly to opted-in prospects."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/whatsapp-sms-marketing",
+      "tag": "Core Service",
+      "label": "WhatsApp & SMS Marketing"
+    },
+    {
+      "to": "/solutions/crm-automation-for-real-estate",
+      "tag": "Pipeline Ops",
+      "label": "CRM Automation for Real Estate"
+    },
+    {
+      "to": "/solutions/meta-ads-for-real-estate",
+      "tag": "Ad Funnel",
+      "label": "Meta Ads for Real Estate"
+    },
+    {
+      "to": "/tools/whatsapp-link-generator",
+      "tag": "Free Tool",
+      "label": "WhatsApp Link Generator"
+    },
+    {
+      "to": "/industries/real-estate",
+      "tag": "Industry Hub",
+      "label": "Real Estate Growth Overview"
+    }
+  ]
+}

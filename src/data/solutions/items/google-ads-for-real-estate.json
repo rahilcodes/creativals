@@ -1,0 +1,197 @@
+{
+  "slug": "google-ads-for-real-estate",
+  "route": "/solutions/google-ads-for-real-estate",
+  "service": "google-ads",
+  "vertical": "real-estate",
+  "category": "Real Estate",
+  "tags": [
+    "Google Ads PPC",
+    "Real Estate"
+  ],
+  "metaTitle": "Google Ads for Real Estate Developers | Creativals",
+  "metaDesc": "High-intent Google Search ads for luxury villas, apartments, and NRI buyers—filtering window shoppers and syncing GCLID site visits.",
+  "primaryKeyword": "google ads for real estate",
+  "eyebrow": "High-Intent Property PPC",
+  "title": "Google Ads for Real Estate",
+  "h1": "Google Ads for Real Estate",
+  "h1Accent": "converting searchers into site visits.",
+  "heroSub": "Stop burning Search budgets on rental hunters, job seekers, and low-ticket classified browsers—capture active homebuyers and NRI investors searching exact project corridors and ticket sizes.",
+  "stats": [
+    {
+      "v": "NRI+Metro",
+      "l": "Segmented Geo Bidding"
+    },
+    {
+      "v": "GCLID",
+      "l": "Site-Visit CAPI Sync"
+    },
+    {
+      "v": "MyCasa",
+      "l": "Villa Funnel Proof"
+    }
+  ],
+  "badges": [
+    "HEC / Fair Housing Safe",
+    "RERA Microsite UX",
+    "CRM Offline Sync"
+  ],
+  "defaultGoal": "Digital Marketing & Paid Ads",
+  "proofSlugs": [
+    "bollineni-mycasa",
+    "nexhouz",
+    "one-stop-realty"
+  ],
+  "compliance": {
+    "framework": "Google Housing Special Ad Category & RERA Ad Rules",
+    "title": "Navigating Housing Targeting Limits Without Losing Lead Quality",
+    "summary": "Real estate ads targeting US/Canada markets trigger strict Housing Special Ad Category restrictions banning age, gender, and narrow ZIP targeting, while Indian launches mandate visible RERA disclaimers.",
+    "rules": [
+      "Full compliance with Google Housing personalized-advertising restrictions (no age, marital, or parental targeting).",
+      "Visible RERA registration disclosures and carpet-area clarity across Indian project landing pages.",
+      "Strict exclusion of deceptive \"all-inclusive\" price bait hiding GST, stamp duty, or floor-rise charges.",
+      "Authentic brand-bidding governance avoiding unauthorized competitor trademark abuse."
+    ]
+  },
+  "sections": [
+    {
+      "id": "intent-and-budget-filtering",
+      "eyebrow": "Keyword Architecture",
+      "heading": "Isolating serious buyers from rental, PG, and bank-auction noise",
+      "paragraphs": [
+        "Default broad-match Google Ads in real estate leak massive spend onto irrelevant queries: \"1BHK rent\", \"PG accommodation\", \"government housing lottery\", \"real estate agent salary\", and \"SBI auction flats\". When sales teams call fifty leads who expected ₹15,000 rentals instead of ₹1.8 Cr villas, morale collapses.",
+        "Informed by our villa campaign funnels for Shangrilas My Casa and corridor work for NexHouz, we isolate Exact and Phrase Match campaigns around buyer-intent modifiers (\"flats for sale\", \"luxury villas\", \"RERA approved gated community\"), backed by 600+ rental, hostel, and career negative keywords."
+      ],
+      "bullets": [
+        "Dedicated Search campaigns split cleanly by Brand Defense, Corridor/Configuration Intent, and NRI Diaspora Cities.",
+        "Aggressive negative keyword exclusions stripping PG, rental, resale-only, and broker-job traffic.",
+        "Transparent price qualifiers (\"Starting ₹1.6 Cr+\") inside ad headlines pre-filtering mismatched budgets before the click."
+      ]
+    },
+    {
+      "id": "microsite-and-nri-segmentation",
+      "eyebrow": "Post-Click Experience",
+      "heading": "RERA-ready project landing pages built for local & NRI buyer journeys",
+      "paragraphs": [
+        "Sending high-CPC Search clicks to a slow corporate holding-company site kills ROAS. Dedicated single-project landing pages present clubhouse renders, exact corridor connectivity maps, configuration tables, RERA IDs, and an interactive floorplan request form.",
+        "For NRI investors searching from the US, UAE, UK, or Singapore, separate geo-segmented campaigns route visitors to timezone-friendly Calendly video-walkthrough scheduling and WhatsApp advisory desks rather than forcing international callers to wait for IST mornings."
+      ],
+      "bullets": [
+        "Single-project microsites removing top-nav distractions and focusing 100% on site-visit conversion.",
+        "Separate NRI landing variants highlighting virtual walkthroughs, FEMA compliance, and rental yield.",
+        "WhatsApp budget-qualifier widgets confirming configuration preference before pushing leads to closers."
+      ]
+    },
+    {
+      "id": "offline-site-visit-optimization",
+      "eyebrow": "Closed-Loop Bidding",
+      "heading": "Training Google Smart Bidding on walked-in tours, not raw forms",
+      "paragraphs": [
+        "Importing GCLID-matched \"Qualified Callback\" and \"Site Visit Completed\" milestones from Salesforce, Zoho, or Sell.Do back into Google Ads teaches bidding algorithms which corridors, devices, and search phrases generate physical showroom visits—steadily lowering cost per booked flat."
+      ],
+      "bullets": [
+        "Hidden GCLID capture synced automatically into real estate CRM lead records.",
+        "Weekly search-term sculpting pruning non-converting suburbs and low-intent informational phrases.",
+        "YouTube project-walkthrough remarketing sequences keeping long-cycle buyers warm between inquiry and visit."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Google Ads Campaign Matrix for Real Estate Projects",
+    "subtitle": "Structuring Search, Geo, and Offline Conversion stages across buyer pools.",
+    "columns": [
+      "Buyer Segment",
+      "Geo & Keyword Strategy",
+      "Ad Headline Qualifier",
+      "CRM Offline Signal"
+    ],
+    "rows": [
+      [
+        "Local End-User Buyers",
+        "Corridor + BHK/Villa Search · Metro radius",
+        "Ticket size + RERA ID + possession window",
+        "Site visit walked-in"
+      ],
+      [
+        "NRI / Overseas Investors",
+        "City corridor + investment queries · US/UAE/UK",
+        "Video walkthrough + verified builder proof",
+        "Scheduled Zoom tour"
+      ],
+      [
+        "Commercial / Warehouse",
+        "Exact Sqft / Grade-A office / warehouse lease",
+        "Lease terms + dock/park specs",
+        "Broker/corporate tour booked"
+      ],
+      [
+        "Brand Defense",
+        "Exact project & developer name variations",
+        "Official site guarantee + direct pricing",
+        "Direct sales desk call"
+      ]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Negative List & Price-Qualifier Setup",
+      "desc": "Install 600+ rental/job negative keywords and bake starting price tiers directly into ad headlines."
+    },
+    {
+      "title": "Focused Project Microsite Build",
+      "desc": "Launch fast RERA-compliant landing pages featuring connectivity specs, floorplans, and gated cost sheets."
+    },
+    {
+      "title": "GCLID & WhatsApp Qualifier Wiring",
+      "desc": "Connect form and WhatsApp leads straight into Zoho, Salesforce, or Sell.Do with GCLID intact."
+    },
+    {
+      "title": "Offline Site-Visit Feedback Loop",
+      "desc": "Upload verified site-visit completions weekly so Smart Bidding optimizes for showroom footfall."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do Google Ads housing policies restrict audience targeting in the US and Canada?",
+      "a": "Under Google’s Housing Special Ad Category, advertisers cannot target or exclude users by age, gender, marital status, or narrow ZIP codes to uphold Fair Housing rules. Strong keyword intent and transparent landing qualification drive lead quality instead."
+    },
+    {
+      "q": "Should real estate developers display starting prices inside Google Search ads?",
+      "a": "Yes. Including transparent starting prices (\"Homes from ₹1.45 Cr\") lowers raw CTR slightly from bargain shoppers while dramatically boosting sales-team qualification and cutting wasted callbacks."
+    },
+    {
+      "q": "Can we separate local Hyderabad/metro campaigns from NRI investor campaigns?",
+      "a": "Yes—and you should. Keeping separate budgets, ad copy, and video-walkthrough CTAs for overseas corridors prevents local CPCs and timezones from distorting international buyer performance."
+    },
+    {
+      "q": "How soon do Google Search ads start booking real estate site visits?",
+      "a": "Qualified phone inquiries and WhatsApp engagements typically begin within the first 7 days, with weekend site-visit flow stabilizing by weeks 3 to 4 as negative keywords tighten."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/google-ads-ppc",
+      "tag": "Core Service",
+      "label": "Google Ads & PPC Management"
+    },
+    {
+      "to": "/solutions/meta-ads-for-real-estate",
+      "tag": "Paid Social",
+      "label": "Meta Ads for Real Estate"
+    },
+    {
+      "to": "/solutions/whatsapp-automation-for-real-estate",
+      "tag": "Qualification",
+      "label": "WhatsApp Qualification for Real Estate"
+    },
+    {
+      "to": "/tools/ad-budget-roi-calculator",
+      "tag": "Free Calculator",
+      "label": "Ad Budget ROI Calculator"
+    },
+    {
+      "to": "/clients/bollineni-mycasa",
+      "tag": "Live Proof",
+      "label": "Shangrilas My Casa Profile"
+    }
+  ]
+}

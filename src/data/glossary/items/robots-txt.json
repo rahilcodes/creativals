@@ -1,0 +1,179 @@
+{
+  "slug": "robots-txt",
+  "route": "/glossary/robots-txt",
+  "category": "Technical SEO",
+  "tags": [
+    "Technical SEO",
+    "Crawl Control",
+    "Glossary"
+  ],
+  "metaTitle": "Robots.txt Directive: Definition & Thresholds | Creativals",
+  "metaDesc": "Clear Robots.txt Directive guide: Plain-text root protocol guiding automated crawler fetch permissions across site paths before downloading HTML",
+  "primaryKeyword": "robots txt directive seo",
+  "keywords": "robots txt directive seo, what is robots.txt directive, robots.txt directive technical seo",
+  "eyebrow": "Technical SEO Glossary",
+  "title": "Robots.txt Directive",
+  "h1": "Robots.txt Directive",
+  "h1Accent": "crawl control guide.",
+  "heroSub": "Plain-text root protocol guiding automated crawler fetch permissions across site paths before downloading HTML pages.",
+  "stats": [
+    {
+      "v": "Root File",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Crawl Control",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Technical SEO",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Technical SEO",
+    "Crawl Control",
+    "Root File"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Crawl Control",
+      "heading": "How Robots.txt Directive Works",
+      "paragraphs": [
+        "Plain-text root protocol guiding automated crawler fetch permissions across site paths before downloading HTML pages. A disallowed page can still appear in search results as a bare URL if external links point to it; use meta noindex to drop indexation.",
+        "For teams auditing crawl control, Robots.txt Directive removes ambiguity between guesses and field reality. Search crawlers parse raw HTTP status codes, head tags, and semantic HTML structure first—never assume client JavaScript alone compensates for broken foundations."
+      ],
+      "bullets": [
+        "Robots.txt Directive Category: Technical SEO (Crawl Control).",
+        "Robots.txt Directive Target: Root File.",
+        "Optimal Signal: Clean: Sitemap Linked."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Robots.txt Directive",
+      "paragraphs": [
+        "Fixing Robots.txt Directive systematically starts with clean, verifiable rollout steps: Allow CSS/JS/media required for rendering, disallow only private internal APIs or staging admin paths, reference the canonical sitemapindex URL, and verify live CDN returns plain text HTTP 200.",
+        "Ignoring Robots.txt Directive forces technical seo investments to underperform: Attempting to deindex pages via Disallow instead of noindex, accidentally blocking /assets/ bundles, or leaving staging Disallow: / active after production launch."
+      ],
+      "bullets": [
+        "Risk Signal (Risky: Asset Blocked): review implementation priorities.",
+        "Critical Signal (Fatal: Disallow /): pause scaling until fixed.",
+        "Primary Check: Google Search Console robots.txt report plus synthetic curl checks verifying clean parsing across major bot user agents."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Robots.txt Directive After Releases",
+      "paragraphs": [
+        "Verification relies strictly on objective telemetry: Google Search Console robots.txt report plus synthetic curl checks verifying clean parsing across major bot user agents.",
+        "Record exact Robots.txt Directive baseline values (Clean: Sitemap Linked vs Risky: Asset Blocked vs Fatal: Disallow /) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in crawl control outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Robots.txt Directive",
+      "paragraphs": [
+        "Real Audit Case: Accidentally leaving a staging Disallow: / rule live after migration wiped organic impressions within days; moving deployment checks into prebuild scripts caught malformed crawler rules permanently.",
+        "Primary Owner: DevOps + Technical SEO. Key Practical Trade-Off: Keep robots.txt minimalist and readable—every added Disallow line increases maintenance risk during future URL restructures or API folder moves."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Technical SEO technical audits.",
+        "Accountable Role: DevOps + Technical SEO.",
+        "Decision Rule: Keep robots.txt minimalist and readable—every added Disallow line increases maintenance risk during future URL restructures or API folder moves."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Robots.txt Directive Reference Bands",
+    "subtitle": "Diagnostic tiers covering crawl control performance inside technical seo.",
+    "columns": [
+      "Tier",
+      "Robots.txt Directive State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Clean: Sitemap Linked",
+        "Keep Robots.txt Directive monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Risky: Asset Blocked",
+        "Schedule targeted crawl control tuning."
+      ],
+      [
+        "Red",
+        "Fatal: Disallow /",
+        "Remediate Robots.txt Directive root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Robots.txt Directive Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Robots.txt Directive",
+      "desc": "Google Search Console robots.txt report plus synthetic curl checks verifying clean parsing across major bot user agents."
+    },
+    {
+      "title": "Spot Robots.txt Directive Pitfalls",
+      "desc": "Attempting to deindex pages via Disallow instead of noindex, accidentally blocking /assets/ bundles, or leaving staging Disallow: / active after production launch."
+    },
+    {
+      "title": "Apply Robots.txt Directive Fix",
+      "desc": "Allow CSS/JS/media required for rendering, disallow only private internal APIs or staging admin paths, reference the canonical sitemapindex URL, and verify live CDN returns plain text HTTP 200."
+    },
+    {
+      "title": "Confirm Root File",
+      "desc": "Verify \"Clean: Sitemap Linked\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Robots.txt Directive?",
+      "a": "Aim for \"Clean: Sitemap Linked\" (Root File) and escalate investigations whenever readings approach \"Fatal: Disallow /\"."
+    },
+    {
+      "q": "Which mistake breaks Robots.txt Directive most frequently?",
+      "a": "Attempting to deindex pages via Disallow instead of noindex, accidentally blocking /assets/ bundles, or leaving staging Disallow: / active after production launch."
+    },
+    {
+      "q": "How should teams measure Robots.txt Directive reliably?",
+      "a": "Google Search Console robots.txt report plus synthetic curl checks verifying clean parsing across major bot user agents."
+    },
+    {
+      "q": "When should Technical SEO teams prioritize Robots.txt Directive?",
+      "a": "Prioritize Robots.txt Directive whenever diagnostics slip out of target (Root File) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Robots Txt Generator so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Robots.txt Directive monitoring after launch?",
+      "a": "Assign clear review ownership across Technical Seo and technical QA rather than leaving Robots.txt Directive unchecked post-launch. Primary Check: Google Search Console robots.txt report plus synthetic curl checks verifying clean parsing across major bot user agents. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "Technical SEO",
+      "label": "Technical Seo",
+      "note": "Engineering support covering Robots.txt Directive."
+    },
+    {
+      "to": "/tools/robots-txt-generator",
+      "tag": "Related",
+      "label": "Robots Txt Generator",
+      "note": "Companion guide or tool for Robots.txt Directive."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Technical SEO and SEO term."
+    }
+  ]
+}

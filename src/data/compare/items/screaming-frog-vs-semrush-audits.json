@@ -1,0 +1,160 @@
+{
+  "slug": "screaming-frog-vs-semrush-audits",
+  "category": "Search & GEO",
+  "metaTitle": "Screaming Frog vs Semrush Site Audits 2026 | Creativals",
+  "metaDesc": "Compare Screaming Frog SEO Spider vs Semrush Site Audit for JavaScript SSR debugging, custom XPath extraction, backlink intel, and agency ROI.",
+  "primaryKeyword": "screaming frog vs semrush audits",
+  "keywords": "screaming frog vs semrush, best technical seo audit tool, screaming frog vs semrush site audit",
+  "eyebrow": "SEO Tooling Comparison",
+  "h1": "Screaming Frog vs Semrush for SEO Audits",
+  "h1Accent": "surgical crawl diagnostics vs cloud intelligence.",
+  "heroSub": "Why senior technical SEOs never rely on Semrush Site Audit scores alone—and how pairing Screaming Frog’s local rendering spider with Semrush competitive data closes blind spots.",
+  "stats": [
+    {
+      "v": "$259/yr",
+      "l": "Screaming Frog Pro License"
+    },
+    {
+      "v": "$139+/mo",
+      "l": "Semrush SaaS Subscription"
+    },
+    {
+      "v": "JS Render",
+      "l": "Chromium DOM Diffing"
+    },
+    {
+      "v": "XPath / RegEx",
+      "l": "Custom Extraction Power"
+    }
+  ],
+  "badges": [
+    "Technical Audits",
+    "JS Rendering",
+    "Crawl Engineering"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "table": {
+    "title": "Screaming Frog SEO Spider vs Semrush Site Audit",
+    "subtitle": "Comparing diagnostic precision, JavaScript rendering, and competitive market research.",
+    "columns": [
+      "Audit Capability",
+      "Screaming Frog SEO Spider",
+      "Semrush (Site Audit + Suite)"
+    ],
+    "rows": [
+      [
+        "JavaScript & Hydration Audit",
+        "Full headless Chromium rendering comparing Raw vs Rendered DOM",
+        "JS rendering supported, less granular raw-vs-rendered element diffing"
+      ],
+      [
+        "Redirect & Migration Testing",
+        "List-mode batch testing of 50,000+ staging & 301 maps instantly",
+        "Scheduled cloud crawls; poor fit for ad-hoc staging migration QA"
+      ],
+      [
+        "Custom Data Extraction",
+        "Unlimited CSS Selector, XPath, & Regex scraping per URL",
+        "Limited to predefined audit error checks"
+      ],
+      [
+        "Keyword & Competitor Intel",
+        "None natively (integrates GSC/GA4/Ahrefs APIs)",
+        "Deep keyword gap, SERP volatility, & competitor backlink database"
+      ],
+      [
+        "Hreflang & Schema Validation",
+        "Cross-checks bidirectional hreflang & JSON-LD syntax on every URL",
+        "Flags high-level hreflang mismatches and markup presence"
+      ],
+      [
+        "Pricing & Seat Efficiency",
+        "Low flat annual fee per machine; unlimited local crawl URLs",
+        "Expensive monthly per-seat SaaS tied to project crawl credit limits"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "vanity-health-scores",
+      "eyebrow": "Audit Accuracy",
+      "heading": "The Danger of Chasing Semrush \"100% Site Health\" Vanity Scores",
+      "paragraphs": [
+        "Semrush’s Site Health percentage mixes genuinely critical errors—such as accidental noindex directives or 5xx server failures—alongside noisy low-priority warnings like \"text-to-HTML ratio below 10%\" or \"meta description slightly long\" on utility pages. Non-technical founders panic over an arbitrary 74% health gauge while missing catastrophic JavaScript hydration failures or broken internal link silos.",
+        "Screaming Frog gives technical engineers unfiltered ground truth. Running a crawl in Chromium mode compares raw server HTML directly against client-rendered DOM—exposing in seconds whether React titles, canonicals, or body paragraphs are missing from initial HTTP responses."
+      ],
+      "bullets": [
+        "Use Screaming Frog List Mode prior to every website launch to verify 100% of legacy URLs return clean 200 or single-hop 301 responses.",
+        "Connect Google Search Console and PageSpeed Insights APIs directly inside Screaming Frog to join crawl depth with real clicks and LCP.",
+        "Reserve Semrush for keyword demand sizing, competitor SERP overlap analysis, and historical ranking trend benchmarks."
+      ]
+    },
+    {
+      "id": "complementary-workflow",
+      "eyebrow": "Agency Stack",
+      "heading": "How Senior SEO Pods Pair Both Tools Without Overpaying",
+      "paragraphs": [
+        "Neither tool fully replaces the other. Semrush excels before writing a single line of content—uncovering commercial keyword gaps, SERP feature dominance, and competitor link profiles across India, US, and UK databases.",
+        "Once execution begins on your domain, Screaming Frog is the precision microscope for information architecture, schema consistency, internal link equity flow, and pre-deploy QA."
+      ]
+    }
+  ],
+  "checklistTitle": "Technical Audit Tooling Standards",
+  "steps": [
+    {
+      "title": "Always Crawl Staging With Basic Auth",
+      "desc": "Use Screaming Frog before production DNS switches to catch accidental staging noindex tags or broken relative paths."
+    },
+    {
+      "title": "Diff Raw HTML vs Rendered Chromium HTML",
+      "desc": "Verify critical H1s, copy, and JSON-LD exist in raw HTML rather than appearing only after JavaScript executes."
+    },
+    {
+      "title": "Filter Noise From Automated Cloud Scores",
+      "desc": "Prioritize indexation blockers, canonical loops, 4xx internal links, and orphan pages before cosmetic warnings."
+    },
+    {
+      "title": "Cross-Reference Crawl Depth With GSC Clicks",
+      "desc": "Identify high-impression commercial pages buried 4+ clicks from the homepage and pull them closer to root hubs."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Screaming Frog replace Semrush completely for a small business?",
+      "a": "If you rely purely on Google Search Console and Keyword Planner for keyword ideas, Screaming Frog handles 100% of technical auditing for ~$259/year—saving over $1,400 annually."
+    },
+    {
+      "q": "Why does Semrush show crawl errors that Screaming Frog doesn’t (or vice versa)?",
+      "a": "Cloud crawlers like Semrushbot can hit aggressive WAF rate limits or CDN bot challenges, whereas local Screaming Frog runs with configurable user-agents and crawl speeds."
+    },
+    {
+      "q": "Can Screaming Frog check n-gram similarity or word counts across pages?",
+      "a": "Yes, Screaming Frog natively computes near-duplicate content similarity and exact main-content word counts across thousands of URLs."
+    },
+    {
+      "q": "How often should a growing commercial site run a full technical crawl?",
+      "a": "Run a full crawl after every major code release or CMS template update, and run a scheduled monthly hygiene crawl to catch broken links or accidental noindex regressions."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/technical-seo",
+      "tag": "Audits",
+      "label": "Technical SEO Engineering Audits",
+      "note": "Deep crawl, log-file, JavaScript rendering, and schema fixes."
+    },
+    {
+      "to": "/services/search-engine-optimization",
+      "tag": "Strategy",
+      "label": "Commercial SEO Growth",
+      "note": "Turn competitive keyword gaps into structured revenue pages."
+    },
+    {
+      "to": "/services/ai-seo-geo",
+      "tag": "GEO",
+      "label": "AI Search Readiness Audit",
+      "note": "Ensure raw HTML and entity graphs are legible to answer engines."
+    }
+  ],
+  "route": "/compare/screaming-frog-vs-semrush-audits"
+}

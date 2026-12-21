@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { getAllArticles } from '../data/blogArticles';
 import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import { CasePreviewFrame } from '../components/visuals/ArchitectureVisuals';
 
 const ARTICLES = getAllArticles();
 const CATEGORIES = ['All', ...new Set(ARTICLES.map((a) => a.category))];
@@ -25,11 +26,10 @@ const BlogPage = () => {
   return (
     <>
       {/* 1. HERO SECTION — Dark Ink */}
-      <section style={{ background: '#17151A', color: '#F4F2EC', borderBottom: '4px solid #17151A' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC', borderBottom: '4px solid #17151A' }}>
         <div className="cx-wrap cx-section">
           <Reveal immediate>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 28 })}>
-              <span className="cx-dot" />
               Creativals Insights & Playbooks
             </div>
           </Reveal>
@@ -75,16 +75,26 @@ const BlogPage = () => {
               </Reveal>
 
               <Reveal delay={140}>
-                <div style={{ background: '#17151A', color: '#F4F2EC', padding: 36, borderRadius: 16, border: '2px solid #17151A' }}>
-                  <div style={mono({ fontSize: 12, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 16 })}>
-                    Key takeaways inside
+                <div style={{ background: '#17151A', color: '#F4F2EC', padding: 24, borderRadius: 16, border: '2px solid #17151A', display: 'flex', flexDirection: 'column', gap: 16 }}>
+                  <CasePreviewFrame
+                    screenshotUrl="/work/learniz-desktop.webp"
+                    mobileScreenshotUrl="/work/learniz-mobile.webp"
+                    domain="learniz.in"
+                    creditVerified
+                    clientName="Learniz Platform"
+                    categoryTag="FEATURED SOFTWARE BUILD"
+                    highlightStat="Production React UI"
+                  />
+                  <div>
+                    <div style={mono({ fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 8 })}>
+                      Key takeaways inside
+                    </div>
+                    <ul style={{ margin: 0, paddingLeft: 18, fontSize: 14, lineHeight: 1.7, color: 'rgba(244,242,236,.85)' }}>
+                      <li>Cross-Platform vs Native cost comparisons for 2026.</li>
+                      <li>Scalable Node.js, React &amp; WordPress architecture blueprints.</li>
+                      <li>WhatsApp lead integration &amp; direct CRM connection.</li>
+                    </ul>
                   </div>
-                  <ul style={{ margin: 0, paddingLeft: 20, fontSize: 15, lineHeight: 1.8, color: 'rgba(244,242,236,.85)' }}>
-                    <li>Cross-Platform vs Native cost comparisons for 2026.</li>
-                    <li>How to structure scalable Node.js & React Native backends.</li>
-                    <li>Security protocols required for enterprise app store approvals.</li>
-                    <li>WhatsApp lead integration & direct CRM connection.</li>
-                  </ul>
                 </div>
               </Reveal>
             </div>
@@ -97,24 +107,16 @@ const BlogPage = () => {
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="02" label="Latest Insights" /></Reveal>
 
-          {/* Category Filter Pills */}
-          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginBottom: 48 }}>
+          {/* Category Underline Tabs */}
+          <div className="cx-underline-tabs" role="tablist" aria-label="Filter articles by category" style={{ marginBottom: 42 }}>
             {CATEGORIES.map((cat) => (
               <button
                 key={cat}
+                type="button"
+                role="tab"
+                aria-selected={activeCategory === cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`cx-tag ${activeCategory === cat ? 'cx-tag-ink' : ''}`}
-                style={{
-                  cursor: 'pointer',
-                  border: '1.5px solid #17151A',
-                  background: activeCategory === cat ? '#17151A' : 'transparent',
-                  color: activeCategory === cat ? '#F4F2EC' : '#17151A',
-                  padding: '8px 18px',
-                  fontSize: 13,
-                  borderRadius: 999,
-                  fontWeight: 600,
-                  transition: 'all .2s ease',
-                }}
+                className={`cx-underline-tab${activeCategory === cat ? ' is-active' : ''}`}
               >
                 {cat}
               </button>
@@ -155,7 +157,7 @@ const BlogPage = () => {
                   <Link
                     to={`/blog/${article.slug}`}
                     className="cx-flink"
-                    style={{ fontWeight: 700, fontSize: 14, color: '#4F46E5' }}
+                    style={{ fontWeight: 700, fontSize: 14, color: 'var(--indigo)' }}
                   >
                     Read Full Article →
                   </Link>
@@ -167,11 +169,10 @@ const BlogPage = () => {
       </section>
 
       {/* 4. CALL TO ACTION — Dark Ink */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, marginBottom: 24 })}>
-              <span className="cx-dot" />
               Build with Creativals
             </div>
           </Reveal>
@@ -192,7 +193,7 @@ const BlogPage = () => {
                 <a href={waLink('Hi! I visited your blog and want to consult on a web/app development project.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
                   Get Free Growth Audit →
                 </a>
-                <Link to="/services" className="cx-btn cx-btn-lg cx-btn-outline-cream">Explore All 34 Services →</Link>
+                <Link to="/services" className="cx-btn cx-btn-lg cx-btn-outline-cream">Explore All 36 Services →</Link>
                 <Link to="/pricing" className="cx-btn cx-btn-lg cx-btn-outline-cream">Compare Pricing Plans →</Link>
               </div>
               <div style={{ display: 'flex', gap: 18, flexWrap: 'wrap', justifyContent: 'center', fontSize: 13.5 }}>

@@ -1,0 +1,112 @@
+{
+  "slug": "franchise-seo-audit",
+  "route": "/franchise-seo-audit",
+  "category": "Multi-Location SEO",
+  "primaryKeyword": "franchise website audit checklist",
+  "keywords": "franchise website audit checklist, franchise seo audit, multi location seo audit, franchise local search optimization",
+  "metaTitle": "Franchise Website Audit Checklist & SEO Guide | Creativals",
+  "metaDesc": "Franchise website audit checklist: fix duplicate location pages, Google Business Profile NAP splits, schema hierarchies & regional cannibalization.",
+  "eyebrow": "Franchise & Multi-Location Audit",
+  "h1": "Franchise Website Audit Checklist for Multi-Location Search Scale",
+  "h1Accent": "Stop corporate domains and local branches from cannibalizing each other.",
+  "heroSub": "Multi-location franchises fail organic search when 40 store pages share identical copy with swapped city names, conflicting phone numbers, and unlinked Google Business Profiles.",
+  "lastmod": "2026-12-20",
+  "badges": [
+    "Multi-Branch Architecture",
+    "NAP & GBP Reconciliation",
+    "LocalBusiness Schema Graph",
+    "Zero Doorway Penalties"
+  ],
+  "stats": [
+    { "value": "1-to-1", "label": "Branch Page-to-GBP Mapping" },
+    { "value": "0", "label": "Duplicate City-Swap Clones" },
+    { "value": "<1.6s", "label": "Location Locator Load Target" },
+    { "value": "100%", "label": "Consistent NAP Citations" }
+  ],
+  "sections": [
+    {
+      "id": "franchise-url-hierarchy",
+      "eyebrow": "01 · Structural crawl audit",
+      "heading": "Why Franchise Domains Split Link Equity Across Microsites and Thin Store Pages",
+      "paragraphs": [
+        "Most franchise networks expand digitally without centralized technical governance. One regional franchisee spins up a standalone WordPress site, corporate launches a /locations/ directory stuffed with 200-word boilerplate stubs, and legacy store closures leave hundreds of soft-404 URLs in the XML sitemap.",
+        "When Googlebot inspects a franchise website, it needs an unmistakable hierarchy: a single root domain consolidating brand authority, clean folder paths such as /locations/state/city-branch/, unique store-level value (parking notes, branch manager bio, local reviews, localized service inventory), and exact 1-to-1 pairing with each verified Google Business Profile listing."
+      ],
+      "bullets": [
+        "Consolidate Rogue Franchise Microsites: Merge fragmented franchisee domains back into verified subfolders via clean 301 redirects unless strict legal separation demands distinct ccTLDs.",
+        "Eliminate Cookie-Cutter City Pages: Every branch page should carry genuine local attributes—branch hours, practitioner/faculty profiles, neighbourhood directions, and local review embeds—staying well clear of doorway-page spam.",
+        "Audit Store Locator JavaScript Crawlability: Client-side map widgets requiring ZIP input hide branch URLs from search bots; expose crawlable state and city HTML links alongside interactive search."
+      ]
+    },
+    {
+      "id": "franchise-gbp-schema",
+      "eyebrow": "02 · Local maps & structured data",
+      "heading": "Aligning Branch Schema, UTM Tracking, and Review Velocity Across Every Storefront",
+      "paragraphs": [
+        "Auditing a franchise website without auditing its Google Business Profile estate leaves half of local revenue on the table. Each physical branch must point its GBP Website URL directly to its specific /locations/branch-slug/ landing page—tagged cleanly with UTM parameters so corporate analytics separates Map Pack calls from organic web clicks.",
+        "Inside the branch HTML itself, deploy nested LocalBusiness or specialty subtype schema (such as MedicalClinic, EducationalOrganization, or AutoDealer) referencing the corporate Organization via parentOrganization, complete with exact geo coordinates, openingHoursSpecification, and telephone numbers matching public directory citations."
+      ],
+      "bullets": [
+        "Check Branch NAP Parity: Reconcile street abbreviations, suite numbers, and call-tracking numbers across website footers, Apple Business Connect, Bing Places, and industry directories.",
+        "Fix Internal Anchor Loops: Ensure corporate service pages link down to top regional hubs while every branch page links upward to core service categories.",
+        "Measure Per-Branch Conversion Telemetry: Track click-to-call, WhatsApp enquiries, and appointment form completions per branch ID inside GA4."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Franchise SEO Audit Scoring Matrix Across 6 Critical Layers",
+    "subtitle": "Benchmark corporate and franchisee readiness before approving regional marketing budgets.",
+    "columns": ["Audit Layer", "Pass Standard", "Common Franchise Failure", "Remediation Priority"],
+    "rows": [
+      ["Domain & Subfolder Tree", "Unified root domain with clean /locations/branch/ URLs", "Disjointed franchisee microsites competing for brand terms", "High — consolidate or cross-link cleanly"],
+      ["Branch Copy Uniqueness", "650+ words with genuine local proof, staff & directions", "200-word templates swapping only the city name", "Critical — prevents doorway filtering"],
+      ["GBP Landing Alignment", "Each GBP links to its own UTM-tagged branch page", "All 50 Map listings point to the generic homepage", "High — lifts Map Pack relevance fast"],
+      ["Schema & NAP Accuracy", "Nested LocalBusiness JSON-LD matching live GBP", "Wrong corporate HQ address pasted on branch schema", "Medium-High — strengthens entity trust"],
+      ["Mobile Locator Speed", "Sub-2s LCP on branch pages & clickable phone/WhatsApp", "Heavy map embed stalling mobile rendering >4s", "High — stops urgent walk-in bounce"]
+    ]
+  },
+  "checklistTitle": "12-Point Franchise Website Audit Execution Sequence",
+  "steps": [
+    {
+      "title": "Crawl All Store URLs & Map Indexation Gaps",
+      "desc": "Run Screaming Frog across corporate and branch sitemaps to flag 404 closed locations, redirect chains, and non-indexable JS routes."
+    },
+    {
+      "title": "Benchmark Pairwise Copy Similarity Across Branches",
+      "desc": "Check 5-gram overlap across location pages and enrich thin or cloned branch pages with unique neighborhood context and FAQs."
+    },
+    {
+      "title": "Verify 1-to-1 GBP URL & Category Hygiene",
+      "desc": "Audit primary/secondary GBP categories, UTM tags, and verified photo freshness across every active store location."
+    },
+    {
+      "title": "Standardize Branch Lead Routing & Review Loops",
+      "desc": "Wire branch forms directly to local store managers via CRM/WhatsApp while automating post-visit Google review invitations."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should a multi-location franchise use separate websites per city or one centralized domain?",
+      "a": "In almost every multi-location model, one authoritative root domain with clean /locations/city/ subfolders outperforms dozens of isolated microsites because backlinks, brand trust, and technical updates compound across all branches."
+    },
+    {
+      "q": "How do we avoid Google's doorway page spam classifier on 30+ franchise pages?",
+      "a": "Never publish thin city-swap templates for towns where you have no physical storefront or real service proof. Limit location pages to verified branches or distinct economic hubs backed by unique local staff details, directions, reviews, and regional FAQs."
+    },
+    {
+      "q": "How should closed or relocated franchise branches be handled in SEO?",
+      "a": "If a branch moves nearby, 301-redirect the old branch URL to the new branch page and update GBP immediately. If a branch closes permanently without replacement, 301 to the nearest regional hub or return 410 once links are audited."
+    },
+    {
+      "q": "Can Creativals audit our multi-campus or multi-branch digital footprint?",
+      "a": "Yes—our team has unified multi-campus web ecosystems such as CMR Group of Institutions (6+ portals) and multi-location clinic/retail architectures."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/services/local-maps-gbp", "tag": "Service", "label": "Local SEO & Google Maps (GBP)", "note": "Multi-branch Map Pack & citation sync" },
+    { "to": "/franchise-marketing-guide", "tag": "Guide", "label": "Multi-Location Franchise Marketing Guide", "note": "Co-op budgets, creative & governance" },
+    { "to": "/enterprise-seo-audit", "tag": "Audit", "label": "Enterprise SEO Audit Framework", "note": "Large-site crawl & log analysis" },
+    { "to": "/case-studies/cmr-group-institutions", "tag": "Proof", "label": "CMR Group Multi-Campus Case", "note": "Unifying 6+ institutional properties" }
+  ],
+  "defaultGoal": "SEO & Organic Search Growth"
+}

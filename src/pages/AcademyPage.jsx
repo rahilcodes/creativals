@@ -1,8 +1,7 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink } from '../components/ui/primitives';
+import { Reveal, SecNum, waLink , mono } from '../components/ui/primitives';
 
-const mono = (extra = {}) => ({ fontFamily: "'IBM Plex Mono',monospace", ...extra });
 
 const WA_MSG = 'Hi! I want to join the waitlist for the Creativals Growth Academy.';
 
@@ -10,19 +9,19 @@ const MODULES = [
   {
     n: 'M1',
     title: 'Audience Calculus',
-    tilt: 'tilt-l',
+    tilt: '',
     desc: 'How to bypass iOS14 tracking, implement Server-Side Tagging, and find your most profitable cost-per-acquisition across Meta and Google.',
   },
   {
     n: 'M2',
     title: 'Conversion Architecture',
-    tilt: 'tilt-r',
+    tilt: '',
     desc: 'The psychological layout blocks that convert traffic at 20%+. How to build landing pages that make the "Yes" inevitable.',
   },
   {
     n: 'M3',
     title: 'Backend Automations',
-    tilt: 'tilt-l',
+    tilt: '',
     desc: 'Building zero-delay lead routing via n8n. Setting up WhatsApp API flows to automatically nurture leads for 30 days without human intervention.',
   },
 ];
@@ -37,11 +36,10 @@ const AcademyPage = () => {
   return (
     <>
       {/* 1. HERO — indigo */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              <span className="cx-dot" />
               The Growth Academy
             </div>
           </Reveal>
@@ -73,7 +71,7 @@ const AcademyPage = () => {
             <Reveal delay={60}>
               <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
                 The 8-week<br />
-                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>curriculum.</span>
+                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>curriculum.</span>
               </h2>
             </Reveal>
           </div>
@@ -81,8 +79,8 @@ const AcademyPage = () => {
             {MODULES.map((m, i) => (
               <Reveal key={m.n} delay={i * 120}>
                 <div className={`cx-card ${m.tilt}`} style={{ height: '100%', boxSizing: 'border-box' }}>
-                  <div style={{ fontWeight: 900, fontSize: 56, fontStretch: '120%', lineHeight: 1, color: '#4F46E5', marginBottom: 20 }}>{m.n}</div>
-                  <div style={mono({ fontSize: 10, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'rgba(23,21,26,.5)', marginBottom: 8 })}>
+                  <div style={{ fontWeight: 900, fontSize: 56, fontStretch: '120%', lineHeight: 1, color: 'var(--indigo)', marginBottom: 20 }}>{m.n}</div>
+                  <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'rgba(23,21,26,.5)', marginBottom: 8 })}>
                     {`Module ${i + 1}`}
                   </div>
                   <div style={{ fontWeight: 800, fontSize: 22, margin: '0 0 12px', letterSpacing: '-0.01em' }}>{m.title}</div>
@@ -102,12 +100,12 @@ const AcademyPage = () => {
             <Reveal delay={60}>
               <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 0 }}>
                 Only 50 operators<br />
-                <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>per cohort.</span>
+                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>per cohort.</span>
               </h2>
             </Reveal>
             <div>
               <Reveal delay={100}>
-                <div style={mono({ fontSize: 12, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#17151A', color: '#FFD84D', borderRadius: 999, padding: '9px 16px', display: 'inline-block', marginBottom: 18 })}>
+                <div style={mono({ fontSize: 12, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#17151A', color: '#FFD84D', borderRadius: 4, padding: '9px 16px', display: 'inline-block', marginBottom: 18 })}>
                   Cohort starting Q4 2026
                 </div>
               </Reveal>
@@ -123,11 +121,10 @@ const AcademyPage = () => {
       </section>
 
       {/* 4. FINAL CTA — ink */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
           <Reveal>
             <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, marginBottom: 26 })}>
-              <span className="cx-dot" />
               Cohort starting Q4 2026 · 50 seats
             </div>
           </Reveal>

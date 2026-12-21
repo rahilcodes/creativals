@@ -1,0 +1,102 @@
+{
+  "slug": "roas-breakeven-calculator",
+  "route": "/tools/roas-breakeven-calculator",
+  "category": "ROI & Budget",
+  "applicationCategory": "FinanceApplication",
+  "primaryKeyword": "roas breakeven calculator",
+  "title": "Break-Even ROAS Calculator — Margin Guard | Creativals",
+  "metaTitle": "Break-Even ROAS Calculator — Margin Guard | Creativals",
+  "description": "Compute exact break-even ROAS, target-profit ROAS, contribution margin per order, and maximum allowable CPA after COGS, tax, shipping, and gateway fees.",
+  "metaDesc": "Compute exact break-even ROAS, target-profit ROAS, contribution margin per order, and maximum allowable CPA after COGS, tax, shipping, and gateway fees.",
+  "eyebrow": "Unit Economics Guardrail",
+  "h1": "ROAS Break-Even Calculator",
+  "h1Accent": "know your true floor before bidding.",
+  "heroSub": "Strip away GST or VAT, landed COGS, fulfillment costs, payment gateway fees, and refund reserves to calculate your exact break-even ROAS and maximum allowable CPA per order.",
+  "calculatorTitle": "SKU Contribution Margin & ROAS Floor Model",
+  "badges": ["GST / VAT Adjusted", "Target Profit CPA", "Contribution Margin", "Zero Data Stored"],
+  "stats": [
+    { "value": "100%", "label": "Cost-Adjusted Math" },
+    { "value": "CPA", "label": "Max Bid Ceiling" },
+    { "value": "Net %", "label": "Profit Target Mode" }
+  ],
+  "defaultGoal": "Shopify & D2C Profitability",
+  "sections": [
+    {
+      "id": "why-roas-lies",
+      "eyebrow": "Margin Arithmetic",
+      "heading": "Why Gross Ad-Platform ROAS Misleads E-Commerce Founders",
+      "paragraphs": [
+        "Ad dashboards report revenue inclusive of GST or sales tax and before landed product cost, shipping cartons, Razorpay or Stripe fees, and customer returns. Celebrating a 2.8x Meta ROAS when your pre-ad contribution margin is only 32% means every new order actually loses money.",
+        "Our break-even ROAS calculator removes tax from the sticker price first, deducts every variable per-order cost, and divides the selling price by remaining contribution dollars. That single ratio becomes your non-negotiable floor inside Google Shopping and Meta Advantage+ campaigns."
+      ],
+      "bullets": [
+        "Break-Even ROAS = Selling Price ÷ Pre-Ad Contribution Profit per order.",
+        "Maximum Allowable CPA = Exact Pre-Ad Contribution Profit (spending more yields negative unit cash flow).",
+        "Target-Profit ROAS = Selling Price ÷ (Pre-Ad Contribution − Desired Net Profit per order)."
+      ]
+    },
+    {
+      "id": "sku-tiering",
+      "eyebrow": "Catalog Architecture",
+      "heading": "Using Break-Even ROAS to Segment Campaigns by SKU Margin Tier",
+      "paragraphs": [
+        "Not every item in your store shares the same contribution profile. Bundles, refill packs, and private-label hero SKUs often sustain 60%+ gross margins and scale cleanly at 2.2x ROAS, while low-margin accessories or heavy bulky items require 4.5x+ ROAS.",
+        "Run each product category through this calculator and label items inside your Google Merchant Center custom labels so automated bidding pushes spend toward high-contribution inventory rather than profit-draining bestsellers."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Contribution Margin vs Break-Even ROAS Reference Matrix",
+    "subtitle": "Quick lookup showing how small shifts in variable cost change minimum viable ROAS.",
+    "columns": ["Pre-Ad Contribution Margin", "Break-Even ROAS", "Max CPA on ₹2,500 AOV", "Target ROAS (15% Net)"],
+    "rows": [
+      ["25%", "4.00x", "₹625", "10.00x (tight margin)"],
+      ["35%", "2.86x", "₹875", "5.00x"],
+      ["45%", "2.22x", "₹1,125", "3.33x"],
+      ["55%", "1.82x", "₹1,375", "2.50x"],
+      ["65%", "1.54x", "₹1,625", "2.00x"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Use Tax-Inclusive Sticker Price",
+      "desc": "Enter the exact checkout price customers see alongside your GST or VAT rate so the calculator backs out remitted tax automatically."
+    },
+    {
+      "title": "Include Inbound Freight in COGS",
+      "desc": "Account for factory unit cost plus customs, packaging boxes, and warehouse pick-and-pack labor."
+    },
+    {
+      "title": "Set a Honest Refund & Discount Reserve",
+      "desc": "Factor average coupon leakage and return losses so promotional weekends do not overstate real margin."
+    },
+    {
+      "title": "Lock Bid Caps Inside Ad Accounts",
+      "desc": "Configure Target ROAS rules inside Google Ads and Meta cost caps above your Target-Profit ROAS rather than Break-Even."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the formula for break-even ROAS?",
+      "a": "Break-even ROAS equals 1 divided by your pre-ad contribution margin percentage (expressed as a decimal). If 40% of order price remains after tax, COGS, shipping, and gateway fees, break-even ROAS is 1 ÷ 0.40 = 2.50x."
+    },
+    {
+      "q": "Should I run campaigns at break-even ROAS for first-time buyers?",
+      "a": "Only if verified cohort data proves repeat purchases within 60 to 90 days cover fixed overhead and yield profit. Otherwise, set your campaign target to preserve a positive 15% to 20% net order margin on first purchase."
+    },
+    {
+      "q": "How do Indian GST rates affect ROAS calculations?",
+      "a": "Because ad platforms report gross checkout revenue including 12% or 18% GST, ignoring tax overstates your real margin by 10% to 15% and leads to overbidding."
+    },
+    {
+      "q": "What if my target ROAS shows as unreachable?",
+      "a": "That happens when your desired net profit percentage exceeds your remaining pre-ad contribution margin. Increase AOV via bundles, trim shipping cost, or lower the target net margin slider."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/tools/d2c-cod-rto-margin-calculator", "tag": "Tool", "label": "D2C COD RTO Margin Calculator", "note": "Model Indian Cash-on-Delivery return losses" },
+    { "to": "/tools/ad-budget-roi-calculator", "tag": "Tool", "label": "Ad Budget ROI Calculator", "note": "Project monthly clicks, leads & revenue" },
+    { "to": "/services/conversion-optimization", "tag": "Service", "label": "Conversion Rate Optimization", "note": "Raise AOV & checkout conversion to lower CPA" },
+    { "to": "/industries/ecommerce-brands", "tag": "Vertical", "label": "E-Commerce & D2C Growth", "note": "Full-funnel Shopify & WooCommerce scaling" }
+  ]
+}

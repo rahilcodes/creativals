@@ -5,7 +5,14 @@ import { localAgencySchema, faqSchema } from '../config/schema';
 import { Reveal, SecNum, WA_INDIA, CALENDLY_URL, waLink, mono } from '../components/ui/primitives';
 import QuickAuditBox from '../components/ui/QuickAuditBox';
 import HyderabadHqBand from '../components/hyderabad/HyderabadHqBand';
+import { FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
 import { ORG } from '../config/organization';
+
+const WEB_HYD_CASES = [
+  { slug: 'learniz', casePath: '/case-studies/learniz', client: 'Learniz EdTech SaaS', domain: 'learniz.in', country: 'India', industry: 'EdTech SaaS', summary: 'Custom interactive product experience comparing classroom workflows — verified live Creativals footer credit.', desktopImg: '/work/learniz-desktop.webp', mobileImg: '/work/learniz-mobile.webp', creditVerified: true },
+  { slug: 'curlvee', casePath: '/case-studies/curlvee', client: 'CurlVee Techno Labs', domain: 'curlvee.co.in', country: 'India', industry: 'B2B Engineering', summary: 'Enterprise multi-physics simulation site with crisp industrial aesthetics & live Creativals attribution.', desktopImg: '/work/curlvee-desktop.webp', mobileImg: '/work/curlvee-mobile.webp', creditVerified: true },
+  { slug: 'karthikeya-books', casePath: '/case-studies/karthikeya-books', client: 'Karthikeya Book Distributors', domain: 'karthikeyabooks.com', country: 'India', industry: 'Education Commerce', summary: 'Modern high-speed Next.js catalog storefront engineered for multi-school seasonal demand.', desktopImg: '/work/karthikeya-books-desktop.webp', mobileImg: '/work/karthikeya-books-mobile.webp', creditVerified: false },
+];
 
 const ENGINEERING_STACKS = [
   {
@@ -113,12 +120,12 @@ const WebDevHyderabadPage = () => {
   return (
     <div>
       {/* ── HERO — indigo ─────────────────────────────────────────── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal immediate>
-            <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 999, padding: '8px 16px', marginBottom: 30 })}>
+            <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '8px 16px', marginBottom: 30 })}>
               <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />
-              100+ Audited Sites · Custom WordPress, React &amp; Shopify · Hyderabad HQ
+              43+ Verified Client Profiles · Custom WordPress, React &amp; Shopify · Hyderabad HQ
             </div>
           </Reveal>
           <Reveal immediate>
@@ -158,7 +165,7 @@ const WebDevHyderabadPage = () => {
           <Reveal delay={60}>
             <h2 className="cx-display cx-h2" style={{ marginBottom: 20, maxWidth: 920 }}>
               Built for speed, SEO<br />
-              <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>&amp; high-intent leads.</span>
+              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>&amp; high-intent leads.</span>
             </h2>
           </Reveal>
           <Reveal delay={100}>
@@ -196,7 +203,7 @@ const WebDevHyderabadPage = () => {
       </section>
 
       {/* ── 02 · STACK SELECTOR & LAUNCH STANDARDS — ink ──────────── */}
-      <section style={{ background: '#17151A', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="02" label="Architecture Fit & QA" dark /></Reveal>
           <Reveal delay={60}>
@@ -235,6 +242,12 @@ const WebDevHyderabadPage = () => {
               </div>
             </Reveal>
           </div>
+          <div style={{ marginTop: 42 }}>
+            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: '#FFD84D', textTransform: 'uppercase', marginBottom: 16 })}>
+              SHIPPED HYDERABAD CUSTOM WEB, SAAS &amp; E-COMMERCE BUILDS
+            </div>
+            <FeaturedProjectGrid items={WEB_HYD_CASES} dark columns={3} />
+          </div>
         </div>
       </section>
 
@@ -253,7 +266,7 @@ const WebDevHyderabadPage = () => {
               <Reveal delay={60}>
                 <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
                   Web engineering<br />
-                  <span style={{ color: '#4F46E5', fontStyle: 'italic' }}>questions answered.</span>
+                  <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>questions answered.</span>
                 </h2>
               </Reveal>
               <Reveal delay={120}>
@@ -282,7 +295,7 @@ const WebDevHyderabadPage = () => {
         </div>
       </section>
       {/* ── 05 · SCOPE YOUR WEBSITE BUILD — indigo ─────────────── */}
-      <section style={{ background: '#4F46E5', color: '#F4F2EC' }}>
+      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
         <div className="cx-wrap cx-section">
           <Reveal><SecNum n="05" label="Scope & Speed Audit" dark /></Reveal>
           <div className="cx-grid2" style={{ gap: 40, alignItems: 'start' }}>

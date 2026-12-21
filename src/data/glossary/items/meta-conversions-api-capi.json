@@ -1,0 +1,179 @@
+{
+  "slug": "meta-conversions-api-capi",
+  "route": "/glossary/meta-conversions-api-capi",
+  "category": "Paid Media",
+  "tags": [
+    "Paid Media",
+    "Signal Quality",
+    "Glossary"
+  ],
+  "metaTitle": "Meta Conversions API (CAPI) Explained | Creativals",
+  "metaDesc": "Clear Meta Conversions API (CAPI) guide: Direct server-to-server integration sending verified website and offline CRM lifecycle events to Meta Ads with",
+  "primaryKeyword": "meta conversions api capi setup",
+  "keywords": "meta conversions api capi setup, what is meta conversions api (capi), meta conversions api (capi) paid media",
+  "eyebrow": "Paid Media Glossary",
+  "title": "Meta Conversions API (CAPI)",
+  "h1": "Meta Conversions API (CAPI)",
+  "h1Accent": "signal quality guide.",
+  "heroSub": "Direct server-to-server integration sending verified website and offline CRM lifecycle events to Meta Ads without relying solely on fragile browser cookies.",
+  "stats": [
+    {
+      "v": "Deduplicated",
+      "l": "Target Benchmark"
+    },
+    {
+      "v": "Signal Quality",
+      "l": "Focus Area"
+    },
+    {
+      "v": "Paid Media",
+      "l": "Discipline"
+    }
+  ],
+  "badges": [
+    "Paid Media",
+    "Signal Quality",
+    "Deduplicated"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "definition",
+      "eyebrow": "Signal Quality",
+      "heading": "Defining Meta Conversions API (CAPI) in Practice",
+      "paragraphs": [
+        "Direct server-to-server integration sending verified website and offline CRM lifecycle events to Meta Ads without relying solely on fragile browser cookies. Syncing CRM-qualified lead stages via CAPI stops Meta algorithms from optimizing blindly toward cheap spam form fills.",
+        "Inside modern paid media architecture, Meta Conversions API (CAPI) directly shapes signal quality quality. Connecting backend margin and qualified CRM milestones back to acquisition platforms stops smart bidding from chasing cheap unqualified clicks."
+      ],
+      "bullets": [
+        "Meta Conversions API (CAPI) Category: Paid Media (Signal Quality).",
+        "Meta Conversions API (CAPI) Target: Deduplicated.",
+        "Optimal Signal: Healthy: EMQ ≥ 6.5."
+      ]
+    },
+    {
+      "id": "implementation",
+      "eyebrow": "Execution",
+      "heading": "Fixing & Optimizing Meta Conversions API (CAPI)",
+      "paragraphs": [
+        "To reach Deduplicated, prioritize these implementation mechanics: Pass matching event_id tokens between Meta Pixel and CAPI for automatic deduplication, send hashed email/phone normalization per spec, and upload downstream Qualified Lead stages.",
+        "When audits uncover weak Meta Conversions API (CAPI) signals, the root cause usually stems from: Firing duplicate events lacking identical event_id values (doubling reported conversions) or skipping consent checks across GDPR/UK regions."
+      ],
+      "bullets": [
+        "Risk Signal (Weak: Pixel Only): review implementation priorities.",
+        "Critical Signal (Broken: Double-Counted): pause scaling until fixed.",
+        "Primary Check: Inspecting Meta Events Manager deduplication rates, Event Match Quality scores (target >6/10), and server-vs-browser coverage charts."
+      ]
+    },
+    {
+      "id": "verification",
+      "eyebrow": "Diagnostics",
+      "heading": "Auditing Meta Conversions API (CAPI) After Releases",
+      "paragraphs": [
+        "Confirm outcomes cleanly after every release via: Inspecting Meta Events Manager deduplication rates, Event Match Quality scores (target >6/10), and server-vs-browser coverage charts.",
+        "Record exact Meta Conversions API (CAPI) baseline values (Healthy: EMQ ≥ 6.5 vs Weak: Pixel Only vs Broken: Double-Counted) tied to each deploy timestamp so marketing and engineering owners immediately trace any shift in signal quality outcomes."
+      ]
+    },
+    {
+      "id": "field-case",
+      "eyebrow": "Observed Field Example",
+      "heading": "Production Scenario & Owner for Meta Conversions API (CAPI)",
+      "paragraphs": [
+        "Real Audit Case: Supplying deterministic event_id tokens across both client pixel firing and server POST calls prevented double-counted conversions inside Events Manager diagnostics.",
+        "Primary Owner: Paid Social Engineer. Key Practical Trade-Off: Always validate test events inside Events Manager Test Events tab prior to switching live ad sets onto newly connected server pipelines."
+      ],
+      "bullets": [
+        "Documented Scenario Applied: Verified during Paid Media technical audits.",
+        "Accountable Role: Paid Social Engineer.",
+        "Decision Rule: Always validate test events inside Events Manager Test Events tab prior to switching live ad sets onto newly connected server pipelines."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Meta Conversions API (CAPI) Reference Bands",
+    "subtitle": "Diagnostic tiers covering signal quality performance inside paid media.",
+    "columns": [
+      "Tier",
+      "Meta Conversions API (CAPI) State",
+      "Action"
+    ],
+    "rows": [
+      [
+        "Green",
+        "Healthy: EMQ ≥ 6.5",
+        "Keep Meta Conversions API (CAPI) monitored during deployments."
+      ],
+      [
+        "Amber",
+        "Weak: Pixel Only",
+        "Schedule targeted signal quality tuning."
+      ],
+      [
+        "Red",
+        "Broken: Double-Counted",
+        "Remediate Meta Conversions API (CAPI) root cause promptly."
+      ]
+    ]
+  },
+  "checklistTitle": "Meta Conversions API (CAPI) Quick Audit",
+  "steps": [
+    {
+      "title": "Measure Meta Conversions API (CAPI)",
+      "desc": "Inspecting Meta Events Manager deduplication rates, Event Match Quality scores (target >6/10), and server-vs-browser coverage charts."
+    },
+    {
+      "title": "Spot Meta Conversions API (CAPI) Pitfalls",
+      "desc": "Firing duplicate events lacking identical event_id values (doubling reported conversions) or skipping consent checks across GDPR/UK regions."
+    },
+    {
+      "title": "Apply Meta Conversions API (CAPI) Fix",
+      "desc": "Pass matching event_id tokens between Meta Pixel and CAPI for automatic deduplication, send hashed email/phone normalization per spec, and upload downstream Qualified Lead stages."
+    },
+    {
+      "title": "Confirm Deduplicated",
+      "desc": "Verify \"Healthy: EMQ ≥ 6.5\" holds cleanly in live production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What target defines healthy Meta Conversions API (CAPI)?",
+      "a": "Aim for \"Healthy: EMQ ≥ 6.5\" (Deduplicated) and escalate investigations whenever readings approach \"Broken: Double-Counted\"."
+    },
+    {
+      "q": "Which mistake breaks Meta Conversions API (CAPI) most frequently?",
+      "a": "Firing duplicate events lacking identical event_id values (doubling reported conversions) or skipping consent checks across GDPR/UK regions."
+    },
+    {
+      "q": "How should teams measure Meta Conversions API (CAPI) reliably?",
+      "a": "Inspecting Meta Events Manager deduplication rates, Event Match Quality scores (target >6/10), and server-vs-browser coverage charts."
+    },
+    {
+      "q": "When should Paid Media teams prioritize Meta Conversions API (CAPI)?",
+      "a": "Prioritize Meta Conversions API (CAPI) whenever diagnostics slip out of target (Deduplicated) or prior to major migrations, redesigns, and new landing-page launches. Pair audits with Ga4 Server Side Conversion Tracking so engineering fixes translate directly into stronger organic visibility, cleaner analytics, and higher conversion reliability across mobile and desktop traffic."
+    },
+    {
+      "q": "Who owns ongoing Meta Conversions API (CAPI) monitoring after launch?",
+      "a": "Assign clear review ownership across Paid Social Ads and technical QA rather than leaving Meta Conversions API (CAPI) unchecked post-launch. Primary Check: Inspecting Meta Events Manager deduplication rates, Event Match Quality scores (target >6/10), and server-vs-browser coverage charts. Running a brief monthly check catches quiet regressions from plugin updates, third-party script changes, or template refactors long before organic impressions or lead conversion rates drop."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/paid-social-ads",
+      "tag": "Paid Media",
+      "label": "Paid Social Ads",
+      "note": "Engineering support covering Meta Conversions API (CAPI)."
+    },
+    {
+      "to": "/playbooks/ga4-server-side-conversion-tracking",
+      "tag": "Related",
+      "label": "Ga4 Server Side Conversion Tracking",
+      "note": "Companion guide or tool for Meta Conversions API (CAPI)."
+    },
+    {
+      "to": "/glossary",
+      "tag": "All Terms",
+      "label": "Technical & Growth Glossary",
+      "note": "Browse every Paid Media and SEO term."
+    }
+  ]
+}

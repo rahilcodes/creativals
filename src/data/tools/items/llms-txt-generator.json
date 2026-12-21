@@ -1,0 +1,99 @@
+{
+  "slug": "llms-txt-generator",
+  "route": "/tools/llms-txt-generator",
+  "category": "Technical SEO",
+  "applicationCategory": "DeveloperApplication",
+  "primaryKeyword": "llms txt generator",
+  "title": "llms.txt Generator — AI Search Markdown | Creativals",
+  "metaTitle": "llms.txt Generator — AI Search Markdown | Creativals",
+  "description": "Generate a standards-compliant /llms.txt Markdown summary file for ChatGPT, Claude, and Perplexity crawlers with curated canonical URLs and descriptions.",
+  "metaDesc": "Generate a standards-compliant /llms.txt Markdown summary file for ChatGPT, Claude, and Perplexity crawlers with curated canonical URLs and descriptions.",
+  "eyebrow": "Generative Engine Optimization (GEO)",
+  "h1": "llms.txt Generator",
+  "h1Accent": "make your brand machine-readable.",
+  "heroSub": "Create a clean, structured Markdown /llms.txt file for your root domain so large language models and AI answer engines accurately read your services, pricing docs, and canonical URLs.",
+  "calculatorTitle": "Root /llms.txt Markdown Builder",
+  "badges": ["GEO Standard", "Clean Markdown", "Download llms.txt", "Zero Hallucinations"],
+  "stats": [
+    { "value": "/llms.txt", "label": "Standard Root Path" },
+    { "value": "MD", "label": "Token-Efficient Format" },
+    { "value": "GEO", "label": "AI Citation Readiness" }
+  ],
+  "defaultGoal": "AI Search Visibility (GEO)",
+  "sections": [
+    {
+      "id": "why-llms-txt",
+      "eyebrow": "AI Search Architecture",
+      "heading": "Why Websites Publish /llms.txt Alongside XML Sitemaps",
+      "paragraphs": [
+        "XML sitemaps tell Googlebot where hundreds of URLs live, yet they offer zero semantic context about which five pages define your flagship capabilities, pricing, or verified proof. Meanwhile, parsing navigation menus, cookie banners, and interactive DOM scripts burns LLM context windows and introduces brand hallucinations.",
+        "Publishing a concise Markdown file at https://yourdomain.com/llms.txt solves this cleanly: an H1 brand title, a blockquote summary stating exact markets and capabilities, and curated Markdown links pointing directly to canonical service, pricing, documentation, and case study pages."
+      ],
+      "bullets": [
+        "Keep your blockquote summary factual—list verified cities, countries, services, and official contact channels.",
+        "Prioritize commercial capability pages, pricing tiers, and free tools rather than dumping hundreds of low-value tag archives.",
+        "Keep every URL canonical and HTTPS so AI citations send referral traffic straight to live indexable pages."
+      ]
+    },
+    {
+      "id": "geo-pairings",
+      "eyebrow": "Citation Hygiene",
+      "heading": "Pairing llms.txt With Robots.txt and JSON-LD Schema",
+      "paragraphs": [
+        "An llms.txt file works best as part of a three-part AI discovery stack: explicit GPTBot/ClaudeBot/PerplexityBot allowances in robots.txt, unambiguous Organization and Service JSON-LD in HTML heads, and grounded proof statements across your core landing pages."
+      ]
+    }
+  ],
+  "table": {
+    "title": "llms.txt vs robots.txt vs sitemap.xml Comparison",
+    "subtitle": "How each root-level discovery file guides search engines and LLM agents.",
+    "columns": ["Root File", "Format", "Primary Consumer", "Core Job"],
+    "rows": [
+      ["/llms.txt", "Curated Markdown", "LLM agents & AI search assistants", "Summarizes brand positioning & priority URLs"],
+      ["/robots.txt", "Plaintext Directives", "Search & AI crawlers", "Controls crawl access & points to sitemap"],
+      ["/sitemap.xml", "XML Index / Urlset", "Googlebot & Bingbot", "Lists all indexable URLs & lastmod dates"]
+    ]
+  },
+  "steps": [
+    {
+      "title": "Write a Grounded Brand Blockquote",
+      "desc": "Summarize your core services, headquarters, served countries, and differentiators in two crisp sentences."
+    },
+    {
+      "title": "Curate 5–12 High-Priority Links",
+      "desc": "Add canonical URLs for services, products, case studies, and pricing using the Title | URL | Note format."
+    },
+    {
+      "title": "Verify Zero Unbacked Claims",
+      "desc": "Ensure every number or guarantee inside your llms.txt matches verified public documentation."
+    },
+    {
+      "title": "Host at Root as UTF-8 Text",
+      "desc": "Download llms.txt and serve it at /llms.txt in your public static directory with HTTP 200 status."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where should the llms.txt file be placed on a website?",
+      "a": "Place it directly in your domain root directory (such as public/llms.txt in React/Vite or Next.js projects) so it resolves at https://yourdomain.com/llms.txt."
+    },
+    {
+      "q": "Does llms.txt replace sitemap.xml or robots.txt?",
+      "a": "No. It complements them—sitemap.xml handles exhaustive search URL discovery, robots.txt governs crawler access, and llms.txt gives AI agents a concise, token-efficient map."
+    },
+    {
+      "q": "How long should a business llms.txt file stay?",
+      "a": "Aim for 400 to 1,500 words with 5 to 15 curated URLs. Keeping it focused helps AI retrieval agents ingest your exact positioning in a single pass."
+    },
+    {
+      "q": "How often should we update our llms.txt file?",
+      "a": "Refresh it whenever you launch major service lines, enter new regional markets, update pricing tiers, or publish flagship interactive tools."
+    }
+  ],
+  "relatedLinks": [
+    { "to": "/services/ai-seo-geo", "tag": "Service", "label": "AI Search Visibility (GEO)", "note": "Earn accurate citations in ChatGPT & Perplexity" },
+    { "to": "/tools/robots-txt-generator", "tag": "Tool", "label": "Robots.txt Generator", "note": "Configure GPTBot, ClaudeBot & PerplexityBot rules" },
+    { "to": "/tools/schema-markup-generator", "tag": "Tool", "label": "JSON-LD Schema Generator", "note": "Structure Organization & Service entities" },
+    { "to": "/services/technical-seo", "tag": "Service", "label": "Technical SEO Engineering", "note": "Full crawl, SSR & indexation architecture" }
+  ]
+}

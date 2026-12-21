@@ -1,0 +1,163 @@
+{
+  "slug": "llms-txt-ai-crawler-governance-sop",
+  "category": "AI Search GEO",
+  "metaTitle": "llms.txt & AI Crawler Governance SOP 2026 | Creativals",
+  "metaDesc": "Technical SOP for deploying /llms.txt, auditing OAI-SearchBot & PerplexityBot access in robots.txt, and preventing WAF blocks on AI search crawlers.",
+  "primaryKeyword": "llms txt ai crawler governance sop",
+  "keywords": "llms txt best practices sop, ai crawler robots txt governance, allow oai searchbot perplexitybot",
+  "eyebrow": "AI Crawler Operations",
+  "h1": "llms.txt & AI Crawler Governance SOP",
+  "h1Accent": "guiding answer engines to canonical truth.",
+  "heroSub": "How engineering teams deploy clean /llms.txt index files, separate search-citation bots from unauthorized bulk scrapers in robots.txt, and verify edge WAF rules do not block AI visibility.",
+  "stats": [
+    {
+      "v": "/llms.txt",
+      "l": "UTF-8 Markdown Root File"
+    },
+    {
+      "v": "OAI-SearchBot",
+      "l": "ChatGPT Search Crawler"
+    },
+    {
+      "v": "PerplexityBot",
+      "l": "Perplexity Retrieval Bot"
+    },
+    {
+      "v": "HTTP 200",
+      "l": "Verified Edge Access"
+    }
+  ],
+  "badges": [
+    "llms.txt Spec",
+    "Crawler Logs",
+    "WAF Hygiene"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "separating-search-bots-from-training-scrapers",
+      "eyebrow": "Crawler Policy",
+      "heading": "Separating Real-Time AI Search Bots From Bulk Model Training Crawlers",
+      "paragraphs": [
+        "Many security teams hit a blanket \"Block All AI Bots\" toggle inside Cloudflare without realizing the operational trade-off. Blocking aggressive bulk training scrapers makes total sense for proprietary media—yet accidentally blocking OAI-SearchBot or PerplexityBot removes your brand completely from live buyer search answers and referral citations inside ChatGPT Search and Perplexity.",
+        "Review current verified User-Agent tokens systematically inside robots.txt and Cloudflare WAF logs: explicitly allow Googlebot, Bingbot, OAI-SearchBot, and PerplexityBot on your public commercial routes while rate-limiting or blocking abusive unverified scrapers hammering dynamic endpoints."
+      ],
+      "bullets": [
+        "Ensure /llms.txt returns HTTP 200 with clean text/plain or text/markdown Content-Type—never a React SPA 404 fallback HTML shell.",
+        "Exclude private portals, staging hosts, and /api/ endpoints from both robots.txt and /llms.txt.",
+        "Test actual bot responses via curl using representative User-Agents against Cloudflare/Hostinger WAF rules to confirm no silent 403/429 challenges block citation crawlers."
+      ]
+    },
+    {
+      "id": "structuring-a-high-signal-llms-txt",
+      "eyebrow": "File Architecture",
+      "heading": "Structuring /llms.txt Around Canonical Services, Proof & Pricing",
+      "paragraphs": [
+        "Treat /llms.txt like a razor-sharp architectural index: start with a single H1 brand title, a concise 2-sentence factual summary blockquote (HQ location, founding year, core capabilities), and categorized Markdown link lists pointing strictly to canonical commercial URLs with crisp 1-line descriptions.",
+        "Keep /llms.txt curated (30–80 flagship links rather than dumping 1,500 raw URLs) so language models ingest your authoritative positioning within minimal context tokens, leaving full URL discovery to your XML <sitemapindex>."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Keeping Curated AI Context Accurate Across Product & Site Releases",
+      "paragraphs": [
+        "An outdated llms.txt pointing to retired URLs or obsolete pricing undermines retrieval accuracy just like broken sitemap entries. Treat llms.txt as a version-controlled build asset tied to canonical service lists, verified regional hubs, and live client profiles. Re-verify HTTP 200 responses across your CDN edge for robots.txt, llms.txt, and flagship prerendered HTML snapshots after every major release or firewall update."
+      ]
+    }
+  ],
+  "table": {
+    "title": "AI Bot & Index Governance Reference",
+    "subtitle": "Distinguishing real-time search citation crawlers from bulk training bots.",
+    "columns": [
+      "Identifier / File",
+      "Role",
+      "Recommended Commercial Policy",
+      "Verification Check"
+    ],
+    "rows": [
+      [
+        "OAI-SearchBot",
+        "ChatGPT live search retrieval & links",
+        "Allow on public commercial, pricing & guide routes",
+        "Check server logs for 200 OK fetches"
+      ],
+      [
+        "PerplexityBot",
+        "Perplexity answer-engine citations",
+        "Allow on public commercial & reference hubs",
+        "Ensure WAF does not return JS challenge"
+      ],
+      [
+        "Google-Extended",
+        "Gemini training control token",
+        "Optional policy choice (independent of Googlebot SEO)",
+        "Verify Googlebot remains unblocked separately"
+      ],
+      [
+        "/llms.txt",
+        "Curated Markdown summary index",
+        "Host at root; link flagship services, proof & docs",
+        "curl -I returns 200 OK non-HTML"
+      ]
+    ]
+  },
+  "checklistTitle": "AI Crawler Readiness Steps",
+  "steps": [
+    {
+      "title": "Audit Cloudflare / Hosting Bot Rules",
+      "desc": "Confirm default managed bot-fight rules do not block OAI-SearchBot or PerplexityBot on static HTML pages."
+    },
+    {
+      "title": "Author Clean Root /llms.txt",
+      "desc": "Include verified company metrics, Kondapur HQ details, official contact links, flagship services, and top comparison/guide URLs."
+    },
+    {
+      "title": "Automate /llms.txt Sync During Releases",
+      "desc": "Keep counts, service links, and newly launched flagship hubs updated alongside sitemap generation."
+    },
+    {
+      "title": "Cross-Check Raw HTML Legibility",
+      "desc": "Verify listed URLs deliver crisp semantic HTML without requiring browser JavaScript execution."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does /llms.txt replace sitemap.xml or robots.txt?",
+      "a": "No. Search engines still rely on robots.txt for crawl permissions and sitemap.xml for exhaustive URL discovery; llms.txt acts as a concise curated orientation guide for AI agents."
+    },
+    {
+      "q": "How long should a production /llms.txt file be?",
+      "a": "Aim for a clean, scannable Markdown document (roughly 80–200 lines) highlighting canonical services, regional hubs, verified proof, pricing frameworks, and flagship guides."
+    },
+    {
+      "q": "If we disallow GPTBot, does ChatGPT Search stop citing us?",
+      "a": "OpenAI uses GPTBot primarily for model training and OAI-SearchBot for live ChatGPT Search retrieval—allowing OAI-SearchBot preserves live search visibility even if training crawls are restricted."
+    },
+    {
+      "q": "Can Creativals audit our WAF logs and deploy GEO crawler governance?",
+      "a": "Yes. We inspect edge firewall telemetry, tune robots.txt, deploy clean /llms.txt manifests, and verify SSR HTML delivery."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/ai-seo-geo",
+      "tag": "GEO Ops",
+      "label": "AI Search Visibility (GEO)",
+      "note": "Crawler governance, llms.txt, and entity citation systems."
+    },
+    {
+      "to": "/services/technical-seo",
+      "tag": "Crawl Ops",
+      "label": "Technical SEO & Robots Hygiene",
+      "note": "Clean sitemaps, edge headers, and raw HTML parity."
+    },
+    {
+      "to": "/services/hosting-server-ops",
+      "tag": "WAF & Edge",
+      "label": "Cloudflare & Server Operations",
+      "note": "Tune firewall rules without blocking legitimate search bots."
+    }
+  ],
+  "route": "/playbooks/llms-txt-ai-crawler-governance-sop"
+}

@@ -12,10 +12,9 @@ const NotFoundPage = () => {
   });
 
   return (
-    <section style={{ background: '#4F46E5', color: '#F4F2EC', minHeight: 'calc(100vh - 72px)', display: 'flex', alignItems: 'center' }}>
+    <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC', minHeight: 'calc(100vh - 72px)', display: 'flex', alignItems: 'center' }}>
       <div className="cx-wrap cx-section" style={{ width: '100%' }}>
         <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-          <span className="cx-dot" />
           Error 404 · Page not found
         </div>
         <h1 className="cx-display cx-h1" style={{ marginBottom: 30 }}>

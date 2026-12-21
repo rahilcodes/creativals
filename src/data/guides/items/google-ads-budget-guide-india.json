@@ -1,0 +1,163 @@
+{
+  "slug": "google-ads-budget-guide-india",
+  "category": "Pricing & Budgeting",
+  "metaTitle": "Google Ads Budget Guide India 2026: CPC & ROAS | Creativals",
+  "metaDesc": "How to set a profitable Google Ads budget in India in 2026: vertical CPC benchmarks, minimum daily spend math, management fees, and waste control.",
+  "primaryKeyword": "google ads budget guide india",
+  "keywords": "google ads budget india, google ads cost per click india 2026, minimum google ads budget india",
+  "eyebrow": "India Paid Search Math",
+  "h1": "Google Ads Budget Guide for India (2026)",
+  "h1Accent": "CPC math, daily minimums, and payback.",
+  "heroSub": "Calculating realistic monthly ad spend in INR for Indian Search and Shopping campaigns so Smart Bidding has enough click volume to optimize profitably.",
+  "stats": [
+    {
+      "v": "₹35k–₹1.5L+",
+      "l": "Effective Monthly Ad Spend"
+    },
+    {
+      "v": "15–30",
+      "l": "Monthly Conversions to Train AI"
+    },
+    {
+      "v": "₹0",
+      "l": "Creativals Ad Markup (Direct Card)"
+    },
+    {
+      "v": "10–15%",
+      "l": "Healthy Landing Conv. Rate"
+    }
+  ],
+  "badges": [
+    "INR Ad Math",
+    "Search CPCs",
+    "Waste Prevention"
+  ],
+  "defaultGoal": "Google & Meta Paid Advertising",
+  "sections": [
+    {
+      "id": "minimum-viable-budget-math",
+      "eyebrow": "Statistical Volume",
+      "heading": "The Formula That Determines Your Minimum Viable Google Ads Budget",
+      "paragraphs": [
+        "Running Google Ads with ₹5,000/month in a competitive Indian metro almost always fails—not because Google Ads doesn’t work, but because statistical starvation prevents data-driven optimization. If a high-intent healthcare, real estate, or B2B keyword costs ₹45 per click, ₹5,000 buys barely 110 clicks all month, yielding perhaps 6 to 10 inquiries across 30 days. That is too sparse to separate winning search terms from wasted spend.",
+        "Work backward from clicks needed for statistical signal: target at least 15 to 25 clicks per day (450–750 clicks monthly) on focused exact/phrase-match commercial terms. Multiply your vertical’s average CPC by 500 clicks to find your practical launch media floor."
+      ],
+      "bullets": [
+        "Pay Google directly from your own business card or GST billing profile—never let an agency bundle ad spend and management fees invisibly.",
+        "Start hyper-focused on 1 to 2 core high-margin offerings rather than spreading a ₹40,000 budget thin across twelve service categories.",
+        "Pair Search campaigns with a sub-2s conversion landing page; lifting landing conversion rate from 4% to 10% cuts effective CPA by 60% without touching CPCs."
+      ]
+    },
+    {
+      "id": "cpc-spread-across-indian-verticals",
+      "eyebrow": "Vertical Benchmarks",
+      "heading": "Why CPCs Vary 10x Across Indian Categories",
+      "paragraphs": [
+        "Local home services or niche regional clinics in Tier-2 cities often acquire high-intent clicks between ₹15 and ₹45. Conversely, Bengaluru B2B SaaS, Hyderabad luxury villas, and competitive IVF/dental implant keywords routinely bid between ₹80 and ₹350+ per click.",
+        "Understanding your Cost Per Acquisition ceiling (Customer Gross Margin divided by Lead-to-Close Rate) keeps bids grounded in real profit rather than vanity impression share."
+      ]
+    },
+    {
+      "id": "operator-benchmark-note",
+      "eyebrow": "Execution Standard",
+      "heading": "Matching Monthly Media Budgets to Conversion Tracking Maturity",
+      "paragraphs": [
+        "Setting aggressive Google Search budgets before validating conversion tags merely funds expensive learning cycles on low-intent queries. Always validate call tracking, thank-you page triggers, WhatsApp click events, and offline CRM import before scaling daily spend. Review search-term reports weekly during month one to prune informational phrases, competitor trademark waste, and irrelevant geographic clicks outside your active service radius."
+      ]
+    }
+  ],
+  "table": {
+    "title": "2026 Indian Google Search CPC & Starter Budget Benchmarks",
+    "subtitle": "Indicative INR planning baselines; actual CPCs depend on Quality Score and metro competition.",
+    "columns": [
+      "Industry Vertical",
+      "Typical Search CPC (INR)",
+      "Suggested Starter Monthly Spend",
+      "Target Conversion Mechanism"
+    ],
+    "rows": [
+      [
+        "Local Clinics & Dental Practices",
+        "₹20 – ₹75",
+        "₹35,000 – ₹75,000",
+        "Click-to-call, WhatsApp slot booking, map directions"
+      ],
+      [
+        "Real Estate (Villas / Luxury Flats)",
+        "₹55 – ₹220",
+        "₹85,000 – ₹3,00,000+",
+        "Brochure download + WhatsApp OTP site-visit booking"
+      ],
+      [
+        "B2B Services & SaaS India",
+        "₹45 – ₹180",
+        "₹60,000 – ₹2,00,000",
+        "Demo request / interactive ROI quote + CRM sync"
+      ],
+      [
+        "D2C E-Commerce (Shopping + Search)",
+        "₹8 – ₹35",
+        "₹45,000 – ₹2,50,000+",
+        "Direct Shopify/WooCommerce UPI & prepaid checkout"
+      ]
+    ]
+  },
+  "checklistTitle": "Google Ads Launch Safeguards",
+  "steps": [
+    {
+      "title": "Lock Geographic Targeting to Physical Presence",
+      "desc": "Switch Location Options from \"Presence or interest\" to \"Presence: People in or regularly in your targeted locations\" to block out-of-country leaks."
+    },
+    {
+      "title": "Load 150+ Starter Negative Keywords",
+      "desc": "Block free, jobs, salary, course, pdf, near me (if irrelevant), and competitor support queries on Day 1."
+    },
+    {
+      "title": "Verify Call & Form Conversion Tracking",
+      "desc": "Test GA4 and Google Ads conversion tags on live submissions before turning daily budgets past 25%."
+    },
+    {
+      "title": "Schedule Ads Around Sales Desk Hours",
+      "desc": "If nobody answers calls or WhatsApp after 9 PM, pause call-only extensions overnight or deploy automated WhatsApp booking bots."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How are Google Ads agency management fees priced in India?",
+      "a": "Most reputable agencies charge either a flat monthly foundation/pod fee (₹25,000–₹55,000+) for lean accounts or 10%–15% of ad spend at higher enterprise scales, with ad spend paid straight to Google."
+    },
+    {
+      "q": "Why does Quality Score reduce our Google Ads cost in India?",
+      "a": "Matching ad headlines cleanly to exact keyword clusters and sending clicks to fast, relevant landing pages raises Quality Score (7–10/10), discounting your actual CPC compared to slower competitors."
+    },
+    {
+      "q": "Should we start with Broad Match keywords on a ₹40,000 budget?",
+      "a": "No. On tight starter budgets, begin with Exact and Phrase match keywords so spend concentrates strictly on explicit buyer intent."
+    },
+    {
+      "q": "How fast can Google Ads start generating qualified calls?",
+      "a": "Once campaigns, negatives, and landing conversion tags are QA-verified, qualified calls and WhatsApp inquiries typically begin arriving within 24 to 72 hours."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/services/google-ads-ppc",
+      "tag": "Paid Search",
+      "label": "Google Ads & PPC Management",
+      "note": "Disciplined query sculpting, Quality Score tuning, and CRM attribution."
+    },
+    {
+      "to": "/services/landing-pages",
+      "tag": "Landing UX",
+      "label": "Paid Search Landing Pages",
+      "note": "Cut effective CPA by lifting landing conversion rates."
+    },
+    {
+      "to": "/services/conversion-optimization",
+      "tag": "Tracking",
+      "label": "GA4 & GCLID Attribution",
+      "note": "Ensure every ad rupee maps cleanly to qualified pipeline."
+    }
+  ],
+  "route": "/guides/google-ads-budget-guide-india"
+}

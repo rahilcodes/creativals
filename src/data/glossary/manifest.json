@@ -1,0 +1,782 @@
+[
+  {
+    "slug": "ai-overviews",
+    "route": "/glossary/ai-overviews",
+    "title": "Google AI Overviews",
+    "h1": "Google AI Overviews",
+    "eyebrow": "AI Search (GEO) Glossary",
+    "heroSub": "AI-synthesized summary panels displayed at the top of select Google search results pulling attributed passages from authoritative indexed pages.",
+    "category": "AI Search (GEO)",
+    "tags": [
+      "AI Search (GEO)",
+      "SERP Feature",
+      "Glossary"
+    ],
+    "primaryKeyword": "google ai overviews optimization"
+  },
+  {
+    "slug": "backlink-disavow-file",
+    "route": "/glossary/backlink-disavow-file",
+    "title": "Backlink Disavow File",
+    "h1": "Backlink Disavow File",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Plain-text domain directive submitted via Google Search Console asking Google to ignore specific manipulative or spammy referring domains when evaluating link signals.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Off-Page Defense",
+      "Glossary"
+    ],
+    "primaryKeyword": "google disavow file toxic links"
+  },
+  {
+    "slug": "canonical-tag",
+    "route": "/glossary/canonical-tag",
+    "title": "Canonical Tag (rel=canonical)",
+    "h1": "Canonical Tag (rel=canonical)",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "HTML link hint instructing search engines which exact URL version represents the master indexable copy when duplicate or parameterized variants exist.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Deduplication",
+      "Glossary"
+    ],
+    "primaryKeyword": "canonical tag rel canonical"
+  },
+  {
+    "slug": "click-through-rate-ctr",
+    "route": "/glossary/click-through-rate-ctr",
+    "title": "Organic Click-Through Rate (CTR)",
+    "h1": "Organic Click-Through Rate (CTR)",
+    "eyebrow": "On-Page SEO Glossary",
+    "heroSub": "Percentage of searchers seeing a page impression on Google who actually click through into your website (Clicks ÷ Impressions × 100).",
+    "category": "On-Page SEO",
+    "tags": [
+      "On-Page SEO",
+      "SERP Conversion",
+      "Glossary"
+    ],
+    "primaryKeyword": "organic ctr optimization seo"
+  },
+  {
+    "slug": "conversion-api-offline-imports",
+    "route": "/glossary/conversion-api-offline-imports",
+    "title": "Offline Conversion Imports",
+    "h1": "Offline Conversion Imports",
+    "eyebrow": "Paid Media Glossary",
+    "heroSub": "Process of feeding downstream CRM milestones—qualified call, proposal sent, closed-won invoice—back into Google Ads or Meta matched via click IDs (GCLID/WBRAID) or hashed emails.",
+    "category": "Paid Media",
+    "tags": [
+      "Paid Media",
+      "Closed-Loop",
+      "Glossary"
+    ],
+    "primaryKeyword": "offline conversion imports google ads"
+  },
+  {
+    "slug": "conversion-rate-optimization-cro",
+    "route": "/glossary/conversion-rate-optimization-cro",
+    "title": "Conversion Rate Optimization (CRO)",
+    "h1": "Conversion Rate Optimization (CRO)",
+    "eyebrow": "CRO & Growth Glossary",
+    "heroSub": "Structured process of removing UX friction, trust gaps, and copy ambiguity to convert a larger share of existing visitors into qualified leads or orders.",
+    "category": "CRO & Growth",
+    "tags": [
+      "CRO & Growth",
+      "Revenue Lift",
+      "Glossary"
+    ],
+    "primaryKeyword": "conversion rate optimization cro"
+  },
+  {
+    "slug": "crawl-budget",
+    "route": "/glossary/crawl-budget",
+    "title": "Crawl Budget",
+    "h1": "Crawl Budget",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Describes the combined rate and demand limit determining how many URLs Googlebot crawls on a domain within a given timeframe.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Indexing",
+      "Glossary"
+    ],
+    "primaryKeyword": "crawl budget optimization"
+  },
+  {
+    "slug": "cumulative-layout-shift-cls",
+    "route": "/glossary/cumulative-layout-shift-cls",
+    "title": "Cumulative Layout Shift (CLS)",
+    "h1": "Cumulative Layout Shift (CLS)",
+    "eyebrow": "Core Web Vitals Glossary",
+    "heroSub": "Quantifies unexpected visual movement of visible content as fonts, images, embeds, or injected UI banners finish loading.",
+    "category": "Core Web Vitals",
+    "tags": [
+      "Core Web Vitals",
+      "Visual Stability",
+      "Glossary"
+    ],
+    "primaryKeyword": "cumulative layout shift cls"
+  },
+  {
+    "slug": "customer-acquisition-cost-cac",
+    "route": "/glossary/customer-acquisition-cost-cac",
+    "title": "Customer Acquisition Cost (CAC)",
+    "h1": "Customer Acquisition Cost (CAC)",
+    "eyebrow": "Paid Media Glossary",
+    "heroSub": "Fully loaded sales and marketing expense required to win one new paying customer across media spend, agency fees, tools, and sales salaries.",
+    "category": "Paid Media",
+    "tags": [
+      "Paid Media",
+      "Unit Economics",
+      "Glossary"
+    ],
+    "primaryKeyword": "customer acquisition cost cac formula"
+  },
+  {
+    "slug": "dofollow-vs-nofollow",
+    "route": "/glossary/dofollow-vs-nofollow",
+    "title": "Dofollow vs Nofollow Links",
+    "h1": "Dofollow vs Nofollow Links",
+    "eyebrow": "Off-Page SEO Glossary",
+    "heroSub": "HTML rel attributes signaling whether an outbound link passes normal endorsement credit (dofollow/standard) or carries qualification hints (nofollow, sponsored, ugc).",
+    "category": "Off-Page SEO",
+    "tags": [
+      "Off-Page SEO",
+      "Link Attributes",
+      "Glossary"
+    ],
+    "primaryKeyword": "dofollow vs nofollow links seo"
+  },
+  {
+    "slug": "doorway-pages",
+    "route": "/glossary/doorway-pages",
+    "title": "Doorway Pages",
+    "h1": "Doorway Pages",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Near-duplicate pages built solely to capture variations of similar queries—such as empty district or zip-code clones—funneling readers toward the same generic offer.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Spam Policy",
+      "Glossary"
+    ],
+    "primaryKeyword": "doorway pages penalty seo"
+  },
+  {
+    "slug": "e-e-a-t-signals",
+    "route": "/glossary/e-e-a-t-signals",
+    "title": "E-E-A-T Framework",
+    "h1": "E-E-A-T Framework",
+    "eyebrow": "AI Search (GEO) Glossary",
+    "heroSub": "Google Quality Rater lens evaluating Experience, Expertise, Authoritativeness, and Trustworthiness—especially decisive across healthcare, finance, and high-ticket B2B topics.",
+    "category": "AI Search (GEO)",
+    "tags": [
+      "AI Search (GEO)",
+      "Quality Rater",
+      "Glossary"
+    ],
+    "primaryKeyword": "eeat signals seo framework"
+  },
+  {
+    "slug": "entity-graph-schema",
+    "route": "/glossary/entity-graph-schema",
+    "title": "Entity Graph & @id Schema",
+    "h1": "Entity Graph & @id Schema",
+    "eyebrow": "AI Search (GEO) Glossary",
+    "heroSub": "Linked JSON-LD architecture using persistent @id URI references to tie Organization, WebSite, Service, Person, CreativeWork, and DefinedTerm nodes into one coherent graph.",
+    "category": "AI Search (GEO)",
+    "tags": [
+      "AI Search (GEO)",
+      "Structured Data",
+      "Glossary"
+    ],
+    "primaryKeyword": "entity graph id schema json ld"
+  },
+  {
+    "slug": "featured-snippets",
+    "route": "/glossary/featured-snippets",
+    "title": "Featured Snippets",
+    "h1": "Featured Snippets",
+    "eyebrow": "On-Page SEO Glossary",
+    "heroSub": "Highlighted answer boxes, ordered steps, or HTML tables extracted directly above standard blue links to satisfy concise queries fast.",
+    "category": "On-Page SEO",
+    "tags": [
+      "On-Page SEO",
+      "SERP Feature",
+      "Glossary"
+    ],
+    "primaryKeyword": "featured snippets optimization"
+  },
+  {
+    "slug": "first-contentful-paint-fcp",
+    "route": "/glossary/first-contentful-paint-fcp",
+    "title": "First Contentful Paint (FCP)",
+    "h1": "First Contentful Paint (FCP)",
+    "eyebrow": "Core Web Vitals Glossary",
+    "heroSub": "Marks the exact instant a browser paints any first piece of text, SVG, or background canvas confirming navigation is alive.",
+    "category": "Core Web Vitals",
+    "tags": [
+      "Core Web Vitals",
+      "Render Start",
+      "Glossary"
+    ],
+    "primaryKeyword": "first contentful paint fcp"
+  },
+  {
+    "slug": "ga4-key-events",
+    "route": "/glossary/ga4-key-events",
+    "title": "GA4 Key Events",
+    "h1": "GA4 Key Events",
+    "eyebrow": "Analytics Glossary",
+    "heroSub": "Designated high-value actions inside Google Analytics 4 (formerly Conversions)—such as verified enquiry submission, WhatsApp chat start, or Calendly booking—tied to real revenue outcomes.",
+    "category": "Analytics",
+    "tags": [
+      "Analytics",
+      "Measurement",
+      "Glossary"
+    ],
+    "primaryKeyword": "ga4 key events conversions setup"
+  },
+  {
+    "slug": "generative-engine-optimization-geo",
+    "route": "/glossary/generative-engine-optimization-geo",
+    "title": "Generative Engine Optimization (GEO)",
+    "h1": "Generative Engine Optimization (GEO)",
+    "eyebrow": "AI Search (GEO) Glossary",
+    "heroSub": "Practice of structuring technical authority, direct answers, comparative tables, and third-party entity proofs so AI assistants cite and recommend your brand.",
+    "category": "AI Search (GEO)",
+    "tags": [
+      "AI Search (GEO)",
+      "AI Visibility",
+      "Glossary"
+    ],
+    "primaryKeyword": "generative engine optimization geo"
+  },
+  {
+    "slug": "google-business-profile-gbp",
+    "route": "/glossary/google-business-profile-gbp",
+    "title": "Google Business Profile (GBP)",
+    "h1": "Google Business Profile (GBP)",
+    "eyebrow": "Local SEO Glossary",
+    "heroSub": "Free business listing governing visibility inside Google Maps and the Local 3-Pack for high-intent city, neighborhood, and service-category searches.",
+    "category": "Local SEO",
+    "tags": [
+      "Local SEO",
+      "Map Pack",
+      "Glossary"
+    ],
+    "primaryKeyword": "google business profile optimization"
+  },
+  {
+    "slug": "hreflang-attribute",
+    "route": "/glossary/hreflang-attribute",
+    "title": "Hreflang Attribute",
+    "h1": "Hreflang Attribute",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Structured alternate link annotations signaling language and country targeting so Google serves the right regional page without duplicate penalties.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Multi-Market",
+      "Glossary"
+    ],
+    "primaryKeyword": "hreflang attribute international seo"
+  },
+  {
+    "slug": "http-301-redirect",
+    "route": "/glossary/http-301-redirect",
+    "title": "HTTP 301 Permanent Redirect",
+    "h1": "HTTP 301 Permanent Redirect",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Permanent server status code instructing browsers and search engines that a resource moved definitively to a new canonical URL destination.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Migrations",
+      "Glossary"
+    ],
+    "primaryKeyword": "http 301 permanent redirect"
+  },
+  {
+    "slug": "http-410-gone",
+    "route": "/glossary/http-410-gone",
+    "title": "HTTP 410 Gone Status",
+    "h1": "HTTP 410 Gone Status",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Definitive HTTP response telling search crawlers a deleted page—such as injected spam or permanently discontinued listings—will never return.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Cleanup",
+      "Glossary"
+    ],
+    "primaryKeyword": "http 410 gone status seo"
+  },
+  {
+    "slug": "interaction-to-next-paint-inp",
+    "route": "/glossary/interaction-to-next-paint-inp",
+    "title": "Interaction to Next Paint (INP)",
+    "h1": "Interaction to Next Paint (INP)",
+    "eyebrow": "Core Web Vitals Glossary",
+    "heroSub": "Tracks end-to-end visual responsiveness across every tap, click, and keypress throughout a visitor’s full browsing session.",
+    "category": "Core Web Vitals",
+    "tags": [
+      "Core Web Vitals",
+      "Responsiveness",
+      "Glossary"
+    ],
+    "primaryKeyword": "interaction to next paint inp"
+  },
+  {
+    "slug": "internal-linking-anchor-text",
+    "route": "/glossary/internal-linking-anchor-text",
+    "title": "Internal Link Anchor Text",
+    "h1": "Internal Link Anchor Text",
+    "eyebrow": "On-Page SEO Glossary",
+    "heroSub": "Clickable visible words connecting one page on your site to another, telling both visitors and search engines what topic the destination URL owns.",
+    "category": "On-Page SEO",
+    "tags": [
+      "On-Page SEO",
+      "Link Graph",
+      "Glossary"
+    ],
+    "primaryKeyword": "internal link anchor text seo"
+  },
+  {
+    "slug": "keyword-cannibalization",
+    "route": "/glossary/keyword-cannibalization",
+    "title": "Keyword Cannibalization",
+    "h1": "Keyword Cannibalization",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Condition where multiple pages on the same domain compete for the exact same primary search query and user intent, splitting internal links and rankings.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "On-Page SEO",
+      "Glossary"
+    ],
+    "primaryKeyword": "keyword cannibalization fix"
+  },
+  {
+    "slug": "largest-contentful-paint-lcp",
+    "route": "/glossary/largest-contentful-paint-lcp",
+    "title": "Largest Contentful Paint (LCP)",
+    "h1": "Largest Contentful Paint (LCP)",
+    "eyebrow": "Core Web Vitals Glossary",
+    "heroSub": "Measures how quickly the main hero headline, banner image, or above-the-fold block becomes visible after navigation starts.",
+    "category": "Core Web Vitals",
+    "tags": [
+      "Core Web Vitals",
+      "Loading Metric",
+      "Glossary"
+    ],
+    "primaryKeyword": "largest contentful paint lcp"
+  },
+  {
+    "slug": "lead-response-time-sla",
+    "route": "/glossary/lead-response-time-sla",
+    "title": "Lead Response Time SLA",
+    "h1": "Lead Response Time SLA",
+    "eyebrow": "CRO & Growth Glossary",
+    "heroSub": "Internal operational commitment measuring elapsed minutes between a prospect submitting an enquiry and receiving a meaningful human or context-aware automated acknowledgement.",
+    "category": "CRO & Growth",
+    "tags": [
+      "CRO & Growth",
+      "Sales Velocity",
+      "Glossary"
+    ],
+    "primaryKeyword": "lead response time sla conversion"
+  },
+  {
+    "slug": "lifetime-value-ltv",
+    "route": "/glossary/lifetime-value-ltv",
+    "title": "Customer Lifetime Value (LTV)",
+    "h1": "Customer Lifetime Value (LTV)",
+    "eyebrow": "Paid Media Glossary",
+    "heroSub": "Total net gross profit generated from an average customer across repeat orders, monthly retainers, or upsells over their entire active relationship.",
+    "category": "Paid Media",
+    "tags": [
+      "Paid Media",
+      "Retention",
+      "Glossary"
+    ],
+    "primaryKeyword": "customer lifetime value ltv formula"
+  },
+  {
+    "slug": "llms-txt-standard",
+    "route": "/glossary/llms-txt-standard",
+    "title": "llms.txt Standard",
+    "h1": "llms.txt Standard",
+    "eyebrow": "AI Search (GEO) Glossary",
+    "heroSub": "Proposed concise Markdown manifest placed at /llms.txt summarizing a site’s authoritative identity, canonical URLs, services, and key documentation for LLM agents.",
+    "category": "AI Search (GEO)",
+    "tags": [
+      "AI Search (GEO)",
+      "AI Discovery",
+      "Glossary"
+    ],
+    "primaryKeyword": "llms txt standard file"
+  },
+  {
+    "slug": "local-map-pack",
+    "route": "/glossary/local-map-pack",
+    "title": "Google Local Map Pack",
+    "h1": "Google Local Map Pack",
+    "eyebrow": "Local SEO Glossary",
+    "heroSub": "Interactive map module showing three prominent local businesses directly above organic blue links for location-sensitive service searches.",
+    "category": "Local SEO",
+    "tags": [
+      "Local SEO",
+      "Local SERP",
+      "Glossary"
+    ],
+    "primaryKeyword": "google local map pack ranking"
+  },
+  {
+    "slug": "meta-conversions-api-capi",
+    "route": "/glossary/meta-conversions-api-capi",
+    "title": "Meta Conversions API (CAPI)",
+    "h1": "Meta Conversions API (CAPI)",
+    "eyebrow": "Paid Media Glossary",
+    "heroSub": "Direct server-to-server integration sending verified website and offline CRM lifecycle events to Meta Ads without relying solely on fragile browser cookies.",
+    "category": "Paid Media",
+    "tags": [
+      "Paid Media",
+      "Signal Quality",
+      "Glossary"
+    ],
+    "primaryKeyword": "meta conversions api capi setup"
+  },
+  {
+    "slug": "meta-robots-noindex",
+    "route": "/glossary/meta-robots-noindex",
+    "title": "Meta Robots Noindex",
+    "h1": "Meta Robots Noindex",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Page-level HTML or X-Robots-Tag HTTP header instructing compliant search engines to exclude a specific URL from search result indexes.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Index Control",
+      "Glossary"
+    ],
+    "primaryKeyword": "meta robots noindex tag"
+  },
+  {
+    "slug": "n8n-workflow-orchestration",
+    "route": "/glossary/n8n-workflow-orchestration",
+    "title": "n8n Workflow Orchestration",
+    "h1": "n8n Workflow Orchestration",
+    "eyebrow": "Automation Glossary",
+    "heroSub": "Visual node-based automation platform supporting self-hosted execution, custom JavaScript/HTTP nodes, webhooks, error retries, and predictable flat infrastructure costs.",
+    "category": "Automation",
+    "tags": [
+      "Automation",
+      "RevOps Engine",
+      "Glossary"
+    ],
+    "primaryKeyword": "n8n workflow automation agency"
+  },
+  {
+    "slug": "nap-consistency",
+    "route": "/glossary/nap-consistency",
+    "title": "NAP Consistency",
+    "h1": "NAP Consistency",
+    "eyebrow": "Local SEO Glossary",
+    "heroSub": "Standardization of exact business Name, street Address, and Phone number across your website footer, schema markup, Google Business Profile, and third-party directories.",
+    "category": "Local SEO",
+    "tags": [
+      "Local SEO",
+      "Citations",
+      "Glossary"
+    ],
+    "primaryKeyword": "nap consistency local seo"
+  },
+  {
+    "slug": "orphan-page",
+    "route": "/glossary/orphan-page",
+    "title": "Orphan Page",
+    "h1": "Orphan Page",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "An indexable website URL that receives zero internal anchor links from any other page on the domain, isolating it from crawlers and authority flow.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Architecture",
+      "Glossary"
+    ],
+    "primaryKeyword": "orphan page internal linking"
+  },
+  {
+    "slug": "programmatic-seo",
+    "route": "/glossary/programmatic-seo",
+    "title": "Programmatic SEO (pSEO)",
+    "h1": "Programmatic SEO (pSEO)",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Systematic engineering of data-backed landing page collections—such as calculators, solution matrices, and curated hubs—from structured schemas and reusable templates.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Scaled Content",
+      "Glossary"
+    ],
+    "primaryKeyword": "programmatic seo safe scale"
+  },
+  {
+    "slug": "rag-retrieval-citations",
+    "route": "/glossary/rag-retrieval-citations",
+    "title": "RAG Retrieval Citations",
+    "h1": "RAG Retrieval Citations",
+    "eyebrow": "AI Search (GEO) Glossary",
+    "heroSub": "Mechanism by which modern AI search engines fetch live web passages, score semantic relevance, and synthesize cited responses grounded in retrieved external documents.",
+    "category": "AI Search (GEO)",
+    "tags": [
+      "AI Search (GEO)",
+      "AI Mechanics",
+      "Glossary"
+    ],
+    "primaryKeyword": "rag retrieval citations ai seo"
+  },
+  {
+    "slug": "react-hydration",
+    "route": "/glossary/react-hydration",
+    "title": "React Hydration",
+    "h1": "React Hydration",
+    "eyebrow": "Web Engineering Glossary",
+    "heroSub": "Client-side process attaching event listeners and interactive state onto prerendered static HTML without destroying or repainting existing DOM nodes.",
+    "category": "Web Engineering",
+    "tags": [
+      "Web Engineering",
+      "Frontend Perf",
+      "Glossary"
+    ],
+    "primaryKeyword": "react hydration mismatch error"
+  },
+  {
+    "slug": "referring-domains",
+    "route": "/glossary/referring-domains",
+    "title": "Referring Domains",
+    "h1": "Referring Domains",
+    "eyebrow": "Off-Page SEO Glossary",
+    "heroSub": "Count of unique external websites linking to your domain—carrying far stronger weight than receiving hundreds of repeated sidebar links from one single site.",
+    "category": "Off-Page SEO",
+    "tags": [
+      "Off-Page SEO",
+      "Authority",
+      "Glossary"
+    ],
+    "primaryKeyword": "referring domains backlink authority"
+  },
+  {
+    "slug": "return-on-ad-spend-roas",
+    "route": "/glossary/return-on-ad-spend-roas",
+    "title": "Return on Ad Spend (ROAS)",
+    "h1": "Return on Ad Spend (ROAS)",
+    "eyebrow": "Paid Media Glossary",
+    "heroSub": "Revenue multiplier measuring gross sales generated per unit of advertising spend (Gross Revenue ÷ Ad Spend), useful only alongside actual gross margins.",
+    "category": "Paid Media",
+    "tags": [
+      "Paid Media",
+      "Unit Economics",
+      "Glossary"
+    ],
+    "primaryKeyword": "return on ad spend roas formula"
+  },
+  {
+    "slug": "robots-txt",
+    "route": "/glossary/robots-txt",
+    "title": "Robots.txt Directive",
+    "h1": "Robots.txt Directive",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Plain-text root protocol guiding automated crawler fetch permissions across site paths before downloading HTML pages.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Crawl Control",
+      "Glossary"
+    ],
+    "primaryKeyword": "robots txt directive seo"
+  },
+  {
+    "slug": "sameas-schema",
+    "route": "/glossary/sameas-schema",
+    "title": "Schema sameAs Property",
+    "h1": "Schema sameAs Property",
+    "eyebrow": "AI Search (GEO) Glossary",
+    "heroSub": "JSON-LD array pointing a brand or person entity to authoritative external profiles—social accounts, Wikipedia, Crunchbase, GoodFirms, and DesignRush—proving identity equivalence.",
+    "category": "AI Search (GEO)",
+    "tags": [
+      "AI Search (GEO)",
+      "Entity Proof",
+      "Glossary"
+    ],
+    "primaryKeyword": "schema sameas property seo"
+  },
+  {
+    "slug": "search-intent-mapping",
+    "route": "/glossary/search-intent-mapping",
+    "title": "Search Intent Mapping",
+    "h1": "Search Intent Mapping",
+    "eyebrow": "On-Page SEO Glossary",
+    "heroSub": "Matching every target keyword to the exact page format searchers and Google already reward—service hub, calculator, comparison table, checklist, or pricing guide.",
+    "category": "On-Page SEO",
+    "tags": [
+      "On-Page SEO",
+      "Keyword Ops",
+      "Glossary"
+    ],
+    "primaryKeyword": "search intent mapping seo"
+  },
+  {
+    "slug": "server-side-tagging",
+    "route": "/glossary/server-side-tagging",
+    "title": "Server-Side Tagging (sGTM)",
+    "h1": "Server-Side Tagging (sGTM)",
+    "eyebrow": "Analytics Glossary",
+    "heroSub": "Routing analytics and ad conversion events through a first-party cloud subdomain container rather than letting dozens of heavy third-party browser scripts execute directly.",
+    "category": "Analytics",
+    "tags": [
+      "Analytics",
+      "Data Resilience",
+      "Glossary"
+    ],
+    "primaryKeyword": "server side tagging sgtm guide"
+  },
+  {
+    "slug": "soft-404-error",
+    "route": "/glossary/soft-404-error",
+    "title": "Soft 404 Error",
+    "h1": "Soft 404 Error",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Occurs when a missing or empty page mistakenly returns HTTP 200 OK instead of a real 404/410 status code, confusing search index evaluation.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Index Hygiene",
+      "Glossary"
+    ],
+    "primaryKeyword": "soft 404 error seo"
+  },
+  {
+    "slug": "ssr-and-prerendering",
+    "route": "/glossary/ssr-and-prerendering",
+    "title": "SSR & Static Prerendering",
+    "h1": "SSR & Static Prerendering",
+    "eyebrow": "Web Engineering Glossary",
+    "heroSub": "Generates complete semantic HTML containing headlines, body copy, canonicals, and JSON-LD on the server or at build time before reaching browsers.",
+    "category": "Web Engineering",
+    "tags": [
+      "Web Engineering",
+      "Rendering",
+      "Glossary"
+    ],
+    "primaryKeyword": "ssr static prerendering seo"
+  },
+  {
+    "slug": "time-to-first-byte-ttfb",
+    "route": "/glossary/time-to-first-byte-ttfb",
+    "title": "Time to First Byte (TTFB)",
+    "h1": "Time to First Byte (TTFB)",
+    "eyebrow": "Core Web Vitals Glossary",
+    "heroSub": "Measures elapsed milliseconds from browser request initiation until the very first byte of HTML response returns from origin or edge CDN.",
+    "category": "Core Web Vitals",
+    "tags": [
+      "Core Web Vitals",
+      "Server Latency",
+      "Glossary"
+    ],
+    "primaryKeyword": "time to first byte ttfb"
+  },
+  {
+    "slug": "topical-authority",
+    "route": "/glossary/topical-authority",
+    "title": "Topical Authority",
+    "h1": "Topical Authority",
+    "eyebrow": "On-Page SEO Glossary",
+    "heroSub": "Aggregate search-engine confidence earned by covering an entire commercial domain comprehensively through interlinked pillars, comparisons, guides, tools, and case proofs.",
+    "category": "On-Page SEO",
+    "tags": [
+      "On-Page SEO",
+      "Content Strategy",
+      "Glossary"
+    ],
+    "primaryKeyword": "topical authority seo clusters"
+  },
+  {
+    "slug": "total-blocking-time-tbt",
+    "route": "/glossary/total-blocking-time-tbt",
+    "title": "Total Blocking Time (TBT)",
+    "h1": "Total Blocking Time (TBT)",
+    "eyebrow": "Core Web Vitals Glossary",
+    "heroSub": "Sums every millisecond beyond 50ms spent inside long main-thread tasks between FCP and Time to Interactive during lab loading.",
+    "category": "Core Web Vitals",
+    "tags": [
+      "Core Web Vitals",
+      "Lab Proxy",
+      "Glossary"
+    ],
+    "primaryKeyword": "total blocking time tbt"
+  },
+  {
+    "slug": "utm-parameters",
+    "route": "/glossary/utm-parameters",
+    "title": "UTM Campaign Parameters",
+    "h1": "UTM Campaign Parameters",
+    "eyebrow": "Analytics Glossary",
+    "heroSub": "Standardized query tags (utm_source, utm_medium, utm_campaign, utm_content, utm_term) appended to inbound links to identify exact campaign origin inside analytics and CRMs.",
+    "category": "Analytics",
+    "tags": [
+      "Analytics",
+      "Attribution",
+      "Glossary"
+    ],
+    "primaryKeyword": "utm parameters tracking taxonomy"
+  },
+  {
+    "slug": "webhook-idempotency",
+    "route": "/glossary/webhook-idempotency",
+    "title": "Webhook Idempotency",
+    "h1": "Webhook Idempotency",
+    "eyebrow": "Automation Glossary",
+    "heroSub": "Engineering safeguard ensuring retried or duplicate HTTP webhook deliveries update data once cleanly instead of creating duplicate CRM leads, invoices, or WhatsApp blasts.",
+    "category": "Automation",
+    "tags": [
+      "Automation",
+      "Reliability",
+      "Glossary"
+    ],
+    "primaryKeyword": "webhook idempotency crm automation"
+  },
+  {
+    "slug": "whatsapp-cloud-api",
+    "route": "/glossary/whatsapp-cloud-api",
+    "title": "WhatsApp Cloud API",
+    "h1": "WhatsApp Cloud API",
+    "eyebrow": "Automation Glossary",
+    "heroSub": "Meta’s official direct HTTP API enabling businesses to automate verified template notifications, interactive button replies, and CRM-connected qualification chats at scale.",
+    "category": "Automation",
+    "tags": [
+      "Automation",
+      "Messaging Ops",
+      "Glossary"
+    ],
+    "primaryKeyword": "whatsapp cloud api integration"
+  },
+  {
+    "slug": "xml-sitemap-index",
+    "route": "/glossary/xml-sitemap-index",
+    "title": "XML Sitemap Index",
+    "h1": "XML Sitemap Index",
+    "eyebrow": "Technical SEO Glossary",
+    "heroSub": "Parent XML manifest organizing large websites into focused child sitemaps grouped by content family such as services, tools, guides, and locations.",
+    "category": "Technical SEO",
+    "tags": [
+      "Technical SEO",
+      "Discovery",
+      "Glossary"
+    ],
+    "primaryKeyword": "xml sitemap index file"
+  }
+]
