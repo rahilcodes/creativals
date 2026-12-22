@@ -3,6 +3,7 @@ import { COUNTRY_HUBS } from './data/countryHubs';
 import {
   hasCollectionSlug,
   preloadCollectionItem,
+  resolveProgrammaticTarget,
   setResolvedLabel,
 } from './data/programmaticLoader';
 
@@ -236,25 +237,30 @@ export async function preloadActiveRouteChunk(pathname) {
   const loader = key ? LOADERS[key] : null;
   if (!loader) return false;
 
+  const needsProgrammaticData = Boolean(resolveProgrammaticTarget(clean));
   const dataTask = preloadCollectionItem(clean).catch(() => null);
   const labelTask = preloadStaticLabel(clean);
 
   if (RESOLVED.has(key)) {
-    await Promise.all([dataTask, labelTask]);
-    return true;
+    const [dataRes] = await Promise.all([dataTask, labelTask]);
+    return needsProgrammaticData ? Boolean(dataRes) : true;
   }
 
   for (const waitMs of [0, 150, 400]) {
     if (waitMs) await new Promise((r) => setTimeout(r, waitMs));
     try {
-      const [mod] = await Promise.all([loader(), dataTask, labelTask]);
+      const [mod, dataRes] = await Promise.all([
+        loader(),
+        waitMs ? preloadCollectionItem(clean).catch(() => null) : dataTask,
+        labelTask,
+      ]);
       if (mod?.default) {
         RESOLVED.set(key, mod.default);
-        return true;
+        if (!needsProgrammaticData || dataRes) return true;
       }
     } catch {
       // Retry transiently failed dynamic import before falling back
     }
   }
-  return RESOLVED.has(key);
+  return false;
 }

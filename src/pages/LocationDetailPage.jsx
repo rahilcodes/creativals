@@ -21,7 +21,7 @@ const LocationDetailPage = ({ collection: propCollection, slugOverride }) => {
   const cleanPath = (pathname || '/').replace(/\/+$/, '') || '/';
   const collection = propCollection || (cleanPath.startsWith('/locations/') ? 'locations' : 'strategic-locations');
   const slug = slugOverride || params.slug || cleanPath.replace(/^\/+/, '');
-  const { item } = useProgrammaticItem(collection, slug);
+  const { item, exists } = useProgrammaticItem(collection, slug);
   const marketLabel = item?.locationName || item?.h1 || item?.title || slug;
 
   useSEO({
@@ -32,7 +32,7 @@ const LocationDetailPage = ({ collection: propCollection, slugOverride }) => {
       item?.heroSub ||
       'Full-stack digital marketing, SEO, custom web development, and AI automation delivered from Creativals Hyderabad HQ.',
     keywords: item?.keywords || item?.primaryKeyword || '',
-    noindex: !item,
+    noindex: !exists,
     schema: item
       ? [
           locationServiceSchema({

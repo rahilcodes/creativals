@@ -67,7 +67,7 @@ const resolveProofCards = (slugs = []) => {
 const SolutionDetailPage = ({ slugOverride }) => {
   const params = useParams();
   const slug = slugOverride || params.slug || '';
-  const { item } = useProgrammaticItem('solutions', slug);
+  const { item, exists } = useProgrammaticItem('solutions', slug);
 
   useSEO({
     title: item?.metaTitle || item?.title || 'Industry Growth Solution | Creativals',
@@ -77,7 +77,7 @@ const SolutionDetailPage = ({ slugOverride }) => {
       item?.heroSub ||
       'Vertical-specific digital growth, SEO, and web engineering solution by Creativals.',
     keywords: item?.keywords || item?.primaryKeyword || '',
-    noindex: !item,
+    noindex: !exists,
     schema: item
       ? [
           serviceSchema({ ...item, slug, route: item.route || `/solutions/${slug}` }, { basePath: '/solutions' }),

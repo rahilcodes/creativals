@@ -16,7 +16,7 @@ import {
 const CompareDetailPage = ({ slugOverride }) => {
   const params = useParams();
   const slug = slugOverride || params.slug || '';
-  const { item } = useProgrammaticItem('compare', slug);
+  const { item, exists } = useProgrammaticItem('compare', slug);
 
   useSEO({
     title: item?.metaTitle || item?.title || 'Platform & Strategy Comparison | Creativals',
@@ -27,7 +27,7 @@ const CompareDetailPage = ({ slugOverride }) => {
       'Unbiased side-by-side platform, channel, and ROI comparison by Creativals.',
     keywords: item?.keywords || item?.primaryKeyword || '',
     ogType: 'article',
-    noindex: !item,
+    noindex: !exists,
     schema: item
       ? [articleSchema({ ...item, slug, route: item.route || `/compare/${slug}` }, { basePath: '/compare' }), faqSchema(item.faqs)].filter(Boolean)
       : undefined,

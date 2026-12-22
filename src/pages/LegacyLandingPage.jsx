@@ -18,7 +18,7 @@ const LegacyLandingPage = ({ slugOverride }) => {
   const { pathname } = useLocation();
   const cleanPath = (pathname || '/').replace(/\/+$/, '') || '/';
   const slug = slugOverride || params.slug || cleanPath.replace(/^\/+/, '');
-  const { item } = useProgrammaticItem('legacy', slug);
+  const { item, exists } = useProgrammaticItem('legacy', slug);
 
   useSEO({
     title: item?.metaTitle || item?.title || 'Growth & Digital Services | Creativals',
@@ -28,7 +28,7 @@ const LegacyLandingPage = ({ slugOverride }) => {
       item?.heroSub ||
       'Modernized digital marketing, SEO, paid search, and conversion engineering resource by Creativals.',
     keywords: item?.keywords || item?.primaryKeyword || '',
-    noindex: !item,
+    noindex: !exists,
     schema: item
       ? [serviceSchema({ ...item, slug, route: item.route || `/${slug}` }, { basePath: '' }), faqSchema(item.faqs)].filter(Boolean)
       : undefined,

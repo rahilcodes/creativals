@@ -16,7 +16,7 @@ import {
 const PlaybookDetailPage = ({ slugOverride }) => {
   const params = useParams();
   const slug = slugOverride || params.slug || '';
-  const { item } = useProgrammaticItem('playbooks', slug);
+  const { item, exists } = useProgrammaticItem('playbooks', slug);
 
   useSEO({
     title: item?.metaTitle || item?.title || 'Execution Playbook | Creativals',
@@ -27,7 +27,7 @@ const PlaybookDetailPage = ({ slugOverride }) => {
       'Step-by-step SEO, automation, and conversion execution playbook by Creativals.',
     keywords: item?.keywords || item?.primaryKeyword || '',
     ogType: 'article',
-    noindex: !item,
+    noindex: !exists,
     schema: item
       ? [articleSchema({ ...item, slug, route: item.route || `/playbooks/${slug}` }, { basePath: '/playbooks' }), faqSchema(item.faqs)].filter(Boolean)
       : undefined,

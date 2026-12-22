@@ -17,7 +17,7 @@ import ToolWorkspace from '../components/tools/ToolWorkspace';
 const ToolDetailPage = ({ slugOverride }) => {
   const params = useParams();
   const slug = slugOverride || params.slug || '';
-  const { item } = useProgrammaticItem('tools', slug);
+  const { item, exists } = useProgrammaticItem('tools', slug);
 
   useSEO({
     title: item?.metaTitle || item?.title || 'Marketing & SEO Calculator | Creativals',
@@ -27,7 +27,7 @@ const ToolDetailPage = ({ slugOverride }) => {
       item?.heroSub ||
       'Interactive ROI and digital engineering calculator by Creativals.',
     keywords: item?.keywords || item?.primaryKeyword || '',
-    noindex: !item,
+    noindex: !exists,
     schema: item ? [webApplicationSchema(item), faqSchema(item.faqs)].filter(Boolean) : undefined,
   });
 

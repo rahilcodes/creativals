@@ -16,7 +16,7 @@ import {
 const GuideDetailPage = ({ slugOverride }) => {
   const params = useParams();
   const slug = slugOverride || params.slug || '';
-  const { item } = useProgrammaticItem('guides', slug);
+  const { item, exists } = useProgrammaticItem('guides', slug);
 
   useSEO({
     title: item?.metaTitle || item?.title || 'Growth & Cost Guide | Creativals',
@@ -27,7 +27,7 @@ const GuideDetailPage = ({ slugOverride }) => {
       'Operator-level digital marketing, web engineering, and conversion guide by Creativals.',
     keywords: item?.keywords || item?.primaryKeyword || '',
     ogType: 'article',
-    noindex: !item,
+    noindex: !exists,
     schema: item
       ? [articleSchema({ ...item, slug, route: item.route || `/guides/${slug}` }, { basePath: '/guides' }), faqSchema(item.faqs)].filter(Boolean)
       : undefined,

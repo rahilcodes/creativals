@@ -16,7 +16,7 @@ import {
 const GlossaryDetailPage = ({ slugOverride }) => {
   const params = useParams();
   const slug = slugOverride || params.slug || '';
-  const { item } = useProgrammaticItem('glossary', slug);
+  const { item, exists } = useProgrammaticItem('glossary', slug);
 
   useSEO({
     title: item?.metaTitle || item?.title || 'Growth Glossary Entry | Creativals',
@@ -26,7 +26,7 @@ const GlossaryDetailPage = ({ slugOverride }) => {
       item?.heroSub ||
       'Technical SEO, AI search, and web performance definition by Creativals.',
     keywords: item?.keywords || item?.primaryKeyword || '',
-    noindex: !item,
+    noindex: !exists,
     schema: item
       ? [definedTermSchema({ ...item, slug, route: item.route || `/glossary/${slug}` }), faqSchema(item.faqs)].filter(Boolean)
       : undefined,
