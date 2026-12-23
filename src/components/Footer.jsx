@@ -172,6 +172,10 @@ const Footer = () => {
             {[
               { label: 'Client Results', to: '/results' },
               { label: 'India Growth Hub', to: '/digital-marketing-agency-india' },
+              { label: 'Branding Hyderabad', to: '/branding-agency-hyderabad' },
+              { label: 'Social Media Hyderabad', to: '/social-media-marketing-agency-hyderabad' },
+              { label: 'Graphic Design Studio', to: '/graphic-design-agency-hyderabad' },
+              { label: 'Small Business Marketing', to: '/digital-marketing-agency-for-small-businesses' },
               { label: 'Franchise SEO Audit', to: '/franchise-seo-audit' },
               { label: 'Google Ads Management', to: '/google-ads-management' },
               { label: 'Enterprise SEO Audit', to: '/enterprise-seo-audit' },

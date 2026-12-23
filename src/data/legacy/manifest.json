@@ -1,5 +1,16 @@
 [
   {
+    "slug": "branding-agency-hyderabad",
+    "route": "/branding-agency-hyderabad",
+    "title": "Branding Agency in Hyderabad | Identity & Web | Creativals",
+    "h1": "Branding Agency in Hyderabad Built for Digital Growth",
+    "eyebrow": "Kondapur, Hyderabad HQ · Brand & Web Studio",
+    "heroSub": "Most branding studios hand over a pretty PDF guideline that collapses the moment developers build your website or run paid ads. From our Kondapur, Hyderabad HQ, Creativals unifies brand positioning, logo architecture, packaging, and production React, WordPress, or Shopify builds.",
+    "category": "Branding & Identity",
+    "tags": [],
+    "primaryKeyword": "branding agency in hyderabad"
+  },
+  {
     "slug": "cro-services",
     "route": "/cro-services",
     "title": "CRO Services & Conversion Audit Programs | Creativals",
@@ -9,6 +20,17 @@
     "category": "Conversion Rate Optimization",
     "tags": [],
     "primaryKeyword": "cro services"
+  },
+  {
+    "slug": "digital-marketing-agency-for-small-businesses",
+    "route": "/digital-marketing-agency-for-small-businesses",
+    "title": "Digital Marketing Agency for Small Business | Creativals",
+    "h1": "Digital Marketing Agency for Small Businesses Focused on Cashflow",
+    "eyebrow": "Zero Lock-In · Practical SMB Growth Pods",
+    "heroSub": "Small and family-owned businesses cannot afford six-figure agency retainers burning budget on vague brand-awareness slides. Starting transparently from ₹25,000/month in India (and clear USD/GBP/CAD/AED scopes globally), Creativals sequences the exact website, Google Maps, SEO, and lead-capture upgrades that pay back fastest.",
+    "category": "Small Business Growth",
+    "tags": [],
+    "primaryKeyword": "digital marketing agency for small businesses"
   },
   {
     "slug": "enterprise-ppc",
@@ -77,6 +99,17 @@
     "primaryKeyword": "google page experience guide"
   },
   {
+    "slug": "graphic-design-agency-hyderabad",
+    "route": "/graphic-design-agency-hyderabad",
+    "title": "Graphic Design Agency Near Me | Hyderabad | Creativals",
+    "h1": "Graphic Design Agency Built for Ads, Brands & Conversions",
+    "eyebrow": "Kondapur, Hyderabad HQ · Commercial Design Studio",
+    "heroSub": "When you search for a reliable graphic design agency near you, you rarely just need one flyer — you need consistent ad creatives, crisp pitch decks, print-ready packaging, and social graphics that actually win attention. From our Kondapur studio, Creativals ships commercial design tied straight to marketing performance.",
+    "category": "Creative & Design",
+    "tags": [],
+    "primaryKeyword": "graphic design agency near me"
+  },
+  {
     "slug": "haro-link-building",
     "route": "/haro-link-building",
     "title": "HARO Link Building & Digital PR Alternatives | Creativals",
@@ -119,6 +152,17 @@
     "category": "Local Reputation Systems",
     "tags": [],
     "primaryKeyword": "google review generation strategy"
+  },
+  {
+    "slug": "social-media-marketing-agency-hyderabad",
+    "route": "/social-media-marketing-agency-hyderabad",
+    "title": "Social Media Marketing Agency Hyderabad | Creativals",
+    "h1": "Social Media Marketing Agency in Hyderabad Driven by Leads",
+    "eyebrow": "Kondapur, Hyderabad HQ · Social & Performance",
+    "heroSub": "Most social media companies in Hyderabad charge monthly retainers to post stock festival wishes that generate zero calls or store orders. Creativals combines short-form Reels scripting, conversion-focused ad creative, Meta performance campaigns, and instant WhatsApp lead capture.",
+    "category": "Social Media Marketing",
+    "tags": [],
+    "primaryKeyword": "social media marketing agency in hyderabad"
   },
   {
     "slug": "what-is-digital-pr-and-how-can-it-impact-my-business",
