@@ -295,7 +295,7 @@ export function CasePreviewFrame({
           src={screenshotUrl}
           srcSet={screenshotUrl.endsWith('-desktop.webp') ? `${screenshotUrl.replace('-desktop.webp', '-desktop-sm.webp')} 640w, ${screenshotUrl} 1280w` : undefined}
           sizes={screenshotUrl.endsWith('-desktop.webp') ? '(max-width: 720px) 92vw, (max-width: 1100px) 46vw, 440px' : undefined}
-          alt={`${clientName} website design and development desktop screenshot by Creativals`}
+          alt={`${clientName}${categoryTag ? ` — ${categoryTag.replace(/·/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase()}` : ''} desktop website built by Creativals`}
           width={640}
           height={400}
           loading={eager ? 'eager' : 'lazy'}
@@ -319,7 +319,7 @@ export function CasePreviewFrame({
           >
             <img
               src={mobileScreenshotUrl}
-              alt={`${clientName} mobile responsive interface preview`}
+              alt={`${clientName}${categoryTag ? ` (${categoryTag.replace(/·/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase()})` : ''} mobile responsive layout by Creativals`}
               width={160}
               height={320}
               loading={eager ? 'eager' : 'lazy'}

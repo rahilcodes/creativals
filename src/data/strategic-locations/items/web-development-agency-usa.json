@@ -108,7 +108,7 @@
   ],
   "relatedLinks": [
     { "to": "/us", "tag": "Market Hub", "label": "USA Market Hub (/us)", "note": "USD scopes & US client showcase" },
-    { "to": "/clients/gore-rabell", "tag": "US Proof", "label": "Gore-Rabell Real Estate (FL)", "note": "Live MLS brokerage portal" },
+    { "to": "/case-studies/gore-rabell", "tag": "US Proof", "label": "Gore-Rabell Real Estate (FL)", "note": "Live MLS brokerage portal" },
     { "to": "/clients/brewed-roots-coffee", "tag": "US Proof", "label": "Brewed Roots Coffee (VA)", "note": "Live US specialty Shopify build" },
     { "to": "/services/website-redesign", "tag": "Service", "label": "SEO-Safe Website Redesign", "note": "Migrate off slow legacy builders" }
   ],

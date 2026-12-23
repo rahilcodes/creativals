@@ -1,8 +1,9 @@
 import React from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { clientProjectSchema } from '../config/schema';
+import { clientProjectSchema, faqSchema } from '../config/schema';
 import VERIFIED_CLIENTS, { getVerifiedClientBySlug } from '../data/verifiedClients';
+import { getClientSeo } from '../data/clientSeoData';
 import { getRelatedServices } from '../data/allServices';
 import { CALENDLY_URL, Reveal, SecNum, mono } from '../components/ui/primitives';
 import { CasePreviewFrame } from '../components/visuals/ArchitectureVisuals';
@@ -35,12 +36,15 @@ const formatClientDesc = (client) => {
 const ClientProfilePage = () => {
   const { slug } = useParams();
   const client = getVerifiedClientBySlug(slug);
+  const seo = client ? getClientSeo(client.slug) : null;
 
   useSEO({
-    title: client ? formatClientTitle(client.client) : 'Client Portfolio | Creativals',
-    description: client ? formatClientDesc(client) : '',
-    keywords: client ? `${client.client}, ${client.industry}, ${client.country} web design seo portfolio, creativals` : '',
-    schema: client ? [clientProjectSchema(client)].filter(Boolean) : undefined,
+    title: seo?.seoTitle || (client ? formatClientTitle(client.client) : 'Client Portfolio | Creativals'),
+    description: seo?.seoDesc || (client ? formatClientDesc(client) : ''),
+    keywords: client ? `${client.client}, ${seo?.h1Sub || ''}, ${client.industry}, ${client.country} web design seo portfolio, creativals` : '',
+    schema: client
+      ? [clientProjectSchema(client), seo?.faqs?.length ? faqSchema(seo.faqs) : null].filter(Boolean)
+      : undefined,
   });
 
   if (!client) return <Navigate to="/clients" replace />;
@@ -65,8 +69,13 @@ const ClientProfilePage = () => {
               <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11, fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '6px 14px', marginBottom: 18 })}>
                 {`${client.industry} · ${client.country} · ${client.domainStatus}`}
               </div>
-              <h1 className="cx-display cx-h1" style={{ fontSize: 'clamp(32px, 4.2vw, 56px)', marginBottom: 14 }}>
+              <h1 className="cx-display cx-h1" style={{ fontSize: 'clamp(30px, 4vw, 52px)', marginBottom: 14 }}>
                 {client.client}
+                {seo?.h1Sub && (
+                  <span style={{ display: 'block', fontSize: 'clamp(16px, 1.9vw, 22px)', fontWeight: 700, fontStretch: '100%', textTransform: 'none', letterSpacing: '-0.01em', lineHeight: 1.32, color: '#FFD84D', marginTop: 10 }}>
+                    {seo.h1Sub}
+                  </span>
+                )}
               </h1>
               <p style={{ margin: '0 0 20px', fontSize: 17.5, lineHeight: 1.58, color: 'rgba(244,242,236,.92)' }}>
                 {client.summary}
@@ -179,6 +188,83 @@ const ClientProfilePage = () => {
           </div>
         </div>
       </section>
+
+      {/* ── ARCHITECTURE, DELIVERY PHASES, KPI FRAMEWORK & FAQS — White/Cream ── */}
+      {seo && (
+        <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '2px solid #17151A' }}>
+          <div className="cx-wrap cx-section">
+            <Reveal><SecNum n="02" label="Architecture & search strategy" /></Reveal>
+            <h2 className="cx-display cx-h2" style={{ margin: '0 0 18px', fontSize: 'clamp(26px, 3vw, 40px)' }}>
+              {`${client.stack} Strategy for ${client.industry}`}
+            </h2>
+            <div className="cx-grid2" style={{ gap: 24, marginBottom: 24 }}>
+              {seo.architectureNotes.map((para, idx) => (
+                <p key={idx} style={{ margin: 0, fontSize: 15.5, lineHeight: 1.72, color: 'rgba(23,21,26,.86)' }}>
+                  {para}
+                </p>
+              ))}
+            </div>
+            <div style={{ padding: '16px 20px', background: '#FFF8E0', border: '2px solid #17151A', borderRadius: 12, fontSize: 14.5, lineHeight: 1.6, fontWeight: 600, marginBottom: 44 }}>
+              {seo.marketContext}
+            </div>
+
+            <Reveal><SecNum n="03" label="4-phase delivery roadmap" /></Reveal>
+            <h2 style={{ fontSize: 24, fontWeight: 900, margin: '0 0 20px' }}>
+              {`How We Approach ${client.industry} Builds`}
+            </h2>
+            <div className="cx-grid2" style={{ gap: 18, marginBottom: 46 }}>
+              {seo.buildPhases.map((ph) => (
+                <div key={ph.step} className="cx-card" style={{ background: '#F4F2EC' }}>
+                  <div style={mono({ fontSize: 11.5, fontWeight: 700, color: 'var(--indigo)', marginBottom: 6 })}>{`PHASE ${ph.step}`}</div>
+                  <h3 style={{ margin: '0 0 8px', fontSize: 18.5, fontWeight: 800 }}>{ph.title}</h3>
+                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.82)' }}>{ph.detail}</p>
+                </div>
+              ))}
+            </div>
+
+            <Reveal><SecNum n="04" label="Measurement framework (no fabricated stats)" /></Reveal>
+            <h2 style={{ fontSize: 24, fontWeight: 900, margin: '0 0 18px' }}>
+              {`KPIs Tracked for ${client.country} ${client.industry} Projects`}
+            </h2>
+            <div className="cx-grid3" style={{ gap: 16, marginBottom: 46 }}>
+              {seo.kpiFramework.map((kpi) => (
+                <div key={kpi.label} style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '20px 18px' }}>
+                  <h3 style={{ margin: '0 0 8px', fontSize: 16.5, fontWeight: 800, color: '#FFD84D' }}>{kpi.label}</h3>
+                  <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.58, color: 'rgba(244,242,236,.84)' }}>{kpi.desc}</p>
+                </div>
+              ))}
+            </div>
+
+            <Reveal><SecNum n="05" label="Project & architecture FAQs" /></Reveal>
+            <h2 style={{ fontSize: 24, fontWeight: 900, margin: '0 0 18px' }}>
+              {`Frequently Asked Questions: ${client.client}`}
+            </h2>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginBottom: 38 }}>
+              {seo.faqs.map((f) => (
+                <div key={f.q} style={{ background: '#F4F2EC', border: '2px solid #17151A', borderRadius: 12, padding: '18px 20px' }}>
+                  <h3 style={{ margin: '0 0 8px', fontSize: 17, fontWeight: 800 }}>{f.q}</h3>
+                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.65, color: 'rgba(23,21,26,.82)' }}>{f.a}</p>
+                </div>
+              ))}
+            </div>
+
+            {seo.relatedLinks?.length > 0 && (
+              <div>
+                <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: 'var(--indigo)', textTransform: 'uppercase', marginBottom: 12 })}>
+                  Related Solutions, Guides &amp; Tools
+                </div>
+                <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+                  {seo.relatedLinks.map((rl) => (
+                    <Link key={rl.to} to={rl.to} className="cx-btn cx-btn-sm cx-btn-outline-ink">
+                      {`${rl.label} →`}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
 
       {/* ── MORE VERIFIED CLIENTS — Ink ── */}
       <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>

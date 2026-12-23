@@ -190,9 +190,9 @@
       "label": "Ad Budget ROI Calculator"
     },
     {
-      "to": "/tools/google-ads-cpc-bid-calculator",
+      "to": "/tools/ad-budget-roi-calculator",
       "tag": "Free Calculator",
-      "label": "Google Ads CPC Bid Calculator"
+      "label": "Ad Budget ROI Calculator"
     }
   ]
 }

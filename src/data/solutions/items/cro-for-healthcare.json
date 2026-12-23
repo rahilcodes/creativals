@@ -189,9 +189,9 @@
       "label": "Custom Healthcare Websites"
     },
     {
-      "to": "/tools/landing-page-conversion-audit",
+      "to": "/tools/page-speed-revenue-leak-calculator",
       "tag": "Free Tool",
-      "label": "Landing Page Conversion Audit"
+      "label": "Page Speed Revenue Leak Calculator"
     },
     {
       "to": "/industries/healthcare",

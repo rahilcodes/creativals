@@ -3,8 +3,9 @@ import { Link, Navigate, useParams } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { getCaseStudyBySlug } from '../data/caseStudies';
 import caseStudies from '../data/caseStudies';
+import { getCaseStudySeo } from '../data/caseStudySeoData';
 import { getRelatedServices } from '../data/allServices';
-import { caseStudySchema } from '../config/schema';
+import { caseStudySchema, faqSchema } from '../config/schema';
 import { CALENDLY_URL, Reveal, SecNum, mono } from '../components/ui/primitives';
 import {
   CasePreviewFrame,
@@ -26,6 +27,7 @@ const VISUAL_MAP = {
 const CaseStudyDetailPage = () => {
   const { slug } = useParams();
   const cs = getCaseStudyBySlug(slug);
+  const seo = cs ? getCaseStudySeo(cs.slug) : null;
 
   const cleanTitleClient = cs
     ? cs.client
@@ -35,10 +37,12 @@ const CaseStudyDetailPage = () => {
     : 'Case Study';
 
   useSEO({
-    title: `${cleanTitleClient} Case Study | Creativals`,
-    description: cs ? `${cs.client}: ${cs.headline}`.slice(0, 154) : '',
-    keywords: cs ? `${cs.client}, ${cs.industry}, ${cs.country} digital agency case study, creativals portfolio` : '',
-    schema: cs ? [caseStudySchema(cs)].filter(Boolean) : undefined,
+    title: seo?.seoTitle || `${cleanTitleClient} Case Study | Creativals`,
+    description: seo?.seoDesc || (cs ? `${cs.client}: ${cs.headline}`.slice(0, 154) : ''),
+    keywords: cs ? `${cs.client}, ${seo?.h1Sub || ''}, ${cs.industry}, ${cs.country} digital agency case study, creativals portfolio` : '',
+    schema: cs
+      ? [caseStudySchema(cs), seo?.faqs?.length ? faqSchema(seo.faqs) : null].filter(Boolean)
+      : undefined,
   });
 
   if (slug === 'gmr-group-institutions') {
@@ -67,8 +71,13 @@ const CaseStudyDetailPage = () => {
               <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11, fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '6px 14px', marginBottom: 20 })}>
                 {`${cs.industry} · ${cs.country}`}
               </div>
-              <h1 className="cx-display cx-h1" style={{ fontSize: 'clamp(32px, 4.3vw, 58px)', marginBottom: 14 }}>
+              <h1 className="cx-display cx-h1" style={{ fontSize: 'clamp(30px, 4.1vw, 54px)', marginBottom: 14 }}>
                 {cs.client}
+                {seo?.h1Sub && (
+                  <span style={{ display: 'block', fontSize: 'clamp(16px, 1.9vw, 22px)', fontWeight: 700, fontStretch: '100%', textTransform: 'none', letterSpacing: '-0.01em', lineHeight: 1.32, color: '#FFD84D', marginTop: 10 }}>
+                    {seo.h1Sub}
+                  </span>
+                )}
               </h1>
               <p style={{ margin: '0 0 14px', fontSize: 19, fontWeight: 700, lineHeight: 1.4, color: '#FFD84D' }}>
                 {cs.headline}
@@ -209,6 +218,80 @@ const CaseStudyDetailPage = () => {
           </div>
         </div>
       </section>
+
+      {/* ── EXECUTION DEEP DIVE, DELIVERY PHASES, KPIS & FAQS — White ── */}
+      {seo && (
+        <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '2px solid #17151A' }}>
+          <div className="cx-wrap cx-section">
+            <Reveal><SecNum n="02" label="Execution deep dive" /></Reveal>
+            <h2 className="cx-display cx-h2" style={{ margin: '0 0 18px', fontSize: 'clamp(26px, 3vw, 40px)' }}>
+              {`Strategic Breakdown: ${cs.industry} in ${cs.country}`}
+            </h2>
+            <div className="cx-grid2" style={{ gap: 24, marginBottom: 42 }}>
+              {seo.executionDeepDive.map((para, idx) => (
+                <p key={idx} style={{ margin: 0, fontSize: 15.5, lineHeight: 1.72, color: 'rgba(23,21,26,.86)' }}>
+                  {para}
+                </p>
+              ))}
+            </div>
+
+            <Reveal><SecNum n="03" label="Delivery methodology" /></Reveal>
+            <h2 style={{ fontSize: 24, fontWeight: 900, margin: '0 0 20px' }}>
+              {`4-Phase Execution Framework (${cs.client})`}
+            </h2>
+            <div className="cx-grid2" style={{ gap: 18, marginBottom: 44 }}>
+              {seo.buildPhases.map((ph) => (
+                <div key={ph.step} className="cx-card" style={{ background: '#F4F2EC' }}>
+                  <div style={mono({ fontSize: 11.5, fontWeight: 700, color: 'var(--indigo)', marginBottom: 6 })}>{`PHASE ${ph.step}`}</div>
+                  <h3 style={{ margin: '0 0 8px', fontSize: 18.5, fontWeight: 800 }}>{ph.title}</h3>
+                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.82)' }}>{ph.detail}</p>
+                </div>
+              ))}
+            </div>
+
+            <Reveal><SecNum n="04" label="Measurement framework" /></Reveal>
+            <h2 style={{ fontSize: 24, fontWeight: 900, margin: '0 0 18px' }}>
+              {`How Success Is Measured on ${cs.industry} Engagements`}
+            </h2>
+            <div className="cx-grid3" style={{ gap: 16, marginBottom: 44 }}>
+              {seo.kpiFramework.map((kpi) => (
+                <div key={kpi.label} style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '20px 18px' }}>
+                  <h3 style={{ margin: '0 0 8px', fontSize: 16.5, fontWeight: 800, color: '#FFD84D' }}>{kpi.label}</h3>
+                  <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.58, color: 'rgba(244,242,236,.84)' }}>{kpi.desc}</p>
+                </div>
+              ))}
+            </div>
+
+            <Reveal><SecNum n="05" label="Case study FAQs" /></Reveal>
+            <h2 style={{ fontSize: 24, fontWeight: 900, margin: '0 0 18px' }}>
+              {`Questions About Builds Like ${cs.client}`}
+            </h2>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginBottom: 34 }}>
+              {seo.faqs.map((f) => (
+                <div key={f.q} style={{ background: '#F4F2EC', border: '2px solid #17151A', borderRadius: 12, padding: '18px 20px' }}>
+                  <h3 style={{ margin: '0 0 8px', fontSize: 17, fontWeight: 800 }}>{f.q}</h3>
+                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.65, color: 'rgba(23,21,26,.82)' }}>{f.a}</p>
+                </div>
+              ))}
+            </div>
+
+            {seo.relatedLinks?.length > 0 && (
+              <div>
+                <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: 'var(--indigo)', textTransform: 'uppercase', marginBottom: 12 })}>
+                  Related Solutions, Guides &amp; Tools
+                </div>
+                <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+                  {seo.relatedLinks.map((rl) => (
+                    <Link key={rl.to} to={rl.to} className="cx-btn cx-btn-sm cx-btn-outline-ink">
+                      {`${rl.label} →`}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
 
       {/* ── RELATED SERVICES & OTHER CASES — ink ── */}
       <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
