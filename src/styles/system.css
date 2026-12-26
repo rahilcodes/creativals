@@ -263,6 +263,28 @@ a.pt:hover .pt-t { color: var(--blue); }
   .sec-end .btn { width: 100%; }
 }
 
+/* ── large numbered lines ──────────────────────────────────────────────── */
+.nlist { border-bottom: 1px solid rgba(29, 26, 138, .2); }
+.nlist > * { display: flex; align-items: baseline; gap: clamp(18px, 3.4vw, 48px); padding: 22px 0; border-top: 1px solid rgba(29, 26, 138, .2); }
+.nlist-n { flex: none; font-size: 14px; font-weight: 700; color: var(--blue); }
+.nlist-t { font-size: clamp(24px, 3vw, 42px); font-weight: 500; line-height: 1.08; letter-spacing: -.035em; }
+.gap-top { margin-top: clamp(36px, 4.4vw, 64px); }
+
+/* ── a category block on an index page: copy + visual, then its links ──── */
+.cat { scroll-margin-top: 96px; }
+.cat + .cat { margin-top: clamp(56px, 6.4vw, 96px); padding-top: clamp(40px, 4.6vw, 64px); border-top: 1px solid var(--line); }
+.cat-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 3.4vw, 56px); align-items: center; margin: 16px 0 clamp(26px, 3vw, 40px); }
+.cat-top .lede { margin-top: 14px; }
+.ticks { display: grid; gap: 6px; margin-top: 16px; font-size: 16px; font-weight: 500; color: var(--mute); }
+.ticks li { position: relative; padding-left: 20px; }
+.ticks li::before { content: ''; position: absolute; left: 0; top: .62em; width: 8px; height: 1.5px; background: var(--blue); }
+.linkgrid .lg-m { display: inline-flex; align-items: center; gap: 10px; flex: none; }
+.linkgrid .lg-s { display: block; margin-top: 4px; font-size: 14px; font-weight: 500; letter-spacing: 0; color: var(--mute); }
+.cta .sec-label { color: var(--sun); }
+.cta .fine { color: rgba(255, 255, 255, .72); }
+@media (max-width: 1080px) { .cat-top { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 720px) { .nlist > * { padding: 16px 0; } }
+
 /* sideways rows scroll only sideways */
 .filters, .team, .cases { overflow-y: hidden; overscroll-behavior-x: contain; }
 

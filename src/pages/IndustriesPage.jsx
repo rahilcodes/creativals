@@ -2,7 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import industries from '../data/industries';
-import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import { waLink } from '../components/ui/primitives';
+import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
 import { faqSchema } from '../config/schema';
 import { PROOF_FACTS } from '../config/organization';
@@ -61,182 +62,142 @@ const IndustriesPage = () => {
 
   return (
     <div>
-      {/* ── 01 · HERO (indigo) ─────────────────────────────────── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap" style={{ paddingTop: 140, paddingBottom: 96 }}>
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 34 })}>
-              {`${industries.length} industries · ${PROOF_FACTS.brandsServed} brands served since ${PROOF_FACTS.foundingYear}`}
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h1 className="cx-display cx-h1" style={{ maxWidth: 1000 }}>
+      {/* ── HERO ── */}
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <p className="eyebrow">{`${industries.length} industries · ${PROOF_FACTS.brandsServed} brands served since ${PROOF_FACTS.foundingYear}`}</p>
+            <h1 className="h1">
               Industry growth systems.<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>Built for real buyer intent.</span>
+              <em>Built for real buyer intent<Dot /></em>
             </h1>
-          </Reveal>
-          <Reveal delay={140}>
-            <p className="cx-lead cx-lead-light" style={{ maxWidth: 620, marginTop: 30 }}>
+            <p className="lede">
               Every industry has a different customer journey, a different sales cycle, and a different way people
               decide to buy. We've built systems for all of it.
             </p>
-          </Reveal>
+          </div>
         </div>
       </section>
 
-      {/* ── 02 · INDUSTRIES GRID (cream) ───────────────────────── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="Pick your industry" /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
+      {/* ── 01 · INDUSTRIES GRID ── */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="01">Pick your industry</SecLabel>
+            <h2 className="h2">
               Battle-tested systems.<br />
-              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Built for your market.</span>
+              <span className="dim">Built for your market<Dot /></span>
             </h2>
-          </Reveal>
-          <Reveal delay={140}>
-            <p className="cx-lead" style={{ maxWidth: 620, marginBottom: 60 }}>
-              Choose your industry to see the exact playbook — the problems we fix, the system we deploy, and the
-              numbers it produces.
-            </p>
-          </Reveal>
+            <div className="sec-side">
+              <p className="lede">
+                Choose your industry to see the exact playbook: the problems we fix, the system we deploy, and the
+                numbers it produces.
+              </p>
+            </div>
+          </Rv>
 
-          <div className="cx-grid3" style={{ gap: 22 }}>
+          <div className="pts">
             {industries.map((ind, i) => (
-              <Reveal key={ind.slug} delay={(i % 3) * 60}>
-                <Link
-                  to={`/industries/${ind.slug}`}
-                  className="cx-card-invert"
-                  style={{ display: 'flex', flexDirection: 'column', textDecoration: 'none', color: 'inherit', height: '100%', boxSizing: 'border-box' }}
-                >
-                  <div style={mono({ fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: 'rgba(23,21,26,.78)', marginBottom: 14 })}>
-                    {String(i + 1).padStart(2, '0')}
-                  </div>
-                  <div style={{ fontWeight: 800, fontSize: 22, letterSpacing: '-0.01em', marginBottom: 12 }}>{ind.title}</div>
-                  <p style={{ margin: '0 0 22px', fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.82)', flex: 1 }}>{ind.heroSub}</p>
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap' }}>
-                    <span className="cx-badge">{`${ind.metrics[0].value} ${ind.metrics[0].label}`}</span>
-                    <span style={{ fontWeight: 900, fontSize: 20 }}>→</span>
-                  </div>
-                </Link>
-              </Reveal>
+              <Link className="pt" key={ind.slug} to={`/industries/${ind.slug}`}>
+                <div className="pt-k">{String(i + 1).padStart(2, '0')}</div>
+                <div className="pt-t">{ind.title}</div>
+                <p style={{ flex: 1 }}>{noDash(ind.heroSub)}</p>
+                <div className="pt-go" style={{ marginTop: 18 }}>
+                  <span className="tag">{`${ind.metrics[0].value} ${ind.metrics[0].label}`}</span>
+                  <Arr />
+                </div>
+              </Link>
             ))}
           </div>
 
-          <div style={{ marginTop: 52 }}>
-            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: 'var(--indigo)', textTransform: 'uppercase', marginBottom: 16 })}>
-              PRODUCTION WEBSITES SHIPPED ACROSS VERTICALS
-            </div>
+          <div>
+            <div className="sub-h">PRODUCTION WEBSITES SHIPPED ACROSS VERTICALS</div>
             <FeaturedProjectGrid items={INDUSTRY_BUILDS} columns={3} />
           </div>
         </div>
       </section>
 
-      {/* ── 03 · FINAL CTA (ink) ───────────────────────────────── */}
-      <section style={{ background: '#FFFFFF', color: '#17151A' }} className="py-20 md:py-28 px-6 md:px-14 border-t border-black/10">
-        <div className="max-w-7xl mx-auto">
-          <Reveal><SecNum n="02" label="Vertical playbook & FAQ" /></Reveal>
-          <div className="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-10">
-            <div className="lg:col-span-5">
-              <h2 className="text-3xl md:text-5xl font-bold tracking-tight" style={{ letterSpacing: '-0.025em' }}>
+      {/* ── 02 · PLAYBOOK + FAQ ── */}
+      <section className="sec nx">
+        <div className="wrap">
+          <div className="faq">
+            <div className="faq-side">
+              <SecLabel n="02">Vertical playbook &amp; FAQ</SecLabel>
+              <h2 className="h2">
                 Why industry-specific growth architecture wins
               </h2>
-              <p className="mt-4 text-base text-[#17151A]/70 leading-relaxed">
+              <p className="lede">
                 A hospital network, a luxury hotel, a CBSE campus, and a D2C apparel label buy traffic differently and close revenue differently. We map search intent, paid creative, conversion pages, and CRM automation to each industry.
               </p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Link
-                  to="/services/search-engine-optimization"
-                  className="inline-flex items-center px-4 py-2 text-xs rounded-full border border-black/20 hover:bg-black hover:text-white transition-colors"
-                  style={mono()}
-                >
+              <div className="more" style={{ marginTop: 24, paddingTop: 0, borderTop: 0 }}>
+                <Link to="/services/search-engine-optimization">
                   Search Engine Optimization
                 </Link>
-                <Link
-                  to="/services/paid-social-ads"
-                  className="inline-flex items-center px-4 py-2 text-xs rounded-full border border-black/20 hover:bg-black hover:text-white transition-colors"
-                  style={mono()}
-                >
+                <Link to="/services/paid-social-ads">
                   Meta & Social Ads
                 </Link>
-                <Link
-                  to="/services/custom-websites"
-                  className="inline-flex items-center px-4 py-2 text-xs rounded-full border border-black/20 hover:bg-black hover:text-white transition-colors"
-                  style={mono()}
-                >
+                <Link to="/services/custom-websites">
                   Custom Web Engineering
                 </Link>
-                <Link
-                  to="/digital-marketing-agency-hyderabad"
-                  className="inline-flex items-center px-4 py-2 text-xs rounded-full border border-black/20 hover:bg-black hover:text-white transition-colors"
-                  style={mono()}
-                >
+                <Link to="/digital-marketing-agency-hyderabad">
                   Hyderabad Agency Hub
                 </Link>
               </div>
             </div>
-            <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div className="pts pts-2">
               {INDUSTRY_PILLARS.map((item, idx) => (
-                <div key={item.title} className="p-6 rounded-2xl border border-black/10 bg-[#F4F2EC]">
-                  <p className="text-xs uppercase tracking-widest text-[#17151A]/45" style={mono()}>
+                <div className="pt" key={item.title}>
+                  <p className="pt-k" style={{ margin: 0 }}>
                     {`0${idx + 1}`}
                   </p>
-                  <h3 className="mt-2 text-lg font-semibold text-[#17151A]">{item.title}</h3>
-                  <p className="mt-2 text-sm text-[#17151A]/70 leading-relaxed">{item.body}</p>
+                  <h3 className="pt-t">{item.title}</h3>
+                  <p>{item.body}</p>
                 </div>
               ))}
             </div>
           </div>
 
-          <div className="mt-16 pt-12 border-t border-black/10 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="pts pts-2 gap-top">
             {INDUSTRY_FAQS.map((faq) => (
-              <div key={faq.q} className="p-6 rounded-2xl border border-black/10 bg-[#F4F2EC]/70">
-                <h3 className="text-base font-semibold text-[#17151A]">{faq.q}</h3>
-                <p className="mt-2 text-sm text-[#17151A]/75 leading-relaxed">{faq.a}</p>
+              <div className="pt" key={faq.q}>
+                <h3 className="pt-t" style={{ marginTop: 0 }}>{faq.q}</h3>
+                <p>{faq.a}</p>
               </div>
             ))}
           </div>
 
-          <div style={{ marginTop: 52 }}>
-            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: 'var(--indigo)', textTransform: 'uppercase', marginBottom: 16 })}>
-              PRODUCTION WEBSITES SHIPPED ACROSS VERTICALS
-            </div>
+          <div>
+            <div className="sub-h">PRODUCTION WEBSITES SHIPPED ACROSS VERTICALS</div>
             <FeaturedProjectGrid items={INDUSTRY_BUILDS} columns={3} />
           </div>
         </div>
       </section>
 
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="03" label="Not listed?" dark /></Reveal>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 40, flexWrap: 'wrap' }}>
-            <div>
-              <Reveal delay={60}>
-                <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-                  Your industry<br />
-                  <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>isn't listed?</span>
-                </h2>
-              </Reveal>
-              <Reveal delay={140}>
-                <p className="cx-lead cx-lead-light" style={{ maxWidth: 520 }}>
-                  Tell us what you do. If there's growth to be had, we'll find it.
-                </p>
-              </Reveal>
+      {/* ── CLOSING BAND ── */}
+      <section className="cta nx">
+        <div className="wrap">
+          <Rv>
+            <SecLabel n="03">Not listed?</SecLabel>
+            <h2 className="h2 h2-xl">
+              Your industry<br />
+              <span className="dim">isn't listed?</span>
+            </h2>
+            <p className="lede">
+              Tell us what you do. If there's growth to be had, we'll find it.
+            </p>
+            <div className="cta-row">
+              <a
+                className="btn btn-paper"
+                href={waLink("Hi! I want to discuss growth for my business.")}
+                target="_blank" rel="noreferrer"
+              >
+                Let's talk <Arr />
+              </a>
+              <span className="fine">FREE AUDIT · NO CONTRACTS</span>
             </div>
-            <Reveal delay={200}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
-                <a
-                  href={waLink("Hi! I want to discuss growth for my business.")}
-                  target="_blank" rel="noreferrer"
-                  className="cx-btn cx-btn-lg cx-btn-yellow"
-                >
-                  Let's talk →
-                </a>
-                <span style={mono({ fontSize: 12, letterSpacing: '.08em', opacity: .6 })}>FREE AUDIT · NO CONTRACTS</span>
-              </div>
-            </Reveal>
-          </div>
+          </Rv>
         </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </div>
   );

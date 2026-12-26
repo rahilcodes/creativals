@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { faqSchema } from '../config/schema';
-import { Reveal, SecNum, CALENDLY_URL, waLink, mono } from '../components/ui/primitives';
+import { CALENDLY_URL, waLink } from '../components/ui/primitives';
+import { Arr, Dot, SecLabel, noDash } from '../components/ui/ds';
 import {
   PlatformLogoStrip,
   WebDeviceMockup,
@@ -59,43 +60,38 @@ const ServicesPage = () => {
 
   return (
     <div>
-      {/* ── SPLIT HERO — indigo ── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap" style={{ paddingTop: 52, paddingBottom: 68 }}>
-          <div className="cx-split-hero">
-            <div>
-              <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '6px 12px', marginBottom: 20 })}>
-                <span style={{ width: 6, height: 6, borderRadius: 2, background: '#17151A' }} />
-                {`${PROOF_FACTS.serviceCategoriesCount} Core Categories · ${PROOF_FACTS.serviceCount} Capabilities · Global & India`}
-              </div>
-              <h1 className="cx-display cx-h1" style={{ fontSize: 'clamp(32px, 4.3vw, 58px)', marginBottom: 18 }}>
-                Five capabilities.<br />
-                <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>One full-service agency.</span>
-              </h1>
-              <p className="cx-lead cx-lead-light" style={{ maxWidth: 580, marginBottom: 26 }}>
-                Instead of coordinating disconnected web developers, SEO vendors, ad agencies, and automation contractors, partner with one senior team spanning development, search, paid media, creative, and CRM ops.
-              </p>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
-                <Link to="/contact#audit-form" className="cx-btn cx-btn-lg cx-btn-yellow">Request Free Growth Audit →</Link>
-                <a href={CALENDLY_URL} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-outline-cream">Book 30-Min Call</a>
-              </div>
+      {/* ── HERO ── */}
+      <section className="phero nx">
+        <div className="wrap phero-in">
+          <div>
+            <p className="eyebrow">{`${PROOF_FACTS.serviceCategoriesCount} Core Categories · ${PROOF_FACTS.serviceCount} Capabilities · Global & India`}</p>
+            <h1 className="h1">
+              Five capabilities.<br />
+              <em>One full-service agency<Dot /></em>
+            </h1>
+            <p className="lede">
+              Instead of coordinating disconnected web developers, SEO vendors, ad agencies, and automation contractors, partner with one senior team spanning development, search, paid media, creative, and CRM ops.
+            </p>
+            <div className="phero-cta">
+              <Link className="btn btn-ink" to="/contact#audit-form">Request Free Growth Audit <Arr /></Link>
+              <a className="btn btn-line" href={CALENDLY_URL} target="_blank" rel="noreferrer">Book 30-Min Call</a>
             </div>
+          </div>
 
-            <div>
-              <PaidAndCommerceVisual />
-            </div>
+          <div>
+            <PaidAndCommerceVisual />
           </div>
         </div>
       </section>
 
-      {/* ── 5-CATEGORY SERVICE ARCHITECTURE — cream ── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <div style={{ background: '#FFFFFF', border: '1.5px solid #17151A', borderRadius: 10, padding: '18px 22px', marginBottom: 34 }}>
+      {/* ── 5-CATEGORY SERVICE ARCHITECTURE ── */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <div className="panel" style={{ marginBottom: 'clamp(26px, 3vw, 40px)' }}>
             <PlatformLogoStrip heading="Verified Technology Stack & Channels Integrated Across Every Engagement" />
           </div>
 
-          <div className="cx-underline-tabs" role="tablist" aria-label="Filter service categories" style={{ marginBottom: 42 }}>
+          <div className="filters" role="tablist" aria-label="Filter service categories">
             {[
               { id: 'all', label: `All 5 Categories (${PROOF_FACTS.serviceCount})` },
               ...AGENCY_CATEGORIES.map((c) => ({ id: c.id, label: `${c.num} · ${c.shortTitle}` })),
@@ -108,7 +104,7 @@ const ServicesPage = () => {
                   role="tab"
                   aria-selected={active}
                   onClick={() => setFilter(tab.id)}
-                  className={`cx-underline-tab${active ? ' is-active' : ''}`}
+                  className={active ? 'is-on' : undefined}
                 >
                   {tab.label}
                 </button>
@@ -116,30 +112,29 @@ const ServicesPage = () => {
             })}
           </div>
 
-          {visibleCategories.map((cat, ci) => {
+          {visibleCategories.map((cat) => {
             const VisualComp = CATEGORY_VISUAL_MAP[cat.id] || WebDeviceMockup;
             return (
-              <div key={cat.id} id={cat.id} style={{ scrollMarginTop: 90, marginBottom: ci < visibleCategories.length - 1 ? 68 : 0 }}>
-                <Reveal><SecNum n={cat.num} label={cat.title} /></Reveal>
-                <div className="cx-grid2" style={{ gap: 28, alignItems: 'center', marginBottom: 28 }}>
+              <div className="cat" key={cat.id} id={cat.id}>
+                <SecLabel n={cat.num}>{cat.title}</SecLabel>
+                <div className="cat-top">
                   <div>
-                    <h2 className="cx-display" style={{ fontSize: 'clamp(28px,3.2vw,44px)', marginBottom: 12 }}>{cat.title}</h2>
-                    <p style={{ margin: '0 0 14px', fontSize: 15.5, lineHeight: 1.6, color: 'var(--ink-muted)' }}>{cat.summary}</p>
-                    <ul style={{ margin: 0, paddingLeft: 18, display: 'flex', flexDirection: 'column', gap: 5, fontSize: 14, color: 'var(--ink-muted)', fontWeight: 600 }}>
-                      {cat.highlights.map((h) => <li key={h}>{h}</li>)}
+                    <h2 className="h2">{cat.title}</h2>
+                    <p className="lede">{noDash(cat.summary)}</p>
+                    <ul className="ticks">
+                      {cat.highlights.map((h) => <li key={h}>{noDash(h)}</li>)}
                     </ul>
                   </div>
                   <VisualComp compact />
                 </div>
 
-                {/* Ruled editorial index — zero uneven tablet card heights */}
-                <div className="cx-ruled-list">
+                <div className="linkgrid">
                   {cat.services.map((s) => (
-                    <Link key={s.slug} to={`/services/${s.slug}`} className="cx-ruled-row">
-                      <span className="rr-title">{s.title}</span>
-                      <span className="rr-meta">
-                        {s.tag && <span className={`cx-tag cx-tag-${s.tag[1]}`}>{s.tag[0]}</span>}
-                        <span aria-hidden="true" style={{ fontWeight: 900, fontSize: 16 }}>→</span>
+                    <Link key={s.slug} to={`/services/${s.slug}`}>
+                      <span>{s.title}</span>
+                      <span className="lg-m">
+                        {s.tag && <span className="tag">{s.tag[0]}</span>}
+                        <Arr />
                       </span>
                     </Link>
                   ))}
@@ -150,11 +145,11 @@ const ServicesPage = () => {
         </div>
       </section>
 
-      {/* ── ALL 5 REGIONAL & LOCAL HUBS — white ── */}
-      <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '1.5px solid rgba(23,21,26,.16)' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="06" label="Regional execution hubs" /></Reveal>
-          <div className="cx-grid3" style={{ gap: '0 32px' }}>
+      {/* ── ALL 5 REGIONAL & LOCAL HUBS ── */}
+      <section className="sec nx">
+        <div className="wrap">
+          <SecLabel n="06">Regional execution hubs</SecLabel>
+          <div className="linkgrid" style={{ marginTop: 22 }}>
             {[
               { to: '/in', title: 'India National Hub', sub: 'INR tiers · Hyd / BLR / MUM / DEL' },
               { to: '/us', title: 'United States Desk', sub: 'USD scopes · EST / PST overlap' },
@@ -163,12 +158,12 @@ const ServicesPage = () => {
               { to: '/ae', title: 'UAE / Dubai Hub', sub: 'AED scopes · WhatsApp & GST sync' },
               { to: '/digital-marketing-agency-hyderabad', title: 'Hyderabad HQ Hub', sub: 'Local SEO, Ads, Branding & Web' },
             ].map((item) => (
-              <Link key={item.to} to={item.to} className="cx-ruled-row" style={{ borderTop: '1.5px solid #17151A', borderBottom: 'none', paddingTop: 18, paddingBottom: 22 }}>
+              <Link key={item.to} to={item.to}>
                 <div>
-                  <div style={{ fontWeight: 800, fontSize: 17 }}>{item.title}</div>
-                  <div style={mono({ fontSize: 11.5, fontWeight: 600, color: 'var(--indigo)', marginTop: 4 })}>{item.sub}</div>
+                  <div>{item.title}</div>
+                  <div className="lg-s">{item.sub}</div>
                 </div>
-                <span aria-hidden="true" style={{ fontWeight: 900, fontSize: 18 }}>→</span>
+                <Arr />
               </Link>
             ))}
           </div>
@@ -176,13 +171,15 @@ const ServicesPage = () => {
       </section>
 
       {/* ── SPECIALIZED GUIDES, TOOLS & LEGACY AUDITS ── */}
-      <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '1.5px solid rgba(23,21,26,.16)' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="06b" label="Growth resources & deep dives" /></Reveal>
-          <h2 className="cx-display cx-h2" style={{ marginBottom: 18 }}>
-            Tools, Playbooks &amp; <span style={{ color: 'var(--indigo)' }}>Specialized Audits.</span>
-          </h2>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 22 }}>
+      <section className="sec sec-lav nx">
+        <div className="wrap">
+          <header className="sec-head">
+            <SecLabel n="06b">Growth resources &amp; deep dives</SecLabel>
+            <h2 className="h2">
+              Tools, Playbooks &amp; <span className="dim">Specialized Audits<Dot /></span>
+            </h2>
+          </header>
+          <div className="more" style={{ marginTop: 0, paddingTop: 0, borderTop: 0 }}>
             {[
               ['/tools', 'Free Calculators & Tools'],
               ['/solutions', 'Industry × Service Solutions'],
@@ -197,44 +194,35 @@ const ServicesPage = () => {
               ['/google-ads-management', 'Google Ads Management'],
               ['/enterprise-seo-audit', 'Enterprise SEO Audit'],
             ].map(([to, label]) => (
-              <Link
-                key={to}
-                to={to}
-                className="cx-btn cx-btn-outline-ink cx-btn-sm"
-                style={{ fontSize: 11.5 }}
-              >
-                {label}
-              </Link>
+              <Link key={to} to={to}>{label}</Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ── FAQ & CTA ── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A', borderTop: '1.5px solid rgba(23,21,26,.16)' }}>
-        <div className="cx-wrap cx-section">
-          <div className="cx-grid-faq">
-            <div>
-              <Reveal><SecNum n="07" label="Common questions" /></Reveal>
-              <h2 className="cx-display cx-h2" style={{ marginBottom: 18 }}>
-                Scoped clearly.<br />
-                <span style={{ color: 'var(--indigo)' }}>Delivered on schedule.</span>
-              </h2>
-              <a href={waLink('Hi! I want to scope a service package with Creativals.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-outline-ink cx-btn-sm">
-                Quick Question on WhatsApp →
-              </a>
-            </div>
-            <div style={{ borderBottom: '1.5px solid rgba(23,21,26,.22)' }}>
-              {SERVICES_FAQS.map((f, i) => (
-                <details key={f.q} className="cx-faq" open={i === 0}>
-                  <summary>
-                    <h3>{f.q}</h3>
-                    <span className="plus">+</span>
-                  </summary>
-                  <p>{f.a}</p>
-                </details>
-              ))}
-            </div>
+      {/* ── FAQ ── */}
+      <section className="sec nx">
+        <div className="wrap faq">
+          <div className="faq-side">
+            <SecLabel n="07">Common questions</SecLabel>
+            <h2 className="h2">
+              Scoped clearly.<br />
+              <span className="dim">Delivered on schedule<Dot /></span>
+            </h2>
+            <a className="btn btn-line btn-sm" style={{ marginTop: 22 }} href={waLink('Hi! I want to scope a service package with Creativals.')} target="_blank" rel="noreferrer">
+              Quick Question on WhatsApp <Arr />
+            </a>
+          </div>
+          <div className="faq-list">
+            {SERVICES_FAQS.map((f, i) => (
+              <details key={f.q} className="qa" open={i === 0}>
+                <summary>
+                  <h3>{f.q}</h3>
+                  <span className="qa-i">+</span>
+                </summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
           </div>
         </div>
       </section>
