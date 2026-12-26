@@ -5,7 +5,6 @@ import {
   ShareScenarioBar,
   useToolQueryState,
 } from './toolUtils';
-import { mono } from '../ui/primitives';
 
 function estimatePixelWidth(text = '', mode = 'title') {
   const avgWide = mode === 'title' ? 10.6 : 7.4;
@@ -55,8 +54,8 @@ export function MetaTitleSerpPreview() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 18 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Target Primary Keyword</span>
           <input
             type="text"
@@ -66,14 +65,14 @@ export function MetaTitleSerpPreview() {
             placeholder="e.g. technical seo agency"
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Preview Viewport</span>
           <select className="cx-input" value={state.device} onChange={(e) => update('device', e.target.value)}>
             <option value="desktop">Desktop Google SERP (600px title / 920px desc)</option>
             <option value="mobile">Mobile Google SERP (560px title / 680px desc)</option>
           </select>
         </label>
-        <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+        <label className="tl-field tl-full">
           <span className="cx-label">Canonical URL</span>
           <input
             type="text"
@@ -82,9 +81,9 @@ export function MetaTitleSerpPreview() {
             onChange={(e) => update('url', e.target.value)}
           />
         </label>
-        <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+        <label className="tl-field tl-full">
           <span className="cx-label">
-            SEO Title ({titleChars} chars · ~{titlePx}px / {titleMaxPx}px)
+            {`SEO Title (${titleChars} chars · ~${titlePx}px / ${titleMaxPx}px)`}
           </span>
           <input
             type="text"
@@ -93,9 +92,9 @@ export function MetaTitleSerpPreview() {
             onChange={(e) => update('title', e.target.value)}
           />
         </label>
-        <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+        <label className="tl-field tl-full">
           <span className="cx-label">
-            Meta Description ({descChars} chars · ~{descPx}px / {descMaxPx}px)
+            {`Meta Description (${descChars} chars · ~${descPx}px / ${descMaxPx}px)`}
           </span>
           <textarea
             rows={3}
@@ -106,34 +105,34 @@ export function MetaTitleSerpPreview() {
         </label>
       </div>
 
-      <div style={{ background: '#FFFFFF', border: '1.5px solid #17151A', borderRadius: 12, padding: 20, marginBottom: 18 }}>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 }}>
-          <span style={mono({ fontSize: 11, color: 'var(--indigo)', fontWeight: 700, textTransform: 'uppercase' })}>
-            Live Google {state.device === 'mobile' ? 'Mobile' : 'Desktop'} Snippet Preview
+      <div className="panel tl-serp">
+        <div className="tl-out-top">
+          <span className="panel-k">
+            {`Live Google ${state.device === 'mobile' ? 'Mobile' : 'Desktop'} Snippet Preview`}
           </span>
-          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-            <span className={`cx-tag ${titleChars <= 60 && titlePx <= titleMaxPx ? 'cx-tag-yellow' : 'cx-tag-ink'}`}>
-              Title {titleChars <= 60 && titlePx <= titleMaxPx ? 'OK' : 'Risk of Truncation'}
+          <div className="tl-acts">
+            <span className={`tag${titleChars <= 60 && titlePx <= titleMaxPx ? '' : ' is-warn'}`}>
+              {`Title ${titleChars <= 60 && titlePx <= titleMaxPx ? 'OK' : 'Risk of Truncation'}`}
             </span>
-            <span className={`cx-tag ${descChars <= 155 && descPx <= descMaxPx ? 'cx-tag-indigo' : 'cx-tag-ink'}`}>
-              Desc {descChars <= 155 && descPx <= descMaxPx ? 'OK' : 'Long'}
+            <span className={`tag${descChars <= 155 && descPx <= descMaxPx ? '' : ' is-warn'}`}>
+              {`Desc ${descChars <= 155 && descPx <= descMaxPx ? 'OK' : 'Long'}`}
             </span>
           </div>
         </div>
 
-        <div style={{ maxWidth: state.device === 'mobile' ? 380 : 620, fontFamily: 'Arial, sans-serif' }}>
-          <div style={{ fontSize: 12, color: '#202124', marginBottom: 4 }}>
-            {displayHost}{displayPath ? ` › ${displayPath}` : ''}
+        <div className="tl-serp-box" style={{ maxWidth: state.device === 'mobile' ? 380 : 620 }}>
+          <div className="tl-serp-host">
+            {`${displayHost}${displayPath ? ` › ${displayPath}` : ''}`}
           </div>
-          <div style={{ fontSize: state.device === 'mobile' ? 18 : 20, lineHeight: 1.3, color: '#1a0dab', fontWeight: 400, marginBottom: 4 }}>
+          <div className="tl-serp-title" style={{ fontSize: state.device === 'mobile' ? 18 : 20 }}>
             {titlePx > titleMaxPx ? `${state.title.slice(0, 56)}…` : state.title}
           </div>
-          <div style={{ fontSize: 14, lineHeight: 1.5, color: '#4d5156' }}>
+          <div className="tl-serp-desc">
             {descPx > descMaxPx ? `${state.description.slice(0, 148)}…` : state.description}
           </div>
         </div>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14, marginTop: 14, paddingTop: 12, borderTop: '1px solid rgba(23,21,26,.12)', fontSize: 13 }}>
+        <div className="tl-serp-checks">
           <span>Keyword in Title: <strong>{hasKwInTitle ? 'Yes' : 'Missing'}</strong></span>
           <span>Keyword in Description: <strong>{hasKwInDesc ? 'Yes' : 'Missing'}</strong></span>
         </div>
@@ -225,8 +224,8 @@ export function SchemaMarkupGenerator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 18 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Schema.org Type</span>
           <select className="cx-input" value={state.schemaType} onChange={(e) => update('schemaType', e.target.value)}>
             <option value="FAQPage">FAQPage JSON-LD</option>
@@ -235,48 +234,48 @@ export function SchemaMarkupGenerator() {
             <option value="Service">Service Offer</option>
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Entity / Service Name</span>
           <input type="text" className="cx-input" value={state.name} onChange={(e) => update('name', e.target.value)} />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Canonical URL</span>
           <input type="text" className="cx-input" value={state.url} onChange={(e) => update('url', e.target.value)} />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">City &amp; Country Code</span>
           <input type="text" className="cx-input" value={state.city} onChange={(e) => update('city', e.target.value)} />
         </label>
         {state.schemaType === 'FAQPage' ? (
           <>
-            <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+            <label className="tl-field tl-full">
               <span className="cx-label">Question 1</span>
               <input type="text" className="cx-input" value={state.faqQ1} onChange={(e) => update('faqQ1', e.target.value)} />
             </label>
-            <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+            <label className="tl-field tl-full">
               <span className="cx-label">Answer 1</span>
               <textarea rows={2} className="cx-input" value={state.faqA1} onChange={(e) => update('faqA1', e.target.value)} />
             </label>
-            <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+            <label className="tl-field tl-full">
               <span className="cx-label">Question 2</span>
               <input type="text" className="cx-input" value={state.faqQ2} onChange={(e) => update('faqQ2', e.target.value)} />
             </label>
-            <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+            <label className="tl-field tl-full">
               <span className="cx-label">Answer 2</span>
               <textarea rows={2} className="cx-input" value={state.faqA2} onChange={(e) => update('faqA2', e.target.value)} />
             </label>
           </>
         ) : (
           <>
-            <label style={{ display: 'block' }}>
+            <label className="tl-field">
               <span className="cx-label">Telephone</span>
               <input type="text" className="cx-input" value={state.phone} onChange={(e) => update('phone', e.target.value)} />
             </label>
-            <label style={{ display: 'block' }}>
+            <label className="tl-field">
               <span className="cx-label">Country ISO (e.g. IN, US, GB)</span>
               <input type="text" className="cx-input" value={state.country} onChange={(e) => update('country', e.target.value)} />
             </label>
-            <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+            <label className="tl-field tl-full">
               <span className="cx-label">Description</span>
               <textarea rows={2} className="cx-input" value={state.description} onChange={(e) => update('description', e.target.value)} />
             </label>
@@ -338,8 +337,8 @@ export function RobotsTxtGenerator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 18 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">CMS / Stack Preset</span>
           <select className="cx-input" value={state.preset} onChange={(e) => handlePresetChange(e.target.value)}>
             <option value="custom_react">Custom React / Next.js Site</option>
@@ -348,7 +347,7 @@ export function RobotsTxtGenerator() {
             <option value="saas_app">B2B SaaS Marketing + App</option>
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">XML Sitemap Index URL</span>
           <input
             type="text"
@@ -357,7 +356,7 @@ export function RobotsTxtGenerator() {
             onChange={(e) => update('sitemapUrl', e.target.value)}
           />
         </label>
-        <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+        <label className="tl-field tl-full">
           <span className="cx-label">Disallowed Paths (One per line)</span>
           <textarea
             rows={4}
@@ -368,20 +367,20 @@ export function RobotsTxtGenerator() {
         </label>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 12, marginBottom: 18 }}>
-        <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5, fontWeight: 600, cursor: 'pointer' }}>
+      <div className="tl-checks tl-checks-auto">
+        <label className="tl-check">
           <input type="checkbox" checked={Boolean(state.allowGptBot)} onChange={(e) => update('allowGptBot', e.target.checked)} />
           Allow GPTBot (OpenAI Search)
         </label>
-        <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5, fontWeight: 600, cursor: 'pointer' }}>
+        <label className="tl-check">
           <input type="checkbox" checked={Boolean(state.allowClaudeBot)} onChange={(e) => update('allowClaudeBot', e.target.checked)} />
           Allow ClaudeBot (Anthropic)
         </label>
-        <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5, fontWeight: 600, cursor: 'pointer' }}>
+        <label className="tl-check">
           <input type="checkbox" checked={Boolean(state.allowPerplexityBot)} onChange={(e) => update('allowPerplexityBot', e.target.checked)} />
           Allow PerplexityBot
         </label>
-        <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5, fontWeight: 600, cursor: 'pointer' }}>
+        <label className="tl-check">
           <input type="checkbox" checked={Boolean(state.blockCcBot)} onChange={(e) => update('blockCcBot', e.target.checked)} />
           Disallow CCBot (Common Crawl)
         </label>
@@ -419,24 +418,24 @@ export function LlmsTxtGenerator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 18 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Brand / Organization Name</span>
           <input type="text" className="cx-input" value={state.brandName} onChange={(e) => update('brandName', e.target.value)} />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Root Domain</span>
           <input type="text" className="cx-input" value={state.domain} onChange={(e) => update('domain', e.target.value)} />
         </label>
-        <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+        <label className="tl-field tl-full">
           <span className="cx-label">One-Paragraph Grounded Summary</span>
           <textarea rows={2} className="cx-input" value={state.tagline} onChange={(e) => update('tagline', e.target.value)} />
         </label>
-        <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+        <label className="tl-field tl-full">
           <span className="cx-label">Primary URLs (Format: Title | URL | Note)</span>
           <textarea rows={4} className="cx-input" value={state.coreLinks} onChange={(e) => update('coreLinks', e.target.value)} />
         </label>
-        <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+        <label className="tl-field tl-full">
           <span className="cx-label">Secondary / Docs URLs (Format: Title | URL | Note)</span>
           <textarea rows={3} className="cx-input" value={state.docsLinks} onChange={(e) => update('docsLinks', e.target.value)} />
         </label>

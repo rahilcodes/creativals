@@ -14,7 +14,7 @@ import {
   ProgrammaticHero,
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
-import { Reveal, SecNum, mono } from '../components/ui/primitives';
+import { Arr, Rv, SecLabel, noDash } from '../components/ui/ds';
 
 const resolveProofCards = (slugs = []) => {
   if (!Array.isArray(slugs) || slugs.length === 0) return [];
@@ -88,15 +88,17 @@ const SolutionDetailPage = ({ slugOverride }) => {
 
   if (!item) {
     return (
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <h1 className="cx-display cx-h1">Solution Not Found</h1>
-          <p className="cx-lead" style={{ marginBottom: 24 }}>
-            This industry solution playbook is not available yet.
-          </p>
-          <Link to="/solutions" className="cx-btn cx-btn-ink">
-            Browse Solutions →
-          </Link>
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <h1 className="h1">Solution Not Found</h1>
+            <p className="lede">
+              This industry solution playbook is not available yet.
+            </p>
+            <div className="phero-cta">
+              <Link to="/solutions" className="btn btn-ink">Browse Solutions <Arr /></Link>
+            </div>
+          </div>
         </div>
       </section>
     );
@@ -130,60 +132,27 @@ const SolutionDetailPage = ({ slugOverride }) => {
       <NarrativeSections sections={item.sections} surface="cream" startNum={1} />
 
       {item.compliance && (
-        <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '2px solid #17151A' }}>
-          <div className="cx-wrap cx-section">
-            <Reveal>
-              <SecNum n={complianceNum} label="Sector compliance & guardrails" />
-            </Reveal>
-            <div
-              className="cx-card"
-              style={{
-                background: '#FFF8E0',
-                border: '2px solid #17151A',
-                borderRadius: 16,
-                padding: 'clamp(22px, 3vw, 34px)',
-              }}
-            >
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, flexWrap: 'wrap', marginBottom: 12 }}>
-                <span
-                  style={mono({
-                    fontSize: 11,
-                    fontWeight: 700,
-                    background: '#17151A',
-                    color: '#FFD84D',
-                    borderRadius: 4,
-                    padding: '4px 10px',
-                    textTransform: 'uppercase',
-                  })}
-                >
-                  {item.compliance.framework || 'Regulatory Guardrails'}
-                </span>
+        <section className="sec nx">
+          <div className="wrap">
+            <Rv>
+              <SecLabel n={complianceNum}>Sector compliance &amp; guardrails</SecLabel>
+            </Rv>
+            <div className="panel" style={{ marginTop: 22 }}>
+              <div className="panel-k">
+                <span>{noDash(item.compliance.framework || 'Regulatory Guardrails')}</span>
               </div>
-              <h2 className="cx-display cx-h2" style={{ fontSize: 'clamp(22px, 2.8vw, 34px)', marginBottom: 12 }}>
-                {item.compliance.title || 'Compliance & Platform Guardrails'}
+              <h2 className="panel-t">
+                {noDash(item.compliance.title || 'Compliance & Platform Guardrails')}
               </h2>
               {item.compliance.summary && (
-                <p style={{ margin: '0 0 18px', fontSize: 15.5, lineHeight: 1.65, color: 'rgba(23,21,26,.86)', maxWidth: 880 }}>
-                  {item.compliance.summary}
+                <p style={{ maxWidth: '54em' }}>
+                  {noDash(item.compliance.summary)}
                 </p>
               )}
               {Array.isArray(item.compliance.rules) && item.compliance.rules.length > 0 && (
-                <ul style={{ margin: 0, padding: 0, listStyle: 'none', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 12 }}>
+                <ul className="ticks pg-ticks2" style={{ marginTop: 20 }}>
                   {item.compliance.rules.map((rule, rIdx) => (
-                    <li
-                      key={rIdx}
-                      style={{
-                        background: '#FFFFFF',
-                        border: '1.5px solid #17151A',
-                        borderRadius: 10,
-                        padding: '12px 14px',
-                        fontSize: 14,
-                        lineHeight: 1.5,
-                      }}
-                    >
-                      <strong style={{ color: 'var(--indigo)', marginRight: 6 }}>✓</strong>
-                      {rule}
-                    </li>
+                    <li key={rIdx}>{noDash(rule)}</li>
                   ))}
                 </ul>
               )}
@@ -193,65 +162,51 @@ const SolutionDetailPage = ({ slugOverride }) => {
       )}
 
       {proofCards.length > 0 && (
-        <section style={{ background: '#F4F2EC', color: '#17151A', borderTop: '2px solid #17151A' }}>
-          <div className="cx-wrap cx-section">
-            <Reveal>
-              <SecNum n={proofNum} label="Verified vertical proof" />
-            </Reveal>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-              Live Creativals Deployments
-            </h2>
-            <div className="cx-grid3" style={{ gap: 20 }}>
+        <section className="sec sec-tint nx">
+          <div className="wrap">
+            <Rv as="header" className="sec-head">
+              <SecLabel n={proofNum}>Verified vertical proof</SecLabel>
+              <h2 className="h2 h2-sm">
+                Live Creativals Deployments
+              </h2>
+            </Rv>
+            <div className="cases is-filtered">
               {proofCards.map((p) => (
-                <article
-                  key={p.slug}
-                  className="cx-card"
-                  style={{
-                    background: '#FFFFFF',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: 12,
-                  }}
-                >
+                <article key={p.slug} className="case">
                   {p.img && (
-                    <div style={{ borderRadius: 10, overflow: 'hidden', border: '1.5px solid #17151A', background: '#17151A', aspectRatio: '16 / 10' }}>
+                    <div className="frame-shot">
                       <img
                         src={p.img}
                         alt={`${p.client} — ${p.industry} preview`}
                         loading="lazy"
-                        style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
                       />
                     </div>
                   )}
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                    <span style={mono({ fontSize: 10.5, fontWeight: 700, color: 'var(--indigo)', textTransform: 'uppercase' })}>
-                      {`${p.industry} · ${p.country}`}
-                    </span>
-                    <span
-                      style={mono({
-                        fontSize: 10,
-                        fontWeight: 700,
-                        background: '#FFF8E0',
-                        border: '1px solid #17151A',
-                        borderRadius: 4,
-                        padding: '2px 7px',
-                      })}
-                    >
-                      {p.badge}
-                    </span>
-                  </div>
-                  <h3 style={{ margin: 0, fontWeight: 900, fontSize: 19, lineHeight: 1.25 }}>{p.client}</h3>
-                  {p.stack && (
-                    <div style={mono({ fontSize: 11, color: 'rgba(23,21,26,.7)' })}>
-                      {p.stack}
+                  <div className="case-body" style={p.img ? undefined : { marginTop: 0 }}>
+                    <div className="case-meta" style={{ flexWrap: 'wrap', alignItems: 'center' }}>
+                      <span className="case-tag">
+                        {`${p.industry} · ${p.country}`}
+                      </span>
+                      <span className="tag">
+                        {p.badge}
+                      </span>
                     </div>
-                  )}
-                  <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55, color: 'rgba(23,21,26,.78)', flex: 1 }}>
-                    {p.summary}
-                  </p>
-                  <Link to={p.to} className="cx-btn cx-btn-ink cx-btn-sm">
-                    {p.ctaLabel}
-                  </Link>
+                    <h3 className="case-t">{p.client}</h3>
+                    {p.stack && (
+                      <div className="case-p" style={{ fontSize: 14 }}>
+                        {p.stack}
+                      </div>
+                    )}
+                    <p className="case-p">
+                      {noDash(p.summary)}
+                    </p>
+                    <div className="case-foot">
+                      <Link to={p.to} className="tlink">
+                        {p.ctaLabel.replace(/\s*→$/, '')}
+                        <Arr />
+                      </Link>
+                    </div>
+                  </div>
                 </article>
               ))}
             </div>

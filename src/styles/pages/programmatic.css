@@ -1,0 +1,70 @@
+/* Generated pages (solutions, guides, comparisons, glossary, playbooks, legacy
+   landing pages, locations) and their hub pages. Tokens only. */
+
+/* hero: long generated titles run a size smaller; figures sit on a ruled row */
+.phero .h1.pg-h1-long { max-width: 22em; font-size: clamp(32px, min(3.9vw, 7.6vh), 60px); line-height: 1.06; }
+.phero .pills { margin-top: 20px; }
+.pg-kv { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); max-width: 980px; margin-top: 30px; }
+.pg-kv .kv-v { font-size: clamp(24px, 2.6vw, 38px); }
+
+/* narrative: label and heading on the left, copy on the right */
+.pg-art { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 18px clamp(30px, 5vw, 90px); align-items: start; }
+.pg-art + .pg-art { margin-top: clamp(40px, 4.6vw, 64px); padding-top: clamp(40px, 4.6vw, 64px); border-top: 1px solid var(--line); }
+.pg-art .h2 { margin-top: 18px; }
+.pg-body { max-width: 46em; }
+.pg-body p { font-size: 17px; line-height: 1.68; }
+.pg-body p + p { margin-top: 14px; }
+.pg-body .ticks { gap: 12px; margin-top: 22px; font-size: 16.5px; line-height: 1.55; color: var(--ink); }
+
+/* comparison table with any number of columns */
+
+/* link cards: action line pinned to the bottom, label row above the title */
+.pg-go { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 18px; font-size: 15.5px; font-weight: 600; color: var(--navy); }
+a.pt:hover .pg-go .arr { transform: translate(2px, -2px); }
+.pg-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 12px; }
+.pg-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 18px; }
+.pg-links a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-size: 14.5px; font-weight: 500; transition: border-color .2s, color .2s; }
+.pg-links a:hover { border-color: var(--navy); color: var(--navy); }
+.pg-ticks2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px clamp(22px, 2.8vw, 44px); }
+.pg-count { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
+
+/* closing band: copy beside the audit form */
+.pg-band { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: start; }
+.pg-band .h2 { margin-top: 20px; }
+
+@media (max-width: 1080px) {
+  .pg-art, .pg-band { grid-template-columns: minmax(0, 1fr); }
+  /* wide tables stack early, each cell labelled with its column */
+}
+@media (max-width: 720px) {
+  .pg-kv { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; }
+  .pg-ticks2 { grid-template-columns: minmax(0, 1fr); }
+  .pg-links a { flex: 1 1 100%; justify-content: space-between; }
+}
+
+/* comparison matrix: a real table, ruled like the homepage comparison */
+.pg-table-wrap { border-top: 1px solid var(--ink); }
+.pg-table { width: 100%; border-collapse: collapse; text-align: left; table-layout: fixed; }
+.pg-table th { padding: 16px 22px 16px 0; font-size: 12.5px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--mute); vertical-align: bottom; }
+.pg-table td { padding: 18px 22px 18px 0; font-size: 16.5px; line-height: 1.45; vertical-align: top; overflow-wrap: anywhere; }
+.pg-table tr { border-bottom: 1px solid var(--line); }
+.pg-table td:first-child { font-weight: 600; }
+.pg-table td:not(:first-child) { color: var(--mute); }
+@media (hover: hover) { .pg-table tbody tr:hover { background: rgba(29, 26, 138, .035); } }
+@media (max-width: 1080px) {
+  .pg-table-wrap.is-wide .pg-table, .pg-table-wrap.is-wide tbody, .pg-table-wrap.is-wide tr, .pg-table-wrap.is-wide td { display: block; width: 100%; }
+  .pg-table-wrap.is-wide thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .pg-table-wrap.is-wide tr { padding: 16px 0; }
+  .pg-table-wrap.is-wide td { padding: 4px 0; }
+  .pg-table-wrap.is-wide td:first-child { font-size: 18px; }
+  .pg-table-wrap.is-wide td:not(:first-child)::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--mute); }
+}
+@media (max-width: 720px) {
+  .pg-table, .pg-table tbody, .pg-table tr, .pg-table td { display: block; width: 100%; }
+  .pg-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .pg-table tr { padding: 16px 0; }
+  .pg-table td { padding: 4px 0; }
+  .pg-table td:first-child { font-size: 18px; }
+  .pg-table td:not(:first-child)::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--mute); }
+}
+@media (max-width: 720px) { .phero .h1.pg-h1-long { font-size: clamp(26px, 7.4vw, 32px); line-height: 1.1; } }

@@ -1,6 +1,5 @@
 /* eslint-disable react-refresh/only-export-components -- shared tool helpers and UI primitives are intentionally colocated */
 import { useCallback, useEffect, useState } from 'react';
-import { mono } from '../ui/primitives';
 
 export const CURRENCIES = {
   INR: { code: 'INR', symbol: '₹', locale: 'en-IN', defaultSpend: 60000, defaultCpc: 28, defaultAov: 4500 },
@@ -109,7 +108,7 @@ export async function copyToClipboard(text) {
   }
 }
 
-export function CopyButton({ text, label = 'Copy Output', copiedLabel = 'Copied!', className = 'cx-btn cx-btn-sm cx-btn-yellow' }) {
+export function CopyButton({ text, label = 'Copy Output', copiedLabel = 'Copied!', className = 'btn btn-sm btn-ink' }) {
   const [copied, setCopied] = useState(false);
 
   const handleCopy = async () => {
@@ -148,16 +147,16 @@ export function ShareScenarioBar({ onCopyShare, onReset, extraActions }) {
   };
 
   return (
-    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center', justifyContent: 'space-between', marginTop: 18, paddingTop: 16, borderTop: '1px solid rgba(23,21,26,.14)' }}>
-      <div style={mono({ fontSize: 11, color: 'rgba(23,21,26,.7)' })}>
+    <div className="tl-bar">
+      <div className="fine">
         Instant browser math · Zero data stored
       </div>
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+      <div className="tl-acts">
         {extraActions}
-        <button type="button" onClick={handleShare} className="cx-btn cx-btn-sm cx-btn-outline-ink">
+        <button type="button" onClick={handleShare} className="btn btn-sm btn-line">
           {shared ? 'Scenario Link Copied!' : 'Copy Shareable Link'}
         </button>
-        <button type="button" onClick={onReset} className="cx-btn cx-btn-sm cx-btn-ink">
+        <button type="button" onClick={onReset} className="btn btn-sm btn-line">
           Reset Defaults
         </button>
       </div>
@@ -165,17 +164,18 @@ export function ShareScenarioBar({ onCopyShare, onReset, extraActions }) {
   );
 }
 
-export function MetricTile({ label, value, accent = '#FFD84D', sub }) {
+/* A figure inside the navy result panel. `accent` colours the label only. */
+export function MetricTile({ label, value, accent = 'var(--sun)', sub }) {
   return (
-    <div style={{ minWidth: 0 }}>
-      <div style={mono({ fontSize: 10.5, color: accent, textTransform: 'uppercase', letterSpacing: '.08em', marginBottom: 4 })}>
+    <div className="tl-tile">
+      <div className="tl-tile-l" style={{ color: accent }}>
         {label}
       </div>
-      <div style={{ fontWeight: 900, fontSize: 'clamp(22px, 2.4vw, 30px)', lineHeight: 1.1, wordBreak: 'break-word' }}>
+      <div className="tl-tile-v">
         {value}
       </div>
       {sub && (
-        <div style={{ fontSize: 12.5, opacity: 0.78, marginTop: 4, lineHeight: 1.4 }}>
+        <div className="tl-tile-s">
           {sub}
         </div>
       )}
@@ -198,37 +198,21 @@ export function OutputCodeBox({ title, code, filename }) {
   };
 
   return (
-    <div style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 12, padding: 18, border: '1.5px solid #17151A' }}>
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
-        <span style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase', letterSpacing: '.08em' })}>
+    <div className="panel tl-code">
+      <div className="tl-out-top">
+        <span className="panel-k">
           {title}
         </span>
-        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+        <div className="tl-acts">
           <CopyButton text={code} label="Copy Code" copiedLabel="Copied!" />
           {filename && (
-            <button type="button" onClick={handleDownload} className="cx-btn cx-btn-sm cx-btn-outline-cream">
-              Download {filename}
+            <button type="button" onClick={handleDownload} className="btn btn-sm btn-line">
+              {`Download ${filename}`}
             </button>
           )}
         </div>
       </div>
-      <pre
-        style={{
-          margin: 0,
-          padding: 14,
-          background: '#221F28',
-          borderRadius: 8,
-          border: '1px solid rgba(244,242,236,.16)',
-          fontFamily: 'var(--font-mono)',
-          fontSize: 12.5,
-          lineHeight: 1.55,
-          overflowX: 'auto',
-          whiteSpace: 'pre-wrap',
-          wordBreak: 'break-word',
-          maxHeight: 360,
-          color: '#F4F2EC',
-        }}
-      >
+      <pre>
         {code}
       </pre>
     </div>

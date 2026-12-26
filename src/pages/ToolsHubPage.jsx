@@ -12,7 +12,8 @@ import {
   ProgrammaticHero,
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
-import { Reveal, SecNum, mono } from '../components/ui/primitives';
+import { SecLabel } from '../components/ui/ds';
+import '../styles/pages/tools.css';
 
 const CATEGORIES = [
   'All Tools',
@@ -147,26 +148,28 @@ const ToolsHubPage = () => {
         primaryCtaTo="/contact"
       />
 
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="Interactive tools directory" /></Reveal>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 16, justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: 24 }}>
-            <h2 className="cx-display cx-h2">Browse by Growth Discipline</h2>
-            <div style={{ minWidth: 260, flex: '0 1 320px' }}>
-              <label style={{ display: 'block' }}>
-                <span className="cx-label">Filter Tools by Keyword</span>
-                <input
-                  type="search"
-                  className="cx-input"
-                  placeholder="Search ROI, Shopify, schema, UTM..."
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                />
-              </label>
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <header className="sec-head">
+            <SecLabel n="01">Interactive tools directory</SecLabel>
+            <h2 className="h2">Browse by Growth Discipline</h2>
+            <div className="sec-side">
+              <div className="tl-search">
+                <label>
+                  <span className="cx-label">Filter Tools by Keyword</span>
+                  <input
+                    type="search"
+                    className="cx-input"
+                    placeholder="Search ROI, Shopify, schema, UTM..."
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                  />
+                </label>
+              </div>
             </div>
-          </div>
+          </header>
 
-          <div className="cx-underline-tabs" role="tablist" aria-label="Tool categories" style={{ marginBottom: 28 }}>
+          <div className="filters" role="tablist" aria-label="Tool categories">
             {CATEGORIES.map((cat) => {
               const isActive = activeCategory === cat;
               const count = cat === 'All Tools' ? items.length : items.filter((i) => i.category === cat).length;
@@ -177,7 +180,7 @@ const ToolsHubPage = () => {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => setActiveCategory(cat)}
-                  className={`cx-underline-tab${isActive ? ' is-active' : ''}`}
+                  className={isActive ? 'is-on' : undefined}
                 >
                   {items.length > 0 ? `${cat} (${count})` : cat}
                 </button>
@@ -186,14 +189,14 @@ const ToolsHubPage = () => {
           </div>
 
           {items.length > 0 && filteredItems.length === 0 ? (
-            <div className="cx-card" style={{ background: '#FFFFFF', maxWidth: 640 }}>
-              <h3 style={{ margin: '0 0 8px', fontSize: 20, fontWeight: 800 }}>No matching tools found</h3>
-              <p style={{ margin: '0 0 16px', fontSize: 15, color: 'rgba(23,21,26,.78)' }}>
+            <div className="panel tl-empty">
+              <h3 className="h3">No matching tools found</h3>
+              <p>
                 {`Clear your search filter or switch back to All Tools to view all ${items.length} calculators and generators.`}
               </p>
               <button
                 type="button"
-                className="cx-btn cx-btn-sm cx-btn-ink"
+                className="btn btn-sm btn-ink"
                 onClick={() => {
                   setActiveCategory('All Tools');
                   setSearchQuery('');
@@ -211,7 +214,7 @@ const ToolsHubPage = () => {
             />
           )}
 
-          <div style={{ marginTop: 22, ...mono({ fontSize: 11.5, color: 'rgba(23,21,26,.72)' }) }}>
+          <div className="fine tl-count">
             {`Showing ${filteredItems.length} of ${items.length || 16} interactive growth utilities`}
           </div>
         </div>

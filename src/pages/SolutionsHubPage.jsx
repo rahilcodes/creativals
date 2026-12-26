@@ -8,7 +8,7 @@ import {
   FAQSection,
   ProgrammaticHero,
 } from '../components/ui/ProgrammaticSections';
-import { Reveal, SecNum, mono } from '../components/ui/primitives';
+import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 
 const SERVICE_LABELS = {
   seo: 'SEO & Organic',
@@ -157,21 +157,6 @@ const HUB_FAQS = [
   },
 ];
 
-const pillStyle = (active) =>
-  mono({
-    fontSize: 11,
-    fontWeight: 700,
-    letterSpacing: '.04em',
-    textTransform: 'uppercase',
-    padding: '8px 13px',
-    minHeight: 38,
-    borderRadius: 6,
-    border: '1.5px solid #17151A',
-    background: active ? '#17151A' : '#FFFFFF',
-    color: active ? '#FFD84D' : '#17151A',
-    cursor: 'pointer',
-  });
-
 const parseSolutionMeta = (item) => {
   const parts = (item.slug || '').split('-for-');
   const serviceKey = parts.length === 2 ? parts[0] : '';
@@ -242,73 +227,46 @@ const SolutionsHubPage = () => {
       />
 
       {/* ── SECTION 01: FILTERABLE SOLUTIONS MATRIX ── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal>
-            <SecNum n="01" label="Filterable service × industry directory" />
-          </Reveal>
-          <div
-            style={{
-              display: 'flex',
-              justifyContent: 'space-between',
-              alignItems: 'flex-end',
-              gap: 16,
-              flexWrap: 'wrap',
-              marginBottom: 24,
-            }}
-          >
-            <h2 className="cx-display cx-h2" style={{ margin: 0 }}>
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <header className="sec-head">
+            <SecLabel n="01">Filterable service × industry directory</SecLabel>
+            <h2 className="h2">
               Find your exact<br />
-              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>channel × sector playbook.</span>
+              <span className="dim">channel × sector playbook<Dot /></span>
             </h2>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-              <span style={mono({ fontSize: 12, fontWeight: 700, opacity: 0.82 })}>
-                {`Showing ${filtered.length} of ${items.length} Solutions`}
-              </span>
-              {(selectedService !== 'all' || selectedVertical !== 'all') && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setSelectedService('all');
-                    setSelectedVertical('all');
-                  }}
-                  style={mono({
-                    fontSize: 11,
-                    fontWeight: 700,
-                    background: '#FFD84D',
-                    color: '#17151A',
-                    border: '1.5px solid #17151A',
-                    borderRadius: 6,
-                    padding: '6px 10px',
-                    cursor: 'pointer',
-                  })}
-                >
-                  Reset Filters ×
-                </button>
-              )}
+            <div className="sec-side">
+              <div className="pg-count">
+                <span className="fine">
+                  {`Showing ${filtered.length} of ${items.length} Solutions`}
+                </span>
+                {(selectedService !== 'all' || selectedVertical !== 'all') && (
+                  <button
+                    type="button"
+                    className="btn btn-line btn-sm"
+                    onClick={() => {
+                      setSelectedService('all');
+                      setSelectedVertical('all');
+                    }}
+                  >
+                    Reset Filters ×
+                  </button>
+                )}
+              </div>
             </div>
-          </div>
+          </header>
 
           {serviceOptions.length > 0 && (
-            <div style={{ marginBottom: 18 }}>
-              <div
-                style={mono({
-                  fontSize: 11,
-                  fontWeight: 700,
-                  letterSpacing: '.12em',
-                  textTransform: 'uppercase',
-                  marginBottom: 8,
-                  opacity: 0.72,
-                })}
-              >
+            <div>
+              <div className="filter-l">
                 {`Filter by Capability (${serviceOptions.length})`}
               </div>
-              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+              <div className="filters" style={{ marginBottom: 20 }}>
                 <button
                   type="button"
                   onClick={() => setSelectedService('all')}
                   aria-pressed={selectedService === 'all'}
-                  style={pillStyle(selectedService === 'all')}
+                  className={selectedService === 'all' ? 'is-on' : undefined}
                 >
                   All Services
                 </button>
@@ -318,7 +276,7 @@ const SolutionsHubPage = () => {
                     type="button"
                     onClick={() => setSelectedService(opt.key)}
                     aria-pressed={selectedService === opt.key}
-                    style={pillStyle(selectedService === opt.key)}
+                    className={selectedService === opt.key ? 'is-on' : undefined}
                   >
                     {opt.label}
                   </button>
@@ -328,25 +286,16 @@ const SolutionsHubPage = () => {
           )}
 
           {verticalOptions.length > 0 && (
-            <div style={{ marginBottom: 32 }}>
-              <div
-                style={mono({
-                  fontSize: 11,
-                  fontWeight: 700,
-                  letterSpacing: '.12em',
-                  textTransform: 'uppercase',
-                  marginBottom: 8,
-                  opacity: 0.72,
-                })}
-              >
+            <div>
+              <div className="filter-l">
                 {`Filter by Verified Vertical (${verticalOptions.length})`}
               </div>
-              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+              <div className="filters">
                 <button
                   type="button"
                   onClick={() => setSelectedVertical('all')}
                   aria-pressed={selectedVertical === 'all'}
-                  style={pillStyle(selectedVertical === 'all')}
+                  className={selectedVertical === 'all' ? 'is-on' : undefined}
                 >
                   All Verticals
                 </button>
@@ -356,7 +305,7 @@ const SolutionsHubPage = () => {
                     type="button"
                     onClick={() => setSelectedVertical(opt.key)}
                     aria-pressed={selectedVertical === opt.key}
-                    style={pillStyle(selectedVertical === opt.key)}
+                    className={selectedVertical === opt.key ? 'is-on' : undefined}
                   >
                     {opt.label}
                   </button>
@@ -366,68 +315,47 @@ const SolutionsHubPage = () => {
           )}
 
           {filtered.length === 0 ? (
-            <div className="cx-card" style={{ background: '#FFFFFF', maxWidth: 740 }}>
-              <h3 className="cx-display cx-h2" style={{ fontSize: 26, marginBottom: 10 }}>
+            <div className="panel" style={{ maxWidth: 740 }}>
+              <h3 className="panel-t">
                 {items.length === 0 ? 'Vertical Solutions Directory Updating' : 'No Matching Combination'}
               </h3>
-              <p style={{ margin: '0 0 18px', fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.8)' }}>
+              <p>
                 {items.length === 0
                   ? 'Browse our 36 core services and verified industry pages while the full 75-blueprint solutions index builds.'
                   : 'Try clearing one filter or request a tailored custom scope directly from our Kondapur engineering & growth desk.'}
               </p>
-              <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-                <Link to="/services" className="cx-btn cx-btn-ink cx-btn-sm">
-                  Browse Services →
+              <div className="btn-row" style={{ marginTop: 20 }}>
+                <Link to="/services" className="btn btn-ink btn-sm">
+                  Browse Services <Arr />
                 </Link>
-                <Link to="/industries" className="cx-btn cx-btn-outline-ink cx-btn-sm">
-                  Browse Industries →
+                <Link to="/industries" className="btn btn-line btn-sm">
+                  Browse Industries <Arr />
                 </Link>
               </div>
             </div>
           ) : (
-            <div className="cx-grid3" style={{ gap: 20 }}>
+            <div className="pts">
               {filtered.map((item) => (
-                <Link
-                  key={item.slug || item.route}
-                  to={item.route}
-                  className="cx-card"
-                  style={{
-                    background: '#FFFFFF',
-                    color: '#17151A',
-                    textDecoration: 'none',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: 12,
-                  }}
-                >
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                    <span style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', textTransform: 'uppercase' })}>
+                <Link key={item.slug || item.route} to={item.route} className="pt">
+                  <div className="pg-row">
+                    <span className="pt-k">
                       {item.serviceLabel}
                     </span>
-                    <span
-                      style={mono({
-                        fontSize: 10.5,
-                        fontWeight: 700,
-                        background: '#FFF8E0',
-                        border: '1px solid #17151A',
-                        borderRadius: 4,
-                        padding: '2px 8px',
-                      })}
-                    >
+                    <span className="tag">
                       {item.verticalLabel}
                     </span>
                   </div>
-                  <h3 style={{ margin: 0, fontWeight: 900, fontSize: 19.5, lineHeight: 1.25 }}>
-                    {item.h1 || item.title}
+                  <h3 className="pt-t">
+                    {noDash(item.h1 || item.title)}
                   </h3>
                   {item.heroSub && (
-                    <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55, color: 'rgba(23,21,26,.78)', flex: 1 }}>
-                      {item.heroSub}
+                    <p>
+                      {noDash(item.heroSub)}
                     </p>
                   )}
-                  <div style={mono({ fontSize: 11.5, fontWeight: 700, color: '#17151A', marginTop: 4 })}>
-                    Inspect Blueprint →
-                  </div>
+                  <span className="pg-go">
+                    Inspect Blueprint <Arr />
+                  </span>
                 </Link>
               ))}
             </div>
@@ -436,75 +364,67 @@ const SolutionsHubPage = () => {
       </section>
 
       {/* ── SECTION 02: VERTICAL ENGINEERING METHODOLOGY ── */}
-      <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '2px solid #17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal>
-            <SecNum n="02" label="Why vertical specialization wins" />
-          </Reveal>
-          <h2 className="cx-display cx-h2" style={{ marginBottom: 14 }}>
-            Built around sector compliance,<br />
-            <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>not generic checklists.</span>
-          </h2>
-          <p className="cx-lead" style={{ maxWidth: 760, marginBottom: 32 }}>
-            Every vertical in our matrix combines live deployment insights from our 192+ brand engagements across India, the USA, the UK, Canada, the UAE, Malaysia, Australia, and Guyana—eliminating wasted ad spend, slow mobile experiences, and regulatory friction.
-          </p>
-          <div className="cx-grid2" style={{ gap: 22 }}>
+      <section className="sec nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="02">Why vertical specialization wins</SecLabel>
+            <h2 className="h2">
+              Built around sector compliance,<br />
+              <span className="dim">not generic checklists<Dot /></span>
+            </h2>
+            <div className="sec-side">
+              <p className="lede">
+                Every vertical in our matrix combines live deployment insights from our 192+ brand engagements across India, the USA, the UK, Canada, the UAE, Malaysia, Australia, and Guyana, eliminating wasted ad spend, slow mobile experiences, and regulatory friction.
+              </p>
+            </div>
+          </Rv>
+          <div className="pts pts-2">
             {VERTICAL_PILLARS.map((pillar) => (
-              <div key={pillar.title} className="cx-card" style={{ background: '#F4F2EC' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', marginBottom: 8, textTransform: 'uppercase' })}>
+              <Rv key={pillar.title} className="pt">
+                <div className="pt-k">
                   {pillar.kicker}
                 </div>
-                <h3 style={{ margin: '0 0 10px', fontSize: 20, fontWeight: 900, lineHeight: 1.25 }}>
+                <h3 className="pt-t">
                   {pillar.title}
                 </h3>
-                <p style={{ margin: 0, fontSize: 15, lineHeight: 1.62, color: 'rgba(23,21,26,.82)' }}>
+                <p>
                   {pillar.body}
                 </p>
-              </div>
+              </Rv>
             ))}
           </div>
         </div>
       </section>
 
       {/* ── SECTION 03: VERIFIED PROOF SUMMARY BY VERTICAL ── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A', borderTop: '2px solid #17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal>
-            <SecNum n="03" label="Verified portfolio backing" />
-          </Reveal>
-          <h2 className="cx-display cx-h2" style={{ marginBottom: 14 }}>
-            Real builds across<br />
-            <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>every listed sector.</span>
-          </h2>
-          <p className="cx-lead" style={{ maxWidth: 740, marginBottom: 30 }}>
-            Inspect live client profiles and flagship case studies behind our 15 vertical tracks—every domain verified and audited with zero fabricated case numbers or unbacked industries.
-          </p>
-          <div className="cx-grid3" style={{ gap: 20 }}>
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="03">Verified portfolio backing</SecLabel>
+            <h2 className="h2">
+              Real builds across<br />
+              <span className="dim">every listed sector<Dot /></span>
+            </h2>
+            <div className="sec-side">
+              <p className="lede">
+                Inspect live client profiles and flagship case studies behind our 15 vertical tracks, every domain verified and audited with zero fabricated case numbers or unbacked industries.
+              </p>
+            </div>
+          </Rv>
+          <div className="pts">
             {PROOF_CLUSTERS.map((cluster) => (
-              <div key={cluster.sector} className="cx-card" style={{ background: '#FFFFFF', display: 'flex', flexDirection: 'column', gap: 12 }}>
-                <div style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', textTransform: 'uppercase' })}>
+              <div key={cluster.sector} className="pt">
+                <div className="pt-k">
                   {cluster.sector}
                 </div>
-                <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.58, color: 'rgba(23,21,26,.8)', flex: 1 }}>
+                <p>
                   {cluster.summary}
                 </p>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, paddingTop: 6 }}>
+                <div className="pg-links">
                   {cluster.links.map((lnk) => (
-                    <Link
-                      key={lnk.to}
-                      to={lnk.to}
-                      style={mono({
-                        fontSize: 11,
-                        fontWeight: 700,
-                        color: '#17151A',
-                        background: '#FFF8E0',
-                        border: '1px solid #17151A',
-                        borderRadius: 4,
-                        padding: '4px 9px',
-                        textDecoration: 'none',
-                      })}
-                    >
-                      {`${lnk.label} →`}
+                    <Link key={lnk.to} to={lnk.to}>
+                      {lnk.label}
+                      <Arr />
                     </Link>
                   ))}
                 </div>

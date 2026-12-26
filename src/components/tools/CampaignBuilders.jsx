@@ -5,14 +5,7 @@ import {
   ShareScenarioBar,
   useToolQueryState,
 } from './toolUtils';
-import { mono } from '../ui/primitives';
-
-const darkBoxStyle = {
-  background: '#17151A',
-  color: '#F4F2EC',
-  borderRadius: 12,
-  padding: 20,
-};
+import { Arr } from '../ui/ds';
 
 export function WhatsappLinkGenerator() {
   const { state, update, reset, buildShareUrl } = useToolQueryState({
@@ -34,8 +27,8 @@ export function WhatsappLinkGenerator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 18 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Country Dial Code</span>
           <select className="cx-input" value={state.countryCode} onChange={(e) => update('countryCode', e.target.value)}>
             <option value="91">India (+91)</option>
@@ -47,7 +40,7 @@ export function WhatsappLinkGenerator() {
             <option value="592">Guyana (+592)</option>
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">WhatsApp Phone Number (Digits Only)</span>
           <input
             type="text"
@@ -57,7 +50,7 @@ export function WhatsappLinkGenerator() {
             placeholder="9876543210"
           />
         </label>
-        <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+        <label className="tl-field tl-full">
           <span className="cx-label">Pre-Filled Greeting Message</span>
           <textarea
             rows={3}
@@ -66,7 +59,7 @@ export function WhatsappLinkGenerator() {
             onChange={(e) => update('message', e.target.value)}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">HTML Button Label</span>
           <input
             type="text"
@@ -75,8 +68,8 @@ export function WhatsappLinkGenerator() {
             onChange={(e) => update('buttonText', e.target.value)}
           />
         </label>
-        <div style={{ display: 'flex', alignItems: 'center', paddingTop: 20 }}>
-          <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5, fontWeight: 600, cursor: 'pointer' }}>
+        <div className="tl-check-cell">
+          <label className="tl-check">
             <input
               type="checkbox"
               checked={Boolean(state.appendUtmNote)}
@@ -87,28 +80,17 @@ export function WhatsappLinkGenerator() {
         </div>
       </div>
 
-      <div style={{ ...darkBoxStyle, marginBottom: 16 }}>
-        <div style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase', marginBottom: 10 })}>
+      <div className="panel panel-navy tl-out">
+        <div className="panel-k">
           Live Click-to-Chat URL &amp; Preview
         </div>
-        <div
-          style={{
-            background: '#221F28',
-            padding: 14,
-            borderRadius: 8,
-            fontFamily: 'var(--font-mono)',
-            fontSize: 12.5,
-            wordBreak: 'break-all',
-            marginBottom: 14,
-            border: '1px solid rgba(244,242,236,.16)',
-          }}
-        >
+        <div className="tl-url">
           {waHref}
         </div>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
-          <CopyButton text={waHref} label="Copy wa.me Link" />
-          <a href={waHref} target="_blank" rel="noreferrer" className="cx-btn cx-btn-sm cx-btn-outline-cream">
-            Test Link in New Tab →
+        <div className="tl-acts">
+          <CopyButton text={waHref} label="Copy wa.me Link" className="btn btn-sm btn-paper" />
+          <a href={waHref} target="_blank" rel="noreferrer" className="btn btn-sm btn-ghost">
+            Test Link in New Tab <Arr />
           </a>
         </div>
       </div>
@@ -177,8 +159,8 @@ export function UtmCampaignBuilder() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 18 }}>
-        <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+      <div className="tl-grid">
+        <label className="tl-field tl-full">
           <span className="cx-label">Destination Landing Page URL</span>
           <input
             type="text"
@@ -187,7 +169,7 @@ export function UtmCampaignBuilder() {
             onChange={(e) => update('baseUrl', e.target.value)}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Channel Template Preset</span>
           <select className="cx-input" value={state.preset} onChange={(e) => applyPreset(e.target.value)}>
             <option value="google_search">Google Search (cpc)</option>
@@ -197,51 +179,41 @@ export function UtmCampaignBuilder() {
             <option value="email_newsletter">Email Lifecycle (email)</option>
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">utm_source (Required)</span>
           <input type="text" className="cx-input" value={state.source} onChange={(e) => update('source', e.target.value)} />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">utm_medium (Required)</span>
           <input type="text" className="cx-input" value={state.medium} onChange={(e) => update('medium', e.target.value)} />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">utm_campaign (Required)</span>
           <input type="text" className="cx-input" value={state.campaign} onChange={(e) => update('campaign', e.target.value)} />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">utm_term (Keyword / Audience)</span>
           <input type="text" className="cx-input" value={state.term} onChange={(e) => update('term', e.target.value)} />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">utm_content (Creative Variant)</span>
           <input type="text" className="cx-input" value={state.content} onChange={(e) => update('content', e.target.value)} />
         </label>
       </div>
 
-      <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5, fontWeight: 600, marginBottom: 16, cursor: 'pointer' }}>
+      <label className="tl-check tl-check-row">
         <input type="checkbox" checked={Boolean(state.lowercaseClean)} onChange={(e) => update('lowercaseClean', e.target.checked)} />
         Enforce GA4 lowercase &amp; underscore normalization (prevents split attribution rows)
       </label>
 
-      <div style={darkBoxStyle}>
-        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: 10, marginBottom: 12 }}>
-          <span style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase' })}>
-            Tagged Campaign URL · Predicted GA4 Channel: {ga4Channel}
+      <div className="panel panel-navy tl-out">
+        <div className="tl-out-top">
+          <span className="panel-k">
+            {`Tagged Campaign URL · Predicted GA4 Channel: ${ga4Channel}`}
           </span>
-          <CopyButton text={finalUrl} label="Copy Tagged URL" />
+          <CopyButton text={finalUrl} label="Copy Tagged URL" className="btn btn-sm btn-paper" />
         </div>
-        <div
-          style={{
-            background: '#221F28',
-            padding: 14,
-            borderRadius: 8,
-            fontFamily: 'var(--font-mono)',
-            fontSize: 12.5,
-            wordBreak: 'break-all',
-            border: '1px solid rgba(244,242,236,.16)',
-          }}
-        >
+        <div className="tl-url">
           {finalUrl}
         </div>
       </div>
@@ -300,15 +272,15 @@ export function HreflangTagGenerator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 18 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Output Implementation Format</span>
           <select className="cx-input" value={state.format} onChange={(e) => update('format', e.target.value)}>
             <option value="html">HTML &lt;head&gt; &lt;link rel="alternate"&gt; tags</option>
             <option value="xml">XML Sitemap &lt;xhtml:link&gt; block</option>
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">x-default Fallback URL</span>
           <input
             type="text"
@@ -317,7 +289,7 @@ export function HreflangTagGenerator() {
             onChange={(e) => update('xDefaultUrl', e.target.value)}
           />
         </label>
-        <label style={{ display: 'block', gridColumn: '1 / -1' }}>
+        <label className="tl-field tl-full">
           <span className="cx-label">Locale Mapping (One per line: hreflang | https://url)</span>
           <textarea
             rows={5}
@@ -328,7 +300,7 @@ export function HreflangTagGenerator() {
         </label>
       </div>
 
-      <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5, fontWeight: 600, marginBottom: 16, cursor: 'pointer' }}>
+      <label className="tl-check tl-check-row">
         <input
           type="checkbox"
           checked={Boolean(state.includeXDefault)}
@@ -338,9 +310,9 @@ export function HreflangTagGenerator() {
       </label>
 
       {warnings.length > 0 && (
-        <div style={{ background: '#FFF8E0', border: '1.5px solid #17151A', borderRadius: 10, padding: 14, marginBottom: 16, fontSize: 13.5 }}>
+        <div className="note">
           <strong>Validation Notes:</strong>
-          <ul style={{ margin: '6px 0 0', paddingLeft: 18 }}>
+          <ul>
             {warnings.map((w, i) => (
               <li key={i}>{w}</li>
             ))}

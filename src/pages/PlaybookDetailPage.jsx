@@ -12,6 +12,7 @@ import {
   ProgrammaticHero,
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
+import { Arr } from '../components/ui/ds';
 
 const PlaybookDetailPage = ({ slugOverride }) => {
   const params = useParams();
@@ -35,13 +36,17 @@ const PlaybookDetailPage = ({ slugOverride }) => {
 
   if (!item) {
     return (
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <h1 className="cx-display cx-h1">Playbook Not Found</h1>
-          <p className="cx-lead" style={{ marginBottom: 24 }}>
-            This execution playbook is not available yet.
-          </p>
-          <Link to="/playbooks" className="cx-btn cx-btn-ink">Back to Playbooks →</Link>
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <h1 className="h1">Playbook Not Found</h1>
+            <p className="lede">
+              This execution playbook is not available yet.
+            </p>
+            <div className="phero-cta">
+              <Link to="/playbooks" className="btn btn-ink">Back to Playbooks <Arr /></Link>
+            </div>
+          </div>
         </div>
       </section>
     );

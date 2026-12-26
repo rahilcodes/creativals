@@ -2,8 +2,10 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { getAllArticles } from '../data/blogArticles';
-import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import { waLink } from '../components/ui/primitives';
+import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { CasePreviewFrame } from '../components/visuals/ArchitectureVisuals';
+import '../styles/pages/blog.css';
 
 const ARTICLES = getAllArticles();
 const CATEGORIES = ['All', ...new Set(ARTICLES.map((a) => a.category))];
@@ -25,90 +27,80 @@ const BlogPage = () => {
 
   return (
     <>
-      {/* 1. HERO SECTION — Dark Ink */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC', borderBottom: '4px solid #17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal immediate>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 28 })}>
-              Creativals Insights & Playbooks
-            </div>
-          </Reveal>
-          <Reveal immediate>
-            <h1 className="cx-display cx-h1" style={{ marginBottom: 28, maxWidth: 840 }}>
+      {/* 1. HERO */}
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <p className="eyebrow">Creativals Insights &amp; Playbooks</p>
+            <h1 className="h1">
               Engineering,<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>growth & code.</span>
+              <em>growth &amp; code<Dot /></em>
             </h1>
-          </Reveal>
-          <Reveal immediate>
-            <p style={{ margin: 0, maxWidth: 620, fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.85)' }}>
+            <p className="lede">
               Deep-dive technical guides on global and local SEO, custom WordPress and web architecture, e-commerce conversion engines, and AI automation workflows.
             </p>
-          </Reveal>
+          </div>
         </div>
       </section>
 
-      {/* 2. FEATURED ARTICLE SECTION — Yellow Banner */}
+      {/* 2. FEATURED ARTICLE */}
       {featuredPost && (
-        <section style={{ background: '#FFD84D', color: '#17151A', borderBottom: '4px solid #17151A' }}>
-          <div className="cx-wrap cx-section">
-            <Reveal><SecNum n="01" label="Featured Breakdown" yellow /></Reveal>
-            <div className="cx-grid2" style={{ alignItems: 'center', gap: 48 }}>
-              <Reveal delay={60}>
-                <div>
-                  <div style={{ display: 'flex', gap: 12, alignItems: 'center', marginBottom: 16 }}>
-                    <span className="cx-tag cx-tag-ink">{featuredPost.tag || 'FEATURED GUIDE'}</span>
-                    <span style={mono({ fontSize: 12, fontWeight: 700 })}>{`${featuredPost.readTime} · ${featuredPost.dateDisplay || featuredPost.date}`}</span>
-                  </div>
-                  <h2 className="cx-display cx-h2" style={{ marginBottom: 20, color: '#17151A' }}>
-                    {featuredPost.title}
-                  </h2>
-                  <p style={{ fontSize: 16, lineHeight: 1.6, color: 'rgba(23,21,26,.85)', marginBottom: 28 }}>
-                    {featuredPost.excerpt}
-                  </p>
-                  <Link
-                    to={`/blog/${featuredPost.slug}`}
-                    className="cx-btn cx-btn-ink"
-                  >
-                    Read Full Article →
-                  </Link>
+        <section className="sec sec-tint nx">
+          <div className="wrap">
+            <SecLabel n="01">Featured Breakdown</SecLabel>
+            <div className="duo blog-feat" style={{ alignItems: 'center', marginTop: 22 }}>
+              <Rv>
+                <div className="post-meta">
+                  <span className="tag">{featuredPost.tag || 'FEATURED GUIDE'}</span>
+                  <span>{`${featuredPost.readTime} · ${featuredPost.dateDisplay || featuredPost.date}`}</span>
                 </div>
-              </Reveal>
+                <h2 className="h2 h2-sm">
+                  {noDash(featuredPost.title)}
+                </h2>
+                <p className="lede">
+                  {noDash(featuredPost.excerpt)}
+                </p>
+                <Link
+                  to={`/blog/${featuredPost.slug}`}
+                  className="btn btn-ink"
+                >
+                  Read Full Article <Arr />
+                </Link>
+              </Rv>
 
-              <Reveal delay={140}>
-                <div style={{ background: '#17151A', color: '#F4F2EC', padding: 24, borderRadius: 16, border: '2px solid #17151A', display: 'flex', flexDirection: 'column', gap: 16 }}>
-                  <CasePreviewFrame
-                    screenshotUrl="/work/learniz-desktop.webp"
-                    mobileScreenshotUrl="/work/learniz-mobile.webp"
-                    domain="learniz.in"
-                    creditVerified
-                    clientName="Learniz Platform"
-                    categoryTag="FEATURED SOFTWARE BUILD"
-                    highlightStat="Production React UI"
-                  />
-                  <div>
-                    <div style={mono({ fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 8 })}>
-                      Key takeaways inside
-                    </div>
-                    <ul style={{ margin: 0, paddingLeft: 18, fontSize: 14, lineHeight: 1.7, color: 'rgba(244,242,236,.85)' }}>
-                      <li>Cross-Platform vs Native cost comparisons for 2026.</li>
-                      <li>Scalable Node.js, React &amp; WordPress architecture blueprints.</li>
-                      <li>WhatsApp lead integration &amp; direct CRM connection.</li>
-                    </ul>
+              <Rv className="panel blog-feat-side">
+                <CasePreviewFrame
+                  screenshotUrl="/work/learniz-desktop.webp"
+                  mobileScreenshotUrl="/work/learniz-mobile.webp"
+                  domain="learniz.in"
+                  creditVerified
+                  clientName="Learniz Platform"
+                  categoryTag="FEATURED SOFTWARE BUILD"
+                  highlightStat="Production React UI"
+                />
+                <div>
+                  <div className="panel-k">
+                    Key takeaways inside
                   </div>
+                  <ul className="ticks">
+                    <li>Cross-Platform vs Native cost comparisons for 2026.</li>
+                    <li>Scalable Node.js, React &amp; WordPress architecture blueprints.</li>
+                    <li>WhatsApp lead integration &amp; direct CRM connection.</li>
+                  </ul>
                 </div>
-              </Reveal>
+              </Rv>
             </div>
           </div>
         </section>
       )}
 
-      {/* 3. ARTICLES GRID — Cream Section */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="Latest Insights" /></Reveal>
+      {/* 3. ARTICLES GRID */}
+      <section className="sec nx">
+        <div className="wrap">
+          <SecLabel n="02">Latest Insights</SecLabel>
 
-          {/* Category Underline Tabs */}
-          <div className="cx-underline-tabs" role="tablist" aria-label="Filter articles by category" style={{ marginBottom: 42 }}>
+          {/* Category filter */}
+          <div className="filters" role="tablist" aria-label="Filter articles by category" style={{ marginTop: 22 }}>
             {CATEGORIES.map((cat) => (
               <button
                 key={cat}
@@ -116,94 +108,64 @@ const BlogPage = () => {
                 role="tab"
                 aria-selected={activeCategory === cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`cx-underline-tab${activeCategory === cat ? ' is-active' : ''}`}
+                className={activeCategory === cat ? 'is-on' : undefined}
               >
                 {cat}
               </button>
             ))}
           </div>
 
-          {/* Articles Grid */}
-          <div className="cx-grid3">
-            {filteredArticles.map((article, index) => (
-              <Reveal key={article.id} delay={index * 90}>
-                <div
-                  className="cx-card"
-                  style={{
-                    height: '100%',
-                    boxSizing: 'border-box',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    justifyContent: 'space-between',
-                    background: '#FFFFFF',
-                    border: '2px solid #17151A',
-                    borderRadius: 16,
-                    padding: 28,
-                  }}
-                >
-                  <div>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 18 }}>
-                      <span className="cx-tag cx-tag-indigo">{article.category}</span>
-                      <span style={mono({ fontSize: 11, color: 'rgba(23,21,26,.6)' })}>{article.readTime}</span>
-                    </div>
-                    <h3 style={{ fontSize: 20, fontWeight: 800, margin: '0 0 14px', lineHeight: 1.35, letterSpacing: '-0.01em' }}>
-                      {article.title}
-                    </h3>
-                    <p style={{ margin: '0 0 24px', fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.72)' }}>
-                      {article.excerpt}
-                    </p>
-                  </div>
-
-                  <Link
-                    to={`/blog/${article.slug}`}
-                    className="cx-flink"
-                    style={{ fontWeight: 700, fontSize: 14, color: 'var(--indigo)' }}
-                  >
-                    Read Full Article →
-                  </Link>
+          {/* Articles */}
+          <div className="pts">
+            {filteredArticles.map((article) => (
+              <div className="pt blog-card" key={article.id}>
+                <div className="blog-card-top">
+                  <span className="pt-k">{article.category}</span>
+                  <span className="blog-card-time">{article.readTime}</span>
                 </div>
-              </Reveal>
+                <h3 className="pt-t">
+                  {noDash(article.title)}
+                </h3>
+                <p>
+                  {noDash(article.excerpt)}
+                </p>
+                <Link
+                  to={`/blog/${article.slug}`}
+                  className="tlink"
+                >
+                  Read Full Article <Arr />
+                </Link>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 4. CALL TO ACTION — Dark Ink */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, marginBottom: 24 })}>
-              Build with Creativals
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 20 }}>
-              Need a custom web or app system<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>built for your business?</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={140}>
-            <p style={{ margin: '0 auto 36px', maxWidth: 520, fontSize: 17, lineHeight: 1.6, color: 'rgba(244,242,236,.75)' }}>
-              From high-converting custom websites to complex mobile apps and web portals, we build systems that scale.
-            </p>
-          </Reveal>
-          <Reveal delay={200}>
-            <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18 }}>
-              <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap', justifyContent: 'center' }}>
-                <a href={waLink('Hi! I visited your blog and want to consult on a web/app development project.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
-                  Get Free Growth Audit →
-                </a>
-                <Link to="/services" className="cx-btn cx-btn-lg cx-btn-outline-cream">Explore All 36 Services →</Link>
-                <Link to="/pricing" className="cx-btn cx-btn-lg cx-btn-outline-cream">Compare Pricing Plans →</Link>
-              </div>
-              <div style={{ display: 'flex', gap: 18, flexWrap: 'wrap', justifyContent: 'center', fontSize: 13.5 }}>
-                <Link to="/digital-marketing-agency-hyderabad" style={{ color: '#FFD84D', textDecoration: 'underline', textUnderlineOffset: 3 }}>Digital Marketing Agency Hyderabad</Link>
-                <Link to="/seo-company-hyderabad" style={{ color: '#FFD84D', textDecoration: 'underline', textUnderlineOffset: 3 }}>SEO Company Hyderabad</Link>
-                <Link to="/website-development-company-hyderabad" style={{ color: '#FFD84D', textDecoration: 'underline', textUnderlineOffset: 3 }}>Web Development Hyderabad</Link>
-              </div>
-            </div>
-          </Reveal>
+      {/* 4. CALL TO ACTION */}
+      <section className="cta nx">
+        <div className="wrap">
+          <SecLabel>Build with Creativals</SecLabel>
+          <h2 className="h2 h2-xl">
+            Need a custom web or app system<br />
+            <span className="dim">built for your business?</span>
+          </h2>
+          <p className="lede">
+            From high-converting custom websites to complex mobile apps and web portals, we build systems that scale.
+          </p>
+          <div className="cta-row">
+            <a href={waLink('Hi! I visited your blog and want to consult on a web/app development project.')} target="_blank" rel="noreferrer" className="btn btn-paper">
+              Get Free Growth Audit <Arr />
+            </a>
+            <Link to="/services" className="btn btn-ghost">Explore All 36 Services <Arr /></Link>
+            <Link to="/pricing" className="btn btn-ghost">Compare Pricing Plans <Arr /></Link>
+          </div>
+          <div className="blog-links">
+            <Link to="/digital-marketing-agency-hyderabad" className="tlink on-brand">Digital Marketing Agency Hyderabad</Link>
+            <Link to="/seo-company-hyderabad" className="tlink on-brand">SEO Company Hyderabad</Link>
+            <Link to="/website-development-company-hyderabad" className="tlink on-brand">Web Development Hyderabad</Link>
+          </div>
         </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </>
   );

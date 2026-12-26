@@ -1,0 +1,64 @@
+/* Blog index and article template. Tokens only; shared classes live in system.css. */
+
+/* ── meta rows (tag, date, read time, author) ──────────────────────────── */
+.post-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 14px; font-size: 14.5px; font-weight: 500; color: var(--mute); }
+.post-meta > * + *::before { content: ''; display: inline-block; width: 4px; height: 4px; margin-right: 14px; border-radius: 50%; background: var(--line); vertical-align: middle; }
+.post-meta a { display: inline-flex; align-items: center; min-height: 44px; color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; transition: color .2s; }
+.post-meta a:hover { color: var(--blue); }
+.post-meta .tag { color: var(--navy); }
+.post-meta .tag::before { content: none; }
+.post-meta .tag + *::before { content: none; }
+
+/* ── blog index ────────────────────────────────────────────────────────── */
+.blog-feat .h2 { margin-top: 14px; }
+.blog-feat .lede { margin: 18px 0 26px; }
+.blog-feat-side { gap: 20px; }
+.blog-feat-side .panel-k { margin-bottom: 0; }
+.blog-card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.blog-card-top .blog-card-time { flex: none; font-size: 13px; font-weight: 500; color: var(--mute); }
+.blog-card p { flex: 1; }
+.blog-card .tlink { align-self: flex-start; margin-top: 16px; font-size: 15.5px; }
+.blog-links { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: 22px; }
+
+/* ── article ───────────────────────────────────────────────────────────── */
+.phero .h1.post-h1 { max-width: 21em; font-size: clamp(31px, min(3.7vw, 7.4vh), 56px); line-height: 1.08; letter-spacing: -.03em; }
+.phero .post-meta { margin-top: 22px; }
+
+.post { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 44rem); gap: clamp(36px, 6vw, 110px); align-items: start; }
+.post-toc { position: sticky; top: calc(var(--hd) + 30px); max-height: calc(100vh - var(--hd) - 60px); overflow-y: auto; padding-top: 18px; border-top: 1px solid var(--ink); contain: layout; }
+.post-toc-k { margin-bottom: 12px; font-size: 12.5px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--blue); }
+.post-toc ol { margin: 0; padding: 0; list-style: none; counter-reset: toc; }
+.post-toc li { counter-increment: toc; border-bottom: 1px solid var(--line); }
+.post-toc a { display: flex; align-items: baseline; gap: 12px; min-height: 44px; padding: 11px 0; font-size: 15px; font-weight: 500; line-height: 1.4; color: var(--ink); transition: color .2s; }
+.post-toc a::before { content: counter(toc, decimal-leading-zero); flex: none; font-size: 12.5px; font-weight: 700; color: var(--blue); }
+.post-toc a:hover { color: var(--blue); }
+
+.post-main { min-width: 0; }
+.post-proof { margin-bottom: clamp(36px, 4vw, 56px); }
+.post-proof-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 14px; }
+.post-proof-top .panel-k { margin-bottom: 0; }
+.post-proof-top .tlink { font-size: 15px; }
+.panel.post-proof .fine { margin-top: 26px; }
+
+.post-sec { scroll-margin-top: calc(var(--hd) + 28px); }
+.post-sec + .post-sec { margin-top: clamp(36px, 4vw, 52px); padding-top: clamp(30px, 3.4vw, 44px); border-top: 1px solid var(--line); }
+.post-sec > h2 { margin: 0 0 18px; font-size: clamp(25px, 2.3vw, 33px); font-weight: 500; line-height: 1.16; letter-spacing: -.03em; text-wrap: balance; }
+.post-sec .cx-article-body { font-size: 17.5px; line-height: 1.72; color: var(--ink); overflow-wrap: break-word; }
+
+.post-rel-k { display: block; }
+.post-label { margin-bottom: 22px; }
+
+/* ── laptop and tablet ─────────────────────────────────────────────────── */
+@media (max-width: 1080px) {
+  .post { grid-template-columns: minmax(0, 44rem); gap: 36px; }
+  .post-toc { position: static; max-height: none; overflow: visible; }
+}
+
+/* ── phone ─────────────────────────────────────────────────────────────── */
+@media (max-width: 720px) {
+  .post-meta { font-size: 14px; }
+  .post-sec .cx-article-body { font-size: 16.5px; line-height: 1.7; }
+  .post-proof-top .tlink { padding-block: 6px; }
+  .blog-links { flex-direction: column; gap: 0; }
+}
+@media (max-width: 720px) { .post-proof-top .tlink { min-height: 44px; padding-block: 0; } }

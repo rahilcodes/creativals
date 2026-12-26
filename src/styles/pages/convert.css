@@ -1,0 +1,102 @@
+/* Pricing, contact and careers: forms, plan tiers, role rows, people rows.
+   Imported by PricingPage, ContactPage and JoinUsPage only. */
+
+/* ── forms inside a panel ──────────────────────────────────────────────── */
+.panel.cv-form { gap: 18px; scroll-margin-top: calc(var(--hd) + 18px); }
+.cv-form .panel-t { margin-bottom: 0; }
+.cv-form .panel-k { margin-bottom: 0; }
+.fgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.cv-err { display: block; margin-top: 7px; font-size: 13px; font-weight: 600; color: var(--red, var(--ink)); }
+.cv-flag { padding: 10px 14px; border-radius: 14px; background: var(--lav); color: var(--navy); font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.cv-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 16px; }
+.cv-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.cv-full { width: 100%; }
+
+/* segmented choice (region desk) */
+.seg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.seg button { min-height: 44px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-size: 14px; font-weight: 600; line-height: 1.2; transition: background .2s, color .2s, border-color .2s; }
+.seg button:hover { border-color: var(--navy); color: var(--navy); }
+.seg button.is-on { background: var(--navy); border-color: var(--navy); color: #fff; }
+
+/* result of a submission */
+.panel.cv-done { gap: 14px; padding: 22px; border-radius: 16px; }
+.cv-done-k { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: .06em; line-height: 1.4; }
+.cv-done-k.is-ok { color: var(--ok); }
+.cv-done-k.is-wait { color: var(--sun); }
+.cv-done-k i { flex: none; width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
+.panel.cv-done p { font-size: 15.5px; }
+.cv-done .btn { white-space: normal; padding-block: 10px; }
+.cv-hi { color: var(--sun); }
+.cv-textbtn { min-height: 44px; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; color: var(--sun); }
+.cv-textbtn.is-ok { color: var(--ok); }
+
+/* live status dot in a hero label */
+.cv-live { flex: none; width: 9px; height: 9px; margin-right: 10px; border-radius: 50%; }
+
+/* ── plan tiers ────────────────────────────────────────────────────────── */
+.tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 1.8vw, 26px); align-items: stretch; }
+.tier-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.tier-top .panel-k { margin-bottom: 0; }
+.tier .panel-t { margin-bottom: 8px; }
+.tier-price { display: block; margin-top: 20px; font-size: clamp(28px, 2.8vw, 40px); font-weight: 500; line-height: 1.05; letter-spacing: -.035em; overflow-wrap: anywhere; }
+.tier-per { display: block; margin-top: 6px; font-size: 13.5px; font-weight: 500; color: var(--mute); }
+.tier .rules { flex: 1; margin: 22px 0 26px; }
+.tier .rules.is-list > * { font-size: 15.5px; }
+.tier.panel-navy .tier-per { color: rgba(255, 255, 255, .8); }
+.tier.panel-navy .rules > * { border-top-color: rgba(255, 255, 255, .22); }
+.tier.panel-navy .rules-n { color: var(--sun); }
+.tier.panel-navy .tag { background: var(--sun); color: var(--ink); }
+.tier .tag { padding: 4px 10px; white-space: nowrap; }
+
+/* project model columns */
+.pt .note { flex: 1; margin-top: 16px; font-size: 15px; color: var(--ink); }
+.pt .fine { margin-top: 16px; }
+.pt .btn { align-self: flex-start; margin-top: 18px; }
+
+/* four-column comparison */
+.cmp.cmp-flush { margin-top: 0; }
+@media (min-width: 721px) {
+  .cmp-4 .cmp-row { grid-template-columns: minmax(0, 1.1fr) repeat(3, minmax(0, 1fr)); }
+  .cmp-4 .cmp-row > div { padding-right: 22px; }
+}
+
+/* form beside copy on the closing band */
+.cta-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 3.4vw, 56px); align-items: start; }
+.cta-duo .h2 { margin-top: 18px; }
+.cta-duo .fine { margin-top: 24px; line-height: 1.7; }
+.cta-duo .fine a { color: var(--sun); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ── contact: desk links, map, people ──────────────────────────────────── */
+.sub-h.is-first { margin-top: 0; }
+.desk-v { margin-top: 8px; font-size: 17px; font-weight: 600; letter-spacing: -.01em; line-height: 1.3; overflow-wrap: anywhere; }
+a.pt:hover .desk-v { color: var(--blue); }
+.cv-map { display: block; width: 100%; height: 100%; min-height: 320px; border: 1px solid var(--line); border-radius: 22px; }
+.leads { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 clamp(16px, 2vw, 28px); border-top: 1px solid var(--ink); }
+.lead { display: flex; align-items: center; gap: 12px; min-height: 76px; padding: 14px 0; border-bottom: 1px solid var(--line); transition: color .2s; }
+.lead:hover { color: var(--blue); }
+.lead img { flex: none; width: 48px; height: 48px; border-radius: 12px; object-fit: cover; background: var(--line); }
+.lead-n { font-size: 15.5px; font-weight: 600; line-height: 1.25; letter-spacing: -.01em; }
+.lead-r { margin-top: 2px; font-size: 13.5px; color: var(--mute); }
+
+/* ── careers: role rows ────────────────────────────────────────────────── */
+.roles { border-top: 1px solid var(--ink); }
+.role { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr) minmax(0, 2.4fr) auto; align-items: center; gap: 12px clamp(18px, 2.4vw, 36px); padding: 22px 0; border-bottom: 1px solid var(--line); }
+.role .pt-t { margin-top: 6px; font-size: clamp(19px, 1.6vw, 23px); }
+.role p { font-size: 16px; line-height: 1.55; color: var(--mute); }
+
+@media (max-width: 1080px) {
+  .tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cta-duo { grid-template-columns: minmax(0, 1fr); }
+  .leads { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .role { grid-template-columns: minmax(0, 1fr) auto; }
+  .role p, .role .pills { grid-column: 1 / -1; }
+  .role .btn { grid-column: 2; grid-row: 1; }
+}
+@media (max-width: 720px) {
+  .tiers, .fgrid, .leads { grid-template-columns: minmax(0, 1fr); }
+  .seg { grid-template-columns: minmax(0, 1fr); }
+  .cv-pair { grid-template-columns: minmax(0, 1fr); }
+  .role { grid-template-columns: minmax(0, 1fr); }
+  .role .btn { grid-column: auto; grid-row: auto; width: 100%; }
+  .pt .btn { align-self: stretch; }
+}

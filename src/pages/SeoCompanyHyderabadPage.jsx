@@ -2,7 +2,9 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { localAgencySchema, faqSchema } from '../config/schema';
-import { Reveal, SecNum, WA_INDIA, CALENDLY_URL, waLink, mono } from '../components/ui/primitives';
+import { WA_INDIA, CALENDLY_URL, waLink } from '../components/ui/primitives';
+import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
+import '../styles/pages/hubs.css';
 import QuickAuditBox from '../components/ui/QuickAuditBox';
 import HyderabadHqBand from '../components/hyderabad/HyderabadHqBand';
 import { FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
@@ -124,143 +126,124 @@ const SeoCompanyHyderabadPage = () => {
 
   return (
     <div>
-      {/* ── HERO — indigo ─────────────────────────────────────────── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal immediate>
-            <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '8px 16px', marginBottom: 30 })}>
-              <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />
-              Kondapur HQ · Technical &amp; Local SEO · Telangana
-            </div>
-          </Reveal>
-          <Reveal immediate>
-            <h1 className="cx-display cx-h1" style={{ marginBottom: 28, maxWidth: 1020 }}>
+      {/* ── HERO ─────────────────────────────────────────────────── */}
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <p className="eyebrow">Kondapur HQ · Technical &amp; Local SEO · Telangana</p>
+            <h1 className="h1">
               SEO company<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>in Hyderabad.</span>
+              <em>in Hyderabad<Dot /></em>
             </h1>
-          </Reveal>
-          <Reveal immediate>
-            <p className="cx-lead cx-lead-light" style={{ maxWidth: 680, marginBottom: 38 }}>
-              Backed by global engineering standards, our Kondapur SEO team fixes mobile Core Web Vitals, reclaims lost search equity, optimizes Google Maps visibility across Hyderabad, and builds compounding non-branded organic pipeline — without fake #1 guarantees.
+            <p className="lede">
+              Backed by global engineering standards, our Kondapur SEO team fixes mobile Core Web Vitals, reclaims lost search equity, optimizes Google Maps visibility across Hyderabad, and builds compounding non-branded organic pipeline, without fake #1 guarantees.
             </p>
-          </Reveal>
-          <Reveal immediate>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 18, flexWrap: 'wrap' }}>
+            <div className="phero-cta">
               <a
+                className="btn btn-ink"
                 href={waLink('Hi Creativals! I want a technical & local SEO audit for our Hyderabad business.')}
                 target="_blank"
                 rel="noreferrer"
                 data-track-location="seo_hyderabad_hero"
-                className="cx-btn cx-btn-lg cx-btn-yellow"
               >
-                Request Hyderabad SEO Audit →
+                Request Hyderabad SEO Audit <Arr />
               </a>
-              <Link to="/services/search-engine-optimization" className="cx-btn cx-btn-lg cx-btn-outline-cream">
-                Global SEO Capabilities →
+              <Link className="btn btn-line" to="/services/search-engine-optimization">
+                Global SEO Capabilities <Arr />
               </Link>
             </div>
-          </Reveal>
+          </div>
         </div>
       </section>
 
-      {/* ── 01 · SIX-LAYER SEO ARCHITECTURE — cream ───────────────── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="SEO Methodology" /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 20, maxWidth: 920 }}>
+      {/* ── 01 · SIX-LAYER SEO ARCHITECTURE ──────────────────────── */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="01">SEO Methodology</SecLabel>
+            <h2 className="h2">
               Search architecture built for<br />
-              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Google &amp; AI answers.</span>
+              <span className="dim">Google &amp; AI answers<Dot /></span>
             </h2>
-          </Reveal>
-          <Reveal delay={100}>
-            <p className="cx-lead" style={{ maxWidth: 700, marginBottom: 46 }}>
-              High-competition Hyderabad sectors reward websites that load in under 1.5 seconds, eliminate duplicate URL cannibalization, align local NAP citations, and answer real buyer intent cleanly.
-            </p>
-          </Reveal>
+            <div className="sec-side">
+              <p className="lede">
+                High-competition Hyderabad sectors reward websites that load in under 1.5 seconds, eliminate duplicate URL cannibalization, align local NAP citations, and answer real buyer intent cleanly.
+              </p>
+            </div>
+          </Rv>
 
-          <div className="cx-grid3" style={{ gap: 22 }}>
-            {SEO_PILLARS.map((item, idx) => (
-              <Reveal key={item.tag} delay={(idx % 3) * 60}>
-                <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
-                  <div className="cx-badge" style={{ marginBottom: 18, alignSelf: 'flex-start' }}>{item.tag}</div>
-                  <h3 style={{ fontSize: 20, fontWeight: 800, margin: '0 0 12px', letterSpacing: '-0.01em' }}>{item.title}</h3>
-                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.65, color: 'rgba(23,21,26,.76)' }}>{item.body}</p>
-                </div>
-              </Reveal>
+          <div className="pts">
+            {SEO_PILLARS.map((item) => (
+              <Rv className="pt" key={item.tag}>
+                <div className="pt-k">{item.tag}</div>
+                <h3 className="pt-t">{item.title}</h3>
+                <p>{item.body}</p>
+              </Rv>
             ))}
           </div>
 
-          <Reveal>
-            <div style={{ marginTop: 42, display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-              <Link to="/blog/ranking-local-commercial-keywords-hyderabad" className="cx-btn cx-btn-outline-ink">
-                How We Rank Commercial Local Keywords →
-              </Link>
-              <Link to="/services/local-maps-gbp" className="cx-btn cx-btn-outline-ink">
-                Local Maps &amp; GBP Service →
-              </Link>
-              <Link to="/industries/schools-colleges" className="cx-btn cx-btn-outline-ink">
-                Schools &amp; Admission SEO →
-              </Link>
-              <Link to="/pricing" className="cx-btn cx-btn-outline-ink">
-                SEO Retainer Pricing →
-              </Link>
-            </div>
-          </Reveal>
+          <Rv className="more">
+            <Link to="/blog/ranking-local-commercial-keywords-hyderabad">
+              How We Rank Commercial Local Keywords <Arr />
+            </Link>
+            <Link to="/services/local-maps-gbp">
+              Local Maps &amp; GBP Service <Arr />
+            </Link>
+            <Link to="/industries/schools-colleges">
+              Schools &amp; Admission SEO <Arr />
+            </Link>
+            <Link to="/pricing">
+              SEO Retainer Pricing <Arr />
+            </Link>
+          </Rv>
         </div>
       </section>
 
-      {/* ── 02 · CORRIDOR TARGETING & 6-MONTH HORIZON — ink ──────── */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="Telangana Coverage & Cadence" dark /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 44, maxWidth: 920 }}>
+      {/* ── 02 · CORRIDOR TARGETING & 6-MONTH HORIZON ────────────── */}
+      <section className="sec nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="02">Telangana Coverage &amp; Cadence</SecLabel>
+            <h2 className="h2">
               Realistic timeline.<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>Hyper-local precision.</span>
+              <span className="dim">Hyper-local precision<Dot /></span>
             </h2>
-          </Reveal>
+          </Rv>
 
-          <div className="cx-grid3" style={{ gap: 20, marginBottom: 48 }}>
-            {TIMELINE.map((t, i) => (
-              <Reveal key={t.phase} delay={i * 70}>
-                <div style={{ border: '1px solid rgba(255,216,77,.35)', borderRadius: 16, padding: '28px 26px', background: 'rgba(255,255,255,.03)', height: '100%', boxSizing: 'border-box' }}>
-                  <div style={mono({ fontSize: 11.5, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 10 })}>{t.phase}</div>
-                  <h3 style={{ fontSize: 20, fontWeight: 800, margin: '0 0 12px', color: '#F4F2EC' }}>{t.title}</h3>
-                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.65, color: 'rgba(244,242,236,.75)' }}>{t.desc}</p>
-                </div>
-              </Reveal>
+          <div className="pts">
+            {TIMELINE.map((t) => (
+              <Rv className="pt" key={t.phase}>
+                <div className="pt-k">{t.phase}</div>
+                <h3 className="pt-t">{t.title}</h3>
+                <p>{t.desc}</p>
+              </Rv>
             ))}
           </div>
 
-          <div className="cx-grid2" style={{ gap: 20 }}>
-            {HYD_CORRIDORS.map((c, idx) => (
-              <Reveal key={c.area} delay={(idx % 2) * 60}>
-                <div style={{ border: '1px solid rgba(244,242,236,.18)', borderRadius: 16, padding: '22px 24px', background: 'rgba(255,255,255,.02)' }}>
-                  <div style={{ fontWeight: 800, fontSize: 17, color: '#FFD84D', marginBottom: 8 }}>{c.area}</div>
-                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(244,242,236,.78)' }}>{c.focus}</p>
-                </div>
-              </Reveal>
+          <div className="pts pts-2 gap-top">
+            {HYD_CORRIDORS.map((c) => (
+              <Rv className="pt" key={c.area}>
+                <div className="pt-t" style={{ marginTop: 0 }}>{c.area}</div>
+                <p>{c.focus}</p>
+              </Rv>
             ))}
           </div>
 
-          <div style={{ marginTop: 42 }}>
-            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: '#FFD84D', textTransform: 'uppercase', marginBottom: 16 })}>
+          <div>
+            <div className="sub-h">
               VERIFIED HYDERABAD WEBSITES BACKED BY CLEAN SEO ARCHITECTURE
             </div>
-            <FeaturedProjectGrid items={SEO_HYD_CASES} dark columns={3} />
+            <FeaturedProjectGrid items={SEO_HYD_CASES} columns={3} />
           </div>
 
-          <Reveal>
-            <div style={{ marginTop: 40, display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-              <Link to="/digital-marketing-agency-hyderabad" className="cx-btn cx-btn-yellow">
-                Hyderabad Full-Funnel Marketing Hub →
-              </Link>
-              <Link to="/website-development-company-hyderabad" className="cx-btn cx-btn-outline-cream">
-                Hyderabad Website Engineering →
-              </Link>
-            </div>
-          </Reveal>
+          <Rv className="more">
+            <Link className="is-all" to="/digital-marketing-agency-hyderabad">
+              Hyderabad Full-Funnel Marketing Hub <Arr />
+            </Link>
+            <Link to="/website-development-company-hyderabad">
+              Hyderabad Website Engineering <Arr />
+            </Link>
+          </Rv>
         </div>
       </section>
 
@@ -270,79 +253,64 @@ const SeoCompanyHyderabadPage = () => {
         contextNote="Review your current Search Console data, technical crawl audit, and local Map Pack opportunities directly with our Hyderabad SEO specialists."
       />
 
-      {/* ── 04 · SEO HYDERABAD FAQ — white ──────────────────────── */}
-      <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '1px solid rgba(23,21,26,.12)' }}>
-        <div className="cx-wrap cx-section">
-          <div className="cx-grid-faq">
-            <div>
-              <Reveal><SecNum n="04" label="Clear Answers" /></Reveal>
-              <Reveal delay={60}>
-                <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
-                  Hyderabad SEO<br />
-                  <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>questions answered.</span>
-                </h2>
-              </Reveal>
-              <Reveal delay={120}>
-                <p className="cx-lead" style={{ marginBottom: 28 }}>
-                  Straight engineering answers on Core Web Vitals, timelines, toxic link recovery, and transparent monthly pricing.
-                </p>
-              </Reveal>
-              <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-                <a href={WA_INDIA} target="_blank" rel="noreferrer" data-track-location="seo_hyderabad_faq" className="cx-btn cx-btn-ink">
-                  Discuss SEO on WhatsApp →
-                </a>
-                <Link to="/blog/digital-marketing-pricing-hyderabad-2026" className="cx-btn cx-btn-outline-ink">
-                  View 2026 Cost Guide →
-                </Link>
-              </div>
+      {/* ── 04 · SEO HYDERABAD FAQ ───────────────────────────────── */}
+      <section className="sec nx">
+        <div className="wrap faq">
+          <Rv className="faq-side">
+            <SecLabel n="04">Clear Answers</SecLabel>
+            <h2 className="h2">
+              Hyderabad SEO<br />
+              <span className="dim">questions answered<Dot /></span>
+            </h2>
+            <p className="lede">
+              Straight engineering answers on Core Web Vitals, timelines, toxic link recovery, and transparent monthly pricing.
+            </p>
+            <div className="btn-row">
+              <a className="btn btn-ink" href={WA_INDIA} target="_blank" rel="noreferrer" data-track-location="seo_hyderabad_faq">
+                Discuss SEO on WhatsApp <Arr />
+              </a>
+              <Link className="btn btn-line" to="/blog/digital-marketing-pricing-hyderabad-2026">
+                View 2026 Cost Guide <Arr />
+              </Link>
             </div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-              {SEO_HYD_FAQS.map((f, i) => (
-                <Reveal key={f.q} delay={i * 50}>
-                  <details className="cx-faq" open={i === 0}>
-                    <summary>
-                      <h3>{f.q}</h3>
-                      <span className="plus">+</span>
-                    </summary>
-                    <p>{f.a}</p>
-                  </details>
-                </Reveal>
-              ))}
-            </div>
+          </Rv>
+          <div className="faq-list">
+            {SEO_HYD_FAQS.map((f, i) => (
+              <details key={f.q} className="qa" open={i === 0}>
+                <summary><h3>{noDash(f.q)}</h3><span className="qa-i">+</span></summary>
+                <p>{noDash(f.a)}</p>
+              </details>
+            ))}
           </div>
         </div>
       </section>
-      {/* ── 05 · TECHNICAL & LOCAL SEO AUDIT — indigo ──────────── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="05" label="Technical SEO Audit" dark /></Reveal>
-          <div className="cx-grid2" style={{ gap: 40, alignItems: 'start' }}>
-            <div>
-              <Reveal delay={60}>
-                <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-                  Get a real SEO<br />
-                  <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>crawl &amp; ranking plan.</span>
-                </h2>
-              </Reveal>
-              <Reveal delay={140}>
-                <p className="cx-lead cx-lead-light" style={{ maxWidth: 520, marginBottom: 28 }}>
-                  Send your domain for a free Core Web Vitals, redirect equity, Map Pack, and commercial keyword breakdown — or schedule a 30-min call directly.
-                </p>
-              </Reveal>
-              <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-                <Link to="/pricing" className="cx-btn cx-btn-yellow">Compare SEO Plans →</Link>
-                <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="seo_hyd_bottom_calendly" className="cx-btn cx-btn-outline-cream">Book 30-Min Call →</a>
+
+      {/* ── 05 · TECHNICAL & LOCAL SEO AUDIT: closing band ───────── */}
+      <section className="cta nx">
+        <div className="wrap">
+          <div className="hb-split">
+            <Rv>
+              <SecLabel n="05">Technical SEO Audit</SecLabel>
+              <h2 className="h2">
+                Get a real SEO<br />
+                <span className="dim">crawl &amp; ranking plan<Dot /></span>
+              </h2>
+              <p className="lede">
+                Send your domain for a free Core Web Vitals, redirect equity, Map Pack, and commercial keyword breakdown, or schedule a 30-min call directly.
+              </p>
+              <div className="cta-row">
+                <Link className="btn btn-paper" to="/pricing">Compare SEO Plans <Arr /></Link>
+                <a className="btn btn-ghost" href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="seo_hyd_bottom_calendly">Book 30-Min Call <Arr /></a>
               </div>
-            </div>
-            <Reveal delay={100}>
-              <QuickAuditBox
-                source="seo_hyderabad_inline_audit"
-                defaultGoal="Technical & Local SEO Audit"
-                heading="Request a Free Hyderabad SEO Audit"
-              />
-            </Reveal>
+            </Rv>
+            <QuickAuditBox
+              source="seo_hyderabad_inline_audit"
+              defaultGoal="Technical & Local SEO Audit"
+              heading="Request a Free Hyderabad SEO Audit"
+            />
           </div>
         </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </div>
   );

@@ -1,7 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { WA_INDIA, mono } from '../components/ui/primitives';
+import { WA_INDIA } from '../components/ui/primitives';
+import { Arr, Dot } from '../components/ui/ds';
+import '../styles/pages/tools.css';
 
 const NotFoundPage = () => {
   useSEO({
@@ -12,23 +14,23 @@ const NotFoundPage = () => {
   });
 
   return (
-    <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC', minHeight: 'calc(100vh - 72px)', display: 'flex', alignItems: 'center' }}>
-      <div className="cx-wrap cx-section" style={{ width: '100%' }}>
-        <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-          Error 404 · Page not found
-        </div>
-        <h1 className="cx-display cx-h1" style={{ marginBottom: 30 }}>
-          This page<br />
-          <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>ghosted you.</span>
-        </h1>
-        <p style={{ margin: '0 0 38px', maxWidth: 480, fontSize: 18, lineHeight: 1.55, color: 'rgba(244,242,236,.85)' }}>
-          Unlike your leads, we can fix this in one click. The page you're looking for moved, was renamed, or never
-          existed.
-        </p>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
-          <Link to="/" className="cx-btn cx-btn-lg cx-btn-ink">Back to home →</Link>
-          <Link to="/services" className="cx-btn cx-btn-lg cx-btn-outline-cream">Browse services</Link>
-          <a href={WA_INDIA} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">Get Free Audit</a>
+    <section className="phero nf nx">
+      <div className="wrap phero-in is-solo">
+        <div>
+          <p className="eyebrow">Error 404 · Page not found</p>
+          <h1 className="h1">
+            This page<br />
+            <em>ghosted you<Dot /></em>
+          </h1>
+          <p className="lede">
+            Unlike your leads, we can fix this in one click. The page you're looking for moved, was renamed, or never
+            existed.
+          </p>
+          <div className="phero-cta">
+            <Link to="/" className="btn btn-ink">Back to home <Arr /></Link>
+            <Link to="/services" className="btn btn-line">Browse services</Link>
+            <a href={WA_INDIA} target="_blank" rel="noreferrer" className="btn btn-line">Get Free Audit</a>
+          </div>
         </div>
       </div>
     </section>

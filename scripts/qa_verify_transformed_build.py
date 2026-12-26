@@ -321,7 +321,7 @@ def inspect_route_metrics(page):
             h1: document.querySelector('h1')?.innerText.replace(/\\s+/g, ' ').trim() || '',
             canonical: document.querySelector('link[rel="canonical"]')?.getAttribute('href') || '',
             hreflangs: [...document.querySelectorAll('link[rel="alternate"][hreflang]')].map(l => l.hreflang),
-            faqCountDom: document.querySelectorAll('details.cx-faq').length,
+            faqCountDom: document.querySelectorAll('details.cx-faq, details.qa').length,
             faqSchemaQuestions,
             schemaTypes,
             schemaErrors,

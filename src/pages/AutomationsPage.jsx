@@ -1,7 +1,8 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink , mono } from '../components/ui/primitives';
-
+import { waLink } from '../components/ui/primitives';
+import { Arr, Dot, Rv, SecLabel } from '../components/ui/ds';
+import '../styles/pages/tools.css';
 
 const WA_MSG = 'Hi! I want to automate my sales backend and lead routing.';
 
@@ -19,114 +20,93 @@ const AutomationsPage = () => {
 
   return (
     <>
-      {/* 1. HERO — indigo */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              Backend Architecture
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h1 className="cx-display cx-h1" style={{ marginBottom: 30 }}>
+      {/* 1. HERO */}
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <p className="eyebrow">Backend Architecture</p>
+            <h1 className="h1">
               Stop relying on humans<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>for robotic tasks.</span>
+              <em>for robotic tasks<Dot /></em>
             </h1>
-          </Reveal>
-          <Reveal delay={140}>
-            <p style={{ margin: '0 0 38px', maxWidth: 560, fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.85)' }}>
+            <p className="lede">
               If your sales team is manually entering leads into a spreadsheet, you are losing money. We build
               aggressive n8n and Zapier automations to eliminate friction.
             </p>
-          </Reveal>
-          <Reveal delay={200}>
-            <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
-              Audit My Workflows →
-            </a>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* 2. FLOW TYPE 01 — cream */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="Flow Type 01" /></Reveal>
-          <div className="cx-grid2" style={{ alignItems: 'start' }}>
-            <div>
-              <Reveal delay={60}>
-                <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-                  Zero-delay<br />
-                  <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>lead routing.</span>
-                </h2>
-              </Reveal>
-              <Reveal delay={140}>
-                <p className="cx-lead" style={{ maxWidth: 520 }}>
-                  A lead submits a Facebook Lead Form. Within 3 seconds:
-                </p>
-              </Reveal>
-            </div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
-              {ROUTING_STEPS.map((step, i) => (
-                <Reveal key={step} delay={i * 120}>
-                  <div className="cx-card" style={{ padding: '24px 28px', display: 'flex', alignItems: 'center', gap: 22 }}>
-                    <span style={mono({ fontSize: 13, fontWeight: 600, background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '7px 12px', flex: 'none' })}>
-                      {`0${i + 1}`}
-                    </span>
-                    <span style={{ fontWeight: 700, fontSize: 16.5, letterSpacing: '-0.01em' }}>{step}</span>
-                  </div>
-                </Reveal>
-              ))}
+            <div className="phero-cta">
+              <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="btn btn-ink">
+                Audit My Workflows <Arr />
+              </a>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 3. FLOW TYPE 02 — ink */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="Flow Type 02" dark /></Reveal>
-          <div className="cx-grid2" style={{ alignItems: 'end' }}>
-            <Reveal delay={60}>
-              <h2 className="cx-display cx-h2" style={{ marginBottom: 0 }}>
-                WhatsApp API<br />
-                <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>nurturing.</span>
+      {/* 2. FLOW TYPE 01 */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <SecLabel n="01">Flow Type 01</SecLabel>
+          <div className="split is-top" style={{ marginTop: 18 }}>
+            <Rv>
+              <h2 className="h2">
+                Zero-delay<br />
+                <span className="dim">lead routing<Dot /></span>
               </h2>
-            </Reveal>
-            <div>
-              <Reveal delay={100}>
-                <div style={{ fontWeight: 900, fontSize: 76, fontStretch: '120%', lineHeight: 1, color: '#FFD84D', marginBottom: 18 }}>90%+</div>
-              </Reveal>
-              <Reveal delay={160}>
-                <p className="cx-lead cx-lead-light" style={{ maxWidth: 520, color: 'rgba(244,242,236,.75)' }}>
-                  Email open rates are dying. We integrate official WhatsApp Cloud APIs to send automated 5-day
-                  educational nurture sequences directly into your lead's inbox, enjoying 90%+ open rates.
-                </p>
-              </Reveal>
-            </div>
+              <p className="lede" style={{ marginTop: 22 }}>
+                A lead submits a Facebook Lead Form. Within 3 seconds:
+              </p>
+            </Rv>
+            <Rv className="rules">
+              {ROUTING_STEPS.map((step, i) => (
+                <div key={step} style={{ justifyContent: 'flex-start' }}>
+                  <span className="rules-n">
+                    {`0${i + 1}`}
+                  </span>
+                  <span className="rules-a">{step}</span>
+                </div>
+              ))}
+            </Rv>
           </div>
         </div>
       </section>
 
-      {/* 4. FINAL CTA — indigo */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, marginBottom: 26 })}>
-              Free workflow audit
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 36 }}>
-              Stop leaking<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>leads.</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={140}>
-            <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
-              Audit My Workflows →
-            </a>
-          </Reveal>
+      {/* 3. FLOW TYPE 02 */}
+      <section className="sec sec-lav nx">
+        <div className="wrap">
+          <SecLabel n="02">Flow Type 02</SecLabel>
+          <div className="split" style={{ marginTop: 18 }}>
+            <Rv>
+              <h2 className="h2">
+                WhatsApp API<br />
+                <span className="dim">nurturing<Dot /></span>
+              </h2>
+            </Rv>
+            <Rv>
+              <div className="stat-v">90%+</div>
+              <p className="lede">
+                Email open rates are dying. We integrate official WhatsApp Cloud APIs to send automated 5-day
+                educational nurture sequences directly into your lead's inbox, enjoying 90%+ open rates.
+              </p>
+            </Rv>
+          </div>
         </div>
+      </section>
+
+      {/* 4. CLOSING BAND */}
+      <section className="cta nx">
+        <div className="wrap">
+          <SecLabel>Free workflow audit</SecLabel>
+          <h2 className="h2 h2-xl">
+            Stop leaking<br />
+            <span className="dim">leads.</span>
+          </h2>
+          <div className="cta-row">
+            <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="btn btn-paper">
+              Audit My Workflows <Arr />
+            </a>
+          </div>
+        </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </>
   );

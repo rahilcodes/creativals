@@ -13,7 +13,8 @@ import {
   ProgrammaticHero,
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
-import { mono } from '../components/ui/primitives';
+import { Arr, noDash } from '../components/ui/ds';
+import '../styles/pages/hubs.css';
 
 const LocationDetailPage = ({ collection: propCollection, slugOverride }) => {
   const params = useParams();
@@ -47,13 +48,17 @@ const LocationDetailPage = ({ collection: propCollection, slugOverride }) => {
 
   if (!item) {
     return (
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <h1 className="cx-display cx-h1">Location Hub Not Found</h1>
-          <p className="cx-lead" style={{ marginBottom: 24 }}>
-            Explore our active regional delivery hubs and global market pages.
-          </p>
-          <Link to="/locations" className="cx-btn cx-btn-ink">Browse Locations →</Link>
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <h1 className="h1">Location Hub Not Found</h1>
+            <p className="lede">
+              Explore our active regional delivery hubs and global market pages.
+            </p>
+            <div className="phero-cta">
+              <Link className="btn btn-ink" to="/locations">Browse Locations <Arr /></Link>
+            </div>
+          </div>
         </div>
       </section>
     );
@@ -85,28 +90,26 @@ const LocationDetailPage = ({ collection: propCollection, slugOverride }) => {
         />
       )}
       <ChecklistCardsSection title={item.checklistTitle || 'Delivery & Collaboration Cadence'} items={item.steps || item.checklist} secNum="04" />
-      <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '2px solid #17151A' }}>
-        <div className="cx-wrap" style={{ paddingTop: 36, paddingBottom: 36 }}>
-          <div className="cx-card" style={{ background: '#F4F2EC', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 20 }}>
-            <div style={{ maxWidth: 760 }}>
-              <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.12em', color: 'var(--indigo)', marginBottom: 8 })}>
-                HONEST HEADQUARTERS DISCLOSURE · ZERO VIRTUAL BRANCHES
-              </div>
-              <h2 style={{ margin: '0 0 8px', fontSize: 22, fontWeight: 900 }}>
-                {`How ${ORG.name} delivers for ${marketLabel}`}
-              </h2>
-              <p style={{ margin: '0 0 10px', fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.82)' }}>
-                {`${ORG.name} serves ${marketLabel} directly from our sole physical headquarters in Kondapur, Hyderabad — with zero rented coworking pins or synthetic local storefronts.`}
-              </p>
-              <address style={{ fontStyle: 'normal', fontSize: 14, lineHeight: 1.55, color: '#17151A', fontWeight: 600 }}>
-                {FULL_ADDRESS}
-              </address>
+      <section className="sec nx">
+        <div className="wrap">
+          <div className="panel">
+            <div className="panel-k">
+              HONEST HEADQUARTERS DISCLOSURE · ZERO VIRTUAL BRANCHES
             </div>
-            <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-              <a href={MAPS_DIRECTIONS_URL} target="_blank" rel="noreferrer" className="cx-btn cx-btn-ink cx-btn-sm">
-                Verify Kondapur HQ →
+            <h2 className="panel-t">
+              {noDash(`How ${ORG.name} delivers for ${marketLabel}`)}
+            </h2>
+            <p style={{ maxWidth: '52em' }}>
+              {noDash(`${ORG.name} serves ${marketLabel} directly from our sole physical headquarters in Kondapur, Hyderabad — with zero rented coworking pins or synthetic local storefronts.`)}
+            </p>
+            <address className="hb-addr" style={{ fontWeight: 600 }}>
+              {FULL_ADDRESS}
+            </address>
+            <div className="hb-acts">
+              <a className="btn btn-ink" href={MAPS_DIRECTIONS_URL} target="_blank" rel="noreferrer">
+                Verify Kondapur HQ <Arr />
               </a>
-              <Link to="/locations" className="cx-btn cx-btn-outline-ink cx-btn-sm">
+              <Link className="btn btn-line" to="/locations">
                 All Markets
               </Link>
             </div>

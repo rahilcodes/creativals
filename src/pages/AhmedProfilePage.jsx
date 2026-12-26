@@ -1,9 +1,10 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { faqSchema } from '../config/schema';
-import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import { waLink } from '../components/ui/primitives';
+import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
+import '../styles/pages/about.css';
 
 const AHMED_GUIDES = [
   {
@@ -122,222 +123,143 @@ const AhmedProfilePage = () => {
 
   return (
     <div>
-      {/* ── HERO SECTION ── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
-          <Reveal immediate>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              Inside Creativals · Executive Profile · @ahmed
+      {/* ── HERO ── */}
+      <section className="phero nx">
+        <div className="wrap phero-in">
+          <div>
+            <p className="eyebrow">Inside Creativals · Executive Profile · @ahmed</p>
+            <h1 className="h1">Syed Ahmed</h1>
+            <div className="h1-sub">Head of Marketing & Growth · Media Strategist</div>
+            <p className="lede">
+              Spearheading growth strategy, paid acquisition, and SEO at Creativals. Ahmed transforms ad budgets into high-yield, predictable customer acquisition engines.
+            </p>
+            <div className="phero-cta">
+              <a className="btn btn-ink" href="https://in.linkedin.com/in/syed-ahmed-creativals" target="_blank" rel="noreferrer">
+                LinkedIn Profile <Arr />
+              </a>
+              <a className="btn btn-line" href={waLink('Hi Ahmed! I read your profile on Creativals and want to consult on marketing and paid ads.')} target="_blank" rel="noreferrer">
+                Growth Audit with Ahmed <Arr />
+              </a>
             </div>
-          </Reveal>
+          </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 48, alignItems: 'center' }}>
-            <div>
-              <Reveal immediate>
-                <h1 className="cx-display cx-h1" style={{ marginBottom: 16 }}>
-                  Syed Ahmed
-                </h1>
-              </Reveal>
-              <Reveal immediate>
-                <div style={{ fontSize: 'clamp(18px, 2.2vw, 24px)', fontWeight: 700, color: '#FFD84D', marginBottom: 24, fontStyle: 'italic' }}>
-                  Head of Marketing & Growth · Media Strategist
-                </div>
-              </Reveal>
-              <Reveal immediate>
-                <p style={{ margin: '0 0 32px', fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.92)', maxWidth: 540 }}>
-                  Spearheading growth strategy, paid acquisition, and SEO at Creativals. Ahmed transforms ad budgets into high-yield, predictable customer acquisition engines.
-                </p>
-              </Reveal>
-              <Reveal immediate>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
-                  <a
-                    href="https://in.linkedin.com/in/syed-ahmed-creativals"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="cx-btn cx-btn-lg cx-btn-yellow"
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}
-                  >
-                    LinkedIn Profile ↗
-                  </a>
-                  <a
-                    href={waLink('Hi Ahmed! I read your profile on Creativals and want to consult on marketing and paid ads.')}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="cx-btn cx-btn-lg"
-                    style={{ background: 'rgba(244,242,236,.12)', color: '#F4F2EC', border: '1px solid rgba(244,242,236,.25)' }}
-                  >
-                    Growth Audit with Ahmed →
-                  </a>
-                </div>
-              </Reveal>
+          {/* Portrait panel */}
+          <div className="panel portrait">
+            <div className="portrait-img">
+              <img src="/ahmed.webp" alt="Syed Ahmed" width="380" height="380" />
             </div>
-
-            {/* Profile Avatar Card */}
-            <Reveal delay={120}>
-              <div
-                className="cx-card"
-                style={{
-                  padding: 24,
-                  background: '#17151A',
-                  color: '#F4F2EC',
-                  border: '3px solid #17151A',
-                  borderRadius: 24,
-                  boxShadow: '8px 8px 0px rgba(255,216,77,.85)',
-                  maxWidth: 380,
-                  margin: '0 auto',
-                }}
-              >
-                <div style={{ width: '100%', aspectRatio: '1/1', borderRadius: 16, overflow: 'hidden', border: '2px solid rgba(244,242,236,.2)', marginBottom: 20 }}>
-                  <img
-                    src="/ahmed.webp"
-                    alt="Syed Ahmed"
-                    width="380"
-                    height="380"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-                  />
-                </div>
-                <div style={mono({ fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 8 })}>
-                  MARKETING MANTRA
-                </div>
-                <p style={{ margin: 0, fontSize: 17, fontWeight: 700, lineHeight: 1.4, fontStyle: 'italic' }}>
-                  "Every rupee of ad spend is a question. We find the answer."
-                </p>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 18 }}>
-                  <span className="cx-tag cx-tag-indigo">SEO</span>
-                  <span className="cx-tag cx-tag-indigo">Paid Ads</span>
-                  <span className="cx-tag cx-tag-indigo">Analytics</span>
-                  <span className="cx-tag cx-tag-indigo">Growth Execution</span>
-                </div>
-              </div>
-            </Reveal>
+            <div className="panel-k">MARKETING MANTRA</div>
+            <p className="portrait-q">"Every rupee of ad spend is a question. We find the answer."</p>
+            <div className="pills">
+              <span>SEO</span>
+              <span>Paid Ads</span>
+              <span>Analytics</span>
+              <span>Growth Execution</span>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* ── SECTION 1 — MARKETING APPROACH ── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="The Growth Engine" /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 28 }}>
+      {/* ── 01 · STORY ── */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="01">The Growth Engine</SecLabel>
+            <h2 className="h2">
               Data-backed marketing.<br />
-              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>No vanity metrics.</span>
+              <span className="dim">No vanity metrics<Dot /></span>
             </h2>
-          </Reveal>
+          </Rv>
 
-          <div className="cx-grid2" style={{ alignItems: 'start', marginBottom: 56 }}>
-            <Reveal delay={120}>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-                <p className="cx-lead" style={{ fontSize: 19, fontWeight: 600, color: '#17151A' }}>
-                  Syed Ahmed oversees performance marketing campaigns and SEO operations across 192+ partner engagements in India, North America, the Middle East, and Asia-Pacific.
-                </p>
-                <p className="cx-lead">
-                  While most marketing heads report on clicks, likes, and impressions, Ahmed focuses on the metrics that pay your payroll: qualified leads, customer acquisition cost (CAC), return on ad spend (ROAS), and recurring revenue.
-                </p>
-                <p className="cx-lead">
-                  By pairing rigorous search keyword strategy with rapid creative iteration on Meta and Google Ads, Ahmed ensures campaigns scale profitably without diminishing returns.
-                </p>
-              </div>
-            </Reveal>
+          <div className="duo is-top">
+            <Rv className="about-copy">
+              <p>
+                Syed Ahmed oversees performance marketing campaigns and SEO operations across 192+ partner engagements in India, North America, the Middle East, and Asia-Pacific.
+              </p>
+              <p>
+                While most marketing heads report on clicks, likes, and impressions, Ahmed focuses on the metrics that pay your payroll: qualified leads, customer acquisition cost (CAC), return on ad spend (ROAS), and recurring revenue.
+              </p>
+              <p>
+                By pairing rigorous search keyword strategy with rapid creative iteration on Meta and Google Ads, Ahmed ensures campaigns scale profitably without diminishing returns.
+              </p>
+            </Rv>
 
-            <Reveal delay={180}>
-              <div className="cx-card" style={{ boxSizing: 'border-box', padding: 32 }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 18 })}>
-                  Growth Specialties
-                </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-                  <div style={{ display: 'flex', gap: 12, fontSize: 15, color: 'rgba(23,21,26,.8)' }}>
-                    <span style={{ color: '#3DDC84', fontWeight: 900 }}>✓</span>
-                    <span><strong>Meta & Google Paid Ads:</strong> Scaling daily ad spend profitably with intent audience targeting.</span>
-                  </div>
-                  <div style={{ display: 'flex', gap: 12, fontSize: 15, color: 'rgba(23,21,26,.8)' }}>
-                    <span style={{ color: '#3DDC84', fontWeight: 900 }}>✓</span>
-                    <span><strong>Commercial Keyword SEO:</strong> Dominating search results for high-value buying queries.</span>
-                  </div>
-                  <div style={{ display: 'flex', gap: 12, fontSize: 15, color: 'rgba(23,21,26,.8)' }}>
-                    <span style={{ color: '#3DDC84', fontWeight: 900 }}>✓</span>
-                    <span><strong>Conversion Rate Optimization:</strong> Testing landing page headlines, hooks, and CTAs for maximum conversion.</span>
-                  </div>
-                  <div style={{ display: 'flex', gap: 12, fontSize: 15, color: 'rgba(23,21,26,.8)' }}>
-                    <span style={{ color: '#3DDC84', fontWeight: 900 }}>✓</span>
-                    <span><strong>Attribution & Analytics:</strong> Tracking lead origin to closed deal in CRM for transparent reporting.</span>
-                  </div>
-                </div>
-              </div>
-            </Reveal>
-          </div>
-        </div>
-      </section>
-
-      {/* ── SECTION 2 — MARKETING PILLARS (YELLOW) ── */}
-      <section style={{ background: '#FFD84D', color: '#17151A', borderTop: '4px solid #17151A', borderBottom: '4px solid #17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="Growth Pillars" yellow /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 40 }}>
-              Methodologies Ahmed uses to<br />
-              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>scale brand revenue.</span>
-            </h2>
-          </Reveal>
-
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 24 }}>
-            {AHMED_PILLARS.map((p, idx) => (
-              <Reveal key={p.num} delay={idx * 80}>
-                <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box', padding: 28 }}>
-                  <div style={{ fontWeight: 900, fontSize: 32, color: 'var(--indigo)', marginBottom: 12 }}>{p.num}</div>
-                  <div style={{ fontWeight: 800, fontSize: 20, marginBottom: 10 }}>{p.title}</div>
-                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.75)' }}>{p.desc}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── SECTION 3 — METRICS & LAWS (DARK) ── */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="03" label="Growth Track Record" yellow /></Reveal>
-
-          {/* Metrics */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '36px 28px', margin: '40px 0 72px' }}>
-            {AHMED_METRICS.map((m, idx) => (
-              <Reveal key={m.label} delay={idx * 70}>
+            <Rv className="panel">
+              <div className="panel-k">Growth Specialties</div>
+              <div className="marks">
                 <div>
-                  <div style={{ fontWeight: 900, fontSize: 'clamp(40px, 4.5vw, 60px)', color: '#FFD84D', lineHeight: 1 }}>
-                    {m.value}
-                  </div>
-                  <div style={mono({ fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', marginTop: 10, color: 'rgba(244,242,236,.6)' })}>
-                    {m.label}
-                  </div>
+                  <span className="mark mark-ok">✓</span>
+                  <span><strong>Meta & Google Paid Ads:</strong> Scaling daily ad spend profitably with intent audience targeting.</span>
                 </div>
-              </Reveal>
-            ))}
+                <div>
+                  <span className="mark mark-ok">✓</span>
+                  <span><strong>Commercial Keyword SEO:</strong> Dominating search results for high-value buying queries.</span>
+                </div>
+                <div>
+                  <span className="mark mark-ok">✓</span>
+                  <span><strong>Conversion Rate Optimization:</strong> Testing landing page headlines, hooks, and CTAs for maximum conversion.</span>
+                </div>
+                <div>
+                  <span className="mark mark-ok">✓</span>
+                  <span><strong>Attribution & Analytics:</strong> Tracking lead origin to closed deal in CRM for transparent reporting.</span>
+                </div>
+              </div>
+            </Rv>
           </div>
+        </div>
+      </section>
 
-          <Reveal delay={60}>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', color: 'rgba(244,242,236,.55)', marginBottom: 20 })}>
-              Ahmed's Growth Principles
-            </div>
-          </Reveal>
+      {/* ── 02 · PILLARS ── */}
+      <section className="sec nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="02">Growth Pillars</SecLabel>
+            <h2 className="h2">
+              Methodologies Ahmed uses to<br />
+              <span className="dim">scale brand revenue<Dot /></span>
+            </h2>
+          </Rv>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-            {AHMED_LAWS.map((law, idx) => (
-              <Reveal key={law.title} delay={idx * 60}>
-                <div
-                  className="cx-sysrow"
-                  style={{ gridTemplateColumns: '220px 1fr', gap: 24, padding: '20px 24px', background: 'rgba(244,242,236,.04)', border: '1px solid rgba(244,242,236,.1)', borderRadius: 16 }}
-                >
-                  <div style={{ fontWeight: 800, fontSize: 18, color: '#FFD84D' }}>{law.title}</div>
-                  <div style={{ fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.75)' }}>{law.desc}</div>
-                </div>
-              </Reveal>
+          <div className="pts pts-2">
+            {AHMED_PILLARS.map((p) => (
+              <Rv className="pt" key={p.num}>
+                <div className="pt-k">{p.num}</div>
+                <div className="pt-t">{noDash(p.title)}</div>
+                <p>{noDash(p.desc)}</p>
+              </Rv>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ── SECTION 4 — PLAYBOOKS & EXECUTIVE Q&A ── */}
+      {/* ── 03 · METRICS & LAWS ── */}
+      <section className="sec sec-lav nx">
+        <div className="wrap">
+          <SecLabel n="03">Growth Track Record</SecLabel>
+
+          <div className="stats stats-4" style={{ marginTop: 28 }}>
+            {AHMED_METRICS.map((m) => (
+              <Rv className="stat" key={m.label}>
+                <div className="stat-v">{m.value}</div>
+                <div className="stat-l">{m.label}</div>
+              </Rv>
+            ))}
+          </div>
+
+          <div className="sub-h">Ahmed's Growth Principles</div>
+
+          <div className="laws">
+            {AHMED_LAWS.map((law) => (
+              <Rv className="law" key={law.title}>
+                <div className="law-t">{noDash(law.title)}</div>
+                <div className="law-d">{noDash(law.desc)}</div>
+              </Rv>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── 04 · PLAYBOOKS & EXECUTIVE Q&A ── */}
       <LeadershipPlaybooksSection
         name="Syed Ahmed"
         subtitle="by Ahmed’s growth team."
@@ -345,50 +267,31 @@ const AhmedProfilePage = () => {
         guides={AHMED_GUIDES}
         faqs={AHMED_FAQS}
         excludePath="/syed-ahmed"
-        mono={mono}
       />
 
-      {/* ── SECTION 5 — CONTACT / CTA ── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 24 })}>
-              Connect with Ahmed
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 28 }}>
+      {/* ── CLOSING BAND ── */}
+      <section className="cta nx">
+        <div className="wrap">
+          <Rv>
+            <SecLabel>Connect with Ahmed</SecLabel>
+            <h2 className="h2 h2-xl">
               Ready to scale your ad<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>ROAS and organic search?</span>
+              <span className="dim">ROAS and organic search?</span>
             </h2>
-          </Reveal>
-          <Reveal delay={120}>
-            <p style={{ margin: '0 0 36px', maxWidth: 500, fontSize: 18, lineHeight: 1.55, color: 'rgba(244,242,236,.88)' }}>
+            <p className="lede">
               Get in touch with Ahmed for a direct audit of your marketing campaigns and organic search strategy.
             </p>
-          </Reveal>
-          <Reveal delay={180}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
-              <a
-                href="https://in.linkedin.com/in/syed-ahmed-creativals"
-                target="_blank"
-                rel="noreferrer"
-                className="cx-btn cx-btn-lg cx-btn-yellow"
-              >
-                LinkedIn Profile ↗
+            <div className="cta-row">
+              <a className="btn btn-paper" href="https://in.linkedin.com/in/syed-ahmed-creativals" target="_blank" rel="noreferrer">
+                LinkedIn Profile <Arr />
               </a>
-              <a
-                href={waLink('Hi Ahmed! I read your profile on Creativals and want to audit our marketing ad spend.')}
-                target="_blank"
-                rel="noreferrer"
-                className="cx-btn cx-btn-lg"
-                style={{ background: 'rgba(244,242,236,.12)', color: '#F4F2EC', border: '1px solid rgba(244,242,236,.25)' }}
-              >
-                WhatsApp Marketing Audit →
+              <a className="btn btn-ghost" href={waLink('Hi Ahmed! I read your profile on Creativals and want to audit our marketing ad spend.')} target="_blank" rel="noreferrer">
+                WhatsApp Marketing Audit <Arr />
               </a>
             </div>
-          </Reveal>
+          </Rv>
         </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </div>
   );

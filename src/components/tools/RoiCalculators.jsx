@@ -8,14 +8,6 @@ import {
   formatNumber,
   useToolQueryState,
 } from './toolUtils';
-import { mono } from '../ui/primitives';
-
-const darkBoxStyle = {
-  background: '#17151A',
-  color: '#F4F2EC',
-  borderRadius: 12,
-  padding: 20,
-};
 
 export function AdBudgetRoiCalculator() {
   const { state, update, reset, buildShareUrl } = useToolQueryState({
@@ -48,8 +40,8 @@ export function AdBudgetRoiCalculator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 20 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Currency</span>
           <select
             className="cx-input"
@@ -57,11 +49,11 @@ export function AdBudgetRoiCalculator() {
             onChange={(e) => update('currency', e.target.value)}
           >
             {Object.keys(CURRENCIES).map((c) => (
-              <option key={c} value={c}>{c} ({CURRENCIES[c].symbol.trim()})</option>
+              <option key={c} value={c}>{`${c} (${CURRENCIES[c].symbol.trim()})`}</option>
             ))}
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Ad Channel Mix</span>
           <select
             className="cx-input"
@@ -74,8 +66,8 @@ export function AdBudgetRoiCalculator() {
             <option value="Blended Paid">Blended Search + Social</option>
           </select>
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Monthly Ad Spend ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Monthly Ad Spend (${state.currency})`}</span>
           <input
             type="number"
             min={500}
@@ -85,8 +77,8 @@ export function AdBudgetRoiCalculator() {
             onChange={(e) => update('monthlyBudget', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Estimated Cost Per Click ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Estimated Cost Per Click (${state.currency})`}</span>
           <input
             type="number"
             min={1}
@@ -96,7 +88,7 @@ export function AdBudgetRoiCalculator() {
             onChange={(e) => update('cpc', clampNum(e.target.value, 0.1))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Landing Page Conversion Rate (%)</span>
           <input
             type="number"
@@ -108,7 +100,7 @@ export function AdBudgetRoiCalculator() {
             onChange={(e) => update('lpCvr', clampNum(e.target.value, 0, 100))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Sales Lead-to-Close Rate (%)</span>
           <input
             type="number"
@@ -120,8 +112,8 @@ export function AdBudgetRoiCalculator() {
             onChange={(e) => update('closeRate', clampNum(e.target.value, 0, 100))}
           />
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Average Deal / Order Value ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Average Deal / Order Value (${state.currency})`}</span>
           <input
             type="number"
             min={10}
@@ -131,7 +123,7 @@ export function AdBudgetRoiCalculator() {
             onChange={(e) => update('dealValue', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Gross Margin (%)</span>
           <input
             type="number"
@@ -145,24 +137,24 @@ export function AdBudgetRoiCalculator() {
         </label>
       </div>
 
-      <div style={darkBoxStyle}>
-        <div style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase', marginBottom: 14 })}>
-          Projected {state.channel} Funnel Model
+      <div className="panel panel-navy tl-out">
+        <div className="panel-k">
+          {`Projected ${state.channel} Funnel Model`}
         </div>
-        <div className="cx-grid3" style={{ gap: 16, marginBottom: 18 }}>
+        <div className="tl-tiles">
           <MetricTile label="Estimated Clicks" value={formatNumber(clicks)} sub={`${formatMoney(cpc, state.currency)} avg CPC`} />
           <MetricTile label="Projected Leads" value={formatNumber(leads)} sub={leads > 0 ? `${formatMoney(cpl, state.currency)} CPL` : 'Increase CVR or spend'} />
           <MetricTile label="Closed Customers" value={formatNumber(customers)} sub={customers > 0 ? `${formatMoney(cac, state.currency)} CAC` : '0 closed deals'} />
         </div>
-        <div className="cx-grid3" style={{ gap: 16, paddingTop: 16, borderTop: '1px solid rgba(244,242,236,.16)' }}>
-          <MetricTile label="Gross Revenue" value={formatMoney(grossRevenue, state.currency)} accent="#3DDC84" />
+        <div className="tl-tiles tl-rule">
+          <MetricTile label="Gross Revenue" value={formatMoney(grossRevenue, state.currency)} accent="var(--ok)" />
           <MetricTile
             label="Net Contribution Profit"
             value={formatMoney(netContribution, state.currency)}
-            accent={netContribution >= 0 ? '#3DDC84' : '#FCA5A5'}
+            accent={netContribution >= 0 ? 'var(--ok)' : 'var(--red-on-dark)'}
             sub={`${grossMargin}% gross margin minus ad spend`}
           />
-          <MetricTile label="Blended ROAS" value={`${roas}x`} accent="#FFD84D" sub="Gross revenue / ad spend" />
+          <MetricTile label="Blended ROAS" value={`${roas}x`} accent="var(--sun)" sub="Gross revenue / ad spend" />
         </div>
       </div>
 
@@ -219,8 +211,8 @@ export function SeoRoiCalculator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 20 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Currency</span>
           <select className="cx-input" value={state.currency} onChange={(e) => update('currency', e.target.value)}>
             {Object.keys(CURRENCIES).map((c) => (
@@ -228,8 +220,8 @@ export function SeoRoiCalculator() {
             ))}
           </select>
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Monthly SEO Retainer ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Monthly SEO Retainer (${state.currency})`}</span>
           <input
             type="number"
             min={500}
@@ -239,7 +231,7 @@ export function SeoRoiCalculator() {
             onChange={(e) => update('monthlyInvestment', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Addressable Monthly Search Volume</span>
           <input
             type="number"
@@ -250,7 +242,7 @@ export function SeoRoiCalculator() {
             onChange={(e) => update('monthlySearchDemand', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Target Click Share at Month 12 (%)</span>
           <input
             type="number"
@@ -262,7 +254,7 @@ export function SeoRoiCalculator() {
             onChange={(e) => update('targetTrafficShare', clampNum(e.target.value, 0, 100))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Organic Visitor Conversion Rate (%)</span>
           <input
             type="number"
@@ -274,8 +266,8 @@ export function SeoRoiCalculator() {
             onChange={(e) => update('organicCvr', clampNum(e.target.value, 0, 100))}
           />
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Customer Value / LTV ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Customer Value / LTV (${state.currency})`}</span>
           <input
             type="number"
             min={10}
@@ -285,8 +277,8 @@ export function SeoRoiCalculator() {
             onChange={(e) => update('customerLtv', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Equivalent Google Ads CPC ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Equivalent Google Ads CPC (${state.currency})`}</span>
           <input
             type="number"
             min={1}
@@ -296,7 +288,7 @@ export function SeoRoiCalculator() {
             onChange={(e) => update('avgPaidCpc', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Technical & Indexing Ramp (Months)</span>
           <input
             type="number"
@@ -310,23 +302,23 @@ export function SeoRoiCalculator() {
         </label>
       </div>
 
-      <div style={darkBoxStyle}>
-        <div style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase', marginBottom: 14 })}>
+      <div className="panel panel-navy tl-out">
+        <div className="panel-k">
           12-Month Compounding Organic Forecast
         </div>
-        <div className="cx-grid3" style={{ gap: 16, marginBottom: 18 }}>
-          <MetricTile label="12-Month Pipeline Revenue" value={formatMoney(total12mRevenue, state.currency)} accent="#3DDC84" sub={`${formatNumber(total12mLeads)} conversions`} />
-          <MetricTile label="12-Month Net SEO ROI" value={`${formatNumber(roiPct, 0)}%`} accent={roiPct >= 0 ? '#FFD84D' : '#FCA5A5'} sub={`Cumulative breakeven: ${breakevenMonth}`} />
+        <div className="tl-tiles">
+          <MetricTile label="12-Month Pipeline Revenue" value={formatMoney(total12mRevenue, state.currency)} accent="var(--ok)" sub={`${formatNumber(total12mLeads)} conversions`} />
+          <MetricTile label="12-Month Net SEO ROI" value={`${formatNumber(roiPct, 0)}%`} accent={roiPct >= 0 ? 'var(--sun)' : 'var(--red-on-dark)'} sub={`Cumulative breakeven: ${breakevenMonth}`} />
           <MetricTile label="Monthly Paid-Click Value" value={formatMoney(equivalentAdSpend, state.currency)} sub={`${formatNumber(matureTraffic)} organic visits/mo at maturity`} />
         </div>
-        <div style={{ overflowX: 'auto', borderTop: '1px solid rgba(244,242,236,.16)', paddingTop: 14 }}>
-          <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: 13 }}>
+        <div className="tl-scroll tl-rule">
+          <table className="tl-table">
             <thead>
-              <tr style={{ color: '#FFD84D', fontFamily: 'var(--font-mono)', fontSize: 11 }}>
-                <th style={{ padding: '6px 8px' }}>Quarter</th>
-                <th style={{ padding: '6px 8px' }}>Monthly Visits</th>
-                <th style={{ padding: '6px 8px' }}>Quarterly Leads</th>
-                <th style={{ padding: '6px 8px' }}>Quarterly Revenue</th>
+              <tr>
+                <th>Quarter</th>
+                <th>Monthly Visits</th>
+                <th>Quarterly Leads</th>
+                <th>Quarterly Revenue</th>
               </tr>
             </thead>
             <tbody>
@@ -335,11 +327,11 @@ export function SeoRoiCalculator() {
                 const qLeads = slice.reduce((a, r) => a + r.conversions, 0);
                 const qRev = slice.reduce((a, r) => a + r.revenue, 0);
                 return (
-                  <tr key={start} style={{ borderTop: '1px solid rgba(244,242,236,.1)' }}>
-                    <td style={{ padding: '8px' }}>Q{start / 3 + 1} (M{start + 1}–M{start + 3})</td>
-                    <td style={{ padding: '8px' }}>{formatNumber(slice[2].visits)}/mo</td>
-                    <td style={{ padding: '8px' }}>{formatNumber(qLeads)}</td>
-                    <td style={{ padding: '8px', fontWeight: 700, color: '#3DDC84' }}>{formatMoney(qRev, state.currency)}</td>
+                  <tr key={start}>
+                    <td>{`Q${start / 3 + 1} (M${start + 1}–M${start + 3})`}</td>
+                    <td>{`${formatNumber(slice[2].visits)}/mo`}</td>
+                    <td>{formatNumber(qLeads)}</td>
+                    <td className="is-ok">{formatMoney(qRev, state.currency)}</td>
                   </tr>
                 );
               })}
@@ -385,8 +377,8 @@ export function RoasBreakevenCalculator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 20 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Currency</span>
           <select className="cx-input" value={state.currency} onChange={(e) => update('currency', e.target.value)}>
             {Object.keys(CURRENCIES).map((c) => (
@@ -394,8 +386,8 @@ export function RoasBreakevenCalculator() {
             ))}
           </select>
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Selling Price / AOV ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Selling Price / AOV (${state.currency})`}</span>
           <input
             type="number"
             min={1}
@@ -405,8 +397,8 @@ export function RoasBreakevenCalculator() {
             onChange={(e) => update('sellingPrice', clampNum(e.target.value, 1))}
           />
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Landed Product COGS ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Landed Product COGS (${state.currency})`}</span>
           <input
             type="number"
             min={0}
@@ -416,8 +408,8 @@ export function RoasBreakevenCalculator() {
             onChange={(e) => update('cogs', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Fulfillment & Packaging ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Fulfillment & Packaging (${state.currency})`}</span>
           <input
             type="number"
             min={0}
@@ -427,7 +419,7 @@ export function RoasBreakevenCalculator() {
             onChange={(e) => update('shippingCost', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Payment Gateway Fee (%)</span>
           <input
             type="number"
@@ -439,7 +431,7 @@ export function RoasBreakevenCalculator() {
             onChange={(e) => update('gatewayFeePct', clampNum(e.target.value, 0, 50))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Refund / Discount / Damage Reserve (%)</span>
           <input
             type="number"
@@ -451,7 +443,7 @@ export function RoasBreakevenCalculator() {
             onChange={(e) => update('refundReservePct', clampNum(e.target.value, 0, 80))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Included GST / VAT (%)</span>
           <input
             type="number"
@@ -463,7 +455,7 @@ export function RoasBreakevenCalculator() {
             onChange={(e) => update('taxPct', clampNum(e.target.value, 0, 50))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Target Net Profit Margin (%)</span>
           <input
             type="number"
@@ -477,27 +469,27 @@ export function RoasBreakevenCalculator() {
         </label>
       </div>
 
-      <div style={darkBoxStyle}>
-        <div style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase', marginBottom: 14 })}>
+      <div className="panel panel-navy tl-out">
+        <div className="panel-k">
           Unit Economics & Ad Profitability Thresholds
         </div>
-        <div className="cx-grid3" style={{ gap: 16 }}>
+        <div className="tl-tiles">
           <MetricTile
             label="Break-Even ROAS"
             value={breakevenRoas > 0 ? `${breakevenRoas.toFixed(2)}x` : 'Negative Margin'}
-            accent={breakevenRoas > 0 ? '#FFD84D' : '#FCA5A5'}
+            accent={breakevenRoas > 0 ? 'var(--sun)' : 'var(--red-on-dark)'}
             sub={`Max CPA: ${formatMoney(Math.max(0, contributionBeforeAds), state.currency)}`}
           />
           <MetricTile
             label={`Target ROAS (${targetNetPct}% Net)`}
             value={targetRoas > 0 ? `${targetRoas.toFixed(2)}x` : 'Margin Unreachable'}
-            accent={targetRoas > 0 ? '#3DDC84' : '#FCA5A5'}
+            accent={targetRoas > 0 ? 'var(--ok)' : 'var(--red-on-dark)'}
             sub={`Target CPA cap: ${formatMoney(maxAdCostForTarget, state.currency)}`}
           />
           <MetricTile
             label="Pre-Ad Contribution"
             value={formatMoney(contributionBeforeAds, state.currency)}
-            accent={contributionBeforeAds > 0 ? '#F4F2EC' : '#FCA5A5'}
+            accent={contributionBeforeAds > 0 ? 'var(--card)' : 'var(--red-on-dark)'}
             sub={`${contributionMarginPct.toFixed(1)}% of sticker price`}
           />
         </div>
@@ -537,8 +529,8 @@ export function CacLtvPaybackCalculator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 20 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Currency</span>
           <select className="cx-input" value={state.currency} onChange={(e) => update('currency', e.target.value)}>
             {Object.keys(CURRENCIES).map((c) => (
@@ -546,7 +538,7 @@ export function CacLtvPaybackCalculator() {
             ))}
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Monthly Sales & Marketing Spend</span>
           <input
             type="number"
@@ -557,7 +549,7 @@ export function CacLtvPaybackCalculator() {
             onChange={(e) => update('monthlyAcquisitionCost', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">New Customers Acquired / Month</span>
           <input
             type="number"
@@ -568,7 +560,7 @@ export function CacLtvPaybackCalculator() {
             onChange={(e) => update('newCustomersPerMonth', clampNum(e.target.value, 1))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Monthly Revenue Per Account (ARPA)</span>
           <input
             type="number"
@@ -579,7 +571,7 @@ export function CacLtvPaybackCalculator() {
             onChange={(e) => update('arpaMonthly', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Gross Margin (%)</span>
           <input
             type="number"
@@ -591,7 +583,7 @@ export function CacLtvPaybackCalculator() {
             onChange={(e) => update('grossMarginPct', clampNum(e.target.value, 1, 100))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Monthly Logo / Revenue Churn (%)</span>
           <input
             type="number"
@@ -605,20 +597,20 @@ export function CacLtvPaybackCalculator() {
         </label>
       </div>
 
-      <div style={darkBoxStyle}>
-        <div style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase', marginBottom: 14 })}>
+      <div className="panel panel-navy tl-out">
+        <div className="panel-k">
           Cohort Efficiency & Payback Window
         </div>
-        <div className="cx-grid3" style={{ gap: 16 }}>
+        <div className="tl-tiles">
           <MetricTile label="Blended CAC" value={formatMoney(cac, state.currency)} sub={`${formatMoney(monthlyGrossProfitPerCustomer, state.currency)}/mo gross profit`} />
-          <MetricTile label="Gross-Margin LTV" value={formatMoney(ltv, state.currency)} accent="#3DDC84" sub={`${avgLifespanMonths.toFixed(1)} mo implied lifespan`} />
-          <MetricTile label="LTV : CAC Ratio" value={`${ltvCacRatio.toFixed(2)}x`} accent={ltvCacRatio >= 3 ? '#3DDC84' : '#FCA5A5'} sub={verdict} />
+          <MetricTile label="Gross-Margin LTV" value={formatMoney(ltv, state.currency)} accent="var(--ok)" sub={`${avgLifespanMonths.toFixed(1)} mo implied lifespan`} />
+          <MetricTile label="LTV : CAC Ratio" value={`${ltvCacRatio.toFixed(2)}x`} accent={ltvCacRatio >= 3 ? 'var(--ok)' : 'var(--red-on-dark)'} sub={verdict} />
         </div>
-        <div style={{ marginTop: 14, paddingTop: 14, borderTop: '1px solid rgba(244,242,236,.16)', display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: 10 }}>
-          <span style={mono({ fontSize: 12, color: '#FFD84D' })}>
-            CAC Payback Period: {paybackMonths.toFixed(1)} months
+        <div className="tl-foot tl-rule">
+          <span className="tl-foot-k">
+            {`CAC Payback Period: ${paybackMonths.toFixed(1)} months`}
           </span>
-          <span style={{ fontSize: 13.5, opacity: 0.85 }}>
+          <span className="tl-foot-t">
             {paybackMonths <= 12 ? 'Capital-efficient (< 12 months recovery)' : 'High working-capital requirement (> 12 months)'}
           </span>
         </div>
@@ -677,8 +669,8 @@ export function D2cCodRtoMarginCalculator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 20 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Monthly Dispatched Orders</span>
           <input
             type="number"
@@ -689,7 +681,7 @@ export function D2cCodRtoMarginCalculator() {
             onChange={(e) => update('monthlyOrders', clampNum(e.target.value, 1))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Average Order Value (INR)</span>
           <input
             type="number"
@@ -700,7 +692,7 @@ export function D2cCodRtoMarginCalculator() {
             onChange={(e) => update('aov', clampNum(e.target.value, 1))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">COD Order Share (%)</span>
           <input
             type="number"
@@ -712,7 +704,7 @@ export function D2cCodRtoMarginCalculator() {
             onChange={(e) => update('codSharePct', clampNum(e.target.value, 0, 100))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">COD RTO Rate (%)</span>
           <input
             type="number"
@@ -724,7 +716,7 @@ export function D2cCodRtoMarginCalculator() {
             onChange={(e) => update('codRtoPct', clampNum(e.target.value, 0, 100))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Prepaid RTO Rate (%)</span>
           <input
             type="number"
@@ -736,7 +728,7 @@ export function D2cCodRtoMarginCalculator() {
             onChange={(e) => update('prepaidRtoPct', clampNum(e.target.value, 0, 100))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Blended Ad CAC Per Order (INR)</span>
           <input
             type="number"
@@ -747,7 +739,7 @@ export function D2cCodRtoMarginCalculator() {
             onChange={(e) => update('cacPerOrder', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Product COGS (% of AOV)</span>
           <input
             type="number"
@@ -759,7 +751,7 @@ export function D2cCodRtoMarginCalculator() {
             onChange={(e) => update('cogsPct', clampNum(e.target.value, 0, 100))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">WhatsApp COD-OTP RTO Cut (%)</span>
           <input
             type="number"
@@ -773,11 +765,11 @@ export function D2cCodRtoMarginCalculator() {
         </label>
       </div>
 
-      <div style={darkBoxStyle}>
-        <div style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase', marginBottom: 14 })}>
+      <div className="panel panel-navy tl-out">
+        <div className="panel-k">
           Indian D2C Delivery & RTO P&amp;L Breakdown
         </div>
-        <div className="cx-grid3" style={{ gap: 16 }}>
+        <div className="tl-tiles">
           <MetricTile
             label="Delivered Orders"
             value={`${formatNumber(deliveredOrders)} / ${formatNumber(orders)}`}
@@ -786,13 +778,13 @@ export function D2cCodRtoMarginCalculator() {
           <MetricTile
             label="Monthly RTO Cash Burn"
             value={formatMoney(rtoBurn, 'INR')}
-            accent="#FCA5A5"
+            accent="var(--red-on-dark)"
             sub="Forward + reverse shipping + wasted CAC"
           />
           <MetricTile
             label="Net Monthly Contribution"
             value={formatMoney(netProfit, 'INR')}
-            accent={netProfit >= 0 ? '#3DDC84' : '#FCA5A5'}
+            accent={netProfit >= 0 ? 'var(--ok)' : 'var(--red-on-dark)'}
             sub={`WhatsApp OTP recovery upside: +${formatMoney(monthlySavingsWithWa, 'INR')}/mo`}
           />
         </div>

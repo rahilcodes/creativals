@@ -10,21 +10,7 @@ import {
   ProgrammaticHero,
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
-import { Reveal, SecNum, mono } from '../components/ui/primitives';
-
-const pillStyle = (active) => mono({
-  fontSize: 11,
-  fontWeight: 700,
-  letterSpacing: '.05em',
-  textTransform: 'uppercase',
-  padding: '9px 14px',
-  minHeight: 40,
-  borderRadius: 6,
-  border: '1.5px solid #17151A',
-  background: active ? '#17151A' : '#FFFFFF',
-  color: active ? '#FFD84D' : '#17151A',
-  cursor: 'pointer',
-});
+import { Dot, SecLabel } from '../components/ui/ds';
 
 const HUB_SECTIONS = [
   {
@@ -127,30 +113,30 @@ const CompareHubPage = () => {
         primaryCtaLabel="Get Architecture Advice →"
         primaryCtaTo="/contact"
       />
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="Comparison briefs" /></Reveal>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 16, flexWrap: 'wrap', marginBottom: 20 }}>
-            <h2 className="cx-display cx-h2" style={{ margin: 0 }}>
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <header className="sec-head">
+            <SecLabel n="01">Comparison briefs</SecLabel>
+            <h2 className="h2">
               Choose the right architecture<br />
-              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>before you spend.</span>
+              <span className="dim">before you spend<Dot /></span>
             </h2>
             {items.length > 0 && (
-              <div style={mono({ fontSize: 12, fontWeight: 700, opacity: 0.78 })}>
-                {`Showing ${filtered.length} of ${items.length} Comparisons`}
+              <div className="sec-side">
+                <div className="fine">{`Showing ${filtered.length} of ${items.length} Comparisons`}</div>
               </div>
             )}
-          </div>
+          </header>
 
           {categories.length > 1 && (
-            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 28 }} role="group" aria-label="Filter comparisons by category">
+            <div className="filters" role="group" aria-label="Filter comparisons by category">
               {categories.map((cat) => (
                 <button
                   key={cat}
                   type="button"
                   aria-pressed={selectedCategory === cat}
                   onClick={() => setSelectedCategory(cat)}
-                  style={pillStyle(selectedCategory === cat)}
+                  className={selectedCategory === cat ? 'is-on' : undefined}
                 >
                   {cat}
                 </button>

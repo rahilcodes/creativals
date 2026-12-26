@@ -13,6 +13,7 @@ import {
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
 import ToolWorkspace from '../components/tools/ToolWorkspace';
+import { Arr } from '../components/ui/ds';
 
 const ToolDetailPage = ({ slugOverride }) => {
   const params = useParams();
@@ -33,13 +34,17 @@ const ToolDetailPage = ({ slugOverride }) => {
 
   if (!item) {
     return (
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <h1 className="cx-display cx-h1">Tool Not Found</h1>
-          <p className="cx-lead" style={{ marginBottom: 24 }}>
-            This calculator is not available yet. Explore our services or contact our team directly.
-          </p>
-          <Link to="/tools" className="cx-btn cx-btn-ink">Browse Tools →</Link>
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <h1 className="h1">Tool Not Found</h1>
+            <p className="lede">
+              This calculator is not available yet. Explore our services or contact our team directly.
+            </p>
+            <div className="phero-cta">
+              <Link to="/tools" className="btn btn-ink">Browse Tools <Arr /></Link>
+            </div>
+          </div>
         </div>
       </section>
     );
@@ -61,8 +66,8 @@ const ToolDetailPage = ({ slugOverride }) => {
         breadcrumbBackLabel="← Back to All Tools"
       />
 
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
+      <section className="sec sec-tint nx">
+        <div className="wrap">
           <ToolWorkspace item={item} slug={slug} />
         </div>
       </section>

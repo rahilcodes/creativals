@@ -2,7 +2,9 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { localAgencySchema, faqSchema } from '../config/schema';
-import { Reveal, SecNum, WA_INDIA, CALENDLY_URL, waLink, mono } from '../components/ui/primitives';
+import { WA_INDIA, CALENDLY_URL, waLink } from '../components/ui/primitives';
+import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
+import '../styles/pages/hubs.css';
 import QuickAuditBox from '../components/ui/QuickAuditBox';
 import HyderabadHqBand from '../components/hyderabad/HyderabadHqBand';
 import { FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
@@ -119,134 +121,113 @@ const WebDevHyderabadPage = () => {
 
   return (
     <div>
-      {/* ── HERO — indigo ─────────────────────────────────────────── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal immediate>
-            <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11.5, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '8px 16px', marginBottom: 30 })}>
-              <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#17151A' }} />
-              43+ Verified Client Profiles · Custom WordPress, React &amp; Shopify · Hyderabad HQ
-            </div>
-          </Reveal>
-          <Reveal immediate>
-            <h1 className="cx-display cx-h1" style={{ marginBottom: 28, maxWidth: 1040 }}>
+      {/* ── HERO ─────────────────────────────────────────────────── */}
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <p className="eyebrow">43+ Verified Client Profiles · Custom WordPress, React &amp; Shopify · Hyderabad HQ</p>
+            <h1 className="h1">
               Website development company<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>in Hyderabad.</span>
+              <em>in Hyderabad<Dot /></em>
             </h1>
-          </Reveal>
-          <Reveal immediate>
-            <p className="cx-lead cx-lead-light" style={{ maxWidth: 680, marginBottom: 38 }}>
-              From our Kondapur engineering studio, we provide full-stack website design and development services across India and global markets — combining lightweight custom WordPress builds, React platforms, Shopify stores, and CRM-connected portals engineered to pass Core Web Vitals out of the box.
+            <p className="lede">
+              From our Kondapur engineering studio, we provide full-stack website design and development services across India and global markets, combining lightweight custom WordPress builds, React platforms, Shopify stores, and CRM-connected portals engineered to pass Core Web Vitals out of the box.
             </p>
-          </Reveal>
-          <Reveal immediate>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 18, flexWrap: 'wrap' }}>
+            <div className="phero-cta">
               <a
+                className="btn btn-ink"
                 href={waLink('Hi Creativals! We are looking to build or rebuild our website cleanly.')}
                 target="_blank"
                 rel="noreferrer"
                 data-track-location="webdev_hyderabad_hero"
-                className="cx-btn cx-btn-lg cx-btn-yellow"
               >
-                Scope Your Website Build →
+                Scope Your Website Build <Arr />
               </a>
-              <Link to="/blog/wordpress-vs-custom-website-development-hyderabad" className="cx-btn cx-btn-lg cx-btn-outline-cream">
-                WordPress vs Custom Web Guide →
+              <Link className="btn btn-line" to="/blog/wordpress-vs-custom-website-development-hyderabad">
+                WordPress vs Custom Web Guide <Arr />
               </Link>
             </div>
-          </Reveal>
+          </div>
         </div>
       </section>
 
-      {/* ── 01 · ENGINEERING STACKS — cream ───────────────────────── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="Platforms & Engineering" /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 20, maxWidth: 920 }}>
+      {/* ── 01 · ENGINEERING STACKS ──────────────────────────────── */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="01">Platforms &amp; Engineering</SecLabel>
+            <h2 className="h2">
               Built for speed, SEO<br />
-              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>&amp; high-intent leads.</span>
+              <span className="dim">&amp; high-intent leads<Dot /></span>
             </h2>
-          </Reveal>
-          <Reveal delay={100}>
-            <p className="cx-lead" style={{ maxWidth: 700, marginBottom: 46 }}>
-              Every business model has a right-sized architecture. Choose clean code tailored to your catalog size, team workflow, and paid or organic growth goals.
-            </p>
-          </Reveal>
+            <div className="sec-side">
+              <p className="lede">
+                Every business model has a right-sized architecture. Choose clean code tailored to your catalog size, team workflow, and paid or organic growth goals.
+              </p>
+            </div>
+          </Rv>
 
-          <div className="cx-grid2" style={{ gap: 22 }}>
-            {ENGINEERING_STACKS.map((stk, idx) => (
-              <Reveal key={stk.to} delay={(idx % 2) * 70}>
-                <Link
-                  to={stk.to}
-                  className="cx-card-invert"
-                  style={{ display: 'flex', flexDirection: 'column', height: '100%', boxSizing: 'border-box', textDecoration: 'none' }}
-                >
-                  <div className="cx-badge" style={{ marginBottom: 18, alignSelf: 'flex-start' }}>{stk.tag}</div>
-                  <h3 style={{ fontSize: 22, fontWeight: 800, margin: '0 0 12px', letterSpacing: '-0.01em' }}>{stk.title}</h3>
-                  <p style={{ margin: '0 0 22px', fontSize: 14.5, lineHeight: 1.65, opacity: .78, flex: 1 }}>{stk.body}</p>
-                  <span style={mono({ fontSize: 12, fontWeight: 700, letterSpacing: '.08em' })}>Explore engineering specs →</span>
-                </Link>
-              </Reveal>
+          <div className="pts pts-2">
+            {ENGINEERING_STACKS.map((stk) => (
+              <Link key={stk.to} to={stk.to} className="pt">
+                <div className="pt-k">{stk.tag}</div>
+                <h3 className="pt-t">{stk.title}</h3>
+                <p>{stk.body}</p>
+                <span className="tlink hb-go">Explore engineering specs <Arr /></span>
+              </Link>
             ))}
           </div>
 
-          <Reveal>
-            <div style={{ marginTop: 42, display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-              <Link to="/services/custom-websites" className="cx-btn cx-btn-outline-ink">Global Custom Web Services →</Link>
-              <Link to="/services/ui-ux-design" className="cx-btn cx-btn-outline-ink">Enterprise UI/UX Product Design →</Link>
-              <Link to="/blog/app-development-companies-hyderabad-guide" className="cx-btn cx-btn-outline-ink">Hyderabad App &amp; Web Buyers Guide →</Link>
-              <Link to="/pricing" className="cx-btn cx-btn-outline-ink">Build &amp; Retainer Pricing →</Link>
-            </div>
-          </Reveal>
+          <Rv className="more">
+            <Link to="/services/custom-websites">Global Custom Web Services <Arr /></Link>
+            <Link to="/services/ui-ux-design">Enterprise UI/UX Product Design <Arr /></Link>
+            <Link to="/blog/app-development-companies-hyderabad-guide">Hyderabad App &amp; Web Buyers Guide <Arr /></Link>
+            <Link to="/pricing">Build &amp; Retainer Pricing <Arr /></Link>
+          </Rv>
         </div>
       </section>
 
-      {/* ── 02 · STACK SELECTOR & LAUNCH STANDARDS — ink ──────────── */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="Architecture Fit & QA" dark /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 40, maxWidth: 920 }}>
+      {/* ── 02 · STACK SELECTOR & LAUNCH STANDARDS ───────────────── */}
+      <section className="sec nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="02">Architecture Fit &amp; QA</SecLabel>
+            <h2 className="h2">
               Right stack. Zero bloat.<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>Production-verified launch.</span>
+              <span className="dim">Production-verified launch<Dot /></span>
             </h2>
-          </Reveal>
+          </Rv>
 
-          <div className="cx-grid2" style={{ gap: 28, alignItems: 'start' }}>
-            <Reveal>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-                {STACK_FIT.map((row) => (
-                  <div key={row.useCase} style={{ border: '1px solid rgba(244,242,236,.18)', borderRadius: 16, padding: '20px 22px', background: 'rgba(255,255,255,.03)' }}>
-                    <div style={mono({ fontSize: 11, letterSpacing: '.1em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 6 })}>{row.recommended}</div>
-                    <div style={{ fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.84)' }}>{row.useCase}</div>
-                  </div>
+          <div className="hb-split">
+            <Rv className="pts pts-1">
+              {STACK_FIT.map((row) => (
+                <div className="pt" key={row.useCase}>
+                  <div className="pt-k">{row.recommended}</div>
+                  <p>{row.useCase}</p>
+                </div>
+              ))}
+            </Rv>
+
+            <Rv className="panel">
+              <div className="panel-k">
+                STANDARD ON EVERY CREATIVALS BUILD
+              </div>
+              <ul className="ticks">
+                {LAUNCH_CHECKLIST.map((item) => (
+                  <li key={item}>{item}</li>
                 ))}
+              </ul>
+              <div className="hb-acts">
+                <Link className="btn btn-ink" to="/seo-company-hyderabad">Pair With Hyderabad SEO <Arr /></Link>
+                <Link className="btn btn-line" to="/digital-marketing-agency-hyderabad">Hyderabad Marketing Hub <Arr /></Link>
               </div>
-            </Reveal>
-
-            <Reveal delay={80}>
-              <div style={{ border: '2px solid rgba(255,216,77,.45)', borderRadius: 18, padding: '30px 28px', background: 'rgba(255,255,255,.04)' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: '#FFD84D', marginBottom: 14 })}>
-                  STANDARD ON EVERY CREATIVALS BUILD
-                </div>
-                <ul style={{ margin: '0 0 26px', paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 14, fontSize: 15, lineHeight: 1.6, color: 'rgba(244,242,236,.88)' }}>
-                  {LAUNCH_CHECKLIST.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-                <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-                  <Link to="/seo-company-hyderabad" className="cx-btn cx-btn-yellow">Pair With Hyderabad SEO →</Link>
-                  <Link to="/digital-marketing-agency-hyderabad" className="cx-btn cx-btn-outline-cream">Hyderabad Marketing Hub →</Link>
-                </div>
-              </div>
-            </Reveal>
+            </Rv>
           </div>
-          <div style={{ marginTop: 42 }}>
-            <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: '#FFD84D', textTransform: 'uppercase', marginBottom: 16 })}>
+          <div>
+            <div className="sub-h">
               SHIPPED HYDERABAD CUSTOM WEB, SAAS &amp; E-COMMERCE BUILDS
             </div>
-            <FeaturedProjectGrid items={WEB_HYD_CASES} dark columns={3} />
+            <FeaturedProjectGrid items={WEB_HYD_CASES} columns={3} />
           </div>
         </div>
       </section>
@@ -257,74 +238,59 @@ const WebDevHyderabadPage = () => {
         contextNote="Sit down with our engineering and design leads in Kondapur to audit your current site speed, conversion funnel, or platform migration plan."
       />
 
-      {/* ── 04 · FAQ — white ──────────────────────────────────────── */}
-      <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '1px solid rgba(23,21,26,.12)' }}>
-        <div className="cx-wrap cx-section">
-          <div className="cx-grid-faq">
-            <div>
-              <Reveal><SecNum n="04" label="Clear Answers" /></Reveal>
-              <Reveal delay={60}>
-                <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
-                  Web engineering<br />
-                  <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>questions answered.</span>
-                </h2>
-              </Reveal>
-              <Reveal delay={120}>
-                <p className="cx-lead" style={{ marginBottom: 28 }}>
-                  Clarity on WordPress vs custom builds, code ownership, launch timelines, and mobile performance guarantees.
-                </p>
-              </Reveal>
-              <a href={WA_INDIA} target="_blank" rel="noreferrer" data-track-location="webdev_hyderabad_faq" className="cx-btn cx-btn-ink">
-                Ask Our Tech Lead on WhatsApp →
-              </a>
-            </div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-              {WEB_HYD_FAQS.map((f, i) => (
-                <Reveal key={f.q} delay={i * 50}>
-                  <details className="cx-faq" open={i === 0}>
-                    <summary>
-                      <h3>{f.q}</h3>
-                      <span className="plus">+</span>
-                    </summary>
-                    <p>{f.a}</p>
-                  </details>
-                </Reveal>
-              ))}
-            </div>
+      {/* ── 04 · FAQ ─────────────────────────────────────────────── */}
+      <section className="sec nx">
+        <div className="wrap faq">
+          <Rv className="faq-side">
+            <SecLabel n="04">Clear Answers</SecLabel>
+            <h2 className="h2">
+              Web engineering<br />
+              <span className="dim">questions answered<Dot /></span>
+            </h2>
+            <p className="lede">
+              Clarity on WordPress vs custom builds, code ownership, launch timelines, and mobile performance guarantees.
+            </p>
+            <a className="btn btn-ink" href={WA_INDIA} target="_blank" rel="noreferrer" data-track-location="webdev_hyderabad_faq">
+              Ask Our Tech Lead on WhatsApp <Arr />
+            </a>
+          </Rv>
+          <div className="faq-list">
+            {WEB_HYD_FAQS.map((f, i) => (
+              <details key={f.q} className="qa" open={i === 0}>
+                <summary><h3>{noDash(f.q)}</h3><span className="qa-i">+</span></summary>
+                <p>{noDash(f.a)}</p>
+              </details>
+            ))}
           </div>
         </div>
       </section>
-      {/* ── 05 · SCOPE YOUR WEBSITE BUILD — indigo ─────────────── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="05" label="Scope & Speed Audit" dark /></Reveal>
-          <div className="cx-grid2" style={{ gap: 40, alignItems: 'start' }}>
-            <div>
-              <Reveal delay={60}>
-                <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-                  Ready to build a<br />
-                  <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>faster website?</span>
-                </h2>
-              </Reveal>
-              <Reveal delay={140}>
-                <p className="cx-lead cx-lead-light" style={{ maxWidth: 520, marginBottom: 28 }}>
-                  Tell us whether you need custom WordPress, Shopify D2C, React/Next.js, or enterprise portal architecture — we will send a clear scope breakdown.
-                </p>
-              </Reveal>
-              <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-                <Link to="/pricing" className="cx-btn cx-btn-yellow">View Retainer Plans →</Link>
-                <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="webdev_hyd_bottom_calendly" className="cx-btn cx-btn-outline-cream">Book 30-Min Call →</a>
+
+      {/* ── 05 · SCOPE YOUR WEBSITE BUILD: closing band ──────────── */}
+      <section className="cta nx">
+        <div className="wrap">
+          <div className="hb-split">
+            <Rv>
+              <SecLabel n="05">Scope &amp; Speed Audit</SecLabel>
+              <h2 className="h2">
+                Ready to build a<br />
+                <span className="dim">faster website?</span>
+              </h2>
+              <p className="lede">
+                Tell us whether you need custom WordPress, Shopify D2C, React/Next.js, or enterprise portal architecture, we will send a clear scope breakdown.
+              </p>
+              <div className="cta-row">
+                <Link className="btn btn-paper" to="/pricing">View Retainer Plans <Arr /></Link>
+                <a className="btn btn-ghost" href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="webdev_hyd_bottom_calendly">Book 30-Min Call <Arr /></a>
               </div>
-            </div>
-            <Reveal delay={100}>
-              <QuickAuditBox
-                source="webdev_hyderabad_inline_audit"
-                defaultGoal="Website / WordPress / Shopify Build"
-                heading="Scope Your Website or App Build"
-              />
-            </Reveal>
+            </Rv>
+            <QuickAuditBox
+              source="webdev_hyderabad_inline_audit"
+              defaultGoal="Website / WordPress / Shopify Build"
+              heading="Scope Your Website or App Build"
+            />
           </div>
         </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </div>
   );

@@ -12,6 +12,7 @@ import {
   ProgrammaticHero,
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
+import { Arr } from '../components/ui/ds';
 
 const GuideDetailPage = ({ slugOverride }) => {
   const params = useParams();
@@ -35,13 +36,17 @@ const GuideDetailPage = ({ slugOverride }) => {
 
   if (!item) {
     return (
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <h1 className="cx-display cx-h1">Guide Not Found</h1>
-          <p className="cx-lead" style={{ marginBottom: 24 }}>
-            This growth guide could not be found.
-          </p>
-          <Link to="/guides" className="cx-btn cx-btn-ink">Browse Guides →</Link>
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <h1 className="h1">Guide Not Found</h1>
+            <p className="lede">
+              This growth guide could not be found.
+            </p>
+            <div className="phero-cta">
+              <Link to="/guides" className="btn btn-ink">Browse Guides <Arr /></Link>
+            </div>
+          </div>
         </div>
       </section>
     );

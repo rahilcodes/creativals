@@ -1,7 +1,8 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink , mono } from '../components/ui/primitives';
-
+import { waLink } from '../components/ui/primitives';
+import { Arr, Dot, Rv, SecLabel } from '../components/ui/ds';
+import '../styles/pages/tools.css';
 
 const WA_MSG = 'Hi! I want to learn more about the internal tools you build for clients.';
 
@@ -41,114 +42,96 @@ const ProductsPage = () => {
 
   return (
     <>
-      {/* 1. HERO — indigo */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              Technology &amp; Engineering
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h1 className="cx-display cx-h1" style={{ marginBottom: 30 }}>
+      {/* 1. HERO */}
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <p className="eyebrow">Technology &amp; Engineering</p>
+            <h1 className="h1">
               We don't just<br />use software.<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>We build it.</span>
+              <em>We build it<Dot /></em>
             </h1>
-          </Reveal>
-          <Reveal delay={140}>
-            <p style={{ margin: '0 0 38px', maxWidth: 560, fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.85)' }}>
+            <p className="lede">
               To guarantee scale, you need an unfair advantage. We engineer proprietary internal tools, tracking scripts,
               and automation architectures that ordinary marketing agencies can't touch.
             </p>
-          </Reveal>
-          <Reveal delay={200}>
-            <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
-              Get Technical Audit →
-            </a>
-          </Reveal>
+            <div className="phero-cta">
+              <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="btn btn-ink">
+                Get Technical Audit <Arr />
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
-      {/* 2. PRODUCT STACK — cream */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="The product stack" /></Reveal>
-          <div style={{ marginBottom: 60 }}>
-            <Reveal delay={60}>
-              <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-                Proprietary tools.<br />
-                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Client-side firepower.</span>
-              </h2>
-            </Reveal>
-          </div>
-          <div className="cx-grid3">
-            {PRODUCTS.map((p, i) => (
-              <Reveal key={p.name} delay={i * 120}>
-                <div className={`cx-card ${p.tilt}`} style={{ height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 24 }}>
-                    <div style={{ fontWeight: 900, fontSize: 56, fontStretch: '120%', lineHeight: 1, color: 'var(--indigo)' }}>{p.n}</div>
-                    {p.live ? (
-                      <span style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', display: 'inline-flex', alignItems: 'center', gap: 7 })}>
-                        <span style={{ width: 8, height: 8, borderRadius: '50%', background: '#3DDC84', flex: 'none' }} />
-                        Live
-                      </span>
-                    ) : (
-                      <span className="cx-tag cx-tag-indigo">Internal</span>
-                    )}
-                  </div>
-                  <div style={{ fontWeight: 800, fontSize: 22, margin: '0 0 12px', letterSpacing: '-0.01em' }}>{p.name}</div>
-                  <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.68)' }}>{p.desc}</p>
+      {/* 2. PRODUCT STACK */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="01">The product stack</SecLabel>
+            <h2 className="h2">
+              Proprietary tools.<br />
+              <span className="dim">Client-side firepower<Dot /></span>
+            </h2>
+          </Rv>
+          <div className="pts">
+            {PRODUCTS.map((p) => (
+              <div className="pt" key={p.name}>
+                <div className="pt-top">
+                  <div className="pt-big">{p.n}</div>
+                  {p.live ? (
+                    <span className="tag tl-tag">
+                      Live
+                    </span>
+                  ) : (
+                    <span className="tag tl-tag">Internal</span>
+                  )}
                 </div>
-              </Reveal>
+                <div className="pt-t">{p.name}</div>
+                <p>{p.desc}</p>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 3. STATEMENT — ink */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="The unfair advantage" dark /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 28 }}>
+      {/* 3. STATEMENT */}
+      <section className="sec sec-lav nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head" style={{ marginBottom: 0 }}>
+            <SecLabel n="02">The unfair advantage</SecLabel>
+            <h2 className="h2 h2-xl">
               Ordinary agencies<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>can't touch this.</span>
+              <span className="dim">can't touch this<Dot /></span>
             </h2>
-          </Reveal>
-          <Reveal delay={140}>
-            <p className="cx-lead cx-lead-light" style={{ maxWidth: 620, color: 'rgba(244,242,236,.75)' }}>
-              500+ landing blocks. Live-campaign testing behind every layout. 30%+ of "lost" attribution recovered.
-              This is the stack working behind every Creativals engagement.
-            </p>
-          </Reveal>
+            <div className="sec-side">
+              <p className="lede">
+                500+ landing blocks. Live-campaign testing behind every layout. 30%+ of "lost" attribution recovered.
+                This is the stack working behind every Creativals engagement.
+              </p>
+            </div>
+          </Rv>
         </div>
       </section>
 
-      {/* 4. FINAL CTA — indigo */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, marginBottom: 26 })}>
-              Free technical audit
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 22 }}>
-              Deploy our tech stack<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>in your business.</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={140}>
-            <p style={{ margin: '0 auto 36px', maxWidth: 520, fontSize: 17, lineHeight: 1.6, color: 'rgba(244,242,236,.85)' }}>
-              Get a free technical audit to see how our engineering can drop your acquisition costs.
-            </p>
-          </Reveal>
-          <Reveal delay={200}>
-            <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
-              Get Technical Audit →
+      {/* 4. CLOSING BAND */}
+      <section className="cta nx">
+        <div className="wrap">
+          <SecLabel>Free technical audit</SecLabel>
+          <h2 className="h2 h2-xl">
+            Deploy our tech stack<br />
+            <span className="dim">in your business.</span>
+          </h2>
+          <p className="lede">
+            Get a free technical audit to see how our engineering can drop your acquisition costs.
+          </p>
+          <div className="cta-row">
+            <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="btn btn-paper">
+              Get Technical Audit <Arr />
             </a>
-          </Reveal>
+          </div>
         </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </>
   );

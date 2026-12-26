@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, mono } from '../components/ui/primitives';
+import { Arr, Dot, SecLabel, noDash } from '../components/ui/ds';
+import '../styles/pages/tools.css';
 
 const SECTIONS = [
   {
@@ -55,88 +56,53 @@ const PrivacyPolicyPage = () => {
 
   return (
     <>
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal>
-            <div
-              style={mono({
-                fontSize: 12,
-                letterSpacing: '.16em',
-                textTransform: 'uppercase',
-                display: 'flex',
-                alignItems: 'center',
-                gap: 12,
-                marginBottom: 28,
-              })}
-            >
-              Legal &amp; Compliance · Updated Dec 2026
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h1 className="cx-display cx-h1" style={{ marginBottom: 24 }}>
-              Privacy <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>Policy.</span>
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <p className="eyebrow">Legal &amp; Compliance · Updated Dec 2026</p>
+            <h1 className="h1">
+              Privacy <em>Policy<Dot /></em>
             </h1>
-          </Reveal>
-          <Reveal delay={120}>
-            <p style={{ margin: 0, maxWidth: 620, fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.88)' }}>
+            <p className="lede">
               Creativals operates with strict confidentiality for every audit, inquiry, and production account. Here is
               exactly what we collect on creativals.com and how it is protected.
             </p>
-          </Reveal>
+          </div>
         </div>
       </section>
 
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="Data stewardship" /></Reveal>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 28, maxWidth: 820 }}>
+      <section className="sec nx">
+        <div className="wrap">
+          <SecLabel n="01">Data stewardship</SecLabel>
+          <div className="legal">
             {SECTIONS.map((sec) => (
-              <Reveal key={sec.n}>
-                <article className="cx-card" style={{ padding: '28px 32px' }}>
-                  <div
-                    style={mono({
-                      fontSize: 12,
-                      fontWeight: 600,
-                      letterSpacing: '.14em',
-                      textTransform: 'uppercase',
-                      color: 'var(--indigo)',
-                      marginBottom: 8,
-                    })}
-                  >
-                    {`${sec.n} · Policy Clause`}
-                  </div>
-                  <h2 style={{ margin: '0 0 14px', fontSize: 24, fontWeight: 800, letterSpacing: '-0.015em' }}>
-                    {sec.title}
-                  </h2>
-                  {sec.body.map((para, idx) => (
-                    <p
-                      key={idx}
-                      style={{
-                        margin: idx === sec.body.length - 1 ? 0 : '0 0 12px',
-                        fontSize: 15.5,
-                        lineHeight: 1.68,
-                        color: 'rgba(23,21,26,.82)',
-                      }}
-                    >
-                      {para}
-                    </p>
-                  ))}
-                </article>
-              </Reveal>
+              <article key={sec.n}>
+                <div className="fine">
+                  {`${sec.n} · Policy Clause`}
+                </div>
+                <h2>
+                  {sec.title}
+                </h2>
+                {sec.body.map((para, idx) => (
+                  <p key={idx}>
+                    {noDash(para)}
+                  </p>
+                ))}
+              </article>
             ))}
 
-            <div className="cx-card" style={{ padding: '24px 32px', background: '#EDEAE0' }}>
-              <h2 style={{ margin: '0 0 10px', fontSize: 20, fontWeight: 800 }}>Contact Controller</h2>
-              <p style={{ margin: '0 0 14px', fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.82)' }}>
+            <div className="panel">
+              <h2>Contact Controller</h2>
+              <p>
                 {'Creativals · Kondapur, Hyderabad, Telangana 500084, India'}
                 <br />
-                {'Email: '}<a href="mailto:hello@creativals.com" style={{ color: 'var(--indigo)', fontWeight: 600 }}>hello@creativals.com</a>{' · Phone: '}<a href="tel:+917997001700" style={{ color: 'var(--indigo)', fontWeight: 600 }}>+91 7997001700</a>
+                {'Email: '}<a href="mailto:hello@creativals.com">hello@creativals.com</a>{' · Phone: '}<a href="tel:+917997001700">+91 7997001700</a>
               </p>
-              <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-                <Link to="/terms-of-service" className="cx-btn cx-btn-sm cx-btn-outline-ink">
-                  Terms of Service →
+              <div className="btn-row">
+                <Link to="/terms-of-service" className="btn btn-sm btn-line">
+                  Terms of Service <Arr />
                 </Link>
-                <Link to="/contact" className="cx-btn cx-btn-sm cx-btn-ink">
+                <Link to="/contact" className="btn btn-sm btn-ink">
                   Contact Team
                 </Link>
               </div>

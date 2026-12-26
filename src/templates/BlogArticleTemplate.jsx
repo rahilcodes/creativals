@@ -1,8 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { getRelatedServices } from '../data/allServices';
-import { Reveal, SecNum, waLink, CALENDLY_URL, mono } from '../components/ui/primitives';
+import { waLink, CALENDLY_URL } from '../components/ui/primitives';
+import { Arr, SecLabel, noDash } from '../components/ui/ds';
 import { CasePreviewFrame } from '../components/visuals/ArchitectureVisuals';
+import '../styles/pages/blog.css';
 
 const BLOG_VISUAL_MAP = {
   'app-development-companies-hyderabad-guide': { to: '/case-studies/learniz', client: 'Learniz SaaS Platform', domain: 'learniz.in', category: 'EDTECH WEB APP', desktop: '/work/learniz-desktop.webp', mobile: '/work/learniz-mobile.webp', caption: 'Real production EdTech web interface engineered for low-latency school workflows.', credit: true },
@@ -28,76 +30,55 @@ const BlogArticleTemplate = ({ article, allArticles }) => {
   return (
     <>
       {/* ── HERO ─────────────────────────────────────────────────── */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC', borderBottom: '4px solid #17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal immediate>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap', marginBottom: 28 }}>
-              <Link to="/blog" className="cx-flink" style={{ color: 'rgba(244,242,236,.6)', fontSize: 13 }}>← Back to Blog</Link>
-              <span style={{ width: 4, height: 4, borderRadius: '50%', background: 'rgba(244,242,236,.3)' }} />
-              <span className="cx-tag cx-tag-indigo">{article.category}</span>
+      <section className="phero nx">
+        <div className="wrap">
+          <Link to="/blog" className="back">← Back to Blog</Link>
+          <div className="phero-in is-solo">
+            <div>
+              <p className="eyebrow">{article.category}</p>
+              <h1 className="h1 post-h1">
+                {noDash(article.title)}
+              </h1>
+              <div className="post-meta">
+                <span>{article.dateDisplay}</span>
+                <span>{article.readTime}</span>
+                <Link to="/mohammed-rahil-azeez">By Mohammed Rahil Azeez</Link>
+              </div>
             </div>
-          </Reveal>
-          <Reveal immediate>
-            <h1 className="cx-display cx-h2" style={{ marginBottom: 20, maxWidth: 820 }}>
-              {article.title}
-            </h1>
-          </Reveal>
-          <Reveal immediate>
-            <div style={mono({ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap', fontSize: 12, color: 'rgba(244,242,236,.6)' })}>
-              <span>{article.dateDisplay}</span>
-              <span style={{ width: 4, height: 4, borderRadius: '50%', background: 'rgba(244,242,236,.3)' }} />
-              <span>{article.readTime}</span>
-              <span style={{ width: 4, height: 4, borderRadius: '50%', background: 'rgba(244,242,236,.3)' }} />
-              <Link to="/mohammed-rahil-azeez" style={{ color: 'rgba(244,242,236,.9)', textDecoration: 'underline', textUnderlineOffset: 3 }}>By Mohammed Rahil Azeez</Link>
-            </div>
-          </Reveal>
+          </div>
         </div>
       </section>
 
       {/* ── ARTICLE BODY ─────────────────────────────────────────── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <article className="cx-article-layout" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 48, maxWidth: 820 }}>
+      <section className="sec nx">
+        <div className="wrap">
+          <article className="post">
 
-            {/* Table of Contents (layout contained to avoid font/hydration CLS) + Verified Visual Example */}
-            <Reveal>
-              <nav
-                aria-label="Table of contents"
-                className="cx-blog-toc"
-                style={{
-                  background: '#FFFFFF',
-                  border: '2px solid #17151A',
-                  borderRadius: 16,
-                  padding: '24px 28px',
-                  marginBottom: 8,
-                }}
-              >
-                <div style={mono({ fontSize: 11.5, letterSpacing: '.12em', textTransform: 'uppercase', marginBottom: 14, fontWeight: 700 })}>
-                  In this article
-                </div>
-                <ol style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 10 }}>
-                  {article.sections.map((sec) => (
-                    <li key={sec.id}>
-                      <a
-                        href={`#${sec.id}`}
-                        style={{ color: 'var(--indigo)', textDecoration: 'none', fontSize: 15, fontWeight: 600, lineHeight: 1.5 }}
-                      >
-                        {sec.heading}
-                      </a>
-                    </li>
-                  ))}
-                </ol>
-              </nav>
-            </Reveal>
+            {/* Table of contents (layout contained to avoid font/hydration CLS) */}
+            <nav aria-label="Table of contents" className="post-toc">
+              <div className="post-toc-k">
+                In this article
+              </div>
+              <ol>
+                {article.sections.map((sec) => (
+                  <li key={sec.id}>
+                    <a href={`#${sec.id}`}>
+                      {noDash(sec.heading)}
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
 
-            <Reveal>
-              <div style={{ background: '#17151A', color: '#F4F2EC', border: '2px solid #17151A', borderRadius: 16, padding: 18 }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 12 }}>
-                  <span style={mono({ fontSize: 11, fontWeight: 700, color: '#FFD84D', letterSpacing: '.08em', textTransform: 'uppercase' })}>
+            <div className="post-main">
+              {/* Verified visual example */}
+              <div className="panel post-proof">
+                <div className="post-proof-top">
+                  <span className="panel-k">
                     {`PRODUCTION EXAMPLE IN PRACTICE · ${proofVisual.client}`}
                   </span>
-                  <Link to={proofVisual.to} style={mono({ fontSize: 11, fontWeight: 700, color: '#3DDC84', textDecoration: 'underline' })}>
-                    Inspect Build ↗
+                  <Link to={proofVisual.to} className="tlink">
+                    Inspect Build <Arr />
                   </Link>
                 </div>
                 <CasePreviewFrame
@@ -110,56 +91,36 @@ const BlogArticleTemplate = ({ article, allArticles }) => {
                   categoryTag={proofVisual.category}
                   highlightStat={proofVisual.domain}
                 />
-                <p style={{ margin: '12px 0 0', fontSize: 14, lineHeight: 1.5, color: 'rgba(244,242,236,.88)' }}>
-                  {proofVisual.caption}
+                <p className="fine">
+                  {noDash(proofVisual.caption)}
                 </p>
               </div>
-            </Reveal>
 
-            {/* Article Sections */}
-            {article.sections.map((sec, i) => (
-              <Reveal key={sec.id} delay={i * 60}>
-                <section id={sec.id} style={{ scrollMarginTop: 100 }}>
-                  <h2 style={{
-                    fontSize: 'clamp(22px, 2.6vw, 28px)',
-                    fontWeight: 800,
-                    lineHeight: 1.25,
-                    letterSpacing: '-0.015em',
-                    margin: '0 0 18px',
-                    paddingTop: 8,
-                    borderTop: i > 0 ? '1px solid rgba(23,21,26,.12)' : 'none',
-                  }}>
-                    {sec.heading}
+              {/* Article sections */}
+              {article.sections.map((sec) => (
+                <section id={sec.id} key={sec.id} className="post-sec">
+                  <h2>
+                    {noDash(sec.heading)}
                   </h2>
                   <div
                     className="cx-article-body"
-                    style={{ fontSize: 16.5, lineHeight: 1.75, color: 'rgba(23,21,26,.85)' }}
                     dangerouslySetInnerHTML={{ __html: sec.body }}
                   />
                 </section>
-              </Reveal>
-            ))}
+              ))}
+            </div>
           </article>
         </div>
       </section>
 
       {/* ── RELATED SERVICES ─────────────────────────────────────── */}
       {relatedServices.length > 0 && (
-        <section style={{ background: '#FFD84D', color: '#17151A', borderTop: '4px solid #17151A' }}>
-          <div className="cx-wrap cx-section">
-            <Reveal><SecNum n="+" label="Explore Related Systems" yellow /></Reveal>
-            <div className="cx-grid3" style={{ gap: 18 }}>
-              {relatedServices.map((svc, i) => (
-                <Reveal key={svc.slug} delay={i * 60}>
-                  <Link
-                    to={`/services/${svc.slug}`}
-                    className="cx-card-invert"
-                    style={{ padding: '22px 24px', height: '100%', boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14 }}
-                  >
-                    <span style={{ fontWeight: 800, fontSize: 16.5, letterSpacing: '-0.01em' }}>{svc.title}</span>
-                    <span aria-hidden="true" style={{ fontWeight: 900, fontSize: 18, flex: 'none' }}>→</span>
-                  </Link>
-                </Reveal>
+        <section className="sec sec-tint nx">
+          <div className="wrap">
+            <div className="post-label"><SecLabel n="+">Explore Related Systems</SecLabel></div>
+            <div className="linkgrid">
+              {relatedServices.map((svc) => (
+                <Link key={svc.slug} to={`/services/${svc.slug}`}>{svc.title}<Arr /></Link>
               ))}
             </div>
           </div>
@@ -168,35 +129,20 @@ const BlogArticleTemplate = ({ article, allArticles }) => {
 
       {/* ── RELATED ARTICLES ─────────────────────────────────────── */}
       {related.length > 0 && (
-        <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '4px solid #17151A' }}>
-          <div className="cx-wrap cx-section">
-            <Reveal><SecNum n="—" label="Related Reads" /></Reveal>
-            <div className="cx-grid2" style={{ gap: 28 }}>
-              {related.map((rel, i) => (
-                <Reveal key={rel.slug} delay={i * 90}>
-                  <Link
-                    to={`/blog/${rel.slug}`}
-                    className="cx-card"
-                    style={{
-                      display: 'block',
-                      textDecoration: 'none',
-                      color: 'inherit',
-                      background: '#F4F2EC',
-                      border: '2px solid #17151A',
-                      borderRadius: 16,
-                      padding: 28,
-                      transition: 'transform .15s, box-shadow .15s',
-                    }}
-                  >
-                    <span className="cx-tag cx-tag-indigo" style={{ marginBottom: 14, display: 'inline-block' }}>{rel.category}</span>
-                    <h3 style={{ fontSize: 19, fontWeight: 800, margin: '0 0 10px', lineHeight: 1.3, letterSpacing: '-0.01em' }}>
-                      {rel.title}
-                    </h3>
-                    <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.55, color: 'rgba(23,21,26,.65)' }}>
-                      {rel.excerpt}
-                    </p>
-                  </Link>
-                </Reveal>
+        <section className="sec nx">
+          <div className="wrap">
+            <div className="post-label"><SecLabel>Related Reads</SecLabel></div>
+            <div className="pts pts-2">
+              {related.map((rel) => (
+                <Link key={rel.slug} to={`/blog/${rel.slug}`} className="pt">
+                  <span className="pt-k post-rel-k">{rel.category}</span>
+                  <h3 className="pt-t">
+                    {noDash(rel.title)}
+                  </h3>
+                  <p>
+                    {noDash(rel.excerpt)}
+                  </p>
+                </Link>
               ))}
             </div>
           </div>
@@ -204,50 +150,41 @@ const BlogArticleTemplate = ({ article, allArticles }) => {
       )}
 
       {/* ── CTA ──────────────────────────────────────────────────── */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, marginBottom: 24 })}>
-              Build with Creativals
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 20 }}>
-              Ready to build something<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>that actually scales?</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={140}>
-            <p style={{ margin: '0 auto 36px', maxWidth: 520, fontSize: 17, lineHeight: 1.6, color: 'rgba(244,242,236,.75)' }}>
-              We turn architecture decisions into deployed, revenue-generating systems. Strategy, code, and growth — unified.
-            </p>
-          </Reveal>
-          <Reveal delay={200}>
-            <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap', justifyContent: 'center' }}>
-              <a
-                href={waLink(`Hi! I just read your article "${article.title}" and would like to discuss a project.`)}
-                target="_blank"
-                rel="noreferrer"
-                data-track-location={`blog_article_cta:${article.slug}`}
-                className="cx-btn cx-btn-lg cx-btn-yellow"
-              >
-                Get Free Growth Audit →
-              </a>
-              <Link to="/pricing" className="cx-btn cx-btn-lg cx-btn-outline-cream">
-                Compare Plans &amp; Pricing →
-              </Link>
-              <a
-                href={CALENDLY_URL}
-                target="_blank"
-                rel="noreferrer"
-                data-track-location={`blog_article_calendly:${article.slug}`}
-                className="cx-btn cx-btn-lg cx-btn-outline-cream"
-              >
-                Book 30-Min Call →
-              </a>
-            </div>
-          </Reveal>
+      <section className="cta nx">
+        <div className="wrap">
+          <SecLabel>Build with Creativals</SecLabel>
+          <h2 className="h2 h2-xl">
+            Ready to build something<br />
+            <span className="dim">that actually scales?</span>
+          </h2>
+          <p className="lede">
+            We turn architecture decisions into deployed, revenue-generating systems. Strategy, code, and growth, unified.
+          </p>
+          <div className="cta-row">
+            <a
+              href={waLink(`Hi! I just read your article "${article.title}" and would like to discuss a project.`)}
+              target="_blank"
+              rel="noreferrer"
+              data-track-location={`blog_article_cta:${article.slug}`}
+              className="btn btn-paper"
+            >
+              Get Free Growth Audit <Arr />
+            </a>
+            <Link to="/pricing" className="btn btn-ghost">
+              Compare Plans &amp; Pricing <Arr />
+            </Link>
+            <a
+              href={CALENDLY_URL}
+              target="_blank"
+              rel="noreferrer"
+              data-track-location={`blog_article_calendly:${article.slug}`}
+              className="btn btn-ghost"
+            >
+              Book 30-Min Call <Arr />
+            </a>
+          </div>
         </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </>
   );

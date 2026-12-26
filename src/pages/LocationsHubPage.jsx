@@ -9,7 +9,8 @@ import {
   FAQSection,
   ProgrammaticHero,
 } from '../components/ui/ProgrammaticSections';
-import { Reveal, SecNum, mono } from '../components/ui/primitives';
+import { Arr, Dot, SecLabel, noDash } from '../components/ui/ds';
+import '../styles/pages/hubs.css';
 
 const HYDERABAD_HQ_PAGES = [
   {
@@ -70,56 +71,20 @@ const REGION_FILTERS = [
   { id: 'global-metros', label: 'Global Metros (15)' },
 ];
 
-const pillStyle = (active) =>
-  mono({
-    fontSize: 11,
-    fontWeight: 700,
-    letterSpacing: '.05em',
-    textTransform: 'uppercase',
-    padding: '9px 14px',
-    minHeight: 40,
-    borderRadius: 6,
-    border: '1.5px solid #17151A',
-    background: active ? '#17151A' : '#FFFFFF',
-    color: active ? '#FFD84D' : '#17151A',
-    cursor: 'pointer',
-  });
-
-function LocationCompactGrid({ items = [], badgeColor = 'var(--indigo)', ctaLabel = 'Explore Hub →' }) {
+function LocationCompactGrid({ items = [], ctaLabel = 'Explore Hub' }) {
   if (!items.length) return null;
   return (
-    <div className="cx-grid3" style={{ gap: 18 }}>
+    <div className="pts">
       {items.map((item) => (
-        <Link
-          key={item.route || item.slug}
-          to={item.route}
-          className="cx-card"
-          style={{
-            background: '#FFFFFF',
-            color: '#17151A',
-            textDecoration: 'none',
-            display: 'flex',
-            flexDirection: 'column',
-            gap: 10,
-            padding: '22px 20px',
-          }}
-        >
+        <Link key={item.route || item.slug} to={item.route} className="pt">
           {item.category && (
-            <div style={mono({ fontSize: 10.5, fontWeight: 700, color: badgeColor, textTransform: 'uppercase' })}>
-              {item.category}
-            </div>
+            <div className="pt-k">{noDash(item.category)}</div>
           )}
-          <h3 style={{ margin: 0, fontWeight: 900, fontSize: 18.5, lineHeight: 1.25 }}>
-            {item.h1 || item.title}
-          </h3>
+          <h3 className="pt-t">{noDash(item.h1 || item.title)}</h3>
           {item.heroSub && (
-            <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.55, color: 'rgba(23,21,26,.76)', flex: 1 }}>
-              {item.heroSub}
-            </p>
+            <p style={{ flex: 1 }}>{noDash(item.heroSub)}</p>
           )}
-          <div style={mono({ fontSize: 11, fontWeight: 700, color: '#17151A', marginTop: 4 })}>
-            {ctaLabel}
-          </div>
+          <div className="tlink hb-go">{ctaLabel}<Arr /></div>
         </Link>
       ))}
     </div>
@@ -203,7 +168,7 @@ const LocationsHubPage = () => {
         eyebrow="Kondapur, Hyderabad HQ · 36 Indian States/UTs · 33 Commercial Metros · 9 Market Hubs"
         h1="Markets & Regional"
         h1Accent="Delivery Directory."
-        heroSub="Headquartered in Kondapur, Hyderabad — Creativals partners with healthcare networks, schools, real estate developers, Shopify D2C labels, hospitality brands, and B2B SaaS firms across India and global time zones with zero fake branch offices."
+        heroSub="Headquartered in Kondapur, Hyderabad, Creativals partners with healthcare networks, schools, real estate developers, Shopify D2C labels, hospitality brands, and B2B SaaS firms across India and global time zones with zero fake branch offices."
         stats={[
           { v: '36', l: 'Indian States & UTs' },
           { v: '33', l: 'Commercial Metros' },
@@ -214,34 +179,34 @@ const LocationsHubPage = () => {
         primaryCtaTo="/contact"
       />
 
-      {/* ── SEARCH & REGION FILTER CONTROLS — Cream ── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="Filter regional markets & hubs" /></Reveal>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 20, flexWrap: 'wrap', marginBottom: 22 }}>
-            <div>
-              <h2 className="cx-display cx-h2" style={{ marginBottom: 10 }}>
-                Browse every state,<br />
-                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>metro &amp; country desk.</span>
-              </h2>
-              <p className="cx-lead" style={{ maxWidth: 680 }}>
+      {/* ── SEARCH & REGION FILTER CONTROLS ── */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <header className="sec-head">
+            <SecLabel n="01">Filter regional markets &amp; hubs</SecLabel>
+            <h2 className="h2">
+              Browse every state,<br />
+              <span className="dim">metro &amp; country desk<Dot /></span>
+            </h2>
+            <div className="sec-side">
+              <p className="lede">
                 Filter by market tier or search any Indian state, Union Territory, metro corridor, or international desk to inspect local sector priorities, vernacular search behavior, and collaboration overlap.
               </p>
+              <div className="hb-search">
+                <label htmlFor="location-search" className="cx-label">Search State, UT, Metro or Country</label>
+                <input
+                  id="location-search"
+                  type="search"
+                  className="cx-input"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder="e.g. Karnataka, Mumbai, Dubai, Florida, Guyana..."
+                />
+              </div>
             </div>
-            <div style={{ minWidth: 280, flex: '1 1 300px', maxWidth: 420 }}>
-              <label htmlFor="location-search" className="cx-label">Search State, UT, Metro or Country</label>
-              <input
-                id="location-search"
-                type="search"
-                className="cx-input"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="e.g. Karnataka, Mumbai, Dubai, Florida, Guyana..."
-              />
-            </div>
-          </div>
+          </header>
 
-          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 38 }} role="tablist" aria-label="Filter locations by tier">
+          <div className="filters" role="tablist" aria-label="Filter locations by tier">
             {REGION_FILTERS.map((rf) => (
               <button
                 key={rf.id}
@@ -249,7 +214,7 @@ const LocationsHubPage = () => {
                 role="tab"
                 aria-selected={regionFilter === rf.id}
                 onClick={() => setRegionFilter(rf.id)}
-                style={pillStyle(regionFilter === rf.id)}
+                className={regionFilter === rf.id ? 'is-on' : undefined}
               >
                 {rf.label}
               </button>
@@ -257,113 +222,115 @@ const LocationsHubPage = () => {
           </div>
 
           {showGroup('country-hubs') && (
-            <div style={{ marginBottom: 48 }}>
-              <h2 className="cx-display" style={{ fontSize: 'clamp(22px, 2.5vw, 32px)', marginBottom: 14 }}>
+            <div className="hb-group">
+              <h2 className="h2 h2-sm">
                 {`Country & Cluster Hubs (${filteredCountries.length})`}
               </h2>
-              <LocationCompactGrid items={filteredCountries} ctaLabel="Open Country Hub →" />
+              <LocationCompactGrid items={filteredCountries} ctaLabel="Open Country Hub" />
             </div>
           )}
 
           {regionFilter === 'all' && filteredFlagships.length > 0 && (
-            <div style={{ marginBottom: 48 }}>
-              <h2 className="cx-display" style={{ fontSize: 'clamp(22px, 2.5vw, 32px)', marginBottom: 14 }}>
+            <div className="hb-group">
+              <h2 className="h2 h2-sm">
                 {`Hyderabad HQ & Strategic City Hubs (${filteredFlagships.length})`}
               </h2>
-              <LocationCompactGrid items={filteredFlagships} ctaLabel="Open Flagship Hub →" />
+              <LocationCompactGrid items={filteredFlagships} ctaLabel="Open Flagship Hub" />
             </div>
           )}
 
           {showGroup('indian-metros') && filteredIndianMetros.length > 0 && (
-            <div style={{ marginBottom: 48 }}>
-              <h2 className="cx-display" style={{ fontSize: 'clamp(22px, 2.5vw, 32px)', marginBottom: 14 }}>
+            <div className="hb-group">
+              <h2 className="h2 h2-sm">
                 {`Indian Commercial Metros (${filteredIndianMetros.length})`}
               </h2>
-              <LocationCompactGrid items={filteredIndianMetros} ctaLabel="Explore Metro →" />
+              <LocationCompactGrid items={filteredIndianMetros} ctaLabel="Explore Metro" />
             </div>
           )}
 
           {showGroup('global-metros') && filteredGlobalMetros.length > 0 && (
-            <div style={{ marginBottom: 48 }}>
-              <h2 className="cx-display" style={{ fontSize: 'clamp(22px, 2.5vw, 32px)', marginBottom: 14 }}>
+            <div className="hb-group">
+              <h2 className="h2 h2-sm">
                 {`Global Commercial Metros (${filteredGlobalMetros.length})`}
               </h2>
-              <LocationCompactGrid items={filteredGlobalMetros} ctaLabel="Explore Metro →" />
+              <LocationCompactGrid items={filteredGlobalMetros} ctaLabel="Explore Metro" />
             </div>
           )}
 
           {showGroup('indian-states') && filteredStates.length > 0 && (
-            <div style={{ marginBottom: 48 }}>
-              <h2 className="cx-display" style={{ fontSize: 'clamp(22px, 2.5vw, 32px)', marginBottom: 14 }}>
+            <div className="hb-group">
+              <h2 className="h2 h2-sm">
                 {`Indian States (${filteredStates.length})`}
               </h2>
-              <LocationCompactGrid items={filteredStates} ctaLabel="Explore State Hub →" />
+              <LocationCompactGrid items={filteredStates} ctaLabel="Explore State Hub" />
             </div>
           )}
 
           {showGroup('indian-uts') && filteredUts.length > 0 && (
-            <div style={{ marginBottom: 16 }}>
-              <h2 className="cx-display" style={{ fontSize: 'clamp(22px, 2.5vw, 32px)', marginBottom: 14 }}>
+            <div className="hb-group">
+              <h2 className="h2 h2-sm">
                 {`Indian Union Territories (${filteredUts.length})`}
               </h2>
-              <LocationCompactGrid items={filteredUts} ctaLabel="Explore UT Hub →" />
+              <LocationCompactGrid items={filteredUts} ctaLabel="Explore UT Hub" />
             </div>
           )}
         </div>
       </section>
 
-      {/* ── TRANSPARENT REMOTE DELIVERY ARCHITECTURE — White ── */}
-      <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '2px solid #17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="How our tiered geo delivery works" /></Reveal>
-          <div className="cx-grid2" style={{ gap: 28, alignItems: 'start' }}>
+      {/* ── TRANSPARENT REMOTE DELIVERY ARCHITECTURE ── */}
+      <section className="sec nx">
+        <div className="wrap">
+          <div className="hb-split">
             <div>
-              <h2 className="cx-display cx-h2" style={{ marginBottom: 16 }}>
+              <SecLabel n="02">How our tiered geo delivery works</SecLabel>
+              <h2 className="h2">
                 One real headquarters.<br />
-                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Zero fake branch pins.</span>
+                <span className="dim">Zero fake branch pins<Dot /></span>
               </h2>
-              <p className="cx-lead" style={{ marginBottom: 18 }}>
+              <p className="lede">
                 Many agencies publish hundreds of cloned city pages claiming physical offices in every tier-2 town. Creativals takes the opposite path: complete operational honesty anchored in Kondapur, Hyderabad alongside market-specific research for every state and metro we serve.
               </p>
-              <div className="cx-card" style={{ background: '#F4F2EC', padding: '20px 22px' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', marginBottom: 6 })}>
+              <div className="panel" style={{ marginTop: 26 }}>
+                <div className="panel-k">
                   OFFICIAL HEADQUARTERS ADDRESS
                 </div>
-                <address style={{ fontStyle: 'normal', fontSize: 14.5, lineHeight: 1.6, marginBottom: 12 }}>
+                <address className="hb-addr" style={{ marginTop: 0 }}>
                   <strong>Creativals</strong><br />
                   {FULL_ADDRESS}
                 </address>
-                <a href={MAPS_DIRECTIONS_URL} target="_blank" rel="noreferrer" className="cx-btn cx-btn-ink cx-btn-sm">
-                  View on Google Maps →
-                </a>
+                <div className="hb-acts">
+                  <a className="btn btn-ink" href={MAPS_DIRECTIONS_URL} target="_blank" rel="noreferrer">
+                    View on Google Maps <Arr />
+                  </a>
+                </div>
               </div>
             </div>
 
-            <div style={{ display: 'grid', gap: 14 }}>
-              <div className="cx-card" style={{ background: '#F4F2EC', padding: '20px 22px' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', marginBottom: 6 })}>
+            <div className="pts pts-1">
+              <div className="pt">
+                <div className="pt-k">
                   01 · VERNACULAR &amp; CORRIDOR SEARCH
                 </div>
-                <h3 style={{ margin: '0 0 6px', fontSize: 18, fontWeight: 800 }}>Regional Language &amp; Intent Architecture</h3>
-                <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.78)' }}>
+                <h3 className="pt-t">Regional Language &amp; Intent Architecture</h3>
+                <p>
                   Each state and metro page accounts for real commercial clusters, local Map Pack behavior, and bilingual buyer queries across Telugu, Hindi, Marathi, Tamil, Kannada, Malayalam, Gujarati, Bengali, Punjabi, Odia, Arabic, and Spanish markets.
                 </p>
               </div>
-              <div className="cx-card" style={{ background: '#F4F2EC', padding: '20px 22px' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', marginBottom: 6 })}>
+              <div className="pt">
+                <div className="pt-k">
                   02 · VERIFIED VERTICAL CAPABILITIES
                 </div>
-                <h3 style={{ margin: '0 0 6px', fontSize: 18, fontWeight: 800 }}>Proof-Backed Sector Execution</h3>
-                <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.78)' }}>
-                  We execute exclusively in verticals backed by our 192+ brand archive and 43 live client profiles — spanning healthcare and dental clinics, K-12 schools and higher education, real estate and interiors, Shopify/WooCommerce D2C, hospitality, and B2B SaaS.
+                <h3 className="pt-t">Proof-Backed Sector Execution</h3>
+                <p>
+                  We execute exclusively in verticals backed by our 192+ brand archive and 43 live client profiles, spanning healthcare and dental clinics, K-12 schools and higher education, real estate and interiors, Shopify/WooCommerce D2C, hospitality, and B2B SaaS.
                 </p>
               </div>
-              <div className="cx-card" style={{ background: '#F4F2EC', padding: '20px 22px' }}>
-                <div style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', marginBottom: 6 })}>
+              <div className="pt">
+                <div className="pt-k">
                   03 · TIME-ZONE &amp; CURRENCY ALIGNMENT
                 </div>
-                <h3 style={{ margin: '0 0 6px', fontSize: 18, fontWeight: 800 }}>Live Overlap Pods &amp; Transparent Billing</h3>
-                <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.78)' }}>
+                <h3 className="pt-t">Live Overlap Pods &amp; Transparent Billing</h3>
+                <p>
                   Indian brands collaborate in IST (10:00–19:00 Mon–Sat) with INR (₹) retainers from ₹25,000/month, while GCC, APAC, UK, Canadian, and US teams receive daily live sprint windows billed cleanly in local currency.
                 </p>
               </div>

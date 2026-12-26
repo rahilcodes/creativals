@@ -12,6 +12,7 @@ import {
   ProgrammaticHero,
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
+import { Arr } from '../components/ui/ds';
 
 const LegacyLandingPage = ({ slugOverride }) => {
   const params = useParams();
@@ -36,13 +37,17 @@ const LegacyLandingPage = ({ slugOverride }) => {
 
   if (!item) {
     return (
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <h1 className="cx-display cx-h1">Resource Not Found</h1>
-          <p className="cx-lead" style={{ marginBottom: 24 }}>
-            Explore our full digital engineering and marketing capabilities.
-          </p>
-          <Link to="/services" className="cx-btn cx-btn-ink">Browse Services →</Link>
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <h1 className="h1">Resource Not Found</h1>
+            <p className="lede">
+              Explore our full digital engineering and marketing capabilities.
+            </p>
+            <div className="phero-cta">
+              <Link to="/services" className="btn btn-ink">Browse Services <Arr /></Link>
+            </div>
+          </div>
         </div>
       </section>
     );

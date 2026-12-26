@@ -12,6 +12,7 @@ import {
   ProgrammaticHero,
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
+import { Arr } from '../components/ui/ds';
 
 const CompareDetailPage = ({ slugOverride }) => {
   const params = useParams();
@@ -35,13 +36,17 @@ const CompareDetailPage = ({ slugOverride }) => {
 
   if (!item) {
     return (
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <h1 className="cx-display cx-h1">Comparison Not Found</h1>
-          <p className="cx-lead" style={{ marginBottom: 24 }}>
-            This comparison guide is not available yet.
-          </p>
-          <Link to="/compare" className="cx-btn cx-btn-ink">Browse Comparisons →</Link>
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <h1 className="h1">Comparison Not Found</h1>
+            <p className="lede">
+              This comparison guide is not available yet.
+            </p>
+            <div className="phero-cta">
+              <Link to="/compare" className="btn btn-ink">Browse Comparisons <Arr /></Link>
+            </div>
+          </div>
         </div>
       </section>
     );

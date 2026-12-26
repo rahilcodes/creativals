@@ -8,14 +8,6 @@ import {
   formatNumber,
   useToolQueryState,
 } from './toolUtils';
-import { mono } from '../ui/primitives';
-
-const darkBoxStyle = {
-  background: '#17151A',
-  color: '#F4F2EC',
-  borderRadius: 12,
-  padding: 20,
-};
 
 const INDIA_BUILD_BASES = {
   business: { label: 'Business / Corporate Website', base: 45000, weeks: 3, maintenance: 4500 },
@@ -64,8 +56,8 @@ export function WebsiteCostEstimatorIndia() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 18 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Architecture Type</span>
           <select className="cx-input" value={state.siteType} onChange={(e) => update('siteType', e.target.value)}>
             {Object.entries(INDIA_BUILD_BASES).map(([k, v]) => (
@@ -73,7 +65,7 @@ export function WebsiteCostEstimatorIndia() {
             ))}
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Unique Page / Template Count</span>
           <input
             type="number"
@@ -85,7 +77,7 @@ export function WebsiteCostEstimatorIndia() {
             onChange={(e) => update('pagesCount', clampNum(e.target.value, 1, 250))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">UI / UX Design Scope</span>
           <select className="cx-input" value={state.designTier} onChange={(e) => update('designTier', e.target.value)}>
             <option value="clean_system">Clean Brand-Aligned Layout (1.0x)</option>
@@ -93,38 +85,38 @@ export function WebsiteCostEstimatorIndia() {
             <option value="bespoke_motion">Flagship Interactive & Visuals (1.35x)</option>
           </select>
         </label>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, alignItems: 'center', paddingTop: 18 }}>
-          <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5, fontWeight: 600, cursor: 'pointer' }}>
+        <div className="tl-checks">
+          <label className="tl-check">
             <input type="checkbox" checked={Boolean(state.seoFoundation)} onChange={(e) => update('seoFoundation', e.target.checked)} />
             Technical SEO + Schema
           </label>
-          <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5, fontWeight: 600, cursor: 'pointer' }}>
+          <label className="tl-check">
             <input type="checkbox" checked={Boolean(state.whatsappCrm)} onChange={(e) => update('whatsappCrm', e.target.checked)} />
             WhatsApp + CRM Sync
           </label>
-          <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5, fontWeight: 600, cursor: 'pointer' }}>
+          <label className="tl-check">
             <input type="checkbox" checked={Boolean(state.paymentGateway)} onChange={(e) => update('paymentGateway', e.target.checked)} />
             Razorpay / UPI Checkout
           </label>
-          <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5, fontWeight: 600, cursor: 'pointer' }}>
+          <label className="tl-check">
             <input type="checkbox" checked={Boolean(state.multilingual)} onChange={(e) => update('multilingual', e.target.checked)} />
             Multilingual / Hreflang
           </label>
         </div>
       </div>
 
-      <div style={darkBoxStyle}>
-        <div style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase', marginBottom: 14 })}>
+      <div className="panel panel-navy tl-out">
+        <div className="panel-k">
           India Engineering Budget &amp; Delivery Estimate
         </div>
-        <div className="cx-grid3" style={{ gap: 16 }}>
+        <div className="tl-tiles">
           <MetricTile
             label="Estimated Build Range"
             value={`${formatMoney(lowEst, 'INR')} – ${formatMoney(highEst, 'INR')}`}
-            accent="#FFD84D"
+            accent="var(--sun)"
             sub="Excludes 18% GST · 100% code ownership"
           />
-          <MetricTile label="Delivery Sprint Timeline" value={`${weeks}–${weeks + 2} weeks`} accent="#3DDC84" sub="Design, build, Core Web Vitals QA" />
+          <MetricTile label="Delivery Sprint Timeline" value={`${weeks}–${weeks + 2} weeks`} accent="var(--ok)" sub="Design, build, Core Web Vitals QA" />
           <MetricTile label="Recommended Care Retainer" value={`${formatMoney(baseObj.maintenance, 'INR')}/mo`} sub="Backups, uptime, security & speed checks" />
         </div>
       </div>
@@ -175,8 +167,8 @@ export function WebsiteCostEstimatorGlobal() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 18 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Target Market &amp; Currency</span>
           <select className="cx-input" value={state.market} onChange={(e) => update('market', e.target.value)}>
             {Object.entries(GLOBAL_MARKET_RATES).map(([k, v]) => (
@@ -184,7 +176,7 @@ export function WebsiteCostEstimatorGlobal() {
             ))}
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Build Scope</span>
           <select className="cx-input" value={state.scope} onChange={(e) => update('scope', e.target.value)}>
             {Object.entries(GLOBAL_SCOPES).map(([k, v]) => (
@@ -192,7 +184,7 @@ export function WebsiteCostEstimatorGlobal() {
             ))}
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Integration Complexity</span>
           <select className="cx-input" value={state.complexity} onChange={(e) => update('complexity', e.target.value)}>
             <option value="standard">Standard APIs &amp; Analytics (1.0x)</option>
@@ -200,7 +192,7 @@ export function WebsiteCostEstimatorGlobal() {
             <option value="enterprise">ERP / SSO / Custom Middleware (1.45x)</option>
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Compliance &amp; Accessibility Pack</span>
           <select className="cx-input" value={state.compliancePack} onChange={(e) => update('compliancePack', e.target.value)}>
             <option value="none">Standard HTTPS &amp; Privacy Notice</option>
@@ -209,20 +201,20 @@ export function WebsiteCostEstimatorGlobal() {
           </select>
         </label>
       </div>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 14, fontWeight: 600, marginBottom: 18, cursor: 'pointer' }}>
+      <label className="tl-check tl-check-row">
         <input type="checkbox" checked={Boolean(state.postLaunchSeo)} onChange={(e) => update('postLaunchSeo', e.target.checked)} />
         Include Technical SEO Migration, Redirect Map &amp; Core Web Vitals Launch Pack
       </label>
 
-      <div style={darkBoxStyle}>
-        <div style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase', marginBottom: 14 })}>
-          Global Engineering vs Domestic Agency Benchmark ({state.market})
+      <div className="panel panel-navy tl-out">
+        <div className="panel-k">
+          {`Global Engineering vs Domestic Agency Benchmark (${state.market})`}
         </div>
-        <div className="cx-grid3" style={{ gap: 16 }}>
+        <div className="tl-tiles">
           <MetricTile
             label="Senior Hybrid Agency Scope"
             value={`${fmt(localConverted)} – ${fmt(localHigh)}`}
-            accent="#FFD84D"
+            accent="var(--sun)"
             sub="Dedicated Kondapur HQ pod · overlap hours"
           />
           <MetricTile
@@ -233,7 +225,7 @@ export function WebsiteCostEstimatorGlobal() {
           <MetricTile
             label="Estimated Delivery Window"
             value={`${scope.weeks}–${scope.weeks + 2} weeks`}
-            accent="#3DDC84"
+            accent="var(--ok)"
             sub="Weekly staging demos & Git handover"
           />
         </div>
@@ -281,16 +273,16 @@ export function ShopifyVsWooCommerceTcoCalculator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 18 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Currency</span>
           <select className="cx-input" value={state.currency} onChange={(e) => update('currency', e.target.value)}>
             <option value="INR">INR (₹)</option>
             <option value="USD">USD ($)</option>
           </select>
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Annual Store GMV ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Annual Store GMV (${state.currency})`}</span>
           <input
             type="number"
             min={10000}
@@ -300,7 +292,7 @@ export function ShopifyVsWooCommerceTcoCalculator() {
             onChange={(e) => update('annualGmv', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Shopify Plan Tier</span>
           <select className="cx-input" value={state.shopifyPlan} onChange={(e) => update('shopifyPlan', e.target.value)}>
             <option value="basic">Basic Shopify (2.0% external gateway fee)</option>
@@ -308,8 +300,8 @@ export function ShopifyVsWooCommerceTcoCalculator() {
             <option value="advanced">Advanced Shopify (0.6% external gateway fee)</option>
           </select>
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Monthly Shopify App Subscriptions ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Monthly Shopify App Subscriptions (${state.currency})`}</span>
           <input
             type="number"
             min={0}
@@ -319,8 +311,8 @@ export function ShopifyVsWooCommerceTcoCalculator() {
             onChange={(e) => update('paidAppsMonthly', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Managed WooCommerce Hosting ({state.currency}/mo)</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Managed WooCommerce Hosting (${state.currency}/mo)`}</span>
           <input
             type="number"
             min={0}
@@ -330,7 +322,7 @@ export function ShopifyVsWooCommerceTcoCalculator() {
             onChange={(e) => update('wooHostingMonthly', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Monthly Dev &amp; Maintenance Hours (Woo)</span>
           <input
             type="number"
@@ -344,21 +336,21 @@ export function ShopifyVsWooCommerceTcoCalculator() {
         </label>
       </div>
 
-      <div style={darkBoxStyle}>
-        <div style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase', marginBottom: 14 })}>
+      <div className="panel panel-navy tl-out">
+        <div className="panel-k">
           3-Year Total Cost of Ownership (TCO) Comparison
         </div>
-        <div className="cx-grid3" style={{ gap: 16 }}>
+        <div className="tl-tiles">
           <MetricTile
             label="Shopify 3-Year TCO"
             value={formatMoney(shopify3Yr, state.currency)}
-            accent="#FFD84D"
+            accent="var(--sun)"
             sub={`${formatMoney(shopifyYear1, state.currency)}/yr incl. external tx fee`}
           />
           <MetricTile
             label="WooCommerce 3-Year TCO"
             value={formatMoney(woo3Yr, state.currency)}
-            accent="#3DDC84"
+            accent="var(--ok)"
             sub={`${formatMoney(wooYear1, state.currency)}/yr incl. hosting & dev ops`}
           />
           <MetricTile
@@ -405,8 +397,8 @@ export function PageSpeedRevenueLeakCalculator() {
 
   return (
     <div>
-      <div className="cx-grid2" style={{ gap: 16, marginBottom: 18 }}>
-        <label style={{ display: 'block' }}>
+      <div className="tl-grid">
+        <label className="tl-field">
           <span className="cx-label">Currency</span>
           <select className="cx-input" value={state.currency} onChange={(e) => update('currency', e.target.value)}>
             {Object.keys(CURRENCIES).map((c) => (
@@ -414,7 +406,7 @@ export function PageSpeedRevenueLeakCalculator() {
             ))}
           </select>
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Monthly Organic &amp; Paid Sessions</span>
           <input
             type="number"
@@ -425,7 +417,7 @@ export function PageSpeedRevenueLeakCalculator() {
             onChange={(e) => update('monthlySessions', clampNum(e.target.value, 0))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Current Mobile LCP (Seconds)</span>
           <input
             type="number"
@@ -437,7 +429,7 @@ export function PageSpeedRevenueLeakCalculator() {
             onChange={(e) => update('currentLcpSec', clampNum(e.target.value, 0.5, 20))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Target Mobile LCP (Seconds)</span>
           <input
             type="number"
@@ -449,7 +441,7 @@ export function PageSpeedRevenueLeakCalculator() {
             onChange={(e) => update('targetLcpSec', clampNum(e.target.value, 0.5, 20))}
           />
         </label>
-        <label style={{ display: 'block' }}>
+        <label className="tl-field">
           <span className="cx-label">Current Conversion Rate (%)</span>
           <input
             type="number"
@@ -461,8 +453,8 @@ export function PageSpeedRevenueLeakCalculator() {
             onChange={(e) => update('currentCvr', clampNum(e.target.value, 0.05, 50))}
           />
         </label>
-        <label style={{ display: 'block' }}>
-          <span className="cx-label">Average Order / Lead Value ({state.currency})</span>
+        <label className="tl-field">
+          <span className="cx-label">{`Average Order / Lead Value (${state.currency})`}</span>
           <input
             type="number"
             min={10}
@@ -474,27 +466,27 @@ export function PageSpeedRevenueLeakCalculator() {
         </label>
       </div>
 
-      <div style={darkBoxStyle}>
-        <div style={mono({ fontSize: 11, color: '#FFD84D', textTransform: 'uppercase', marginBottom: 14 })}>
+      <div className="panel panel-navy tl-out">
+        <div className="panel-k">
           Core Web Vitals Latency &amp; Revenue Recovery Estimate
         </div>
-        <div className="cx-grid3" style={{ gap: 16 }}>
+        <div className="tl-tiles">
           <MetricTile
             label="Annual Revenue Leak"
             value={formatMoney(annualRevenueLeak, state.currency)}
-            accent="#FCA5A5"
+            accent="var(--red-on-dark)"
             sub={`${formatMoney(monthlyRevenueLeak, state.currency)}/mo recoverable`}
           />
           <MetricTile
             label="Projected CVR Lift"
             value={`${currentCvr.toFixed(2)}% → ${projectedCvr.toFixed(2)}%`}
-            accent="#3DDC84"
+            accent="var(--ok)"
             sub={`+${relUpliftPct.toFixed(1)}% relative conversion gain`}
           />
           <MetricTile
             label="Annual Gross Profit Upside"
             value={formatMoney(annualGrossProfitRecovered, state.currency)}
-            accent="#FFD84D"
+            accent="var(--sun)"
             sub={`+${formatNumber(extraOrdersMonthly)} extra orders/mo`}
           />
         </div>

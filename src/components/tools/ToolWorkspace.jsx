@@ -23,7 +23,7 @@ import {
   UtmCampaignBuilder,
   WhatsappLinkGenerator,
 } from './CampaignBuilders';
-import { mono } from '../ui/primitives';
+import '../../styles/pages/tools.css';
 
 const TOOL_REGISTRY = {
   'ad-budget-roi-calculator': AdBudgetRoiCalculator,
@@ -48,18 +48,14 @@ export default function ToolWorkspace({ item, slug }) {
   const ActiveTool = TOOL_REGISTRY[slug] || AdBudgetRoiCalculator;
 
   return (
-    <div
-      data-tool-interactive="1"
-      className="cx-card"
-      style={{ background: '#FFFFFF', maxWidth: 980, padding: '28px 26px', margin: '0 auto' }}
-    >
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
-        <span style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', textTransform: 'uppercase', letterSpacing: '.08em' })}>
+    <div data-tool-interactive="1" className="tl nx">
+      <div className="tl-top">
+        <span className="tl-k">
           {item?.category ? `${item.category} · Interactive Workspace` : 'Interactive Workspace'}
         </span>
-        <span className="cx-tag cx-tag-yellow">Live Browser Engine</span>
+        <span className="tag">Live Browser Engine</span>
       </div>
-      <h2 className="cx-display" style={{ fontSize: 'clamp(22px, 2.8vw, 30px)', margin: '0 0 20px' }}>
+      <h2 className="h3 tl-h">
         {item?.calculatorTitle || `${item?.h1 || item?.title} Workspace`}
       </h2>
       <ActiveTool />

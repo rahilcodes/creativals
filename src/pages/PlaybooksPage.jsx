@@ -10,21 +10,7 @@ import {
   ProgrammaticHero,
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
-import { Reveal, SecNum, mono } from '../components/ui/primitives';
-
-const pillStyle = (active) => mono({
-  fontSize: 11,
-  fontWeight: 700,
-  letterSpacing: '.05em',
-  textTransform: 'uppercase',
-  padding: '9px 14px',
-  minHeight: 40,
-  borderRadius: 6,
-  border: '1.5px solid #17151A',
-  background: active ? '#17151A' : '#FFFFFF',
-  color: active ? '#FFD84D' : '#17151A',
-  cursor: 'pointer',
-});
+import { Dot, Rv, SecLabel } from '../components/ui/ds';
 
 const HUB_SECTIONS = [
   {
@@ -128,30 +114,30 @@ const PlaybooksPage = () => {
         primaryCtaTo="/contact"
       />
 
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="The playbooks" /></Reveal>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 16, flexWrap: 'wrap', marginBottom: 20 }}>
-            <h2 className="cx-display cx-h2" style={{ margin: 0 }}>
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <header className="sec-head">
+            <SecLabel n="01">The playbooks</SecLabel>
+            <h2 className="h2">
               Step-by-step.<br />
-              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>No gatekeeping.</span>
+              <span className="dim">No gatekeeping<Dot /></span>
             </h2>
             {items.length > 0 && (
-              <div style={mono({ fontSize: 12, fontWeight: 700, opacity: 0.78 })}>
-                {`Showing ${filtered.length} of ${items.length} Playbooks`}
+              <div className="sec-side">
+                <div className="fine">{`Showing ${filtered.length} of ${items.length} Playbooks`}</div>
               </div>
             )}
-          </div>
+          </header>
 
           {categories.length > 1 && (
-            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 28 }} role="group" aria-label="Filter playbooks by category">
+            <div className="filters" role="group" aria-label="Filter playbooks by category">
               {categories.map((cat) => (
                 <button
                   key={cat}
                   type="button"
                   aria-pressed={selectedCategory === cat}
                   onClick={() => setSelectedCategory(cat)}
-                  style={pillStyle(selectedCategory === cat)}
+                  className={selectedCategory === cat ? 'is-on' : undefined}
                 >
                   {cat}
                 </button>
@@ -168,15 +154,15 @@ const PlaybooksPage = () => {
         </div>
       </section>
 
-      <section style={{ background: '#FFD84D', color: '#17151A', borderTop: '4px solid #17151A', borderBottom: '4px solid #17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="The shortcut" yellow /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 0 }}>
+      <section className="sec sec-lav nx">
+        <div className="wrap">
+          <Rv>
+            <SecLabel n="02">The shortcut</SecLabel>
+            <h2 className="h2 h2-xl" style={{ marginTop: 18 }}>
               Why read the manual<br />
-              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>when the architects can build it?</span>
+              <span className="dim">when the architects can build it?</span>
             </h2>
-          </Reveal>
+          </Rv>
         </div>
       </section>
 

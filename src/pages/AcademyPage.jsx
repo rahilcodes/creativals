@@ -1,7 +1,8 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink , mono } from '../components/ui/primitives';
-
+import { waLink } from '../components/ui/primitives';
+import { Arr, Dot, Rv, SecLabel } from '../components/ui/ds';
+import '../styles/pages/tools.css';
 
 const WA_MSG = 'Hi! I want to join the waitlist for the Creativals Growth Academy.';
 
@@ -35,116 +36,95 @@ const AcademyPage = () => {
 
   return (
     <>
-      {/* 1. HERO — indigo */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              The Growth Academy
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h1 className="cx-display cx-h1" style={{ marginBottom: 30 }}>
+      {/* 1. HERO */}
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <p className="eyebrow">The Growth Academy</p>
+            <h1 className="h1">
               Learn the math<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>behind the millions.</span>
+              <em>behind the millions<Dot /></em>
             </h1>
-          </Reveal>
-          <Reveal delay={140}>
-            <p style={{ margin: '0 0 38px', maxWidth: 560, fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.85)' }}>
+            <p className="lede">
               An invite-only incubator teaching founders and media buyers the exact Traffic, Conversion, and Automation
               systems we use to scale Indian enterprises.
             </p>
-          </Reveal>
-          <Reveal delay={200}>
-            <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
-              Join the Waitlist →
-            </a>
-          </Reveal>
+            <div className="phero-cta">
+              <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="btn btn-ink">
+                Join the Waitlist <Arr />
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
-      {/* 2. CURRICULUM — cream */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="The curriculum" /></Reveal>
-          <div style={{ marginBottom: 60 }}>
-            <Reveal delay={60}>
-              <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-                The 8-week<br />
-                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>curriculum.</span>
-              </h2>
-            </Reveal>
-          </div>
-          <div className="cx-grid3">
+      {/* 2. CURRICULUM */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="01">The curriculum</SecLabel>
+            <h2 className="h2">
+              The 8-week<br />
+              <span className="dim">curriculum<Dot /></span>
+            </h2>
+          </Rv>
+          <div className="pts">
             {MODULES.map((m, i) => (
-              <Reveal key={m.n} delay={i * 120}>
-                <div className={`cx-card ${m.tilt}`} style={{ height: '100%', boxSizing: 'border-box' }}>
-                  <div style={{ fontWeight: 900, fontSize: 56, fontStretch: '120%', lineHeight: 1, color: 'var(--indigo)', marginBottom: 20 }}>{m.n}</div>
-                  <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'rgba(23,21,26,.5)', marginBottom: 8 })}>
-                    {`Module ${i + 1}`}
-                  </div>
-                  <div style={{ fontWeight: 800, fontSize: 22, margin: '0 0 12px', letterSpacing: '-0.01em' }}>{m.title}</div>
-                  <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.68)' }}>{m.desc}</p>
+              <div className="pt" key={m.n}>
+                <div className="pt-big">{m.n}</div>
+                <div className="pt-k" style={{ marginTop: 18 }}>
+                  {`Module ${i + 1}`}
                 </div>
-              </Reveal>
+                <div className="pt-t">{m.title}</div>
+                <p>{m.desc}</p>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 3. COHORT — yellow */}
-      <section style={{ background: '#FFD84D', color: '#17151A', borderTop: '4px solid #17151A', borderBottom: '4px solid #17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="The cohort" yellow /></Reveal>
-          <div className="cx-grid2" style={{ alignItems: 'end' }}>
-            <Reveal delay={60}>
-              <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 0 }}>
+      {/* 3. COHORT */}
+      <section className="sec sec-lav nx">
+        <div className="wrap">
+          <SecLabel n="02">The cohort</SecLabel>
+          <div className="split" style={{ marginTop: 18 }}>
+            <Rv>
+              <h2 className="h2 h2-xl">
                 Only 50 operators<br />
-                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>per cohort.</span>
+                <span className="dim">per cohort<Dot /></span>
               </h2>
-            </Reveal>
-            <div>
-              <Reveal delay={100}>
-                <div style={mono({ fontSize: 12, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', background: '#17151A', color: '#FFD84D', borderRadius: 4, padding: '9px 16px', display: 'inline-block', marginBottom: 18 })}>
-                  Cohort starting Q4 2026
-                </div>
-              </Reveal>
-              <Reveal delay={160}>
-                <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: 'rgba(23,21,26,.75)', maxWidth: 460 }}>
-                  Invite-only, execution-focused, and capped small on purpose. Every operator ships real campaigns —
-                  not certificates.
-                </p>
-              </Reveal>
-            </div>
+            </Rv>
+            <Rv>
+              <div className="fine" style={{ marginBottom: 14, color: 'var(--navy)' }}>
+                Cohort starting Q4 2026
+              </div>
+              <p className="lede">
+                Invite-only, execution-focused, and capped small on purpose. Every operator ships real campaigns,
+                not certificates.
+              </p>
+            </Rv>
           </div>
         </div>
       </section>
 
-      {/* 4. FINAL CTA — ink */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, marginBottom: 26 })}>
-              Cohort starting Q4 2026 · 50 seats
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 22 }}>
-              Join the<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>waitlist.</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={140}>
-            <p style={{ margin: '0 auto 36px', maxWidth: 460, fontSize: 17, lineHeight: 1.6, color: 'rgba(244,242,236,.75)' }}>
-              Only 50 operators accepted per cohort.
-            </p>
-          </Reveal>
-          <Reveal delay={200}>
-            <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
-              Get Early Access →
+      {/* 4. CLOSING BAND */}
+      <section className="cta nx">
+        <div className="wrap">
+          <SecLabel>Cohort starting Q4 2026 · 50 seats</SecLabel>
+          <h2 className="h2 h2-xl">
+            Join the<br />
+            <span className="dim">waitlist.</span>
+          </h2>
+          <p className="lede">
+            Only 50 operators accepted per cohort.
+          </p>
+          <div className="cta-row">
+            <a href={waLink(WA_MSG)} target="_blank" rel="noreferrer" className="btn btn-paper">
+              Get Early Access <Arr />
             </a>
-          </Reveal>
+          </div>
         </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </>
   );

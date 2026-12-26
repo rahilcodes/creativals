@@ -12,6 +12,7 @@ import {
   ProgrammaticHero,
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
+import { Arr } from '../components/ui/ds';
 
 const GlossaryDetailPage = ({ slugOverride }) => {
   const params = useParams();
@@ -34,13 +35,17 @@ const GlossaryDetailPage = ({ slugOverride }) => {
 
   if (!item) {
     return (
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <h1 className="cx-display cx-h1">Term Not Found</h1>
-          <p className="cx-lead" style={{ marginBottom: 24 }}>
-            This glossary entry is not available yet.
-          </p>
-          <Link to="/glossary" className="cx-btn cx-btn-ink">Browse Glossary →</Link>
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <h1 className="h1">Term Not Found</h1>
+            <p className="lede">
+              This glossary entry is not available yet.
+            </p>
+            <div className="phero-cta">
+              <Link to="/glossary" className="btn btn-ink">Browse Glossary <Arr /></Link>
+            </div>
+          </div>
         </div>
       </section>
     );

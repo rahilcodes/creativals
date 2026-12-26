@@ -1,9 +1,10 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { faqSchema } from '../config/schema';
-import { Reveal, SecNum, waLink, mono } from '../components/ui/primitives';
+import { waLink } from '../components/ui/primitives';
+import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
+import '../styles/pages/about.css';
 
 const FARHAN_GUIDES = [
   {
@@ -124,222 +125,143 @@ const FarhanProfilePage = () => {
 
   return (
     <div>
-      {/* ── HERO SECTION ── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap" style={{ paddingTop: 96, paddingBottom: 90 }}>
-          <Reveal immediate>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              Inside Creativals · Executive Profile · @farhan
+      {/* ── HERO ── */}
+      <section className="phero nx">
+        <div className="wrap phero-in">
+          <div>
+            <p className="eyebrow">Inside Creativals · Executive Profile · @farhan</p>
+            <h1 className="h1">Mohammed Farhan Azeez</h1>
+            <div className="h1-sub">Creative Director · Brand & UI/UX Strategist</div>
+            <p className="lede">
+              Directing creative strategy, visual identity, and high-conversion UI/UX at Creativals. Farhan turns brand storytelling into measurable direct-response performance.
+            </p>
+            <div className="phero-cta">
+              <a className="btn btn-ink" href="https://in.linkedin.com/in/mohammed-farhan-azeez" target="_blank" rel="noreferrer">
+                LinkedIn Profile <Arr />
+              </a>
+              <a className="btn btn-line" href={waLink('Hi Farhan! I read your profile on Creativals and want to consult on branding and video ad creatives.')} target="_blank" rel="noreferrer">
+                Creative Consult with Farhan <Arr />
+              </a>
             </div>
-          </Reveal>
+          </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 48, alignItems: 'center' }}>
-            <div>
-              <Reveal immediate>
-                <h1 className="cx-display cx-h1" style={{ marginBottom: 16 }}>
-                  Mohammed Farhan Azeez
-                </h1>
-              </Reveal>
-              <Reveal immediate>
-                <div style={{ fontSize: 'clamp(18px, 2.2vw, 24px)', fontWeight: 700, color: '#FFD84D', marginBottom: 24, fontStyle: 'italic' }}>
-                  Creative Director · Brand & UI/UX Strategist
-                </div>
-              </Reveal>
-              <Reveal immediate>
-                <p style={{ margin: '0 0 32px', fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.92)', maxWidth: 540 }}>
-                  Directing creative strategy, visual identity, and high-conversion UI/UX at Creativals. Farhan turns brand storytelling into measurable direct-response performance.
-                </p>
-              </Reveal>
-              <Reveal immediate>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
-                  <a
-                    href="https://in.linkedin.com/in/mohammed-farhan-azeez"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="cx-btn cx-btn-lg cx-btn-yellow"
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}
-                  >
-                    LinkedIn Profile ↗
-                  </a>
-                  <a
-                    href={waLink('Hi Farhan! I read your profile on Creativals and want to consult on branding and video ad creatives.')}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="cx-btn cx-btn-lg"
-                    style={{ background: 'rgba(244,242,236,.12)', color: '#F4F2EC', border: '1px solid rgba(244,242,236,.25)' }}
-                  >
-                    Creative Consult with Farhan →
-                  </a>
-                </div>
-              </Reveal>
+          {/* Portrait panel */}
+          <div className="panel portrait">
+            <div className="portrait-img">
+              <img src="/farhan.webp" alt="Mohammed Farhan Azeez" width="380" height="380" />
             </div>
-
-            {/* Profile Avatar Card */}
-            <Reveal delay={120}>
-              <div
-                className="cx-card"
-                style={{
-                  padding: 24,
-                  background: '#17151A',
-                  color: '#F4F2EC',
-                  border: '3px solid #17151A',
-                  borderRadius: 24,
-                  boxShadow: '8px 8px 0px rgba(255,216,77,.85)',
-                  maxWidth: 380,
-                  margin: '0 auto',
-                }}
-              >
-                <div style={{ width: '100%', aspectRatio: '1/1', borderRadius: 16, overflow: 'hidden', border: '2px solid rgba(244,242,236,.2)', marginBottom: 20 }}>
-                  <img
-                    src="/farhan.webp"
-                    alt="Mohammed Farhan Azeez"
-                    width="380"
-                    height="380"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-                  />
-                </div>
-                <div style={mono({ fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: '#FFD84D', marginBottom: 8 })}>
-                  CREATIVE PHILOSOPHY
-                </div>
-                <p style={{ margin: 0, fontSize: 17, fontWeight: 700, lineHeight: 1.4, fontStyle: 'italic' }}>
-                  "Design is not decoration. It's direction."
-                </p>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 18 }}>
-                  <span className="cx-tag cx-tag-indigo">Branding</span>
-                  <span className="cx-tag cx-tag-indigo">Design</span>
-                  <span className="cx-tag cx-tag-indigo">Video</span>
-                  <span className="cx-tag cx-tag-indigo">Visual Identity</span>
-                </div>
-              </div>
-            </Reveal>
+            <div className="panel-k">CREATIVE PHILOSOPHY</div>
+            <p className="portrait-q">"Design is not decoration. It's direction."</p>
+            <div className="pills">
+              <span>Branding</span>
+              <span>Design</span>
+              <span>Video</span>
+              <span>Visual Identity</span>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* ── SECTION 1 — CREATIVE APPROACH ── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="The Creative Vision" /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 28 }}>
+      {/* ── 01 · STORY ── */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="01">The Creative Vision</SecLabel>
+            <h2 className="h2">
               Performance design.<br />
-              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Built for conversion.</span>
+              <span className="dim">Built for conversion<Dot /></span>
             </h2>
-          </Reveal>
+          </Rv>
 
-          <div className="cx-grid2" style={{ alignItems: 'start', marginBottom: 56 }}>
-            <Reveal delay={120}>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-                <p className="cx-lead" style={{ fontSize: 19, fontWeight: 600, color: '#17151A' }}>
-                  Mohammed Farhan Azeez directs visual strategy, brand identity design, and video production for Creativals and its global portfolio of clients.
-                </p>
-                <p className="cx-lead">
-                  Farhan believes design should never exist in a vacuum. Every graphic, video hook, logo asset, and user interface is engineered to guide the customer's attention, communicate trust instantly, and drive action.
-                </p>
-                <p className="cx-lead">
-                  From direct-response reel ads that cut through noisy social media feeds to enterprise branding systems and mobile app UI/UX, Farhan ensures visual assets deliver high return on investment.
-                </p>
-              </div>
-            </Reveal>
+          <div className="duo is-top">
+            <Rv className="about-copy">
+              <p>
+                Mohammed Farhan Azeez directs visual strategy, brand identity design, and video production for Creativals and its global portfolio of clients.
+              </p>
+              <p>
+                Farhan believes design should never exist in a vacuum. Every graphic, video hook, logo asset, and user interface is engineered to guide the customer's attention, communicate trust instantly, and drive action.
+              </p>
+              <p>
+                From direct-response reel ads that cut through noisy social media feeds to enterprise branding systems and mobile app UI/UX, Farhan ensures visual assets deliver high return on investment.
+              </p>
+            </Rv>
 
-            <Reveal delay={180}>
-              <div className="cx-card" style={{ boxSizing: 'border-box', padding: 32 }}>
-                <div style={mono({ fontSize: 11, fontWeight: 600, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 18 })}>
-                  Creative Expertise
-                </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-                  <div style={{ display: 'flex', gap: 12, fontSize: 15, color: 'rgba(23,21,26,.8)' }}>
-                    <span style={{ color: '#3DDC84', fontWeight: 900 }}>✓</span>
-                    <span><strong>Direct-Response Video Ads:</strong> High-hook short-form videos engineered for TikTok, Reels, and YouTube Shorts.</span>
-                  </div>
-                  <div style={{ display: 'flex', gap: 12, fontSize: 15, color: 'rgba(23,21,26,.8)' }}>
-                    <span style={{ color: '#3DDC84', fontWeight: 900 }}>✓</span>
-                    <span><strong>Full Brand Identity Systems:</strong> Logo design, typography scale, visual guidelines, and brand books.</span>
-                  </div>
-                  <div style={{ display: 'flex', gap: 12, fontSize: 15, color: 'rgba(23,21,26,.8)' }}>
-                    <span style={{ color: '#3DDC84', fontWeight: 900 }}>✓</span>
-                    <span><strong>Conversion UI/UX Architecture:</strong> Designing intuitive, beautiful web and app interfaces.</span>
-                  </div>
-                  <div style={{ display: 'flex', gap: 12, fontSize: 15, color: 'rgba(23,21,26,.8)' }}>
-                    <span style={{ color: '#3DDC84', fontWeight: 900 }}>✓</span>
-                    <span><strong>Pitch Decks & Print Collateral:</strong> Investor decks, packaging design, and high-impact physical assets.</span>
-                  </div>
-                </div>
-              </div>
-            </Reveal>
-          </div>
-        </div>
-      </section>
-
-      {/* ── SECTION 2 — CREATIVE PILLARS (YELLOW) ── */}
-      <section style={{ background: '#FFD84D', color: '#17151A', borderTop: '4px solid #17151A', borderBottom: '4px solid #17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="Creative Pillars" yellow /></Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2" style={{ marginBottom: 40 }}>
-              Design principles Farhan uses to<br />
-              <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>elevate brand presence.</span>
-            </h2>
-          </Reveal>
-
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 24 }}>
-            {FARHAN_PILLARS.map((p, idx) => (
-              <Reveal key={p.num} delay={idx * 80}>
-                <div className="cx-card" style={{ height: '100%', boxSizing: 'border-box', padding: 28 }}>
-                  <div style={{ fontWeight: 900, fontSize: 32, color: 'var(--indigo)', marginBottom: 12 }}>{p.num}</div>
-                  <div style={{ fontWeight: 800, fontSize: 20, marginBottom: 10 }}>{p.title}</div>
-                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.75)' }}>{p.desc}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── SECTION 3 — METRICS & LAWS (DARK) ── */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="03" label="Creative Impact" yellow /></Reveal>
-
-          {/* Metrics */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '36px 28px', margin: '40px 0 72px' }}>
-            {FARHAN_METRICS.map((m, idx) => (
-              <Reveal key={m.label} delay={idx * 70}>
+            <Rv className="panel">
+              <div className="panel-k">Creative Expertise</div>
+              <div className="marks">
                 <div>
-                  <div style={{ fontWeight: 900, fontSize: 'clamp(40px, 4.5vw, 60px)', color: '#FFD84D', lineHeight: 1 }}>
-                    {m.value}
-                  </div>
-                  <div style={mono({ fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', marginTop: 10, color: 'rgba(244,242,236,.6)' })}>
-                    {m.label}
-                  </div>
+                  <span className="mark mark-ok">✓</span>
+                  <span><strong>Direct-Response Video Ads:</strong> High-hook short-form videos engineered for TikTok, Reels, and YouTube Shorts.</span>
                 </div>
-              </Reveal>
-            ))}
+                <div>
+                  <span className="mark mark-ok">✓</span>
+                  <span><strong>Full Brand Identity Systems:</strong> Logo design, typography scale, visual guidelines, and brand books.</span>
+                </div>
+                <div>
+                  <span className="mark mark-ok">✓</span>
+                  <span><strong>Conversion UI/UX Architecture:</strong> Designing intuitive, beautiful web and app interfaces.</span>
+                </div>
+                <div>
+                  <span className="mark mark-ok">✓</span>
+                  <span><strong>Pitch Decks & Print Collateral:</strong> Investor decks, packaging design, and high-impact physical assets.</span>
+                </div>
+              </div>
+            </Rv>
           </div>
+        </div>
+      </section>
 
-          <Reveal delay={60}>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', color: 'rgba(244,242,236,.55)', marginBottom: 20 })}>
-              Farhan's Design Laws
-            </div>
-          </Reveal>
+      {/* ── 02 · PILLARS ── */}
+      <section className="sec nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="02">Creative Pillars</SecLabel>
+            <h2 className="h2">
+              Design principles Farhan uses to<br />
+              <span className="dim">elevate brand presence<Dot /></span>
+            </h2>
+          </Rv>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-            {FARHAN_LAWS.map((law, idx) => (
-              <Reveal key={law.title} delay={idx * 60}>
-                <div
-                  className="cx-sysrow"
-                  style={{ gridTemplateColumns: '220px 1fr', gap: 24, padding: '20px 24px', background: 'rgba(244,242,236,.04)', border: '1px solid rgba(244,242,236,.1)', borderRadius: 16 }}
-                >
-                  <div style={{ fontWeight: 800, fontSize: 18, color: '#FFD84D' }}>{law.title}</div>
-                  <div style={{ fontSize: 15, lineHeight: 1.55, color: 'rgba(244,242,236,.75)' }}>{law.desc}</div>
-                </div>
-              </Reveal>
+          <div className="pts pts-2">
+            {FARHAN_PILLARS.map((p) => (
+              <Rv className="pt" key={p.num}>
+                <div className="pt-k">{p.num}</div>
+                <div className="pt-t">{noDash(p.title)}</div>
+                <p>{noDash(p.desc)}</p>
+              </Rv>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ── SECTION 4 — PLAYBOOKS & EXECUTIVE Q&A ── */}
+      {/* ── 03 · METRICS & LAWS ── */}
+      <section className="sec sec-lav nx">
+        <div className="wrap">
+          <SecLabel n="03">Creative Impact</SecLabel>
+
+          <div className="stats stats-4" style={{ marginTop: 28 }}>
+            {FARHAN_METRICS.map((m) => (
+              <Rv className="stat" key={m.label}>
+                <div className="stat-v">{m.value}</div>
+                <div className="stat-l">{m.label}</div>
+              </Rv>
+            ))}
+          </div>
+
+          <div className="sub-h">Farhan's Design Laws</div>
+
+          <div className="laws">
+            {FARHAN_LAWS.map((law) => (
+              <Rv className="law" key={law.title}>
+                <div className="law-t">{noDash(law.title)}</div>
+                <div className="law-d">{noDash(law.desc)}</div>
+              </Rv>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── 04 · PLAYBOOKS & EXECUTIVE Q&A ── */}
       <LeadershipPlaybooksSection
         name="Mohammed Farhan Azeez"
         subtitle="by Farhan’s creative team."
@@ -347,50 +269,31 @@ const FarhanProfilePage = () => {
         guides={FARHAN_GUIDES}
         faqs={FARHAN_FAQS}
         excludePath="/mohammed-farhan-azeez"
-        mono={mono}
       />
 
-      {/* ── SECTION 5 — CONTACT / CTA ── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 24 })}>
-              Connect with Farhan
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 28 }}>
+      {/* ── CLOSING BAND ── */}
+      <section className="cta nx">
+        <div className="wrap">
+          <Rv>
+            <SecLabel>Connect with Farhan</SecLabel>
+            <h2 className="h2 h2-xl">
               Ready to transform your brand<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>and video ad creative?</span>
+              <span className="dim">and video ad creative?</span>
             </h2>
-          </Reveal>
-          <Reveal delay={120}>
-            <p style={{ margin: '0 0 36px', maxWidth: 500, fontSize: 18, lineHeight: 1.55, color: 'rgba(244,242,236,.88)' }}>
+            <p className="lede">
               Connect with Farhan on LinkedIn or consult directly on your brand identity and creative assets.
             </p>
-          </Reveal>
-          <Reveal delay={180}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
-              <a
-                href="https://in.linkedin.com/in/mohammed-farhan-azeez"
-                target="_blank"
-                rel="noreferrer"
-                className="cx-btn cx-btn-lg cx-btn-yellow"
-              >
-                LinkedIn Profile ↗
+            <div className="cta-row">
+              <a className="btn btn-paper" href="https://in.linkedin.com/in/mohammed-farhan-azeez" target="_blank" rel="noreferrer">
+                LinkedIn Profile <Arr />
               </a>
-              <a
-                href={waLink('Hi Farhan! I read your profile on Creativals and want to consult on brand design and video creative.')}
-                target="_blank"
-                rel="noreferrer"
-                className="cx-btn cx-btn-lg"
-                style={{ background: 'rgba(244,242,236,.12)', color: '#F4F2EC', border: '1px solid rgba(244,242,236,.25)' }}
-              >
-                WhatsApp Creative Consult →
+              <a className="btn btn-ghost" href={waLink('Hi Farhan! I read your profile on Creativals and want to consult on brand design and video creative.')} target="_blank" rel="noreferrer">
+                WhatsApp Creative Consult <Arr />
               </a>
             </div>
-          </Reveal>
+          </Rv>
         </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </div>
   );

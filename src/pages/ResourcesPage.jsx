@@ -1,7 +1,8 @@
 import React from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Reveal, SecNum, waLink , mono } from '../components/ui/primitives';
-
+import { waLink } from '../components/ui/primitives';
+import { Arr, Dot, Rv, SecLabel } from '../components/ui/ds';
+import '../styles/pages/tools.css';
 
 const RESOURCES = [
   {
@@ -36,112 +37,94 @@ const ResourcesPage = () => {
 
   return (
     <>
-      {/* 1. HERO — indigo */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: 12, marginBottom: 30 })}>
-              The resource vault
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h1 className="cx-display cx-h1" style={{ marginBottom: 30 }}>
+      {/* 1. HERO */}
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <p className="eyebrow">The resource vault</p>
+            <h1 className="h1">
               Raw assets<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>for revenue.</span>
+              <em>for revenue<Dot /></em>
             </h1>
-          </Reveal>
-          <Reveal delay={140}>
-            <p style={{ margin: 0, maxWidth: 560, fontSize: 18, lineHeight: 1.6, color: 'rgba(244,242,236,.85)' }}>
+            <p className="lede">
               Download the operational templates, financial modeling sheets, and Figma architectures we use daily.
             </p>
-          </Reveal>
+          </div>
         </div>
       </section>
 
-      {/* 2. RESOURCE CARDS — cream */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="The downloads" /></Reveal>
-          <div style={{ marginBottom: 60 }}>
-            <Reveal delay={60}>
-              <h2 className="cx-display cx-h2" style={{ marginBottom: 24 }}>
-                Templates we<br />
-                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>actually use.</span>
-              </h2>
-            </Reveal>
-          </div>
-          <div className="cx-grid3">
-            {RESOURCES.map((r, i) => (
-              <Reveal key={r.n} delay={i * 120}>
-                <div className={`cx-card ${r.tilt}`} style={{ height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 24 }}>
-                    <div style={mono({ fontWeight: 600, fontSize: 30, letterSpacing: '.06em', lineHeight: 1, color: 'var(--indigo)' })}>{`.${r.n}`}</div>
-                    <span className="cx-tag cx-tag-ink">{r.type}</span>
-                  </div>
-                  <div style={{ fontWeight: 800, fontSize: 22, margin: '0 0 12px', letterSpacing: '-0.01em' }}>{r.title}</div>
-                  <p style={{ margin: '0 0 28px', fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.68)', flex: 1 }}>{r.desc}</p>
-                  <a
-                    href={waLink(`Hi! I want access to the ${r.title} (${r.type}).`)}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="cx-btn cx-btn-sm cx-btn-outline-ink"
-                    style={{ alignSelf: 'flex-start' }}
-                  >
-                    Access Resource →
-                  </a>
+      {/* 2. RESOURCE CARDS */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <Rv as="header" className="sec-head">
+            <SecLabel n="01">The downloads</SecLabel>
+            <h2 className="h2">
+              Templates we<br />
+              <span className="dim">actually use<Dot /></span>
+            </h2>
+          </Rv>
+          <div className="pts">
+            {RESOURCES.map((r) => (
+              <div className="pt" key={r.n}>
+                <div className="pt-top">
+                  <div className="pt-big">{`.${r.n}`}</div>
+                  <span className="tag tl-tag">{r.type}</span>
                 </div>
-              </Reveal>
+                <div className="pt-t">{r.title}</div>
+                <p style={{ flex: 1 }}>{r.desc}</p>
+                <a
+                  href={waLink(`Hi! I want access to the ${r.title} (${r.type}).`)}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn btn-sm btn-line"
+                >
+                  Access Resource <Arr />
+                </a>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 3. STATEMENT — yellow */}
-      <section style={{ background: '#FFD84D', color: '#17151A', borderTop: '4px solid #17151A', borderBottom: '4px solid #17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="02" label="No fluff policy" yellow /></Reveal>
-          <div className="cx-grid2" style={{ alignItems: 'end' }}>
-            <Reveal delay={60}>
-              <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 0 }}>
+      {/* 3. STATEMENT */}
+      <section className="sec sec-lav nx">
+        <div className="wrap">
+          <SecLabel n="02">No fluff policy</SecLabel>
+          <div className="split" style={{ marginTop: 18 }}>
+            <Rv>
+              <h2 className="h2 h2-xl">
                 Used daily.<br />
-                <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>Not lead magnets.</span>
+                <span className="dim">Not lead magnets<Dot /></span>
               </h2>
-            </Reveal>
-            <Reveal delay={140}>
-              <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: 'rgba(23,21,26,.75)', maxWidth: 460 }}>
-                These are the same sheets, wireframes, and swipes open on our own screens every morning — handed over
+            </Rv>
+            <Rv>
+              <p className="lede">
+                These are the same sheets, wireframes, and swipes open on our own screens every morning, handed over
                 as-is, no watered-down "free version".
               </p>
-            </Reveal>
+            </Rv>
           </div>
         </div>
       </section>
 
-      {/* 4. FINAL CTA — ink */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
-          <Reveal>
-            <div style={mono({ fontSize: 12, letterSpacing: '.16em', textTransform: 'uppercase', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, marginBottom: 26 })}>
-              Free growth audit
-            </div>
-          </Reveal>
-          <Reveal delay={60}>
-            <h2 className="cx-display cx-h2-xl" style={{ marginBottom: 22 }}>
-              Want the system,<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>not just the templates?</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={140}>
-            <p style={{ margin: '0 auto 36px', maxWidth: 480, fontSize: 17, lineHeight: 1.6, color: 'rgba(244,242,236,.75)' }}>
-              Templates get you started. We build the full revenue engine around them.
-            </p>
-          </Reveal>
-          <Reveal delay={200}>
-            <a href={waLink('Hi! I downloaded your resources and want a free growth audit.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-lg cx-btn-yellow">
-              Get Free Audit →
+      {/* 4. CLOSING BAND */}
+      <section className="cta nx">
+        <div className="wrap">
+          <SecLabel>Free growth audit</SecLabel>
+          <h2 className="h2 h2-xl">
+            Want the system,<br />
+            <span className="dim">not just the templates?</span>
+          </h2>
+          <p className="lede">
+            Templates get you started. We build the full revenue engine around them.
+          </p>
+          <div className="cta-row">
+            <a href={waLink('Hi! I downloaded your resources and want a free growth audit.')} target="_blank" rel="noreferrer" className="btn btn-paper">
+              Get Free Audit <Arr />
             </a>
-          </Reveal>
+          </div>
         </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </>
   );
