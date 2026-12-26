@@ -8,6 +8,7 @@ import QuickAuditBox from '../components/ui/QuickAuditBox';
 import HyderabadHqBand from '../components/hyderabad/HyderabadHqBand';
 import { FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
 import { ORG } from '../config/organization';
+import '../styles/pages/hubs.css';
 
 const WEB_HYD_CASES = [
   { slug: 'learniz', casePath: '/case-studies/learniz', client: 'Learniz EdTech SaaS', domain: 'learniz.in', country: 'India', industry: 'EdTech SaaS', summary: 'Custom interactive product experience comparing classroom workflows — verified live Creativals footer credit.', desktopImg: '/work/learniz-desktop.webp', mobileImg: '/work/learniz-mobile.webp', creditVerified: true },

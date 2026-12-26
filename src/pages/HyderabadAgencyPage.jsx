@@ -8,6 +8,7 @@ import QuickAuditBox from '../components/ui/QuickAuditBox';
 import HyderabadHqBand from '../components/hyderabad/HyderabadHqBand';
 import { FeaturedProjectGrid, PlatformLogoStrip } from '../components/visuals/ArchitectureVisuals';
 import { FULL_ADDRESS } from '../config/organization';
+import '../styles/pages/hubs.css';
 
 const HYD_SHOWCASE = [
   { slug: 'glampinn-valley', casePath: '/case-studies/glampinn-valley', client: 'Glampinn Valley', domain: 'glampinnvalley.com', country: 'India', industry: 'Luxury Hospitality', summary: 'Built custom geodesic-dome retreat platform & direct availability booking UX from zero.', desktopImg: '/work/glampinn-valley-desktop.webp', mobileImg: '/work/glampinn-valley-mobile.webp', creditVerified: true },

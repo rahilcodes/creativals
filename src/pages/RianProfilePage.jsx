@@ -5,6 +5,7 @@ import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { PROOF_FACTS } from '../config/organization';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
+import '../styles/pages/about.css';
 
 const RIAN_GUIDES = [
   {
@@ -152,7 +153,7 @@ const RianProfilePage = () => {
             </div>
             <div className="panel-k">CORE PHILOSOPHY</div>
             <p className="portrait-q">"If it can be automated, it should be."</p>
-            <div className="pills">
+            <div className="pills caps">
               <span>Development</span>
               <span>Automation</span>
               <span>Systems</span>

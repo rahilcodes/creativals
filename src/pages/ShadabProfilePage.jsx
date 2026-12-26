@@ -4,6 +4,7 @@ import { faqSchema } from '../config/schema';
 import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
+import '../styles/pages/about.css';
 
 const SHADAB_GUIDES = [
   {
@@ -150,7 +151,7 @@ const ShadabProfilePage = () => {
             </div>
             <div className="panel-k">MARKETING VISION</div>
             <p className="portrait-q">"Growth begins where vision meets execution."</p>
-            <div className="pills">
+            <div className="pills caps">
               <span>Marketing Strategy</span>
               <span>Brand Scaling</span>
               <span>Market Expansion</span>

@@ -8,6 +8,7 @@ import QuickAuditBox from '../components/ui/QuickAuditBox';
 import HyderabadHqBand from '../components/hyderabad/HyderabadHqBand';
 import { FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
 import { ORG } from '../config/organization';
+import '../styles/pages/hubs.css';
 
 const SEO_HYD_CASES = [
   { slug: 'cmr-group-institutions', casePath: '/case-studies/cmr-group-institutions', client: 'CMR Group of Institutions', domain: 'cmrgroup.edu.in', country: 'India', industry: 'Education & Campuses', summary: 'Multi-campus institutional web ecosystem engineered for structured admissions visibility.', desktopImg: '/work/cmr-group-desktop.webp', mobileImg: '/work/cmr-group-mobile.webp', creditVerified: true },

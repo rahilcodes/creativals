@@ -4,6 +4,7 @@ import { faqSchema } from '../config/schema';
 import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
+import '../styles/pages/about.css';
 
 const FARHAN_GUIDES = [
   {
@@ -151,7 +152,7 @@ const FarhanProfilePage = () => {
             </div>
             <div className="panel-k">CREATIVE PHILOSOPHY</div>
             <p className="portrait-q">"Design is not decoration. It's direction."</p>
-            <div className="pills">
+            <div className="pills caps">
               <span>Branding</span>
               <span>Design</span>
               <span>Video</span>

@@ -5,6 +5,7 @@ import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { PROOF_FACTS } from '../config/organization';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
+import '../styles/pages/about.css';
 
 const RAHIL_PILLARS = [
   {
@@ -152,7 +153,7 @@ const RahilProfilePage = () => {
             </div>
             <div className="panel-k">FOUNDER MANTRA</div>
             <p className="portrait-q">"Execution is the only strategy that matters."</p>
-            <div className="pills">
+            <div className="pills caps">
               <span>Clients</span>
               <span>Finance</span>
               <span>Growth</span>

@@ -4,6 +4,7 @@ import { faqSchema } from '../config/schema';
 import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
+import '../styles/pages/about.css';
 
 const AHMED_GUIDES = [
   {
@@ -149,7 +150,7 @@ const AhmedProfilePage = () => {
             </div>
             <div className="panel-k">MARKETING MANTRA</div>
             <p className="portrait-q">"Every rupee of ad spend is a question. We find the answer."</p>
-            <div className="pills">
+            <div className="pills caps">
               <span>SEO</span>
               <span>Paid Ads</span>
               <span>Analytics</span>

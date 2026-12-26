@@ -172,21 +172,36 @@
 }
 
 /* ── floating actions ──────────────────────────────────────────────────── */
-.dock { position: fixed; z-index: 90; transition: transform .45s var(--ease); }
+.dock { position: fixed; z-index: 90; display: flex; align-items: center; gap: 8px; transition: transform .45s var(--ease); }
 .dock a { text-decoration: none; }
+.dock-a { display: flex; align-items: center; justify-content: center; border-radius: 999px; font-size: 15px; font-weight: 600; white-space: nowrap; }
+.dock-more { position: relative; flex: 0 0 auto; width: 46px; height: 46px; padding: 0; border-radius: 50%; border: 1.5px solid var(--ink); background: var(--card); color: var(--ink); cursor: pointer; transition: background .2s, color .2s; }
+.dock-more span, .dock-more span::before { position: absolute; left: 50%; top: 50%; width: 16px; height: 2px; margin: -1px 0 0 -8px; border-radius: 2px; background: currentColor; transition: transform .25s var(--ease); }
+.dock-more span::before { content: ''; transform: rotate(90deg); }
+.dock[data-open] .dock-more { background: var(--ink); color: #fff; }
+.dock[data-open] .dock-more span { transform: rotate(45deg); }
+.dock-menu { position: absolute; right: 0; bottom: calc(100% + 10px); width: min(330px, calc(100vw - 20px)); padding: 16px 16px 8px; border-radius: 18px; background: var(--card); border: 1px solid var(--line); box-shadow: 0 24px 60px -24px rgba(13, 13, 16, .55); }
+.dock-menu-h { margin: 0; font-size: 17px; font-weight: 600; }
+.dock-menu-k { margin: 4px 0 10px; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--mute); }
+.dock-item { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 56px; padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink); }
+.dock-item b { display: block; font-size: 15px; font-weight: 600; line-height: 1.25; }
+.dock-item small { display: block; margin-top: 2px; font-size: 13px; color: var(--mute); }
+.dock-item:hover b { color: var(--blue); }
 @media (max-width: 720px) {
-  .dock { left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); display: flex; gap: 8px; padding: 8px; border-radius: 999px; background: rgba(251, 248, 243, .94); border: 1px solid var(--line); box-shadow: 0 14px 40px -18px rgba(13, 13, 16, .55); transform: translateY(140%); }
+  .dock { left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); padding: 8px; border-radius: 999px; background: rgba(251, 248, 243, .94); border: 1px solid var(--line); box-shadow: 0 14px 40px -18px rgba(13, 13, 16, .55); transform: translateY(140%); }
   .dock.is-on { transform: none; }
-  .dock a { flex: 1 1 0; display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 999px; font-size: 15px; font-weight: 600; white-space: nowrap; color: var(--ink); }
-  .dock a:first-child { flex-grow: 1.5; background: var(--navy); color: #fff; }
-  .dock a:last-child { border: 1.5px solid var(--ink); }
+  .dock-a { flex: 1 1 0; min-height: 46px; color: var(--ink); }
+  .dock-audit { flex-grow: 1.5; background: var(--navy); color: #fff; }
+  .dock-wa { border: 1.5px solid var(--ink); }
+  .dock-menu { right: 0; left: 0; width: auto; }
 }
 @media (min-width: 721px) {
   .dock { right: 24px; bottom: 24px; transform: translateY(180%); }
   .dock.is-on { transform: none; }
-  .dock a:first-child { display: none; }
-  .dock a:last-child { display: flex; align-items: center; gap: 9px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: var(--navy); color: #fff; font-size: 15px; font-weight: 600; box-shadow: 0 16px 36px -16px rgba(13, 13, 16, .6); transition: background .2s, transform .25s var(--ease); }
-  .dock a:last-child::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--ok); }
-  .dock a:last-child:hover { background: var(--ink); transform: translateY(-2px); }
+  .dock-audit { display: none; }
+  .dock-wa { gap: 9px; min-height: 48px; padding: 0 22px; background: var(--navy); color: #fff; box-shadow: 0 16px 36px -16px rgba(13, 13, 16, .6); transition: background .2s, transform .25s var(--ease); }
+  .dock-wa::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--ok); }
+  .dock-wa:hover { background: var(--ink); transform: translateY(-2px); }
+  .dock-more { width: 48px; height: 48px; box-shadow: 0 16px 36px -16px rgba(13, 13, 16, .6); }
 }
 @media (prefers-reduced-motion: reduce) { .hd.is-away { transform: none; } }

@@ -4,6 +4,7 @@ import { useSEO } from '../hooks/useSEO';
 import { CAREERS_EMAIL, trackEvent } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { buildBriefMailto, getSubmissionUiState, submitLeadToPipeline } from '../utils/leadPipeline';
+import '../styles/pages/convert.css';
 
 const ROLES = [
   { title: 'Performance Media Buyer', team: 'Growth', mode: 'Remote / Hybrid', type: 'Full-time', desc: 'Manage Google & Meta campaigns engineered around qualified pipeline and ROAS — not vanity clicks.' },
@@ -150,7 +151,7 @@ const JoinUsPage = () => {
                   <h3 className="pt-t">{r.title}</h3>
                 </div>
                 <p>{noDash(r.desc)}</p>
-                <div className="pills">
+                <div className="pills caps">
                   <span>{r.type}</span>
                   <span>{r.mode}</span>
                 </div>

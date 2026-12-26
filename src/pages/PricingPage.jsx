@@ -10,6 +10,7 @@ import { FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
 import DirectoryTrustBadges from '../components/ui/DirectoryTrustBadges';
 import { PRICING_KEY_BY_MARKET, saveMarketPreference, useMarketPreference } from '../utils/marketPreference';
 import { PROOF_FACTS } from '../config/organization';
+import '../styles/pages/convert.css';
 
 const PRICING_SHOWCASE = [
   { slug: 'glampinn-valley', casePath: '/case-studies/glampinn-valley', client: 'Glampinn Valley', domain: 'glampinnvalley.com', country: 'India', industry: 'Hospitality', summary: 'Custom hospitality build & availability funnel from zero (INR tier reference).', desktopImg: '/work/glampinn-valley-desktop.webp', mobileImg: '/work/glampinn-valley-mobile.webp', creditVerified: true },

@@ -3,6 +3,9 @@ import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router';
 import { AppRoutes } from './App';
 import { preloadActiveRouteChunk } from './routeLoaders';
+// Re-exported so the prerender script can map a route to its page chunk
+// (the source module cannot be imported by plain Node).
+export { resolveRouteKey } from './routeLoaders';
 import {
   createHeadCollector,
   HeadCollectorProvider,

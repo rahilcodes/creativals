@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { WA_INDIA, WA_USA, waLink } from '../ui/primitives';
 import { Arr, Dot, Rv, SecLabel } from '../ui/ds';
+import '../../styles/pages/tools.css';
 
 const INDS = [
   { key: 'saas', label: 'B2B SaaS / Tech', waste: 0.36 },

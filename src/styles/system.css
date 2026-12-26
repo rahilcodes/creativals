@@ -80,7 +80,9 @@ a:hover .frame-shot img, .case:hover .frame-shot img { transform: scale(1.03); }
 .ratings.on-brand .rating { background: none; border-color: rgba(255, 255, 255, .3); color: #fff; }
 .ratings.on-brand .rating:hover { border-color: #fff; }
 .ratings.on-brand .rating-score { color: var(--sun); }
-.tag { padding: 3px 7px; border-radius: 999px; background: var(--lav); color: var(--navy); font-size: 12px; font-weight: 700; letter-spacing: .1em; }
+.tag { padding: 3px 7px; border-radius: 999px; background: var(--lav); color: var(--navy); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+/* chips that the old site set in capitals keep them, as small spaced labels */
+.pills.caps span, .pills.caps li, .crew-tags li { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: clamp(26px, 3vw, 40px); }
 .filters button { min-height: 44px; padding: 0 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-size: 15px; font-weight: 500; white-space: nowrap; transition: background .2s, color .2s, border-color .2s; }
 .filters button:hover { border-color: var(--navy); color: var(--navy); }

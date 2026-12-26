@@ -5,6 +5,7 @@ import { CALENDLY_URL, WA_INDIA, waLink } from './primitives';
 import { Arr, EndDot, Rv, SecLabel, noDash } from './ds';
 import QuickAuditBox from './QuickAuditBox';
 import DirectoryTrustBadges from './DirectoryTrustBadges';
+import '../../styles/pages/programmatic.css';
 
 /* A label's typed trailing arrow is drawn as the <Arr /> icon instead. */
 const stripArrow = (label) => (typeof label === 'string' ? label.replace(/\s*[→↗]\s*$/, '') : label);

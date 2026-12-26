@@ -3,16 +3,9 @@
    system  : shared components (buttons, frames, sections, cards, FAQ, ...)
    shell   : header, menus, closing band, footer, floating actions
    legacy  : bridge for pages not yet ported (shrinks to nothing over time)
-   pages   : page-group styles. Kept in this one sheet because the prerender
-             step inlines only the main stylesheet; loaded per page they
-             arrive late and shift the layout. */
+   Page-specific styles are imported by the page that needs them; the
+   prerender step inlines each route's own stylesheet. */
 @import './tokens.css';
 @import './system.css';
 @import './shell.css';
 @import './legacy.css';
-@import './pages/blog.css';
-@import './pages/convert.css';
-@import './pages/about.css';
-@import './pages/hubs.css';
-@import './pages/programmatic.css';
-@import './pages/tools.css';

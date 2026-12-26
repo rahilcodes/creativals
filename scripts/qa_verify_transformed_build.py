@@ -803,16 +803,22 @@ def main():
 
             mpage.locator('button[aria-label="Toggle menu"]').click()
             mpage.wait_for_timeout(150)
+            # Redesigned header: the burger opens a full-screen menu (`.hd.is-menu` + `#nav`);
+            # the audit CTA lives in the header bar itself (`.hd-cta`), not inside a drawer.
             pw_results["interactive"]["mobile_menu_cta"] = mpage.evaluate("""() => {
-                const cta = [...document.querySelectorAll('.cx-mobile-menu a')].find(a => /Book 30-Min Strategy Call/i.test(a.innerText));
-                if (!cta) return { found: false };
-                const cs = getComputedStyle(cta);
+                const hd = document.querySelector('header.hd');
+                const nav = document.getElementById('nav');
+                const vis = (el) => { if (!el) return false; const r = el.getBoundingClientRect(); const cs = getComputedStyle(el); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none'; };
+                const links = nav ? [...nav.querySelectorAll('a')].filter(vis) : [];
+                const cta = document.querySelector('header.hd a.hd-cta');
                 return {
-                    found: true,
-                    text: cta.innerText.trim(),
-                    color: cs.color,
-                    backgroundColor: cs.backgroundColor,
-                    visibleLightTextOnDark: cs.color !== 'rgb(23, 21, 26)' && cs.backgroundColor === 'rgb(23, 21, 26)',
+                    found: Boolean(hd && nav),
+                    menuOpen: Boolean(hd && hd.classList.contains('is-menu')),
+                    visibleNavLinks: links.length,
+                    hasPricingLink: links.some(a => a.getAttribute('href') === '/pricing'),
+                    ctaVisible: vis(cta),
+                    ctaHref: cta ? cta.getAttribute('href') : null,
+                    ctaText: cta ? cta.innerText.trim() : null,
                 };
             }""")
 
@@ -883,7 +889,7 @@ def main():
     if not ju.get("hasCareersForm") or not ju.get("hasCareersTrack") or ju.get("hasCommercialSalesForm"):
         failures.append(f"join_us_separation_fail: {ju}")
     mmc = pw_results["interactive"].get("mobile_menu_cta", {})
-    if not mmc.get("found") or not mmc.get("visibleLightTextOnDark"):
+    if not (mmc.get("found") and mmc.get("menuOpen") and mmc.get("hasPricingLink") and mmc.get("ctaVisible") and mmc.get("ctaHref") == "/contact#audit-form"):
         failures.append(f"mobile_menu_cta_fail: {mmc}")
     cf = pw_results["interactive"].get("contact_form", {})
     if cf.get("urlRequired") is not False or cf.get("hasCareersLeak"):

@@ -23,6 +23,7 @@ import {
   UtmCampaignBuilder,
   WhatsappLinkGenerator,
 } from './CampaignBuilders';
+import '../../styles/pages/tools.css';
 
 const TOOL_REGISTRY = {
   'ad-budget-roi-calculator': AdBudgetRoiCalculator,

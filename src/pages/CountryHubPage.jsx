@@ -14,6 +14,7 @@ import {
   FeaturedProjectGrid,
 } from '../components/visuals/ArchitectureVisuals';
 import { saveMarketPreference } from '../utils/marketPreference';
+import '../styles/pages/hubs.css';
 
 const resolveProjectCard = (slug) => {
   const cs = caseStudies.find((c) => c.slug === slug);

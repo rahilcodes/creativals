@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Arr, Dot, Rv, SecLabel } from '../ui/ds';
 import { ORG, FULL_ADDRESS, MAPS_DIRECTIONS_URL, MAPS_EMBED_URL } from '../../config/organization';
+import '../../styles/pages/hubs.css';
 
 /**
  * Shared Kondapur, Hyderabad HQ NAP + interactive Map band used across

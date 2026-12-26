@@ -314,12 +314,21 @@ async function run() {
   });
 
   const ssrEntryUrl = pathToFileURL(path.join(DIST_SSR, 'entry-server.js')).href;
-  const { renderRoute: renderSsrRoute } = await import(ssrEntryUrl);
+  const ssrEntry = await import(ssrEntryUrl);
+  const { renderRoute: renderSsrRoute } = ssrEntry;
 
-  // Also load resolveRouteKey from source routeLoaders or SSR bundle if needed
-  const { resolveRouteKey } = await import(pathToFileURL(path.join(REPO_ROOT, 'src/routeLoaders.js')).href).catch(() => ({
-    resolveRouteKey: () => null,
-  }));
+  // resolveRouteKey maps a route to its page chunk so that chunk's CSS is inlined
+  // and its JS is modulepreloaded. Take it from the SSR bundle: the source module
+  // uses extensionless imports that plain Node cannot resolve, so importing it
+  // directly always failed and silently skipped every page chunk.
+  const { resolveRouteKey } = typeof ssrEntry.resolveRouteKey === 'function'
+    ? ssrEntry
+    : await import(pathToFileURL(path.join(REPO_ROOT, 'src/routeLoaders.js')).href).catch(() => ({
+        resolveRouteKey: () => null,
+      }));
+  if (typeof resolveRouteKey !== 'function' || !resolveRouteKey('/services')) {
+    console.warn('⚠️  resolveRouteKey unavailable: page chunk CSS will not be inlined for SSR routes.');
+  }
 
   const puppeteerRoutes = routes.filter((r) => PUPPETEER_CORE_ROUTES.has(r));
   const ssrRoutes = routes.filter((r) => !PUPPETEER_CORE_ROUTES.has(r));
