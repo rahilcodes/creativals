@@ -25,6 +25,45 @@ export function Arr({ down = false }) {
    punctuation, so the words on the page are unchanged. */
 export const Dot = ({ ch = '.' }) => <i className="dot">{ch}</i>;
 
+/* Visible text uses no long dashes (design system rule): they become commas.
+   Wording is untouched; alt text, meta tags and structured data keep the
+   original string. */
+export const noDash = (text) => (typeof text === 'string' ? text.replace(/\s*—\s*/g, ', ') : text);
+
+/* A heading phrase whose final full stop, question mark or exclamation mark is
+   drawn as the blue dot. Same characters, different colour. */
+export function EndDot({ children }) {
+  const text = noDash(children);
+  const m = typeof text === 'string' ? /^(.*?)([.?!])\s*$/s.exec(text) : null;
+  return m ? <>{m[1]}<Dot ch={m[2]} /></> : text;
+}
+
+/* Lights the steps of a .steps block and fills its rail as it scrolls by. */
+export function useStepsRail(ref) {
+  useEffect(() => {
+    const steps = ref.current;
+    if (!steps) return undefined;
+    const els = Array.from(steps.querySelectorAll('.step'));
+    let raf = 0;
+    const paint = () => {
+      const r = steps.getBoundingClientRect();
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      const p = Math.max(0, Math.min(1, (vh * 0.72 - r.top) / r.height));
+      steps.style.setProperty('--p', p.toFixed(3));
+      els.forEach((el, i) => {
+        const lit = p * els.length >= i + 0.35;
+        el.classList.toggle('is-lit', lit);
+        el.classList.toggle('is-dim', !lit);
+      });
+    };
+    const onScroll = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(paint); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    paint();
+    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); cancelAnimationFrame(raf); };
+  }, [ref]);
+}
+
 /* Small uppercase label above a section heading. The section number stays in
    the HTML (hidden by CSS) so the page's words are unchanged. */
 export const SecLabel = ({ n, children }) => (

@@ -1,6 +1,6 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useRef } from 'react';
 import { WA_INDIA } from '../ui/primitives';
-import { Arr, Dot, Rv, SecLabel } from '../ui/ds';
+import { Arr, Dot, Rv, SecLabel, useStepsRail } from '../ui/ds';
 
 /* `v` is the on-page wording: the original copy with long dashes replaced by
    commas, as the design system requires. */
@@ -16,28 +16,7 @@ const STEPS = [
 const SystemMethod = () => {
   const stepsRef = useRef(null);
 
-  useEffect(() => {
-    const steps = stepsRef.current;
-    if (!steps) return undefined;
-    const els = Array.from(steps.querySelectorAll('.step'));
-    let raf = 0;
-    const paint = () => {
-      const r = steps.getBoundingClientRect();
-      const vh = window.innerHeight || document.documentElement.clientHeight;
-      const p = Math.max(0, Math.min(1, (vh * 0.72 - r.top) / r.height));
-      steps.style.setProperty('--p', p.toFixed(3));
-      els.forEach((el, i) => {
-        const lit = p * els.length >= i + 0.35;
-        el.classList.toggle('is-lit', lit);
-        el.classList.toggle('is-dim', !lit);
-      });
-    };
-    const onScroll = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(paint); };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
-    paint();
-    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); cancelAnimationFrame(raf); };
-  }, []);
+  useStepsRail(stepsRef);
 
   return (
     <section id="system" className="sec sec-lav nx">
