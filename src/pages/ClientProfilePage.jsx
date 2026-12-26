@@ -5,7 +5,8 @@ import { clientProjectSchema, faqSchema } from '../config/schema';
 import VERIFIED_CLIENTS, { getVerifiedClientBySlug } from '../data/verifiedClients';
 import { getClientSeo } from '../data/clientSeoData';
 import { getRelatedServices } from '../data/allServices';
-import { CALENDLY_URL, Reveal, SecNum, mono } from '../components/ui/primitives';
+import { CALENDLY_URL } from '../components/ui/primitives';
+import { Arr, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { CasePreviewFrame } from '../components/visuals/ArchitectureVisuals';
 import QuickAuditBox from '../components/ui/QuickAuditBox';
 
@@ -57,55 +58,47 @@ const ClientProfilePage = () => {
 
   return (
     <div>
-      {/* ── SPLIT HERO — Indigo ── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap" style={{ paddingTop: 52, paddingBottom: 64 }}>
-          <Link to="/clients" style={mono({ display: 'inline-block', fontSize: 11, fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: '#FFD84D', textDecoration: 'none', marginBottom: 20 })}>
-            ← Back to Verified Client Portfolio
-          </Link>
+      {/* ── HERO ── */}
+      <section className="phero nx">
+        <div className="wrap">
+          <Link className="back" to="/clients">← Back to Verified Client Portfolio</Link>
 
-          <div className="cx-split-hero">
+          <div className="phero-in">
             <div>
-              <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 11, fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', background: '#FFD84D', color: '#17151A', borderRadius: 4, padding: '6px 14px', marginBottom: 18 })}>
-                {`${client.industry} · ${client.country} · ${client.domainStatus}`}
-              </div>
-              <h1 className="cx-display cx-h1" style={{ fontSize: 'clamp(30px, 4vw, 52px)', marginBottom: 14 }}>
+              <p className="eyebrow">{`${client.industry} · ${client.country} · ${client.domainStatus}`}</p>
+              <h1 className="h1">
                 {client.client}
                 {seo?.h1Sub && (
-                  <span style={{ display: 'block', fontSize: 'clamp(16px, 1.9vw, 22px)', fontWeight: 700, fontStretch: '100%', textTransform: 'none', letterSpacing: '-0.01em', lineHeight: 1.32, color: '#FFD84D', marginTop: 10 }}>
-                    {seo.h1Sub}
-                  </span>
+                  <span className="h1-sub">{noDash(seo.h1Sub)}</span>
                 )}
               </h1>
-              <p style={{ margin: '0 0 20px', fontSize: 17.5, lineHeight: 1.58, color: 'rgba(244,242,236,.92)' }}>
-                {client.summary}
-              </p>
+              <p className="lede">{noDash(client.summary)}</p>
 
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 14, borderTop: '1px solid rgba(244,242,236,.28)', paddingTop: 16, marginBottom: 22 }}>
+              <div className="kv">
                 <div>
-                  <div style={{ fontWeight: 900, fontSize: 18, color: '#FFD84D' }}>{client.stack}</div>
-                  <div style={mono({ fontSize: 11, opacity: .82, marginTop: 4 })}>ARCHITECTURE</div>
+                  <div className="kv-v">{client.stack}</div>
+                  <div className="kv-l">ARCHITECTURE</div>
                 </div>
                 <div>
-                  <div style={{ fontWeight: 900, fontSize: 18, color: '#FFD84D' }}>{client.creditVerified ? 'Credit Verified' : 'Live Audited'}</div>
-                  <div style={mono({ fontSize: 11, opacity: .82, marginTop: 4 })}>{`CHECKED ${client.verifiedAt}`}</div>
+                  <div className="kv-v">{client.creditVerified ? 'Credit Verified' : 'Live Audited'}</div>
+                  <div className="kv-l">{`CHECKED ${client.verifiedAt}`}</div>
                 </div>
                 <div>
-                  <div style={{ fontWeight: 900, fontSize: 18, color: '#FFD84D' }}>{client.country}</div>
-                  <div style={mono({ fontSize: 11, opacity: .82, marginTop: 4 })}>TARGET MARKET</div>
+                  <div className="kv-v">{client.country}</div>
+                  <div className="kv-l">TARGET MARKET</div>
                 </div>
               </div>
 
-              <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-                <Link to={`/contact#service=${encodeURIComponent(`${client.client} Similar System`)}`} className="cx-btn cx-btn-yellow">
-                  Request Similar Build →
+              <div className="phero-cta">
+                <Link className="btn btn-ink" to={`/contact#service=${encodeURIComponent(`${client.client} Similar System`)}`}>
+                  Request Similar Build <Arr />
                 </Link>
-                <a href={CALENDLY_URL} target="_blank" rel="noreferrer" className="cx-btn cx-btn-outline-cream">
+                <a className="btn btn-line" href={CALENDLY_URL} target="_blank" rel="noreferrer">
                   Book 30-Min Call
                 </a>
                 {client.linkable && client.liveUrl && (
-                  <a href={client.liveUrl} target="_blank" rel="noreferrer" className="cx-btn cx-btn-outline-cream">
-                    {`Visit ${client.domain} ↗`}
+                  <a className="tlink" href={client.liveUrl} target="_blank" rel="noreferrer">
+                    {`Visit ${client.domain}`}<Arr />
                   </a>
                 )}
               </div>
@@ -122,58 +115,52 @@ const ClientProfilePage = () => {
                 categoryTag={`${client.industry.toUpperCase()} · ${client.country.toUpperCase()}`}
                 highlightStat={client.stack}
               />
-              <div style={mono({ fontSize: 11, textAlign: 'center', marginTop: 10, color: 'rgba(244,242,236,.82)' })}>
+              <p className="phero-note">
                 {client.linkable
                   ? `Domain Status: ${client.domainStatus} (${client.domain}) · Audited ${client.verifiedAt}`
                   : `Operational Tool / Portal (${client.domain}) · External public linking restricted`}
-              </div>
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── PROBLEM, SOLUTION & DELIVERABLES — Cream ── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="Scope & engineering breakdown" /></Reveal>
-          <div className="cx-grid2" style={{ gap: 24, marginBottom: 34 }}>
-            <div className="cx-card" style={{ background: '#FFFFFF' }}>
-              <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: '#B91C1C', marginBottom: 10, textTransform: 'uppercase' })}>
-                Business Challenge Addressed
-              </div>
-              <h2 style={{ fontSize: 22, fontWeight: 800, margin: '0 0 12px' }}>What needed solving</h2>
-              <p style={{ margin: 0, fontSize: 15, lineHeight: 1.65, color: 'rgba(23,21,26,.82)' }}>{client.problem}</p>
-            </div>
+      {/* ── 01 · PROBLEM, SOLUTION & DELIVERABLES ── */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <SecLabel n="01">Scope &amp; engineering breakdown</SecLabel>
+          <div className="duo" style={{ marginTop: 22 }}>
+            <Rv className="panel">
+              <div className="panel-k">Business Challenge Addressed</div>
+              <h2 className="panel-t">What needed solving</h2>
+              <p>{noDash(client.problem)}</p>
+            </Rv>
 
-            <div className="cx-card" style={{ background: '#17151A', color: '#F4F2EC' }}>
-              <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: '#3DDC84', marginBottom: 10, textTransform: 'uppercase' })}>
-                Solution Shipped
-              </div>
-              <h2 style={{ fontSize: 22, fontWeight: 800, margin: '0 0 12px' }}>How Creativals built it</h2>
-              <p style={{ margin: '0 0 14px', fontSize: 15, lineHeight: 1.65, color: 'rgba(244,242,236,.88)' }}>{client.solution}</p>
-              <div style={mono({ fontSize: 11, color: '#FFD84D' })}>
+            <Rv className="panel panel-navy">
+              <div className="panel-k">Solution Shipped</div>
+              <h2 className="panel-t">How Creativals built it</h2>
+              <p style={{ flex: 1 }}>{noDash(client.solution)}</p>
+              <div className="fine">
                 Client Privacy: Additional metrics &amp; analytics are shared privately during client discovery with client permission.
               </div>
-            </div>
+            </Rv>
           </div>
 
-          <div className="cx-grid2" style={{ gap: 30, alignItems: 'start' }}>
+          <div className="duo gap-top" style={{ alignItems: 'start' }}>
             <div>
-              <h3 style={{ fontSize: 22, fontWeight: 900, margin: '0 0 16px' }}>Verified Deliverables &amp; Services</h3>
-              <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 24px', display: 'flex', flexDirection: 'column', gap: 10 }}>
+              <h3 className="panel-t">Verified Deliverables &amp; Services</h3>
+              <ul className="rules is-list" style={{ marginTop: 18 }}>
                 {client.deliverables.map((d, i) => (
-                  <li key={d} style={{ background: '#FFFFFF', border: '2px solid #17151A', borderRadius: 12, padding: '14px 18px', fontWeight: 700, display: 'flex', gap: 12 }}>
-                    <span style={mono({ fontSize: 12, fontWeight: 700, color: 'var(--indigo)' })}>{`0${i + 1}`}</span>
-                    {d}
+                  <li key={d}>
+                    <span className="rules-n">{`0${i + 1}`}</span>
+                    {noDash(d)}
                   </li>
                 ))}
               </ul>
               {relatedServices.length > 0 && (
-                <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+                <div className="more" style={{ marginTop: 24, paddingTop: 0, borderTop: 0 }}>
                   {relatedServices.map((srv) => (
-                    <Link key={srv.slug} to={`/services/${srv.slug}`} className="cx-btn cx-btn-sm cx-btn-outline-ink">
-                      {`${srv.title} →`}
-                    </Link>
+                    <Link key={srv.slug} to={`/services/${srv.slug}`}>{srv.title}<Arr /></Link>
                   ))}
                 </div>
               )}
@@ -183,111 +170,109 @@ const ClientProfilePage = () => {
               source={`client_profile:${client.slug}`}
               defaultGoal={`Build Similar System (${client.industry})`}
               heading="Want a Similar Build?"
-              subtitle={`Share your URL and target market — we'll map a tailored scope referencing architectures like ${client.client}.`}
+              subtitle={`Share your URL and target market, we'll map a tailored scope referencing architectures like ${client.client}.`}
             />
           </div>
         </div>
       </section>
 
-      {/* ── ARCHITECTURE, DELIVERY PHASES, KPI FRAMEWORK & FAQS — White/Cream ── */}
+      {/* ── ARCHITECTURE, DELIVERY PHASES, KPI FRAMEWORK & FAQS ── */}
       {seo && (
-        <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '2px solid #17151A' }}>
-          <div className="cx-wrap cx-section">
-            <Reveal><SecNum n="02" label="Architecture & search strategy" /></Reveal>
-            <h2 className="cx-display cx-h2" style={{ margin: '0 0 18px', fontSize: 'clamp(26px, 3vw, 40px)' }}>
-              {`${client.stack} Strategy for ${client.industry}`}
-            </h2>
-            <div className="cx-grid2" style={{ gap: 24, marginBottom: 24 }}>
-              {seo.architectureNotes.map((para, idx) => (
-                <p key={idx} style={{ margin: 0, fontSize: 15.5, lineHeight: 1.72, color: 'rgba(23,21,26,.86)' }}>
-                  {para}
-                </p>
-              ))}
+        <>
+          <section className="sec nx">
+            <div className="wrap">
+              <header className="sec-head">
+                <SecLabel n="02">Architecture &amp; search strategy</SecLabel>
+                <h2 className="h2 h2-sm">{`${client.stack} Strategy for ${client.industry}`}</h2>
+              </header>
+              <div className="cols2">
+                {seo.architectureNotes.map((para, idx) => (
+                  <p key={idx}>{noDash(para)}</p>
+                ))}
+              </div>
+              <div className="note">{noDash(seo.marketContext)}</div>
             </div>
-            <div style={{ padding: '16px 20px', background: '#FFF8E0', border: '2px solid #17151A', borderRadius: 12, fontSize: 14.5, lineHeight: 1.6, fontWeight: 600, marginBottom: 44 }}>
-              {seo.marketContext}
-            </div>
+          </section>
 
-            <Reveal><SecNum n="03" label="4-phase delivery roadmap" /></Reveal>
-            <h2 style={{ fontSize: 24, fontWeight: 900, margin: '0 0 20px' }}>
-              {`How We Approach ${client.industry} Builds`}
-            </h2>
-            <div className="cx-grid2" style={{ gap: 18, marginBottom: 46 }}>
-              {seo.buildPhases.map((ph) => (
-                <div key={ph.step} className="cx-card" style={{ background: '#F4F2EC' }}>
-                  <div style={mono({ fontSize: 11.5, fontWeight: 700, color: 'var(--indigo)', marginBottom: 6 })}>{`PHASE ${ph.step}`}</div>
-                  <h3 style={{ margin: '0 0 8px', fontSize: 18.5, fontWeight: 800 }}>{ph.title}</h3>
-                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.82)' }}>{ph.detail}</p>
-                </div>
-              ))}
+          <section className="sec sec-lav nx">
+            <div className="wrap">
+              <header className="sec-head">
+                <SecLabel n="03">4-phase delivery roadmap</SecLabel>
+                <h2 className="h2 h2-sm">{`How We Approach ${client.industry} Builds`}</h2>
+              </header>
+              <div className="pts pts-2" style={{ borderTopColor: 'rgba(29,26,138,.2)' }}>
+                {seo.buildPhases.map((ph) => (
+                  <div className="pt" key={ph.step}>
+                    <div className="pt-k">{`PHASE ${ph.step}`}</div>
+                    <h3 className="pt-t">{noDash(ph.title)}</h3>
+                    <p>{noDash(ph.detail)}</p>
+                  </div>
+                ))}
+              </div>
             </div>
+          </section>
 
-            <Reveal><SecNum n="04" label="Measurement framework (no fabricated stats)" /></Reveal>
-            <h2 style={{ fontSize: 24, fontWeight: 900, margin: '0 0 18px' }}>
-              {`KPIs Tracked for ${client.country} ${client.industry} Projects`}
-            </h2>
-            <div className="cx-grid3" style={{ gap: 16, marginBottom: 46 }}>
-              {seo.kpiFramework.map((kpi) => (
-                <div key={kpi.label} style={{ background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '20px 18px' }}>
-                  <h3 style={{ margin: '0 0 8px', fontSize: 16.5, fontWeight: 800, color: '#FFD84D' }}>{kpi.label}</h3>
-                  <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.58, color: 'rgba(244,242,236,.84)' }}>{kpi.desc}</p>
-                </div>
-              ))}
+          <section className="sec nx">
+            <div className="wrap">
+              <header className="sec-head">
+                <SecLabel n="04">Measurement framework (no fabricated stats)</SecLabel>
+                <h2 className="h2 h2-sm">{`KPIs Tracked for ${client.country} ${client.industry} Projects`}</h2>
+              </header>
+              <div className="pts">
+                {seo.kpiFramework.map((kpi) => (
+                  <div className="pt" key={kpi.label}>
+                    <h3 className="pt-t" style={{ marginTop: 0 }}>{noDash(kpi.label)}</h3>
+                    <p>{noDash(kpi.desc)}</p>
+                  </div>
+                ))}
+              </div>
             </div>
+          </section>
 
-            <Reveal><SecNum n="05" label="Project & architecture FAQs" /></Reveal>
-            <h2 style={{ fontSize: 24, fontWeight: 900, margin: '0 0 18px' }}>
-              {`Frequently Asked Questions: ${client.client}`}
-            </h2>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginBottom: 38 }}>
-              {seo.faqs.map((f) => (
-                <div key={f.q} style={{ background: '#F4F2EC', border: '2px solid #17151A', borderRadius: 12, padding: '18px 20px' }}>
-                  <h3 style={{ margin: '0 0 8px', fontSize: 17, fontWeight: 800 }}>{f.q}</h3>
-                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.65, color: 'rgba(23,21,26,.82)' }}>{f.a}</p>
+          <section className="sec sec-tint nx">
+            <div className="wrap">
+              <div className="faq">
+                <div className="faq-side">
+                  <SecLabel n="05">Project &amp; architecture FAQs</SecLabel>
+                  <h2 className="h2 h2-sm">{`Frequently Asked Questions: ${client.client}`}</h2>
                 </div>
-              ))}
-            </div>
-
-            {seo.relatedLinks?.length > 0 && (
-              <div>
-                <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', color: 'var(--indigo)', textTransform: 'uppercase', marginBottom: 12 })}>
-                  Related Solutions, Guides &amp; Tools
-                </div>
-                <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-                  {seo.relatedLinks.map((rl) => (
-                    <Link key={rl.to} to={rl.to} className="cx-btn cx-btn-sm cx-btn-outline-ink">
-                      {`${rl.label} →`}
-                    </Link>
+                <div className="pts pts-1">
+                  {seo.faqs.map((f) => (
+                    <div className="pt" key={f.q}>
+                      <h3 className="pt-t" style={{ marginTop: 0 }}>{noDash(f.q)}</h3>
+                      <p>{noDash(f.a)}</p>
+                    </div>
                   ))}
                 </div>
               </div>
-            )}
-          </div>
-        </section>
+
+              {seo.relatedLinks?.length > 0 && (
+                <div className="more">
+                  <span className="more-l">Related Solutions, Guides &amp; Tools</span>
+                  {seo.relatedLinks.map((rl) => (
+                    <Link key={rl.to} to={rl.to}>{noDash(rl.label)}<Arr /></Link>
+                  ))}
+                </div>
+              )}
+            </div>
+          </section>
+        </>
       )}
 
-      {/* ── MORE VERIFIED CLIENTS — Ink ── */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section">
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12, marginBottom: 22 }}>
-            <div style={mono({ fontSize: 11, letterSpacing: '.14em', color: '#FFD84D', textTransform: 'uppercase' })}>
-              More Live Verified Client Profiles
-            </div>
-            <Link to="/clients" style={mono({ fontSize: 11.5, color: '#F4F2EC', textDecoration: 'underline' })}>
-              {`Explore All ${VERIFIED_CLIENTS.length} Client Profiles →`}
-            </Link>
+      {/* ── MORE VERIFIED CLIENTS ── */}
+      <section className="sec nx">
+        <div className="wrap">
+          <div className="sec-row">
+            <div className="sub-h">More Live Verified Client Profiles</div>
+            <Link className="tlink" to="/clients">{`Explore All ${VERIFIED_CLIENTS.length} Client Profiles`}<Arr /></Link>
           </div>
-          <div className="cx-grid2" style={{ gap: 18 }}>
+          <div className="pts pts-2">
             {peers.map((p) => (
-              <Link
-                key={p.slug}
-                to={`/clients/${p.slug}`}
-                style={{ background: 'rgba(244,242,236,.06)', border: '1px solid rgba(244,242,236,.24)', borderRadius: 16, padding: '20px', textDecoration: 'none', color: '#F4F2EC', display: 'flex', flexDirection: 'column', gap: 8 }}
-              >
-                <div style={mono({ fontSize: 11, color: '#FFD84D' })}>{`${p.industry.toUpperCase()} · ${p.country.toUpperCase()}`}</div>
-                <div style={{ fontWeight: 900, fontSize: 20 }}>{p.client}</div>
-                <p style={{ margin: 0, fontSize: 14, color: 'rgba(244,242,236,.78)' }}>{p.summary}</p>
-                <span style={mono({ fontSize: 11, color: '#FFD84D', fontWeight: 700, marginTop: 4 })}>Inspect Profile →</span>
+              <Link className="pt" key={p.slug} to={`/clients/${p.slug}`}>
+                <div className="pt-k">{`${p.industry.toUpperCase()} · ${p.country.toUpperCase()}`}</div>
+                <div className="pt-t">{p.client}</div>
+                <p style={{ flex: 1 }}>{noDash(p.summary)}</p>
+                <span className="tlink" style={{ marginTop: 16, alignSelf: 'flex-start' }}>Inspect Profile <Arr /></span>
               </Link>
             ))}
           </div>

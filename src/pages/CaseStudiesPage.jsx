@@ -2,7 +2,8 @@ import React, { useMemo, useState, useSyncExternalStore } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import caseStudies, { FEATURED_PROJECTS } from '../data/caseStudies';
-import { Reveal, SecNum, CALENDLY_URL, waLink, mono } from '../components/ui/primitives';
+import { CALENDLY_URL, waLink } from '../components/ui/primitives';
+import { Arr, Dot, SecLabel, noDash } from '../components/ui/ds';
 import {
   CasePreviewFrame,
   FeaturedProjectGrid,
@@ -121,63 +122,56 @@ const CaseStudiesPage = () => {
 
   return (
     <div>
-      {/* ── HERO — indigo ── */}
-      <section data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-        <div className="cx-wrap" style={{ paddingTop: 68, paddingBottom: 64 }}>
-          <Reveal>
-            <div style={mono({ display: 'inline-flex', alignItems: 'center', gap: 12, fontSize: 12, letterSpacing: '.14em', textTransform: 'uppercase', marginBottom: 20 })}>
-              Unified Agency Portfolio · 7 Disciplines
-            </div>
-          </Reveal>
-          <Reveal>
-            <h1 className="cx-display cx-h1" style={{ marginBottom: 20 }}>
+      {/* ── HERO ── */}
+      <section className="phero nx">
+        <div className="wrap phero-in is-solo">
+          <div>
+            <p className="eyebrow">Unified Agency Portfolio · 7 Disciplines</p>
+            <h1 className="h1">
               Full-service work.<br />
-              <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>Verified client craft.</span>
+              <em>Verified client craft<Dot /></em>
             </h1>
-          </Reveal>
-          <Reveal>
-            <p className="cx-lead cx-lead-light" style={{ maxWidth: 680, marginBottom: 30 }}>
-              Browse verified case studies and client builds organized by discipline — spanning Website Development, E-Commerce, SEO, Paid Marketing, Branding &amp; Creative, and AI Automation.
+            <p className="lede">
+              Browse verified case studies and client builds organized by discipline, spanning Website Development, E-Commerce, SEO, Paid Marketing, Branding &amp; Creative, and AI Automation.
             </p>
-          </Reveal>
-
-          <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginBottom: 34 }}>
-            <Link to="/clients" className="cx-btn cx-btn-yellow cx-btn-sm">
-              {`Explore ${PROOF_FACTS.verifiedClientProfiles} Domain-Verified Client Profiles →`}
-            </Link>
-            <Link to="/results#client-wall" className="cx-btn cx-btn-outline-cream cx-btn-sm">
-              {`Full Client Roster (${PROOF_FACTS.brandsServed})`}
-            </Link>
+            <div className="phero-cta">
+              <Link className="btn btn-ink" to="/clients">
+                {`Explore ${PROOF_FACTS.verifiedClientProfiles} Domain-Verified Client Profiles`}<Arr />
+              </Link>
+              <Link className="btn btn-line" to="/results#client-wall">
+                {`Full Client Roster (${PROOF_FACTS.brandsServed})`}
+              </Link>
+            </div>
+            <ul className="kv kv-4">
+              {KEY_NUMBERS.map((s) => (
+                <li key={s.l}>
+                  <div className="kv-v">{s.v}</div>
+                  <div className="kv-l">{s.l}</div>
+                </li>
+              ))}
+            </ul>
           </div>
-
-          <ul style={{ listStyle: 'none', padding: '26px 0 0', margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: 22, borderTop: '1px solid rgba(244,242,236,.3)' }}>
-            {KEY_NUMBERS.map((s) => (
-              <li key={s.l}>
-                <div style={{ fontWeight: 900, fontStretch: '120%', fontSize: 'clamp(30px,3.6vw,46px)', lineHeight: 1, color: '#FFD84D' }}>{s.v}</div>
-                <div style={mono({ fontSize: 11, letterSpacing: '.1em', textTransform: 'uppercase', color: 'rgba(244,242,236,.9)', marginTop: 8 })}>{s.l}</div>
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
 
-      {/* ── TIER 1 · MULTI-SERVICE FILTERABLE WORK HUB — cream ── */}
-      <section style={{ background: '#F4F2EC', color: '#17151A' }}>
-        <div className="cx-wrap cx-section">
-          <Reveal><SecNum n="01" label="Filter work by service category & market" /></Reveal>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 24, flexWrap: 'wrap', marginBottom: 26 }}>
-            <h2 className="cx-display cx-h2" style={{ margin: 0 }}>
+      {/* ── TIER 1 · MULTI-SERVICE FILTERABLE WORK HUB ── */}
+      <section className="sec sec-tint nx">
+        <div className="wrap">
+          <header className="sec-head">
+            <SecLabel n="01">Filter work by service category &amp; market</SecLabel>
+            <h2 className="h2">
               Real client projects<br />
-              <span style={{ color: 'var(--indigo)' }}>across every discipline.</span>
+              <span className="dim">across every discipline<Dot /></span>
             </h2>
-            <Link to="/results" className="cx-btn cx-btn-outline-ink cx-btn-sm">
-              {`Browse All ${PROOF_FACTS.brandsServed} Client Accounts →`}
-            </Link>
-          </div>
+            <div className="sec-side">
+              <Link className="btn btn-line btn-sm" to="/results">
+                {`Browse All ${PROOF_FACTS.brandsServed} Client Accounts`}<Arr />
+              </Link>
+            </div>
+          </header>
 
-          {/* Single-row underline tabs + compact market select (replaces 15-pill wall) */}
-          <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: '16px 24px', flexWrap: 'wrap', marginBottom: 32 }}>
-            <div className="cx-underline-tabs" role="tablist" aria-label="Filter work by service category" style={{ flex: '1 1 560px', minWidth: 0 }}>
+          <div className="filter-bar">
+            <div className="filters" role="tablist" aria-label="Filter work by service category">
               {WORK_CATEGORIES.map((cat) => (
                 <button
                   key={cat}
@@ -185,22 +179,19 @@ const CaseStudiesPage = () => {
                   role="tab"
                   aria-selected={activeCat === cat}
                   onClick={() => setSearchParams(cat === 'All Work' ? {} : { category: cat }, { replace: true })}
-                  className={`cx-underline-tab${activeCat === cat ? ' is-active' : ''}`}
+                  className={activeCat === cat ? 'is-on' : undefined}
                 >
                   {cat}
                 </button>
               ))}
             </div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10, flex: 'none' }}>
-              <label htmlFor="cs-market-filter" style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'rgba(23,21,26,.78)', whiteSpace: 'nowrap' })}>
-                Market:
-              </label>
+            <div className="filter-pick">
+              <label htmlFor="cs-market-filter">Market:</label>
               <select
                 id="cs-market-filter"
                 className="cx-input"
                 value={activeMarket}
                 onChange={(e) => setActiveMarket(e.target.value)}
-                style={{ width: 'auto', minWidth: 138, padding: '8px 12px', minHeight: 44, fontSize: 13.5, fontWeight: 600, cursor: 'pointer' }}
               >
                 {MARKETS.map((m) => (
                   <option key={m} value={m}>{m === 'All' ? 'All Markets' : m}</option>
@@ -210,25 +201,25 @@ const CaseStudiesPage = () => {
           </div>
 
           {disciplineBlock && DisciplineVisual && (
-            <div className="cx-grid2" style={{ gap: 26, alignItems: 'center', marginBottom: 36, background: '#FFFFFF', border: '1.5px solid #17151A', borderRadius: 10, padding: 24 }}>
-              <div>
-                <div style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', textTransform: 'uppercase', marginBottom: 8 })}>
-                  {`${activeCat} · Service & Workflow Evidence`}
+            <div className="panel" style={{ marginBottom: 'clamp(30px, 3.6vw, 48px)' }}>
+              <div className="duo" style={{ alignItems: 'center' }}>
+                <div>
+                  <div className="panel-k">{`${activeCat} · Service & Workflow Evidence`}</div>
+                  <h3 className="panel-t">{disciplineBlock.title}</h3>
+                  <p style={{ marginBottom: 18 }}>{noDash(disciplineBlock.subtitle)}</p>
+                  <Link className="btn btn-ink btn-sm" to={disciplineBlock.ctaTo}>
+                    {disciplineBlock.ctaLabel.replace(/\s*→$/, '')}<Arr />
+                  </Link>
                 </div>
-                <h3 style={{ margin: '0 0 10px', fontSize: 24, fontWeight: 900 }}>{disciplineBlock.title}</h3>
-                <p style={{ margin: '0 0 18px', fontSize: 15, lineHeight: 1.6, color: 'rgba(23,21,26,.82)' }}>{disciplineBlock.subtitle}</p>
-                <Link to={disciplineBlock.ctaTo} className="cx-btn cx-btn-yellow cx-btn-sm">
-                  {disciplineBlock.ctaLabel}
-                </Link>
+                <DisciplineVisual />
               </div>
-              <DisciplineVisual />
             </div>
           )}
 
           {filteredCases.length > 0 ? (
-            <div className="cx-bento-2">
+            <div className="cases cases-2 is-filtered">
               {filteredCases.map((cs) => (
-                <article key={cs.slug} className="cx-card" style={{ padding: '24px', display: 'flex', flexDirection: 'column', gap: 16, background: '#FFFFFF' }}>
+                <article className="case" key={cs.slug}>
                   <CasePreviewFrame
                     screenshotUrl={cs.screenshotUrl}
                     mobileScreenshotUrl={cs.mobileScreenshotUrl}
@@ -238,97 +229,93 @@ const CaseStudiesPage = () => {
                     categoryTag={`${cs.tag.toUpperCase()} · ${cs.country.toUpperCase()}`}
                     highlightStat={`${cs.metrics[0].v} ${cs.metrics[0].l}`}
                   />
-
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-                    <span style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', textTransform: 'uppercase' })}>
-                      {`${cs.industry} · ${cs.country}`}
-                    </span>
-                    <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                      {cs.metrics.slice(0, 2).map((m) => (
-                        <span key={m.l} style={mono({ fontSize: 11, fontWeight: 700, background: '#FFF8E0', border: '1px solid #17151A', padding: '3px 9px', borderRadius: 4 })}>
-                          {`${m.v} ${m.l}`}
-                        </span>
-                      ))}
+                  <div className="case-body">
+                    <div className="case-meta" style={{ flexWrap: 'wrap', alignItems: 'center' }}>
+                      <span className="case-tag" style={{ color: 'var(--blue)' }}>{`${cs.industry} · ${cs.country}`}</span>
+                      <div className="pills">
+                        {cs.metrics.slice(0, 2).map((m) => (
+                          <span key={m.l}>{`${m.v} ${m.l}`}</span>
+                        ))}
+                      </div>
                     </div>
-                  </div>
-
-                  <h3 style={{ fontWeight: 900, fontSize: 22, letterSpacing: '-0.02em', margin: 0 }}>{cs.client}</h3>
-                  <p style={{ margin: 0, fontSize: 15, fontWeight: 600, color: 'var(--indigo)', lineHeight: 1.45 }}>{cs.headline}</p>
-                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: 'rgba(23,21,26,.82)', flex: 1 }}>{cs.result}</p>
-
-                  <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', paddingTop: 6 }}>
-                    <Link to={`/case-studies/${cs.slug}`} className="cx-btn cx-btn-sm cx-btn-yellow" style={{ flex: 1 }}>
-                      Open Full Case Study →
-                    </Link>
-                    {cs.liveUrl ? (
-                      <a href={cs.liveUrl} target="_blank" rel="noreferrer" className="cx-btn cx-btn-sm cx-btn-outline-ink">
-                        Visit Site ↗
-                      </a>
-                    ) : (
-                      <Link to={`/contact#service=${encodeURIComponent(cs.client + ' Similar Project')}`} className="cx-btn cx-btn-sm cx-btn-outline-ink">
-                        Request Similar Scope
+                    <h3 className="case-t">{cs.client}</h3>
+                    <p className="case-p" style={{ color: 'var(--navy)', fontWeight: 500 }}>{noDash(cs.headline)}</p>
+                    <p className="case-p">{noDash(cs.result)}</p>
+                    <div className="case-foot" style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: '10px 22px' }}>
+                      <Link className="btn btn-ink btn-sm" to={`/case-studies/${cs.slug}`}>
+                        Open Full Case Study <Arr />
                       </Link>
-                    )}
+                      {cs.liveUrl ? (
+                        <a className="tlink" href={cs.liveUrl} target="_blank" rel="noreferrer">
+                          Visit Site <Arr />
+                        </a>
+                      ) : (
+                        <Link className="tlink" to={`/contact#service=${encodeURIComponent(cs.client + ' Similar Project')}`}>
+                          Request Similar Scope
+                        </Link>
+                      )}
+                    </div>
                   </div>
                 </article>
               ))}
             </div>
           ) : (
-            <div className="cx-card" style={{ padding: '28px 24px', background: '#FFFFFF' }}>
-              <p style={{ margin: 0, fontWeight: 700 }}>
-                No archived flagship breakdown matches both selected filters simultaneously — inspect matching live client profiles below or switch to All Markets.
+            <div className="panel">
+              <p style={{ fontWeight: 600, color: 'var(--ink)' }}>
+                No archived flagship breakdown matches both selected filters simultaneously, inspect matching live client profiles below or switch to All Markets.
               </p>
             </div>
           )}
         </div>
       </section>
 
-      {/* ── TIER 2 · FEATURED LIVE CLIENT WEBSITES — white ── */}
+      {/* ── TIER 2 · FEATURED LIVE CLIENT WEBSITES ── */}
       {filteredFeatured.length > 0 && (
-        <section style={{ background: '#FFFFFF', color: '#17151A', borderTop: '2px solid #17151A' }}>
-          <div className="cx-wrap cx-section">
-            <Reveal><SecNum n="02" label="Verified live client builds" /></Reveal>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 20, flexWrap: 'wrap', marginBottom: 34 }}>
-              <div>
-                <h2 className="cx-display cx-h2" style={{ marginBottom: 10 }}>
-                  Live websites<br />
-                  <span style={{ color: 'var(--indigo)', fontStyle: 'italic' }}>{`across ${PROOF_FACTS.countriesServedCount} countries.`}</span>
-                </h2>
-                <p className="cx-lead" style={{ maxWidth: 620 }}>
+        <section className="sec nx">
+          <div className="wrap">
+            <header className="sec-head">
+              <SecLabel n="02">Verified live client builds</SecLabel>
+              <h2 className="h2">
+                Live websites<br />
+                <span className="dim">{`across ${PROOF_FACTS.countriesServedCount} countries`}<Dot /></span>
+              </h2>
+              <div className="sec-side">
+                <p className="lede">
                   Desktop and mobile interfaces verified live across India, the USA, Canada, Guyana, Australia, and Malaysia.
                 </p>
+                <div className="btn-row" style={{ marginTop: 18 }}>
+                  <Link className="btn btn-ink btn-sm" to="/clients">
+                    {`All ${PROOF_FACTS.verifiedClientProfiles} Client Profiles`}<Arr />
+                  </Link>
+                  <Link className="btn btn-line btn-sm" to="/results">
+                    {`${PROOF_FACTS.brandsServed} Directory`}<Arr />
+                  </Link>
+                </div>
               </div>
-              <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-                <Link to="/clients" className="cx-btn cx-btn-yellow cx-btn-sm">
-                  {`All ${PROOF_FACTS.verifiedClientProfiles} Client Profiles →`}
-                </Link>
-                <Link to="/results" className="cx-btn cx-btn-ink cx-btn-sm">
-                  {`${PROOF_FACTS.brandsServed} Directory →`}
-                </Link>
-              </div>
-            </div>
+            </header>
             <FeaturedProjectGrid items={filteredFeatured.map((p) => ({ ...p, casePath: `/clients/${p.slug}` }))} columns={3} />
           </div>
         </section>
       )}
 
-      {/* ── CTA — ink ── */}
-      <section data-surface="dark" style={{ background: '#17151A', color: '#F4F2EC' }}>
-        <div className="cx-wrap cx-section" style={{ textAlign: 'center' }}>
-          <Reveal><div style={{ display: 'flex', justifyContent: 'center' }}><SecNum n="03" label="Next case study" dark /></div></Reveal>
-          <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
+      {/* ── CLOSING BAND ── */}
+      <section className="cta nx">
+        <div className="wrap">
+          <SecLabel n="03">Next case study</SecLabel>
+          <h2 className="h2 h2-xl">
             Ready to build your<br />
-            <span style={{ color: '#FFD84D', fontStyle: 'italic' }}>measurable growth system?</span>
+            <span className="dim">measurable growth system?</span>
           </h2>
-          <p className="cx-lead cx-lead-light" style={{ maxWidth: 540, margin: '0 auto 32px' }}>
+          <p className="lede">
             Book a 30-minute strategy session or submit your website or campaign goals for a written diagnostic plan.
           </p>
-          <div style={{ display: 'flex', gap: 14, justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link to="/contact#audit-form" className="cx-btn cx-btn-yellow cx-btn-lg">Request Free Audit →</Link>
-            <a href={CALENDLY_URL} target="_blank" rel="noreferrer" className="cx-btn cx-btn-outline-cream cx-btn-lg">Book 30-Min Call</a>
-            <a href={waLink('Hi! I reviewed your portfolio and want to scope a project.')} target="_blank" rel="noreferrer" className="cx-btn cx-btn-outline-cream cx-btn-lg">WhatsApp Desk</a>
+          <div className="cta-row">
+            <Link className="btn btn-paper" to="/contact#audit-form">Request Free Audit <Arr /></Link>
+            <a className="btn btn-ghost" href={CALENDLY_URL} target="_blank" rel="noreferrer">Book 30-Min Call</a>
+            <a className="btn btn-ghost" href={waLink('Hi! I reviewed your portfolio and want to scope a project.')} target="_blank" rel="noreferrer">WhatsApp Desk</a>
           </div>
         </div>
+        <span className="cta-mark" aria-hidden="true" />
       </section>
     </div>
   );

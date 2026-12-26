@@ -105,7 +105,7 @@ const QuickAuditBox = ({
     setSubmission(result);
   };
 
-  const errStyle = mono({ display: 'block', fontSize: 11, letterSpacing: '.06em', color: '#B91C1C', marginTop: 6, fontWeight: 600 });
+  const errStyle = mono({ display: 'block', fontSize: 12, letterSpacing: '.06em', color: '#B91C1C', marginTop: 6, fontWeight: 600 });
   const deskWaUrl = MARKET_DESKS.find((m) => m.id === market)?.wa || WA_INDIA;
   const uiState = getSubmissionUiState(submission);
   const emailSentOk = uiState === 'sent';
@@ -117,10 +117,10 @@ const QuickAuditBox = ({
       onSubmit={handleSubmit}
       noValidate
       className="cx-card"
-      style={{ display: 'flex', flexDirection: 'column', gap: 15, color: '#17151A', padding: '28px 26px' }}
+      style={{ display: 'flex', flexDirection: 'column', gap: 15, color: 'var(--ink)', padding: '28px 26px' }}
     >
       <div>
-        <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 8 })}>
+        <div style={mono({ fontSize: 12, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 8 })}>
           {submission ? 'Step 2 / 2 · Choose Next Step' : 'Step 1 / 2 · Diagnostic Brief'}
         </div>
         <h3 style={{ margin: '0 0 8px', fontSize: 22, fontWeight: 800, letterSpacing: '-0.015em', lineHeight: 1.2 }}>
@@ -145,13 +145,14 @@ const QuickAuditBox = ({
                     onClick={() => setMarket(opt.id)}
                     aria-pressed={active}
                     style={{
-                      ...mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.05em', textTransform: 'uppercase' }),
+                      ...mono({ fontSize: 12, fontWeight: 700, letterSpacing: '.05em', textTransform: 'uppercase' }),
                       padding: '10px 8px',
-                      borderRadius: 10,
-                      border: '2px solid #17151A',
+                      minHeight: 44,
+                      borderRadius: 14,
+                      border: `1px solid ${active ? 'var(--navy)' : 'var(--line)'}`,
                       cursor: 'pointer',
-                      background: active ? '#FFD84D' : '#F4F2EC',
-                      color: '#17151A',
+                      background: active ? 'var(--navy)' : 'var(--card)',
+                      color: active ? '#fff' : 'var(--ink)',
                     }}
                   >
                     {opt.label}
@@ -201,15 +202,15 @@ const QuickAuditBox = ({
           <button type="submit" disabled={submitting} className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
             {submitting ? 'Sending to hello@creativals.com…' : 'Send Audit Request →'}
           </button>
-          <div style={mono({ fontSize: 11, textAlign: 'center', color: 'rgba(23,21,26,.78)', marginTop: -4 })}>
+          <div style={mono({ fontSize: 12, textAlign: 'center', color: 'rgba(23,21,26,.78)', marginTop: -4 })}>
             We reply within 2 business hours (IST) · Direct delivery to hello@creativals.com
           </div>
         </>
       ) : (
-        <div role={emailSentOk ? 'status' : 'alert'} style={{ display: 'flex', flexDirection: 'column', gap: 12, background: '#17151A', color: '#F4F2EC', borderRadius: 14, padding: '18px' }}>
+        <div role={emailSentOk ? 'status' : 'alert'} style={{ display: 'flex', flexDirection: 'column', gap: 12, background: 'var(--band)', color: '#fff', borderRadius: 14, padding: '18px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <span style={{ width: 9, height: 9, borderRadius: '50%', background: emailSentOk ? '#3DDC84' : '#FFD84D', flex: 'none' }} />
-            <span style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: emailSentOk ? '#3DDC84' : '#FFD84D' })}>
+            <span style={{ width: 9, height: 9, borderRadius: '50%', background: emailSentOk ? 'var(--ok)' : 'var(--sun)', flex: 'none' }} />
+            <span style={mono({ fontSize: 11.5, letterSpacing: '.06em', color: emailSentOk ? 'var(--ok)' : 'var(--sun)' })}>
               {emailSentOk
                 ? `ENQUIRY SENT SUCCESSFULLY (${submission.payload.id.toUpperCase()})`
                 : submission.storedOnServer
@@ -235,24 +236,24 @@ const QuickAuditBox = ({
           )}
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
             {emailSentOk ? (
-              <a href={waLink(summaryLines.filter(Boolean).join('\n'), deskWaUrl)} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_wa`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 11 }}>
+              <a href={waLink(summaryLines.filter(Boolean).join('\n'), deskWaUrl)} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_wa`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 12 }}>
                 WhatsApp Desk →
               </a>
             ) : (
-              <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_calendly`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 11 }}>
+              <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`${source}:step2_calendly`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 12 }}>
                 Book 30-Min Call →
               </a>
             )}
-            <a href={mailtoHref} data-track-location={`${source}:step2_email`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 11 }}>
+            <a href={mailtoHref} data-track-location={`${source}:step2_email`} className="cx-btn cx-btn-sm cx-btn-outline-cream" style={{ padding: '11px 10px', fontSize: 12 }}>
               Send Email Brief →
             </a>
           </div>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
-            <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: '#FFD84D', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
+            <button type="button" onClick={() => setSubmission(null)} style={{ background: 'none', border: 'none', color: 'var(--sun)', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
               Edit brief details
             </button>
             {!emailSentOk && (
-              <button type="submit" disabled={submitting} style={{ background: 'none', border: 'none', color: '#3DDC84', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
+              <button type="submit" disabled={submitting} style={{ background: 'none', border: 'none', color: 'var(--ok)', textDecoration: 'underline', cursor: 'pointer', padding: 0, fontSize: 12 }}>
                 Retry Auto-Send ↻
               </button>
             )}
@@ -262,10 +263,10 @@ const QuickAuditBox = ({
 
       {!submission && (
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, paddingTop: 2 }}>
-          <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`${source}:calendly`} className="cx-btn cx-btn-sm cx-btn-outline-ink" style={{ padding: '11px 12px', fontSize: 11 }}>
+          <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location={`${source}:calendly`} className="cx-btn cx-btn-sm cx-btn-outline-ink" style={{ padding: '11px 12px', fontSize: 12 }}>
             Book 30-Min Call →
           </a>
-          <a href={mailtoHref} data-track-location={`${source}:email`} className="cx-btn cx-btn-sm cx-btn-outline-ink" style={{ padding: '11px 12px', fontSize: 11 }}>
+          <a href={mailtoHref} data-track-location={`${source}:email`} className="cx-btn cx-btn-sm cx-btn-outline-ink" style={{ padding: '11px 12px', fontSize: 12 }}>
             Email Audit Brief →
           </a>
         </div>
