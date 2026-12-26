@@ -6,7 +6,6 @@ import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { ALL_CLIENTS, INDUSTRIES, COUNTRIES, SERVICES, COUNTRY_CODES } from '../data/clientData';
 import { FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
 import { PROOF_FACTS } from '../config/organization';
-import '../styles/pages/tools.css';
 
 const RESULTS_FEATURED = [
   { slug: 'glampinn-valley', casePath: '/case-studies/glampinn-valley', client: 'Glampinn Valley', domain: 'glampinnvalley.com', country: 'India', industry: 'Luxury Hospitality', summary: 'Luxury dome hospitality web architecture with live Creativals credit verified.', desktopImg: '/work/glampinn-valley-desktop.webp', mobileImg: '/work/glampinn-valley-mobile.webp', creditVerified: true },
@@ -96,7 +95,7 @@ const ResultsPage = () => {
       </section>
 
       {/* ── TICKER of client wins ── */}
-      <section className="strip nx">
+      <section className="win-strip nx">
         <Marquee speed={60} segStyle={{ fontSize: 13.5, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--mute)' }}>
           {WINS.map((w) => (
             <React.Fragment key={w}>

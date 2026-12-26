@@ -5,7 +5,6 @@ import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { PROOF_FACTS } from '../config/organization';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
-import '../styles/pages/about.css';
 
 const RAHIL_PILLARS = [
   {

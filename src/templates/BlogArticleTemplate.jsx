@@ -4,7 +4,6 @@ import { getRelatedServices } from '../data/allServices';
 import { waLink, CALENDLY_URL } from '../components/ui/primitives';
 import { Arr, SecLabel, noDash } from '../components/ui/ds';
 import { CasePreviewFrame } from '../components/visuals/ArchitectureVisuals';
-import '../styles/pages/blog.css';
 
 const BLOG_VISUAL_MAP = {
   'app-development-companies-hyderabad-guide': { to: '/case-studies/learniz', client: 'Learniz SaaS Platform', domain: 'learniz.in', category: 'EDTECH WEB APP', desktop: '/work/learniz-desktop.webp', mobile: '/work/learniz-mobile.webp', caption: 'Real production EdTech web interface engineered for low-latency school workflows.', credit: true },

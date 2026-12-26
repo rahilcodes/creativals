@@ -2,7 +2,6 @@ import React from 'react';
 import { useSEO } from '../hooks/useSEO';
 import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel } from '../components/ui/ds';
-import '../styles/pages/tools.css';
 
 const WA_MSG = 'Hi! I want to learn more about the internal tools you build for clients.';
 

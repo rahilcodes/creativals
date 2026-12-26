@@ -7,7 +7,6 @@ import { WA_INDIA, WA_USA, CALENDLY_URL, CONTACT_EMAIL, waLink, trackEvent } fro
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { buildBriefMailto, getSubmissionUiState, submitLeadToPipeline } from '../utils/leadPipeline';
 import DirectoryTrustBadges from '../components/ui/DirectoryTrustBadges';
-import '../styles/pages/convert.css';
 
 const SERVICE_NEEDED_OPTIONS = [
   'Full-Service Growth Partner (Multiple Services)',

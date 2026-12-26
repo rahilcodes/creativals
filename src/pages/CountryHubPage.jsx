@@ -6,7 +6,6 @@ import { COUNTRY_HUBS, HREFLANG_ALTERNATES } from '../data/countryHubs';
 import caseStudies, { FEATURED_PROJECTS } from '../data/caseStudies';
 import { CALENDLY_URL } from '../components/ui/primitives';
 import { Arr, Dot, EndDot, Rv, SecLabel, noDash } from '../components/ui/ds';
-import '../styles/pages/hubs.css';
 import QuickAuditBox from '../components/ui/QuickAuditBox';
 import DirectoryTrustBadges from '../components/ui/DirectoryTrustBadges';
 import {

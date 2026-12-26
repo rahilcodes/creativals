@@ -104,7 +104,7 @@
 .pt-big { font-size: clamp(38px, 3.6vw, 54px); font-weight: 500; line-height: 1; letter-spacing: -.04em; color: var(--navy); }
 .pt-top + .pt-t, .pt-top + .pt-top { margin-top: 16px; }
 .pt-result { margin-top: 18px; max-width: 680px; }
-.strip { padding-block: 14px; border-block: 1px solid var(--line); background: var(--card); }
+.win-strip { padding-block: 14px; border-block: 1px solid var(--line); background: var(--card); }
 .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 3.4vw, 56px); align-items: end; }
 .split.is-top { align-items: start; }
 .split .h2 { margin-top: 0; }

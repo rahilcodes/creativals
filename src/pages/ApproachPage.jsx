@@ -3,7 +3,6 @@ import { useSEO } from '../hooks/useSEO';
 import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { PlatformLogoStrip, FeaturedProjectGrid } from '../components/visuals/ArchitectureVisuals';
-import '../styles/pages/about.css';
 
 const APPROACH_BUILDS = [
   { slug: 'glampinn-valley', casePath: '/case-studies/glampinn-valley', client: 'Glampinn Valley', domain: 'glampinnvalley.com', country: 'India', industry: 'Hospitality', summary: 'Phase 01-05 execution: hospitality UX build + direct availability funnel.', desktopImg: '/work/glampinn-valley-desktop.webp', mobileImg: '/work/glampinn-valley-mobile.webp', creditVerified: true },

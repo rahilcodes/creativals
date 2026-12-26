@@ -13,7 +13,6 @@ import {
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
 import { SecLabel } from '../components/ui/ds';
-import '../styles/pages/tools.css';
 
 const CATEGORIES = [
   'All Tools',

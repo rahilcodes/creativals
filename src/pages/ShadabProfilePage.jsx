@@ -4,7 +4,6 @@ import { faqSchema } from '../config/schema';
 import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
-import '../styles/pages/about.css';
 
 const SHADAB_GUIDES = [
   {

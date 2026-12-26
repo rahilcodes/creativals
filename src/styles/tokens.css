@@ -4,6 +4,9 @@
 @font-face { font-family: 'Figtree'; font-style: normal; font-display: swap; font-weight: 300 900; src: url('/fonts/figtree-var.woff2') format('woff2-variations'); }
 @font-face { font-family: 'Newsreader'; font-style: italic; font-display: swap; font-weight: 200 800; src: url('/fonts/newsreader-var-italic.woff2') format('woff2-variations'); }
 @font-face { font-family: 'Newsreader'; font-style: normal; font-display: swap; font-weight: 200 800; src: url('/fonts/newsreader-var.woff2') format('woff2-variations'); }
+/* fallback faces sized to Newsreader so the swap does not reflow headings */
+@font-face { font-family: 'Newsreader Fallback'; font-style: italic; src: local('Georgia Italic'), local('Georgia-Italic'); size-adjust: 82%; }
+@font-face { font-family: 'Newsreader Fallback'; font-style: normal; src: local('Georgia'); size-adjust: 91%; }
 
 :root {
   /* colour */
@@ -21,7 +24,7 @@
   --ok: #55D98D;
   /* type */
   --sans: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --serif: 'Newsreader', 'Newsreader Fallback', Georgia, 'Times New Roman', serif;
   /* layout */
   --pad: clamp(18px, 4.6vw, 76px);
   --max: 1500px;

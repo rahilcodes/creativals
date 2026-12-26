@@ -2,7 +2,6 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { Arr, Dot, SecLabel, noDash } from '../components/ui/ds';
-import '../styles/pages/tools.css';
 
 const SECTIONS = [
   {

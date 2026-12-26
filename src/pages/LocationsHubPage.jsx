@@ -10,7 +10,6 @@ import {
   ProgrammaticHero,
 } from '../components/ui/ProgrammaticSections';
 import { Arr, Dot, SecLabel, noDash } from '../components/ui/ds';
-import '../styles/pages/hubs.css';
 
 const HYDERABAD_HQ_PAGES = [
   {

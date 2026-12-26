@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { WA_INDIA } from '../components/ui/primitives';
 import { Arr, Dot } from '../components/ui/ds';
-import '../styles/pages/tools.css';
 
 const NotFoundPage = () => {
   useSEO({

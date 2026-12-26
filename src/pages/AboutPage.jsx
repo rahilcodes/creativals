@@ -6,7 +6,6 @@ import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { PROOF_FACTS } from '../config/organization';
 import DirectoryTrustBadges from '../components/ui/DirectoryTrustBadges';
-import '../styles/pages/about.css';
 
 const TEAM = [
   {

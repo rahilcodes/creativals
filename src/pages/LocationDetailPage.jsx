@@ -14,7 +14,6 @@ import {
   RelatedLinksSection,
 } from '../components/ui/ProgrammaticSections';
 import { Arr, noDash } from '../components/ui/ds';
-import '../styles/pages/hubs.css';
 
 const LocationDetailPage = ({ collection: propCollection, slugOverride }) => {
   const params = useParams();

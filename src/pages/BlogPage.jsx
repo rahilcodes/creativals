@@ -5,7 +5,6 @@ import { getAllArticles } from '../data/blogArticles';
 import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { CasePreviewFrame } from '../components/visuals/ArchitectureVisuals';
-import '../styles/pages/blog.css';
 
 const ARTICLES = getAllArticles();
 const CATEGORIES = ['All', ...new Set(ARTICLES.map((a) => a.category))];
