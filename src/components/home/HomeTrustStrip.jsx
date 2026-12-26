@@ -1,8 +1,8 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { PROOF_FACTS, ORG } from '../../config/organization';
 import DirectoryTrustBadges from '../ui/DirectoryTrustBadges';
-import { mono } from '../ui/primitives';
+import { Arr, isCalm } from '../ui/ds';
 
 const CLIENT_PROOF_NAMES = [
   { name: 'Glampinn Valley', to: '/case-studies/glampinn-valley', scope: 'Web + Booking' },
@@ -15,51 +15,59 @@ const CLIENT_PROOF_NAMES = [
   { name: 'Brewed Roots USA', to: '/clients/brewed-roots-coffee', scope: 'Branding + Storefront' },
 ];
 
+/* The headline figure counts up once when it scrolls into view. The real
+   value is in the HTML; the animation only replays it. */
+function CountUp({ value }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const el = ref.current;
+    const m = /^(\d+)(.*)$/.exec(value);
+    if (!el || !m || isCalm() || !('IntersectionObserver' in window)) return undefined;
+    const node = el.firstChild;
+    const end = Number(m[1]);
+    let raf = 0;
+    el.style.minWidth = `${el.offsetWidth}px`;
+    const io = new IntersectionObserver((entries) => {
+      if (!entries[0].isIntersecting) return;
+      io.disconnect();
+      const t0 = performance.now();
+      const tick = (t) => {
+        const k = Math.min(1, (t - t0) / 1100);
+        node.nodeValue = k < 1 ? `${Math.round(end * (1 - (1 - k) ** 3))}${m[2]}` : value;
+        if (k < 1) raf = requestAnimationFrame(tick);
+      };
+      raf = requestAnimationFrame(tick);
+    }, { threshold: 0.6 });
+    io.observe(el);
+    return () => { io.disconnect(); cancelAnimationFrame(raf); node.nodeValue = value; };
+  }, [value]);
+  return <span className="count-up" ref={ref}>{value}</span>;
+}
+
 const HomeTrustStrip = () => (
-  <section aria-label="Independent ratings and verified client roster" style={{ background: '#FFFFFF', color: '#17151A', borderBottom: '1.5px solid #17151A' }}>
-    <div className="cx-wrap" style={{ paddingTop: 20, paddingBottom: 20 }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 14, paddingBottom: 14, borderBottom: '1px solid rgba(23,21,26,.14)' }}>
-        <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '6px 20px' }}>
-          <span style={mono({ fontSize: 12, fontWeight: 700, letterSpacing: '.05em', textTransform: 'uppercase', color: 'var(--indigo)' })}>
-            {`${PROOF_FACTS.brandsServed} Brands Served Since ${PROOF_FACTS.foundingYear}`}
-          </span>
-          <span style={mono({ fontSize: 11.5, fontWeight: 600, color: 'rgba(23,21,26,.78)' })}>
-            {`${PROOF_FACTS.verifiedClientProfiles} Domain-Verified Client Profiles · ${PROOF_FACTS.priorityMarketsCount} Regional Hubs`}
-          </span>
-        </div>
-        <DirectoryTrustBadges compact />
+  <section className="strip nx" aria-label="Independent ratings and verified client roster">
+    <div className="wrap">
+      <div className="strip-top">
+        <p>
+          <span className="strip-big"><CountUp value={PROOF_FACTS.brandsServed} />{` Brands Served Since ${PROOF_FACTS.foundingYear}`}</span>
+          <span className="strip-sub">{`${PROOF_FACTS.verifiedClientProfiles} Domain-Verified Client Profiles · ${PROOF_FACTS.priorityMarketsCount} Regional Hubs`}</span>
+        </p>
+        <DirectoryTrustBadges />
       </div>
 
-      {/* Clean hairline-divided client roster (zero rounded pill soup) */}
-      <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '10px 0', paddingTop: 14, paddingRight: 64 }}>
-        <span style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'rgba(23,21,26,.72)', marginRight: 16 })}>
-          Verified Work:
-        </span>
-        {CLIENT_PROOF_NAMES.map((c, idx) => (
-          <Link
-            key={c.to}
-            to={c.to}
-            style={{
-              display: 'inline-flex',
-              alignItems: 'baseline',
-              gap: 6,
-              paddingLeft: idx === 0 ? 0 : 12,
-              paddingRight: 12,
-              borderLeft: idx === 0 ? 'none' : '1px solid rgba(23,21,26,.2)',
-              color: '#17151A',
-              textDecoration: 'none',
-              fontSize: 13,
-              fontWeight: 700,
-              lineHeight: 1.4,
-            }}
-          >
-            <span>{c.name}</span>
-            <span style={mono({ fontSize: 11, fontWeight: 500, color: 'var(--indigo)' })}>{c.scope}</span>
-          </Link>
-        ))}
-        <Link to="/clients" style={mono({ fontSize: 11.5, fontWeight: 700, color: 'var(--indigo)', textDecoration: 'underline', textUnderlineOffset: 3, marginLeft: 'auto', paddingTop: 2 })}>
-          {`All ${PROOF_FACTS.verifiedClientProfiles} Client Sites (${ORG.name} Checked) →`}
-        </Link>
+      <div className="roster">
+        <p className="roster-h">Verified Work:</p>
+        <ul className="roster-list">
+          {CLIENT_PROOF_NAMES.map((c) => (
+            <li key={c.to}>
+              <Link to={c.to}>
+                <span className="roster-n">{c.name}</span>
+                <span className="roster-w">{c.scope}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <Link className="tlink" to="/clients">{`All ${PROOF_FACTS.verifiedClientProfiles} Client Sites (${ORG.name} Checked)`}<Arr /></Link>
       </div>
     </div>
   </section>

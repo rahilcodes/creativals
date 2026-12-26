@@ -1,6 +1,6 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Reveal, SecNum, mono } from '../ui/primitives';
+import { Arr, Dot, Rv, SecLabel } from '../ui/ds';
 import { saveMarketPreference } from '../../utils/marketPreference';
 
 const HUBS = [
@@ -11,54 +11,56 @@ const HUBS = [
   { code: 'ae', to: '/ae', country: 'UAE & Dubai', badge: 'AED · GST +04:00', desc: 'Dubai-aligned web engineering, search/paid funnels, and 24/7 WhatsApp API qualification.', cta: 'Explore UAE Hub' },
 ];
 
-const GlobalMarketsBand = () => (
-  <section id="markets" style={{ background: '#FFD84D', color: '#17151A', borderTop: '4px solid #17151A', borderBottom: '4px solid #17151A' }}>
-    <div className="cx-wrap cx-section">
-      <Reveal><SecNum n="07" label="International delivery desks" yellow /></Reveal>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 20, flexWrap: 'wrap', marginBottom: 34 }}>
-        <div>
-          <h2 className="cx-display cx-h2" style={{ marginBottom: 10 }}>
-            Built in Hyderabad.<br />
-            <span style={{ color: 'var(--indigo)' }}>Aligned to your time zone.</span>
-          </h2>
-          <p className="cx-lead" style={{ maxWidth: 640 }}>
-            Select a dedicated regional hub for relevant currency scopes, live client proof, overlapping working hours, and local growth playbooks.
-          </p>
-        </div>
-        <Link to="/pricing" className="cx-btn cx-btn-ink cx-btn-sm">Compare Regional Scopes →</Link>
-      </div>
+/* Local time at each desk: decorative, hidden from assistive tech, filled in
+   by script after load (never in the prerendered HTML). */
+const CLOCKS = { in: ['Asia/Kolkata', 'IST'], us: ['America/New_York', 'ET'], uk: ['Europe/London', 'UK'], ca: ['America/Toronto', 'ET'], ae: ['Asia/Dubai', 'GST'] };
 
-      {/* Ruled 5-column desk ledger — zero rounded card boxes or pills */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(215px, 1fr))', gap: '28px 26px' }}>
-        {HUBS.map((h) => (
-          <Link
-            key={h.code}
-            to={h.to}
-            onClick={() => saveMarketPreference(h.code)}
-            style={{
-              borderTop: '2px solid #17151A',
-              paddingTop: 18,
-              textDecoration: 'none',
-              color: '#17151A',
-              display: 'flex',
-              flexDirection: 'column',
-              justifyContent: 'space-between',
-              gap: 14,
-            }}
-          >
-            <div>
-              <div style={mono({ fontSize: 11, fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--indigo)', marginBottom: 8 })}>
-                {h.badge}
-              </div>
-              <h3 style={{ margin: '0 0 8px', fontSize: 22, fontWeight: 900, letterSpacing: '-0.015em' }}>{h.country}</h3>
-              <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.56, color: 'rgba(23,21,26,.86)' }}>{h.desc}</p>
-            </div>
-            <span style={mono({ fontSize: 11.5, fontWeight: 700, color: '#17151A', textDecoration: 'underline', textUnderlineOffset: 3 })}>{`${h.cta} →`}</span>
-          </Link>
-        ))}
+const GlobalMarketsBand = () => {
+  const hubsRef = useRef(null);
+
+  useEffect(() => {
+    const root = hubsRef.current;
+    if (!root || navigator.webdriver || !window.Intl) return undefined;
+    const slots = Array.from(root.querySelectorAll('.hub-now'));
+    const paint = () => {
+      slots.forEach((el) => {
+        const zone = CLOCKS[el.dataset.hub];
+        if (!zone) return;
+        try {
+          el.textContent = `${zone[1]} ${new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: zone[0] }).format(new Date())}`;
+        } catch { /* unknown time zone: leave empty */ }
+      });
+    };
+    paint();
+    const t = setInterval(paint, 30000);
+    return () => { clearInterval(t); slots.forEach((el) => { el.textContent = ''; }); };
+  }, []);
+
+  return (
+    <section id="markets" className="sec nx">
+      <div className="wrap">
+        <Rv as="header" className="sec-head">
+          <SecLabel n="07">International delivery desks</SecLabel>
+          <h2 className="h2">Built in Hyderabad.<br /><span className="dim">Aligned to your time zone<Dot /></span></h2>
+          <div className="sec-side">
+            <p className="lede">Select a dedicated regional hub for relevant currency scopes, live client proof, overlapping working hours, and local growth playbooks.</p>
+            <Link className="btn btn-line" to="/pricing">Compare Regional Scopes <Arr /></Link>
+          </div>
+        </Rv>
+
+        <div className="hubs" ref={hubsRef}>
+          {HUBS.map((h) => (
+            <Link className="hub" key={h.code} to={h.to} onClick={() => saveMarketPreference(h.code)}>
+              <span className="hub-c">{h.badge}<span className="hub-now" data-hub={h.code} aria-hidden="true" /></span>
+              <h3 className="hub-t">{h.country}</h3>
+              <p>{h.desc}</p>
+              <span className="hub-go">{h.cta}<Arr /></span>
+            </Link>
+          ))}
+        </div>
       </div>
-    </div>
-  </section>
-);
+    </section>
+  );
+};
 
 export default GlobalMarketsBand;

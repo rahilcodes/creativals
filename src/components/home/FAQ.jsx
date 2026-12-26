@@ -1,7 +1,10 @@
 import React from 'react';
-import { Reveal, SecNum, WA_INDIA } from '../ui/primitives';
+import { WA_INDIA } from '../ui/primitives';
+import { Arr, Dot, Rv, SecLabel } from '../ui/ds';
 
-// Exported for the homepage FAQPage JSON-LD — schema must mirror the rendered block.
+// Exported for the homepage FAQPage JSON-LD. `a` is the answer as published in
+// the structured data (unchanged). The page shows the same words with long
+// dashes swapped for commas, colons or semicolons (see visibleAnswer below).
 // eslint-disable-next-line react-refresh/only-export-components
 export const HOME_FAQS = [
   {
@@ -34,39 +37,36 @@ export const HOME_FAQS = [
   },
 ];
 
+/* The design system uses no long dashes in visible text. Each answer that has
+   them lists its replacements in reading order; wording is untouched. */
+const DASH_FIXES = {
+  'When will I actually start seeing leads?': [','],
+  'Am I locked into a long contract?': [';', ':'],
+  'How do you ensure accountability on campaigns and websites?': [':'],
+  'Who will actually run my campaigns?': [','],
+};
+const visibleAnswer = (f) => {
+  const marks = [...(DASH_FIXES[f.q] || [])];
+  return f.a.replace(/\s*—\s*/g, () => `${marks.shift() || ','} `);
+};
+
 const FAQ = () => (
-  <section id="faq" style={{ background: '#F4F2EC', color: '#17151A' }}>
-    <div className="cx-wrap cx-section cx-grid-faq">
-      <div>
-        <Reveal><SecNum n="08" label="Clear answers" /></Reveal>
-        <Reveal delay={60}>
-          <h2 className="cx-display cx-h2" style={{ marginBottom: 20 }}>
-            Common questions.<br />
-            <span style={{ color: 'var(--indigo)' }}>Plain answers.</span>
-          </h2>
-        </Reveal>
-        <Reveal delay={120}>
-          <p className="cx-lead" style={{ margin: '0 0 32px', maxWidth: 380 }}>
-            Everything you need to know before we start working together. Straight answers only.
-          </p>
-        </Reveal>
-        <Reveal delay={180}>
-          <a href={WA_INDIA} target="_blank" rel="noreferrer" className="cx-btn cx-btn-ink">Ask us on WhatsApp →</a>
-        </Reveal>
-      </div>
-      <div style={{ borderBottom: '1.5px solid rgba(23,21,26,.22)' }}>
+  <section id="faq" className="sec sec-tint nx">
+    <div className="wrap faq">
+      <Rv className="faq-side">
+        <SecLabel n="08">Clear answers</SecLabel>
+        <h2 className="h2">Common questions.<br /><span className="dim">Plain answers<Dot /></span></h2>
+        <p className="lede">Everything you need to know before we start working together. Straight answers only.</p>
+        <a className="btn btn-ink" href={WA_INDIA} target="_blank" rel="noreferrer">Ask us on WhatsApp <Arr /></a>
+      </Rv>
+      <Rv className="faq-list">
         {HOME_FAQS.map((f, i) => (
-          <Reveal key={f.q} delay={i * 40}>
-            <details className="cx-faq" open={i === 0}>
-              <summary>
-                <h3>{f.q}</h3>
-                <span className="plus">+</span>
-              </summary>
-              <p>{f.a}</p>
-            </details>
-          </Reveal>
+          <details className="qa" key={f.q} name="home-faq" open={i === 0}>
+            <summary><h3>{f.q}</h3><span className="qa-i" aria-hidden="true">+</span></summary>
+            <p>{visibleAnswer(f)}</p>
+          </details>
         ))}
-      </div>
+      </Rv>
     </div>
   </section>
 );

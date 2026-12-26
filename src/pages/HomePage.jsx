@@ -3,7 +3,7 @@ import { useSEO } from '../hooks/useSEO';
 import { orgSchema, webSiteSchema, faqSchema } from '../config/schema';
 import { HREFLANG_ALTERNATES } from '../data/countryHubs';
 import { HOME_FAQS } from '../components/home/FAQ';
-import { ScrollProgress } from '../components/ui/primitives';
+import '../styles/home.css';
 import Hero from '../components/home/Hero';
 import HomeTrustStrip from '../components/home/HomeTrustStrip';
 import ServicePillarsBand from '../components/home/ServicePillarsBand';
@@ -28,7 +28,6 @@ const HomePage = () => {
 
   return (
     <>
-      <ScrollProgress />
       <Hero />
       <HomeTrustStrip />
       <ServicePillarsBand />

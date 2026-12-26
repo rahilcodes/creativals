@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Reveal, SecNum, mono } from '../ui/primitives';
+import { Arr, Dot, Rv, SecLabel } from '../ui/ds';
 
 const PRIORITY_INDUSTRIES = [
   {
@@ -61,40 +61,20 @@ const MORE_VERTICALS = [
 ];
 
 const IndustriesGrid = () => (
-  <section id="industries" style={{ background: '#F4F2EC', color: '#17151A', borderTop: '2px solid #17151A' }}>
-    <div className="cx-wrap cx-section">
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 20, flexWrap: 'wrap', marginBottom: 28 }}>
-        <div>
-          <Reveal><SecNum n="05" label="Industries we serve" /></Reveal>
-          <h2 className="cx-display cx-h2" style={{ marginBottom: 0 }}>
-            Engineered around<br />
-            <span style={{ color: 'var(--indigo)' }}>high-intent verticals.</span>
-          </h2>
+  <section id="industries" className="sec nx">
+    <div className="wrap">
+      <Rv as="header" className="sec-head">
+        <SecLabel n="05">Industries we serve</SecLabel>
+        <h2 className="h2">Engineered around<br /><span className="dim">high-intent verticals<Dot /></span></h2>
+        <div className="sec-side">
+          <Link className="btn btn-line" to="/industries">Explore All 9 Industry Playbooks <Arr /></Link>
         </div>
-        <Link to="/industries" className="cx-btn cx-btn-ink cx-btn-sm">
-          Explore All 9 Industry Playbooks →
-        </Link>
-      </div>
+      </Rv>
 
-      <div className="cx-grid3" style={{ gap: 20, marginBottom: 28 }}>
+      <div className="inds">
         {PRIORITY_INDUSTRIES.map((ind) => (
-          <Link
-            key={ind.slug}
-            to={`/industries/${ind.slug}`}
-            style={{
-              display: 'flex',
-              flexDirection: 'column',
-              textDecoration: 'none',
-              color: '#17151A',
-              background: '#FFFFFF',
-              border: '1.5px solid #17151A',
-              borderRadius: 10,
-              overflow: 'hidden',
-              height: '100%',
-              boxSizing: 'border-box',
-            }}
-          >
-            <div style={{ aspectRatio: '16 / 9', overflow: 'hidden', background: '#26232C' }}>
+          <Rv as={Link} key={ind.slug} className="ind" to={`/industries/${ind.slug}`}>
+            <span className="ind-img">
               <img
                 src={ind.thumb}
                 srcSet={ind.thumb.endsWith('-desktop.webp') ? `${ind.thumb.replace('-desktop.webp', '-desktop-sm.webp')} 640w, ${ind.thumb} 1280w` : undefined}
@@ -104,49 +84,23 @@ const IndustriesGrid = () => (
                 height={270}
                 loading="lazy"
                 decoding="async"
-                style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top center', display: 'block' }}
               />
-            </div>
-            {/* Proof caption bar sits below the screenshot so client UI stays unobstructed */}
-            <div style={{ padding: '7px 16px', background: '#F4F2EC', borderTop: '1px solid #17151A', borderBottom: '1px solid rgba(23,21,26,.14)', ...mono({ fontSize: 11, fontWeight: 600, color: 'rgba(23,21,26,.82)' }) }}>
-              {ind.proofLabel}
-            </div>
-            <div style={{ padding: '18px 18px 20px', display: 'flex', flexDirection: 'column', flex: 1 }}>
-              <div style={{ fontWeight: 900, fontSize: 19, letterSpacing: '-0.01em', marginBottom: 8 }}>{ind.title}</div>
-              <p style={{ margin: '0 0 16px', fontSize: 14.5, lineHeight: 1.56, color: 'var(--ink-muted)', flex: 1 }}>{ind.body}</p>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-                <span style={mono({ fontSize: 11, fontWeight: 700, background: '#FFD84D', color: '#17151A', padding: '4px 9px', borderRadius: 4 })}>
-                  {ind.badge}
-                </span>
-                <span aria-hidden="true" style={{ fontWeight: 900, color: 'var(--indigo)', fontSize: 17 }}>→</span>
-              </div>
-            </div>
-          </Link>
+            </span>
+            <span className="ind-c">{ind.proofLabel}</span>
+            <span className="ind-t">{ind.title}<Arr /></span>
+            <p>{ind.body}</p>
+            <span className="ind-tag">{ind.badge}</span>
+          </Rv>
         ))}
       </div>
 
-      {/* Sibling vertical links ensuring all industry pages get strong homepage internal linking */}
-      <div style={{ borderTop: '1px solid rgba(23,21,26,.2)', paddingTop: 20, display: 'flex', alignItems: 'center', gap: '8px 20px', flexWrap: 'wrap' }}>
-        <span style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', letterSpacing: '.08em', textTransform: 'uppercase' })}>
-          More Verticals:
-        </span>
+      {/* Sibling vertical links so every industry page is linked from the homepage */}
+      <Rv className="more">
+        <span className="more-l">More Verticals:</span>
         {MORE_VERTICALS.map((mv) => (
-          <Link
-            key={mv.to}
-            to={mv.to}
-            style={mono({
-              fontSize: 11.5,
-              fontWeight: 600,
-              color: '#17151A',
-              textDecoration: 'underline',
-              textUnderlineOffset: 3,
-              padding: '6px 0',
-            })}
-          >
-            {`${mv.label} →`}
-          </Link>
+          <Link key={mv.to} to={mv.to} className={mv.to === '/industries' ? 'is-all' : undefined}>{mv.label}<Arr /></Link>
         ))}
-      </div>
+      </Rv>
     </div>
   </section>
 );

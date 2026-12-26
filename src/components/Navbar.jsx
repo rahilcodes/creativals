@@ -1,7 +1,6 @@
-import React, { useState, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
-import { CALENDLY_URL, mono } from './ui/primitives';
+import { Arr } from './ui/ds';
 import { AGENCY_CATEGORIES } from '../data/serviceCatalog';
 import { PROOF_FACTS } from '../config/organization';
 
@@ -35,11 +34,7 @@ const ABOUT_COLS = [
       { to: '/join-us', title: 'Careers (Talent Desk)', desc: 'Open engineering, SEO & creative roles' },
     ],
   },
-  {
-    head: 'All 5 Country Hubs',
-    sub: 'Localized markets & delivery desks.',
-    items: MARKET_LINKS,
-  },
+  { head: 'All 5 Country Hubs', sub: 'Localized markets & delivery desks.', items: MARKET_LINKS },
   {
     head: 'Start a Conversation',
     sub: PROOF_FACTS.replySla,
@@ -53,254 +48,234 @@ const ABOUT_COLS = [
 ];
 
 const INDUSTRY_PICKS = [
-  { to: '/industries/saas-tech', title: 'B2B SaaS & Tech', desc: 'Websites, BOFU SEO/GEO & CRM automation.', tag: ['HIGH LTV', 'yellow'] },
-  { to: '/industries/ecommerce-brands', title: 'E-Commerce & D2C', desc: 'Fast Shopify stores, CRO, SEO & Paid Social ROAS.', tag: ['SHOPIFY', 'indigo'] },
+  { to: '/industries/saas-tech', title: 'B2B SaaS & Tech', desc: 'Websites, BOFU SEO/GEO & CRM automation.', tag: 'HIGH LTV' },
+  { to: '/industries/ecommerce-brands', title: 'E-Commerce & D2C', desc: 'Fast Shopify stores, CRO, SEO & Paid Social ROAS.', tag: 'SHOPIFY' },
   { to: '/industries/healthcare', title: 'Healthcare & Clinics', desc: 'Google Maps dominance, medical SEO & booking UX.' },
-  { to: '/industries/schools-colleges', title: 'Schools & Colleges', desc: 'Multi-campus portals, admission Ads & CRM lead routing.', tag: ['PROVEN', 'yellow'] },
+  { to: '/industries/schools-colleges', title: 'Schools & Colleges', desc: 'Multi-campus portals, admission Ads & CRM lead routing.', tag: 'PROVEN' },
   { to: '/industries/real-estate', title: 'Real Estate & Developers', desc: 'Property microsites, search intent & WhatsApp scheduling.' },
   { to: '/industries/hotels-resorts', title: 'Hotels & Resorts', desc: 'Brand positioning, local search & direct booking engines.' },
 ];
 
+const Chevron = () => (
+  <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
+    <path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
+const MLink = ({ to, title, desc, tag }) => (
+  <Link className="mlink" to={to}>
+    <span className="mlink-t">{title}{tag && <span className="tag">{tag}</span>}</span>
+    <span className="mlink-d">{desc}</span>
+  </Link>
+);
+
+const isSheet = () => typeof window !== 'undefined' && window.matchMedia('(max-width: 1080px)').matches;
+
 const Navbar = () => {
-  const [menu, setMenu] = useState(null);
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const [mobSub, setMobSub] = useState(null);
+  const [open, setOpen] = useState(null); // which dropdown is open
+  const [menu, setMenu] = useState(false); // full-screen menu (tablet and phone)
+  const [megaOn, setMegaOn] = useState(false); // desktop panel open: dim the page
   const [prevPath, setPrevPath] = useState(null);
   const closeT = useRef(null);
-  const location = useLocation();
+  const hdRef = useRef(null);
+  const progRef = useRef(null);
+  const live = useRef({ open: null, menu: false });
+  const paintRef = useRef(() => {});
+  const { pathname } = useLocation();
 
-  const open = (name) => { clearTimeout(closeT.current); setMenu(name); };
-  const closeSoon = () => { clearTimeout(closeT.current); closeT.current = setTimeout(() => setMenu(null), 200); };
-  const closeNow = () => { clearTimeout(closeT.current); setMenu(null); };
-
-  if (prevPath !== location.pathname) {
-    setPrevPath(location.pathname);
-    if (menu !== null) setMenu(null);
-    if (mobileOpen) setMobileOpen(false);
-    if (mobSub !== null) setMobSub(null);
+  if (prevPath !== pathname) {
+    setPrevPath(pathname);
+    if (open !== null) setOpen(null);
+    if (menu) setMenu(false);
+    if (megaOn) setMegaOn(false);
   }
 
-  const isActive = (path) => (path === '/' ? location.pathname === '/' : location.pathname.startsWith(path));
+  const show = (name) => {
+    clearTimeout(closeT.current);
+    setOpen(name);
+    setMegaOn(!!name && !isSheet());
+  };
+  const closeSoon = () => {
+    clearTimeout(closeT.current);
+    closeT.current = setTimeout(() => show(null), 200);
+  };
+  const hoverOpen = (name) => { if (!isSheet()) show(name); };
+  const hoverClose = () => { if (!isSheet()) closeSoon(); };
 
-  const navLink = (label, to, dropdown) => (
-    <Link
-      to={to}
-      className={`cx-navlink${isActive(to) ? ' active' : ''}`}
-      onMouseEnter={dropdown ? () => open(dropdown) : closeNow}
-      aria-expanded={dropdown ? menu === dropdown : undefined}
-      aria-haspopup={dropdown ? 'menu' : undefined}
-    >
-      {dropdown ? `${label} ` : label}{dropdown && <span className="chev">▼</span>}
-    </Link>
+  /* Scroll-driven states are set as classes directly so scrolling never
+     re-renders the header: soft shadow once scrolled, slide away on the way
+     down, reading-progress line, and a solid CTA once the hero buttons are gone. */
+  useEffect(() => {
+    const hd = hdRef.current;
+    const prog = progRef.current;
+    if (!hd || !prog) return undefined;
+    let lastY = window.scrollY;
+    let queued = false;
+    const paint = () => {
+      queued = false;
+      const y = window.scrollY;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      prog.style.transform = `scaleX(${max > 0 ? Math.min(1, y / max) : 0})`;
+      hd.classList.toggle('is-stuck', y > 8);
+      const busy = live.current.menu || live.current.open || hd.querySelector(':focus-visible');
+      if (busy || y < 500 || y < lastY - 6) hd.classList.remove('is-away');
+      else if (y > lastY + 6) hd.classList.add('is-away');
+      if (Math.abs(y - lastY) > 6) lastY = y;
+      const heroCta = document.querySelector('.hero-cta');
+      hd.classList.toggle('is-deep', heroCta ? heroCta.getBoundingClientRect().bottom < 0 : y > 420);
+    };
+    paintRef.current = paint;
+    const onScroll = () => { if (!queued) { queued = true; requestAnimationFrame(paint); } };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    paint();
+    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); };
+  }, []);
+
+  /* React rewrites the class attribute when menu state changes; repaint the
+     scroll classes straight after so they are never lost. */
+  useEffect(() => {
+    live.current = { open, menu };
+    paintRef.current();
+  }, [open, menu, pathname]);
+
+  useEffect(() => {
+    document.body.style.overflow = menu ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
+  }, [menu]);
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key !== 'Escape') return;
+      if (live.current.open) show(null);
+      else if (live.current.menu) setMenu(false);
+    };
+    const mq = window.matchMedia('(max-width: 1080px)');
+    const onChange = () => { setMenu(false); show(null); };
+    document.addEventListener('keydown', onKey);
+    mq.addEventListener('change', onChange);
+    return () => { document.removeEventListener('keydown', onKey); mq.removeEventListener('change', onChange); clearTimeout(closeT.current); };
+  }, []);
+
+  const isActive = (path) => (path === '/' ? pathname === '/' : pathname.startsWith(path));
+
+  const plain = (label, to) => (
+    <div className="nav-i" onMouseEnter={hoverClose}>
+      <Link className={`nav-l${isActive(to) ? ' is-current' : ''}`} to={to} aria-current={isActive(to) ? 'page' : undefined}>{label}</Link>
+    </div>
   );
 
-  return (
-    <header className="cx-header" data-surface="dark" onMouseLeave={closeSoon}>
-      <div className="cx-nav-inner">
-        <Link to="/" className="cx-logo" onMouseEnter={closeNow}>
-          Creativals<span style={{ color: '#FFD84D' }}>.</span>
-        </Link>
-
-        <nav className="cx-navlinks" aria-label="Main">
-          {navLink('Home', '/')}
-          {navLink('Services', '/services', 'services')}
-          {navLink('Our Work', '/case-studies', 'work')}
-          {navLink('Industries', '/industries', 'industries')}
-          {navLink('Pricing', '/pricing')}
-          {navLink('About Us', '/about-us', 'about')}
-          {navLink('Contact', '/contact')}
-        </nav>
-
-        <Link to="/contact#audit-form" className="cx-btn cx-btn-sm cx-btn-yellow cx-nav-cta-desktop" onMouseEnter={closeNow}>
-          Request Audit →
-        </Link>
-
-        <button type="button" className="cx-burger" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Toggle menu" aria-expanded={mobileOpen}>
-          {mobileOpen ? <X size={26} /> : <Menu size={26} />}
+  const withMega = (label, to, name, panel) => {
+    const on = open === name;
+    return (
+      <div className={`nav-i has-mega${on ? ' is-open' : ''}`} onMouseEnter={() => hoverOpen(name)}>
+        <Link className={`nav-l${isActive(to) ? ' is-current' : ''}`} to={to} aria-current={isActive(to) ? 'page' : undefined}>{label}</Link>
+        <button className="nav-t" type="button" aria-expanded={on} aria-controls={`mega-${name}`} aria-label={`${label} menu`} onClick={() => show(on ? null : name)}>
+          <Chevron />
         </button>
+        <div className="mega" id={`mega-${name}`}>
+          <div className="mega-in wrap">{panel}</div>
+        </div>
       </div>
+    );
+  };
 
-      {/* ═══ SERVICES 5-CATEGORY MEGA PANEL ═══ */}
-      <div className={`cx-mega cx-hide-md${menu === 'services' ? ' is-open' : ''}`} onMouseEnter={() => open('services')} role="menu" aria-hidden={menu !== 'services'}>
-        <div className="cx-mega-pad">
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '2px solid #17151A', paddingBottom: 14, marginBottom: 22, flexWrap: 'wrap', gap: 12 }}>
-            <span style={mono({ fontSize: 12, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase' })}>
-              {`5 Core Growth Categories · ${PROOF_FACTS.serviceCount} Integrated Capabilities`}
-            </span>
-            <Link to="/services" className="cx-mega-item" style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--indigo)' }}>
-              {`View All ${PROOF_FACTS.serviceCount} Services →`}
-            </Link>
-          </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, minmax(0, 1fr))', gap: 22 }}>
-            {AGENCY_CATEGORIES.map((cat) => (
-              <div key={cat.id}>
-                <div className="cx-mega-colhead" style={{ fontSize: 11, marginBottom: 10 }}>{`${cat.num} · ${cat.shortTitle}`}</div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
-                  {cat.services.slice(0, 6).map((s) => (
-                    <Link key={s.slug} to={`/services/${s.slug}`} className="cx-mega-item" style={{ fontSize: 13.5, padding: '6px 8px' }}>
-                      <span>{s.title}</span>
-                    </Link>
+  return (
+    <>
+      <header
+        ref={hdRef}
+        className={`hd nx${menu ? ' is-menu' : ''}`}
+        onMouseLeave={hoverClose}
+        onMouseEnter={() => clearTimeout(closeT.current)}
+        onBlur={(e) => { if (!isSheet() && open && !e.currentTarget.contains(e.relatedTarget)) show(null); }}
+      >
+        <div className="hd-bar wrap">
+          <Link to="/" className="logo" onMouseEnter={hoverClose}>Creativals<span className="logo-dot">.</span></Link>
+
+          <nav className="nav" aria-label="Main" id="nav">
+            {plain('Home', '/')}
+
+            {withMega('Services', '/services', 'services', (
+              <>
+                <div className="mega-top">
+                  <p className="mega-k">{`5 Core Growth Categories · ${PROOF_FACTS.serviceCount} Integrated Capabilities`}</p>
+                  <Link className="tlink" to="/services">{`View All ${PROOF_FACTS.serviceCount} Services`}<Arr /></Link>
+                </div>
+                <div className="mega-cols mega-cols-5">
+                  {AGENCY_CATEGORIES.map((cat) => (
+                    <div className="mcol" key={cat.id}>
+                      <p className="mcol-h"><span className="n">{cat.num}</span><span className="vh"> · </span>{cat.shortTitle}</p>
+                      <ul>
+                        {cat.services.slice(0, 6).map((s) => (
+                          <li key={s.slug}><Link to={`/services/${s.slug}`}>{s.title}</Link></li>
+                        ))}
+                      </ul>
+                      <Link className="mcol-all" to={`/services#${cat.id}`}>{`All ${cat.shortTitle}`}<Arr /></Link>
+                    </div>
                   ))}
-                  <Link to={`/services#${cat.id}`} style={mono({ fontSize: 11, fontWeight: 700, color: 'var(--indigo)', marginTop: 6, textDecoration: 'underline' })}>
-                    {`All ${cat.shortTitle} →`}
-                  </Link>
+                </div>
+              </>
+            ))}
+
+            {withMega('Our Work', '/case-studies', 'work', (
+              <div className="mega-cols mega-cols-work">
+                <div className="mcol">
+                  <p className="mcol-h">Multi-Service Portfolio</p>
+                  {WORK_MENU_CATEGORIES.slice(0, 4).map((l) => <MLink key={l.title} {...l} />)}
+                </div>
+                <div className="mcol">
+                  <p className="mcol-h">Directories &amp; Verified Sites</p>
+                  {WORK_MENU_CATEGORIES.slice(4).map((l) => <MLink key={l.title} {...l} />)}
+                </div>
+                <div className="mfeat">
+                  <div className="mfeat-img" aria-hidden="true" />
+                  <div className="mfeat-body">
+                    <p className="mfeat-k">FEATURED CASE STUDY</p>
+                    <p className="mfeat-t">Glampinn Valley</p>
+                    <p className="mfeat-d">Custom hospitality design, brand positioning, and direct-booking availability experience, live verified build.</p>
+                    <Link className="tlink" to="/case-studies/glampinn-valley">Explore Case File <Arr /></Link>
+                  </div>
                 </div>
               </div>
             ))}
-          </div>
-        </div>
-      </div>
 
-      {/* ═══ OUR WORK MEGA PANEL ═══ */}
-      <div className={`cx-mega cx-hide-md${menu === 'work' ? ' is-open' : ''}`} onMouseEnter={() => open('work')} role="menu" aria-hidden={menu !== 'work'}>
-        <div className="cx-mega-pad">
-          <div style={{ display: 'grid', gridTemplateColumns: '1.1fr 1.1fr .95fr', gap: 34 }}>
-            <div>
-              <div className="cx-mega-colhead">Multi-Service Portfolio</div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-                {WORK_MENU_CATEGORIES.slice(0, 4).map((l) => (
-                  <Link key={l.title} to={l.to} className="cx-mega-block">
-                    <span className="bt">{l.title}</span>
-                    <span className="bd">{l.desc}</span>
-                  </Link>
-                ))}
-              </div>
-            </div>
-            <div>
-              <div className="cx-mega-colhead">Directories &amp; Verified Sites</div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-                {WORK_MENU_CATEGORIES.slice(4).map((l) => (
-                  <Link key={l.title} to={l.to} className="cx-mega-block">
-                    <span className="bt">{l.title}</span>
-                    <span className="bd">{l.desc}</span>
-                  </Link>
-                ))}
-              </div>
-            </div>
-            <div style={{ background: 'var(--indigo)', color: '#F4F2EC', borderRadius: 10, padding: 24, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }} data-surface="dark">
-              <div>
-                <div style={mono({ fontSize: 11, fontWeight: 700, color: '#FFD84D', marginBottom: 10 })}>FEATURED CASE STUDY</div>
-                <div style={{ fontWeight: 900, fontSize: 28, color: '#FFD84D', lineHeight: 1.08 }}>Glampinn Valley</div>
-                <p style={{ margin: '10px 0 18px', fontSize: 14, lineHeight: 1.55, color: 'rgba(244,242,236,.92)' }}>
-                  Custom hospitality design, brand positioning, and direct-booking availability experience — live verified build.
-                </p>
-              </div>
-              <Link to="/case-studies/glampinn-valley" className="cx-btn cx-btn-sm cx-btn-yellow" style={{ display: 'block' }}>
-                Explore Case File →
-              </Link>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* ═══ INDUSTRIES MEGA PANEL ═══ */}
-      <div className={`cx-mega cx-hide-md${menu === 'industries' ? ' is-open' : ''}`} onMouseEnter={() => open('industries')} role="menu" aria-hidden={menu !== 'industries'}>
-        <div className="cx-mega-pad">
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 16 }}>
-            {INDUSTRY_PICKS.map((ind) => (
-              <Link key={ind.to} to={ind.to} className="cx-ind-pick">
-                <span>
-                  <span style={{ display: 'block', fontWeight: 800, fontSize: 16 }}>{ind.title}</span>
-                  <span style={{ display: 'block', fontSize: 13, color: 'rgba(23,21,26,.76)', marginTop: 3 }}>{ind.desc}</span>
-                </span>
-                {ind.tag && <span className={`cx-tag cx-tag-${ind.tag[1]}`}>{ind.tag[0]}</span>}
-              </Link>
-            ))}
-          </div>
-          <div style={{ marginTop: 18, textAlign: 'right' }}>
-            <Link to="/industries" style={mono({ fontSize: 12, fontWeight: 700, color: 'var(--indigo)', textDecoration: 'underline' })}>
-              {`Explore All ${PROOF_FACTS.industriesCount} Industry Playbooks →`}
-            </Link>
-          </div>
-        </div>
-      </div>
-
-      {/* ═══ ABOUT & MARKETS MEGA PANEL ═══ */}
-      <div className={`cx-mega cx-hide-md${menu === 'about' ? ' is-open' : ''}`} onMouseEnter={() => open('about')} role="menu" aria-hidden={menu !== 'about'}>
-        <div className="cx-mega-pad">
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 36 }}>
-            {ABOUT_COLS.map((col) => (
-              <div key={col.head}>
-                <div className="cx-mega-colhead">{col.head}</div>
-                <div style={{ fontSize: 13, color: 'rgba(23,21,26,.76)', marginBottom: 14 }}>{col.sub}</div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-                  {col.items.map((l) => (
-                    <Link key={l.to + l.title} to={l.to} className="cx-mega-block">
-                      <span className="bt">{l.title}</span>
-                      <span className="bd">{l.desc}</span>
-                    </Link>
-                  ))}
+            {withMega('Industries', '/industries', 'industries', (
+              <>
+                <div className="mega-cols mega-cols-3">
+                  {INDUSTRY_PICKS.map((ind) => <MLink key={ind.to} {...ind} />)}
                 </div>
+                <div className="mega-foot">
+                  <Link className="tlink" to="/industries">{`Explore All ${PROOF_FACTS.industriesCount} Industry Playbooks`}<Arr /></Link>
+                </div>
+              </>
+            ))}
+
+            {plain('Pricing', '/pricing')}
+
+            {withMega('About Us', '/about-us', 'about', (
+              <div className="mega-cols mega-cols-3">
+                {ABOUT_COLS.map((col) => (
+                  <div className="mcol" key={col.head}>
+                    <p className="mcol-h">{col.head}</p>
+                    <p className="mcol-sub">{col.sub}</p>
+                    {col.items.map((l) => <MLink key={l.to + l.title} {...l} />)}
+                  </div>
+                ))}
               </div>
             ))}
-          </div>
+
+            {plain('Contact', '/contact')}
+          </nav>
+
+          <Link to="/contact#audit-form" className="btn btn-ink btn-sm hd-cta" onMouseEnter={hoverClose}>Request Audit <Arr /></Link>
+          <button className="burger" type="button" aria-label="Toggle menu" aria-expanded={menu} aria-controls="nav" onClick={() => { setMenu(!menu); show(null); }}>
+            <span /><span />
+          </button>
         </div>
-      </div>
-
-      {/* ═══ MOBILE DRAWER (P0 CTA contrast fixed + 5 service categories + all 5 country hubs) ═══ */}
-      {mobileOpen && (
-        <div className="cx-mobile-menu">
-          <div style={{ padding: '14px 20px 26px', display: 'flex', flexDirection: 'column', gap: 4 }}>
-            <Link to="/" className="cx-mob-link">Home</Link>
-
-            <button type="button" className="cx-mob-link" onClick={() => setMobSub(mobSub === 'services' ? null : 'services')}>
-              Services <span className={`cx-mob-chev${mobSub === 'services' ? ' open' : ''}`}>▼</span>
-            </button>
-            {mobSub === 'services' && (
-              <div className="cx-mob-panel">
-                <Link to="/services" className="cx-mob-sublink" style={{ color: 'var(--indigo)', fontWeight: 800 }}>
-                  {`Explore All ${PROOF_FACTS.serviceCount} Services →`}
-                </Link>
-                {AGENCY_CATEGORIES.map((cat) => (
-                  <Link key={cat.id} to={`/services#${cat.id}`} className="cx-mob-sublink">
-                    {`${cat.num} · ${cat.title}`}
-                  </Link>
-                ))}
-              </div>
-            )}
-
-            <button type="button" className="cx-mob-link" onClick={() => setMobSub(mobSub === 'work' ? null : 'work')}>
-              Our Work <span className={`cx-mob-chev${mobSub === 'work' ? ' open' : ''}`}>▼</span>
-            </button>
-            {mobSub === 'work' && (
-              <div className="cx-mob-panel">
-                <Link to="/case-studies" className="cx-mob-sublink" style={{ color: 'var(--indigo)', fontWeight: 800 }}>Multi-Service Portfolio →</Link>
-                <Link to="/clients" className="cx-mob-sublink">{`Verified Client Websites (${PROOF_FACTS.verifiedClientProfiles})`}</Link>
-                <Link to="/results" className="cx-mob-sublink">{`Client Directory (${PROOF_FACTS.brandsServed})`}</Link>
-              </div>
-            )}
-
-            <Link to="/industries" className="cx-mob-link">Industries</Link>
-            <Link to="/pricing" className="cx-mob-link">Pricing</Link>
-
-            <button type="button" className="cx-mob-link" onClick={() => setMobSub(mobSub === 'markets' ? null : 'markets')}>
-              About &amp; Global Markets <span className={`cx-mob-chev${mobSub === 'markets' ? ' open' : ''}`}>▼</span>
-            </button>
-            {mobSub === 'markets' && (
-              <div className="cx-mob-panel">
-                <Link to="/about-us" className="cx-mob-sublink" style={{ color: 'var(--indigo)', fontWeight: 800 }}>About Creativals</Link>
-                <Link to="/approach" className="cx-mob-sublink">Our Methodology &amp; Process</Link>
-                <Link to="/blog" className="cx-mob-sublink">Blog &amp; Guides</Link>
-                {MARKET_LINKS.map((m) => (
-                  <Link key={m.to} to={m.to} className="cx-mob-sublink">{m.title}</Link>
-                ))}
-              </div>
-            )}
-
-            <Link to="/contact" className="cx-mob-link" style={{ borderBottom: 'none' }}>Contact</Link>
-
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 14 }}>
-              <Link to="/contact#audit-form" className="cx-btn cx-btn-yellow" style={{ width: '100%', boxSizing: 'border-box' }}>
-                Request Free Growth Audit →
-              </Link>
-              <a href={CALENDLY_URL} target="_blank" rel="noreferrer" className="cx-btn cx-btn-ink" style={{ width: '100%', boxSizing: 'border-box' }}>
-                Book 30-Min Strategy Call
-              </a>
-            </div>
-          </div>
-        </div>
-      )}
-    </header>
+        <i ref={progRef} className="hd-prog" aria-hidden="true" />
+      </header>
+      <div className={`scrim${megaOn ? ' is-on' : ''}`} onClick={() => show(null)} />
+    </>
   );
 };
 

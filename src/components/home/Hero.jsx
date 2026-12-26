@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { CALENDLY_URL, mono } from '../ui/primitives';
-import { CasePreviewFrame, SeoGeoVisual, AutomationFlowVisual, PaidAndCommerceVisual, BrandingCreativeVisual } from '../visuals/ArchitectureVisuals';
+import { CALENDLY_URL } from '../ui/primitives';
+import { Arr, Dot, Frame, frameAlts, isCalm } from '../ui/ds';
 import { MARKET_OPTIONS, saveMarketPreference } from '../../utils/marketPreference';
 import { AGENCY_CATEGORIES } from '../../data/serviceCatalog';
 import { PROOF_FACTS } from '../../config/organization';
@@ -10,250 +10,172 @@ const HERO_VIEWS = [
   {
     id: 'web-ecommerce',
     tabLabel: 'Web & E-Com',
-    type: 'websites',
     caption: 'Custom React, WordPress & Shopify stores engineered for speed and conversion',
     sites: [
-      {
-        id: 'glampinn',
-        label: 'Glampinn · IN',
-        to: '/case-studies/glampinn-valley',
-        client: 'Glampinn Valley',
-        domain: 'glampinnvalley.com',
-        categoryTag: 'CUSTOM WEB · HOSPITALITY',
-        highlightStat: 'Direct Booking UX',
-        screenshotUrl: '/work/glampinn-valley-desktop.webp',
-        mobileScreenshotUrl: '/work/glampinn-valley-mobile.webp',
-        creditVerified: true,
-      },
-      {
-        id: 'lady-fauzia',
-        label: 'Lady Fauzia · Shopify',
-        to: '/clients/lady-fauzia',
-        client: 'Lady Fauzia Co.',
-        domain: 'ladyfauzia.com',
-        categoryTag: 'SHOPIFY STOREFRONT',
-        highlightStat: 'Editorial E-Commerce',
-        screenshotUrl: '/work/lady-fauzia-desktop.webp',
-        mobileScreenshotUrl: '/work/lady-fauzia-mobile.webp',
-        creditVerified: true,
-      },
-      {
-        id: 'gorerabell',
-        label: 'Gore-Rabell · US',
-        to: '/case-studies/gore-rabell',
-        client: 'Gore-Rabell Real Estate',
-        domain: 'gore-rabell.com',
-        categoryTag: 'REAL ESTATE · FLORIDA',
-        highlightStat: 'MLS Search Portal',
-        screenshotUrl: '/work/gore-rabell-desktop.webp',
-        mobileScreenshotUrl: '/work/gore-rabell-mobile.webp',
-        creditVerified: true,
-      },
+      { id: 'glampinn', label: 'Glampinn · IN', to: '/case-studies/glampinn-valley', client: 'Glampinn Valley', domain: 'glampinnvalley.com', categoryTag: 'CUSTOM WEB · HOSPITALITY', screenshotUrl: '/work/glampinn-valley-desktop.webp', mobileScreenshotUrl: '/work/glampinn-valley-mobile.webp', creditVerified: true },
+      { id: 'lady-fauzia', label: 'Lady Fauzia · Shopify', to: '/clients/lady-fauzia', client: 'Lady Fauzia Co.', domain: 'ladyfauzia.com', categoryTag: 'SHOPIFY STOREFRONT', screenshotUrl: '/work/lady-fauzia-desktop.webp', mobileScreenshotUrl: '/work/lady-fauzia-mobile.webp', creditVerified: true },
+      { id: 'gorerabell', label: 'Gore-Rabell · US', to: '/case-studies/gore-rabell', client: 'Gore-Rabell Real Estate', domain: 'gore-rabell.com', categoryTag: 'REAL ESTATE · FLORIDA', screenshotUrl: '/work/gore-rabell-desktop.webp', mobileScreenshotUrl: '/work/gore-rabell-mobile.webp', creditVerified: true },
     ],
   },
-  {
-    id: 'seo-organic',
-    tabLabel: 'SEO & GEO',
-    type: 'visual',
-    Visual: SeoGeoVisual,
-    linkTo: '/services/search-engine-optimization',
-    linkLabel: 'Explore SEO & AI Visibility →',
-    metaLine: 'Technical SEO · Local Maps · International Hreflang · GEO',
-    caption: 'Rank higher across Google Search, Map Pack, and AI assistants',
-  },
-  {
-    id: 'digital-marketing',
-    tabLabel: 'Paid & Social',
-    type: 'visual',
-    Visual: PaidAndCommerceVisual,
-    linkTo: '/services/google-ads-ppc',
-    linkLabel: 'Explore Paid & Social Growth →',
-    metaLine: 'Google Ads · Meta Ads · Social Marketing · Conversion CRO',
-    caption: 'Turn search and social clicks into tracked sales conversations',
-  },
-  {
-    id: 'branding-creative',
-    tabLabel: 'Brand & Design',
-    type: 'visual',
-    Visual: BrandingCreativeVisual,
-    linkTo: '/services/brand-identity',
-    linkLabel: 'Explore Branding & Creative →',
-    metaLine: 'Brand Identity · Logos · Packaging · Photography · UI/UX',
-    caption: 'Cohesive brand identities, campaign visuals, and product photography',
-  },
-  {
-    id: 'ai-automation',
-    tabLabel: 'AI & CRM',
-    type: 'visual',
-    Visual: AutomationFlowVisual,
-    linkTo: '/services/workflow-automations',
-    linkLabel: 'Explore AI & CRM Workflows →',
-    metaLine: 'n8n · WhatsApp API · HubSpot/Zoho · AI Qualification Bots',
-    caption: 'Respond in seconds and route qualified leads straight into your CRM',
-  },
+  { id: 'seo-organic', tabLabel: 'SEO & GEO', linkTo: '/services/search-engine-optimization', linkLabel: 'Explore SEO & AI Visibility →', metaLine: 'Technical SEO · Local Maps · International Hreflang · GEO', caption: 'Rank higher across Google Search, Map Pack, and AI assistants' },
+  { id: 'digital-marketing', tabLabel: 'Paid & Social', linkTo: '/services/google-ads-ppc', linkLabel: 'Explore Paid & Social Growth →', metaLine: 'Google Ads · Meta Ads · Social Marketing · Conversion CRO', caption: 'Turn search and social clicks into tracked sales conversations' },
+  { id: 'branding-creative', tabLabel: 'Brand & Design', linkTo: '/services/brand-identity', linkLabel: 'Explore Branding & Creative →', metaLine: 'Brand Identity · Logos · Packaging · Photography · UI/UX', caption: 'Cohesive brand identities, campaign visuals, and product photography' },
+  { id: 'ai-automation', tabLabel: 'AI & CRM', linkTo: '/services/workflow-automations', linkLabel: 'Explore AI & CRM Workflows →', metaLine: 'n8n · WhatsApp API · HubSpot/Zoho · AI Qualification Bots', caption: 'Respond in seconds and route qualified leads straight into your CRM' },
 ];
+
+/* Each tab shows real client sites: the web tab its own picks, the other four
+   the verified showcase sites of that service category. */
+const sitesFor = (view) => {
+  if (view.sites) {
+    return view.sites.map((s) => ({ key: s.id, label: s.label, to: s.to, url: s.domain, desk: s.screenshotUrl, mob: s.mobileScreenshotUrl, verified: s.creditVerified, ...frameAlts(s.client, s.categoryTag) }));
+  }
+  const cat = AGENCY_CATEGORIES.find((c) => c.id === view.id);
+  return (cat ? cat.showcase : []).map((s) => ({ key: s.slug, label: s.client, to: null, url: s.domain, desk: s.desktopImg, mob: s.mobileImg, verified: s.creditVerified, ...frameAlts(s.client, s.industry) }));
+};
+
+const AUTOPLAY_MS = 6000;
+const pad2 = (n) => String(n).padStart(2, '0');
+
+const Chevron = ({ flip }) => (
+  <svg viewBox="0 0 20 20" aria-hidden="true" style={flip ? { transform: 'scaleX(-1)' } : undefined}>
+    <path d="M8 4.5 13.5 10 8 15.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
 
 const Hero = () => {
   const [viewId, setViewId] = useState('web-ecommerce');
   const [siteIdx, setSiteIdx] = useState(0);
-  const activeView = HERO_VIEWS.find((v) => v.id === viewId) || HERO_VIEWS[0];
-  const activeSite = activeView.sites ? (activeView.sites[siteIdx] || activeView.sites[0]) : null;
-  const ActiveVisual = activeView.Visual;
+  const [touched, setTouched] = useState(false); // first change: start cross-fading
+  const [auto, setAuto] = useState(false);
+  const [hold, setHold] = useState(false);
+  const tabsRef = useRef(null);
+  const inkRef = useRef(null);
+  const touchX = useRef(null);
+
+  const view = HERO_VIEWS.find((v) => v.id === viewId) || HERO_VIEWS[0];
+  const sites = sitesFor(view);
+  const idx = Math.min(siteIdx, sites.length - 1);
+  const site = sites[idx];
+
+  const pick = (nextView, nextIdx) => { setViewId(nextView); setSiteIdx(nextIdx); setTouched(true); };
+  const step = (dir) => {
+    const tabAt = HERO_VIEWS.findIndex((v) => v.id === viewId);
+    let i = idx + dir;
+    let t = tabAt;
+    if (i >= sites.length) { t = (tabAt + 1) % HERO_VIEWS.length; i = 0; }
+    if (i < 0) { t = (tabAt - 1 + HERO_VIEWS.length) % HERO_VIEWS.length; i = sitesFor(HERO_VIEWS[t]).length - 1; }
+    pick(HERO_VIEWS[t].id, i);
+  };
+  const byHand = (fn) => { setAuto(false); fn(); };
+
+  /* Autoplay is an enhancement: off for reduced motion, review mode and the
+     prerender snapshot, and it stops for good on the first manual change. */
+  useEffect(() => { if (!isCalm()) setAuto(true); }, []);
+  useEffect(() => {
+    if (!auto || hold) return undefined;
+    const t = setTimeout(() => step(1), AUTOPLAY_MS);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- restart the timer on every slide
+  }, [auto, hold, viewId, idx]);
+
+  /* Sliding underline under the selected tab. */
+  useLayoutEffect(() => {
+    const place = () => {
+      const tabs = tabsRef.current;
+      const ink = inkRef.current;
+      const on = tabs && tabs.querySelector('[aria-selected="true"]');
+      if (!on || !ink) return;
+      ink.style.width = `${on.offsetWidth}px`;
+      ink.style.transform = `translateX(${on.offsetLeft}px)`;
+    };
+    place();
+    window.addEventListener('resize', place);
+    if (document.fonts?.ready) document.fonts.ready.then(place);
+    return () => window.removeEventListener('resize', place);
+  }, [viewId]);
 
   return (
-    <section id="top" data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC', position: 'relative', overflow: 'hidden' }}>
-      <div className="cx-wrap" style={{ paddingTop: 'clamp(24px, 3vw, 40px)', paddingBottom: 'clamp(32px, 3.8vw, 50px)' }}>
-        <div className="cx-split-hero">
-          {/* LEFT: Full-Service Agency Positioning + 5 Discipline Entry Doors */}
-          <div>
-            <div style={mono({ fontSize: 11.5, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', display: 'inline-flex', alignItems: 'center', gap: 9, color: 'rgba(244,242,236,.9)', marginBottom: 14 })}>
-              {`Full-Service Digital Growth Agency · Est. ${PROOF_FACTS.foundingYear}`}
-            </div>
+    <section id="top" className="hero nx">
+      <div className="wrap hero-in">
+        <p className="eyebrow">{`Full-Service Digital Growth Agency · Est. ${PROOF_FACTS.foundingYear}`}</p>
+        <h1 className="h1">Full-Service Digital Growth Partner <em>That Scales Revenue<Dot /></em></h1>
+        <p className="lede">
+          Websites &amp; e-commerce, technical &amp; local SEO, performance ads, branding &amp; creative, and AI CRM automation, unified under one senior team for businesses in India, the US, UK, Canada, and UAE.
+        </p>
+        <div className="hero-cta">
+          <Link className="btn btn-ink" to="/contact#audit-form" data-track-location="hero_scope_cta">Get Free Growth Audit <Arr /></Link>
+          <a className="btn btn-line" href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="hero_calendly">Book 30-Min Call</a>
+          <Link className="tlink" to="/case-studies">Explore Work <Arr down /></Link>
+        </div>
+      </div>
 
-            <h1 className="cx-display cx-h1" style={{ margin: '0 0 16px', fontSize: 'clamp(30px, 3.9vw, 54px)', lineHeight: .97 }}>
-              <span style={{ display: 'block' }}>Full-Service Digital</span>
-              <span style={{ display: 'block', color: '#FFD84D', fontStyle: 'italic' }}>Growth Partner</span>
-              <span style={{ display: 'block' }}>That Scales Revenue.</span>
-            </h1>
+      <div className="wrap hero-meta">
+        <div className="hero-svc">
+          {AGENCY_CATEGORIES.map((cat, i) => (
+            <React.Fragment key={cat.id}>
+              <Link to={`/services#${cat.id}`}>{cat.shortTitle}</Link>
+              {i < AGENCY_CATEGORIES.length - 1 && <span aria-hidden="true">·</span>}
+            </React.Fragment>
+          ))}
+        </div>
+        <nav className="mkts" aria-label="Choose market hub">
+          <span className="mkts-l">Markets:</span>
+          {MARKET_OPTIONS.map((m) => (
+            <Link key={m.code} to={m.path} className={m.code === 'global' ? 'is-on' : undefined} onClick={() => saveMarketPreference(m.code)}>{m.shortLabel}</Link>
+          ))}
+        </nav>
+      </div>
 
-            <p style={{ margin: '0 0 18px', maxWidth: 560, fontSize: 16.5, lineHeight: 1.58, color: 'rgba(244,242,236,.94)', textWrap: 'pretty' }}>
-              Websites &amp; e-commerce, technical &amp; local SEO, performance ads, branding &amp; creative, and AI CRM automation — unified under one senior team for businesses in India, the US, UK, Canada, and UAE.
+      <div className="show" id="show">
+        <div className="wrap">
+          <div className="show-tabs" role="tablist" aria-label="Explore Creativals 5 agency service capabilities" ref={tabsRef}>
+            {HERO_VIEWS.map((v) => (
+              <button key={v.id} type="button" role="tab" aria-selected={viewId === v.id} onClick={() => byHand(() => pick(v.id, 0))}>{v.tabLabel}</button>
+            ))}
+            <i className="tab-ink" ref={inkRef} aria-hidden="true" />
+          </div>
+        </div>
+        <div
+          className="show-band"
+          onMouseEnter={() => setHold(true)}
+          onMouseLeave={() => setHold(false)}
+          onFocus={() => setHold(true)}
+          onBlur={() => setHold(false)}
+          onTouchStart={(e) => { touchX.current = e.touches[0].clientX; }}
+          onTouchEnd={(e) => {
+            if (touchX.current === null) return;
+            const dx = e.changedTouches[0].clientX - touchX.current;
+            touchX.current = null;
+            if (Math.abs(dx) > 48) byHand(() => step(dx < 0 ? 1 : -1));
+          }}
+        >
+          <div className={`show-over wrap${touched ? ' is-swap' : ''}`} key={touched ? `${viewId}-${idx}` : 'first'}>
+            <p className="show-cap">
+              {view.caption}
+              {view.metaLine && <span className="show-meta">{view.metaLine}</span>}
             </p>
-
-            {/* Immediate 5-Category Discovery Strip (clean inline editorial links) */}
-            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '6px 14px', marginBottom: 22, paddingTop: 12, borderTop: '1px solid rgba(244,242,236,.22)' }}>
-              {AGENCY_CATEGORIES.map((cat, idx) => (
-                <React.Fragment key={cat.id}>
-                  <Link
-                    to={`/services#${cat.id}`}
-                    style={mono({
-                      fontSize: 11.5,
-                      fontWeight: 600,
-                      color: '#FFD84D',
-                      textDecoration: 'none',
-                      padding: '4px 0',
-                      borderBottom: '1px solid rgba(255,216,77,.42)',
-                    })}
-                  >
-                    {cat.shortTitle}
-                  </Link>
-                  {idx < AGENCY_CATEGORIES.length - 1 && (
-                    <span aria-hidden="true" style={{ color: 'rgba(244,242,236,.35)', fontSize: 12 }}>·</span>
-                  )}
-                </React.Fragment>
+            <div className="chips">
+              {sites.map((s, i) => (
+                <button key={s.key} type="button" className={i === idx ? 'is-on' : undefined} onClick={() => byHand(() => pick(viewId, i))}>{s.label}</button>
               ))}
             </div>
-
-            <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap', marginBottom: 20 }}>
-              <Link to="/contact#audit-form" data-track-location="hero_scope_cta" className="cx-btn cx-btn-yellow" style={{ padding: '14px 22px', fontSize: 12.5 }}>
-                Get Free Growth Audit →
-              </Link>
-              <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="hero_calendly" className="cx-btn cx-btn-outline-cream" style={{ padding: '14px 20px', fontSize: 12.5 }}>
-                Book 30-Min Call
-              </a>
-              <Link to="/case-studies" style={mono({ fontSize: 11.5, fontWeight: 700, letterSpacing: '.06em', color: '#FFD84D', textDecoration: 'underline', textUnderlineOffset: 4, padding: '10px 4px' })}>
-                Explore Work →
-              </Link>
-            </div>
-
-            {/* Quiet inline market hub links */}
-            <nav aria-label="Choose market hub" style={{ display: 'flex', gap: '8px 14px', flexWrap: 'wrap', alignItems: 'center', borderTop: '1px solid rgba(244,242,236,.22)', paddingTop: 12 }}>
-              <span style={mono({ fontSize: 11, fontWeight: 600, color: 'rgba(244,242,236,.82)', marginRight: 2 })}>Markets:</span>
-              {MARKET_OPTIONS.map((m) => (
-                <Link
-                  key={m.code}
-                  to={m.path}
-                  onClick={() => saveMarketPreference(m.code)}
-                  style={mono({
-                    fontSize: 11.5,
-                    fontWeight: m.code === 'global' ? 700 : 500,
-                    padding: '4px 0',
-                    textDecoration: 'none',
-                    borderBottom: m.code === 'global' ? '2px solid #FFD84D' : '1px solid transparent',
-                    color: m.code === 'global' ? '#FFD84D' : 'rgba(244,242,236,.9)',
-                  })}
-                >
-                  {m.shortLabel}
-                </Link>
-              ))}
-            </nav>
+            {view.sites
+              ? <Link className="tlink" to={site.to}>View Case Study <span aria-hidden="true">↗</span></Link>
+              : <Link className="tlink" to={view.linkTo}>{view.linkLabel}</Link>}
           </div>
 
-          {/* RIGHT: 5-Discipline Interactive Agency Console */}
-          <div>
-            <div style={{ marginBottom: 10, display: 'flex', justifyContent: 'center' }}>
-              <div className="cx-tab-bar" role="tablist" aria-label="Explore Creativals 5 agency service capabilities">
-                {HERO_VIEWS.map((v) => (
-                  <button
-                    key={v.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={viewId === v.id}
-                    onClick={() => setViewId(v.id)}
-                    className={`cx-tab-btn${viewId === v.id ? ' is-active' : ''}`}
-                    style={{ padding: '7px 11px', fontSize: 11 }}
-                  >
-                    {v.tabLabel}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            {activeView.type === 'websites' && activeSite ? (
-              <div className="cx-device-frame" style={{ padding: 12 }}>
-                <CasePreviewFrame
-                  screenshotUrl={activeSite.screenshotUrl}
-                  mobileScreenshotUrl={activeSite.mobileScreenshotUrl}
-                  domain={activeSite.domain}
-                  creditVerified={activeSite.creditVerified}
-                  eager
-                  clientName={activeSite.client}
-                  categoryTag={activeSite.categoryTag}
-                  highlightStat={activeSite.highlightStat}
-                />
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginTop: 10, flexWrap: 'wrap' }}>
-                  <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-                    {activeView.sites.map((s, idx) => (
-                      <button
-                        key={s.id}
-                        type="button"
-                        onClick={() => setSiteIdx(idx)}
-                        style={mono({
-                          fontSize: 11,
-                          fontWeight: 600,
-                          padding: '6px 10px',
-                          borderRadius: 4,
-                          border: siteIdx === idx ? '1px solid #FFD84D' : '1px solid rgba(244,242,236,.28)',
-                          background: siteIdx === idx ? '#FFD84D' : 'rgba(244,242,236,.08)',
-                          color: siteIdx === idx ? '#17151A' : '#F4F2EC',
-                          cursor: 'pointer',
-                        })}
-                      >
-                        {s.label}
-                      </button>
-                    ))}
-                  </div>
-                  <Link to={activeSite.to} style={mono({ fontSize: 11.5, fontWeight: 700, color: '#FFD84D', textDecoration: 'underline', textUnderlineOffset: 3 })}>
-                    View Case Study ↗
-                  </Link>
-                </div>
-              </div>
-            ) : ActiveVisual ? (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-                <ActiveVisual />
-                <div data-surface="dark" style={{ background: '#17151A', border: '1.5px solid rgba(244,242,236,.22)', borderRadius: 8, padding: '11px 14px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
-                  <span style={mono({ fontSize: 11, color: '#F4F2EC' })}>{activeView.metaLine}</span>
-                  <Link to={activeView.linkTo} style={mono({ fontSize: 11.5, fontWeight: 700, color: '#FFD84D', textDecoration: 'underline' })}>
-                    {activeView.linkLabel}
-                  </Link>
-                </div>
-              </div>
-            ) : null}
-
-            <div style={mono({ fontSize: 11, letterSpacing: '.03em', textAlign: 'center', marginTop: 10, color: 'rgba(244,242,236,.9)' })}>
-              {activeView.caption}
-            </div>
+          <div className={`show-stage${touched ? ' is-swap' : ''}`}>
+            <Frame key={`${viewId}-${idx}`} url={site.url} verified={site.verified} desk={site.desk} mob={site.mob} deskAlt={site.deskAlt} mobAlt={site.mobAlt} sizes="100vw" eager priority={!touched} />
           </div>
+
+          <div className="show-arrows">
+            <span className="show-count" data-n={`${pad2(idx + 1)} / ${pad2(sites.length)}`} aria-hidden="true" />
+            <button type="button" aria-label="Previous site" onClick={() => byHand(() => step(-1))}><Chevron flip /></button>
+            <button type="button" aria-label="Next site" onClick={() => byHand(() => step(1))}><Chevron /></button>
+          </div>
+          {auto && (
+            <div className={`show-prog${hold ? ' is-hold' : ''}`} aria-hidden="true"><i key={`${viewId}-${idx}`} /></div>
+          )}
         </div>
       </div>
     </section>

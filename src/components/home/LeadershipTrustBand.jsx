@@ -1,6 +1,7 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Reveal, SecNum, WA_INDIA, mono } from '../ui/primitives';
+import { WA_INDIA } from '../ui/primitives';
+import { Arr, Dot, Rv, SecLabel, SwipeBar } from '../ui/ds';
 import { PROOF_FACTS } from '../../config/organization';
 
 const LEADERS = [
@@ -18,90 +19,68 @@ const BENCHMARK_ROWS = [
   ['Client protections', '6–12 month contract lock-ins', 'Month-to-month post-onboarding · Day-1 asset ownership'],
 ];
 
-const LeadershipTrustBand = () => (
-  <section id="difference" data-surface="dark" style={{ background: 'var(--indigo)', color: '#F4F2EC' }}>
-    <div className="cx-wrap cx-section">
-      <Reveal><SecNum n="06" label="Why Creativals & senior team" dark /></Reveal>
+const LeadershipTrustBand = () => {
+  const teamRef = useRef(null);
 
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 24, flexWrap: 'wrap', marginBottom: 30 }}>
-        <div>
-          <h2 className="cx-display cx-h2" style={{ margin: '0 0 12px', maxWidth: 860 }}>
-            Senior specialists do the work.<br />
-            <span style={{ color: '#FFD84D' }}>You own every asset from Day 1.</span>
-          </h2>
-          <p className="cx-lead cx-lead-light" style={{ maxWidth: 660 }}>
-            Partner directly with Creativals&apos; senior engineering, SEO, paid media, creative, and CRM leaders in Hyderabad — zero junior handoffs across India or overseas engagements.
-          </p>
-        </div>
-        <Link to="/about-us" className="cx-btn cx-btn-yellow cx-btn-sm">
-          About Kondapur HQ &amp; Team →
-        </Link>
-      </div>
+  /* Touch screens have no hover: portraits turn to colour as they come into view. */
+  useEffect(() => {
+    const row = teamRef.current;
+    if (!row || !('IntersectionObserver' in window)) return undefined;
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-seen'); io.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    row.querySelectorAll('.person').forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, []);
 
-      {/* Equal-height Senior Leadership Portrait Grid */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(225px, 1fr))', gap: 14, marginBottom: 28, alignItems: 'stretch' }}>
-        {LEADERS.map((l) => (
-          <Link
-            key={l.to}
-            to={l.to}
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 14,
-              padding: '15px 16px',
-              background: '#17151A',
-              color: '#F4F2EC',
-              border: '1.5px solid rgba(255,216,77,.42)',
-              borderRadius: 10,
-              textDecoration: 'none',
-              height: '100%',
-              boxSizing: 'border-box',
-            }}
-          >
-            <img
-              src={l.img}
-              alt={`${l.name}, ${l.role} at Creativals`}
-              width={60}
-              height={60}
-              loading="lazy"
-              decoding="async"
-              style={{ width: 60, height: 60, borderRadius: 8, objectFit: 'cover', objectPosition: 'top center', border: '1.5px solid #FFD84D', flex: 'none' }}
-            />
-            <div style={{ minWidth: 0 }}>
-              <div style={{ fontWeight: 800, fontSize: 15, color: '#FFD84D', lineHeight: 1.2 }}>{l.name}</div>
-              <div style={mono({ fontSize: 11, letterSpacing: '.04em', textTransform: 'uppercase', color: '#F4F2EC', marginTop: 4 })}>{l.role}</div>
-              <div style={{ fontSize: 12.5, color: 'rgba(244,242,236,.84)', marginTop: 3 }}>{l.focus}</div>
-            </div>
-          </Link>
-        ))}
-      </div>
-
-      {/* Clear Plain-English Agency Comparison Table */}
-      <div style={{ borderRadius: 10, overflow: 'hidden', border: '1.5px solid #17151A' }}>
-        <div className="cx-cmp-row cx-cmp-head" style={mono({ fontSize: 11.5, letterSpacing: '.08em', textTransform: 'uppercase', background: '#17151A', color: '#F4F2EC', borderTop: 'none' })}>
-          <div style={{ padding: '14px 24px', color: '#F4F2EC' }}>Agency Standard</div>
-          <div style={{ padding: '14px 24px', color: 'rgba(244,242,236,.84)' }}>Typical Vendor</div>
-          <div style={{ padding: '14px 24px', background: '#FFD84D', color: '#17151A', fontWeight: 700 }}>Creativals Standard</div>
-        </div>
-        {BENCHMARK_ROWS.map(([label, them, us]) => (
-          <div key={label} className="cx-cmp-row">
-            <div className="cx-cmp-t" style={{ fontWeight: 800 }}>{label}</div>
-            <div className="cx-cmp-c" data-col="Typical Vendor" style={{ color: 'var(--ink-muted)' }}>{them}</div>
-            <div className="cx-cmp-c" data-col="Creativals Standard" style={{ fontWeight: 700, background: '#FFF8E0', color: '#17151A' }}>{us}</div>
+  return (
+    <section id="difference" className="sec sec-tint nx">
+      <div className="wrap">
+        <Rv as="header" className="sec-head">
+          <SecLabel n="06">Why Creativals &amp; senior team</SecLabel>
+          <h2 className="h2">Senior specialists do the work.<br /><span className="dim">You own every asset from Day 1<Dot /></span></h2>
+          <div className="sec-side">
+            <p className="lede">Partner directly with Creativals&apos; senior engineering, SEO, paid media, creative, and CRM leaders in Hyderabad, zero junior handoffs across India or overseas engagements.</p>
+            <Link className="btn btn-line" to="/about-us">About Kondapur HQ &amp; Team <Arr /></Link>
           </div>
-        ))}
-      </div>
+        </Rv>
 
-      <div style={{ marginTop: 20, display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16, flexWrap: 'wrap', background: '#FFD84D', color: '#17151A', border: '1.5px solid #17151A', borderRadius: 10, padding: '18px 24px' }}>
-        <div style={{ fontWeight: 800, fontSize: 16 }}>
-          {`100% ownership of your code, domains, GA4, ad accounts & CRM data · ${PROOF_FACTS.replySla}.`}
+        <div className="team" ref={teamRef}>
+          {LEADERS.map((l) => (
+            <Link className="person" key={l.to} to={l.to}>
+              <span className="person-img">
+                <img src={l.img} alt={`${l.name}, ${l.role} at Creativals`} width={60} height={60} loading="lazy" decoding="async" />
+              </span>
+              <span className="person-n">{l.name}</span>
+              <span className="person-r">{l.role}</span>
+              <span className="person-f">{l.focus}</span>
+            </Link>
+          ))}
         </div>
-        <a href={WA_INDIA} target="_blank" rel="noreferrer" data-track-location="difference_sla" className="cx-btn cx-btn-ink cx-btn-sm" style={{ whiteSpace: 'nowrap' }}>
-          Request Free Audit →
-        </a>
+        <SwipeBar rowRef={teamRef} />
+
+        <Rv className="cmp" role="table" aria-label="Typical vendor compared with the Creativals standard">
+          <div className="cmp-row cmp-head" role="row">
+            <div role="columnheader">Agency Standard</div>
+            <div role="columnheader">Typical Vendor</div>
+            <div role="columnheader" className="cmp-us">Creativals Standard</div>
+          </div>
+          {BENCHMARK_ROWS.map(([label, them, us]) => (
+            <div className="cmp-row" role="row" key={label}>
+              <div role="rowheader" className="cmp-a">{label}</div>
+              <div role="cell" className="cmp-b" data-col="Typical Vendor">{them}</div>
+              <div role="cell" className="cmp-us" data-col="Creativals Standard">{us}</div>
+            </div>
+          ))}
+        </Rv>
+
+        <Rv className="own">
+          <p>{`100% ownership of your code, domains, GA4, ad accounts & CRM data · ${PROOF_FACTS.replySla}.`}</p>
+          <a className="btn btn-ink" href={WA_INDIA} target="_blank" rel="noreferrer" data-track-location="difference_sla">Request Free Audit <Arr /></a>
+        </Rv>
       </div>
-    </div>
-  </section>
-);
+    </section>
+  );
+};
 
 export default LeadershipTrustBand;

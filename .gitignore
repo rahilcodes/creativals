@@ -38,3 +38,6 @@ private_config/
 !public/api/phpmailer/SMTP.php
 
 
+
+# Design handoff package + parity baseline (reference only; repo root is the web root)
+design-handoff/

@@ -1,0 +1,86 @@
+/* Creativals design system: tokens, fonts and base.
+   Source of truth: design-handoff/DESIGN-SYSTEM.md (light theme, one indigo,
+   Figtree sans with Newsreader serif italic for emphasis). */
+@font-face { font-family: 'Figtree'; font-style: normal; font-display: swap; font-weight: 300 900; src: url('/fonts/figtree-var.woff2') format('woff2-variations'); }
+@font-face { font-family: 'Newsreader'; font-style: italic; font-display: swap; font-weight: 200 800; src: url('/fonts/newsreader-var-italic.woff2') format('woff2-variations'); }
+@font-face { font-family: 'Newsreader'; font-style: normal; font-display: swap; font-weight: 200 800; src: url('/fonts/newsreader-var.woff2') format('woff2-variations'); }
+
+:root {
+  /* colour */
+  --bg: #FBF8F3;
+  --card: #FFFFFF;
+  --tint: #F4EFE6;
+  --lav: #ECE7F6;
+  --ink: #0D0D10;
+  --mute: #57554F;
+  --line: #DDD7CC;
+  --navy: #1D1A8A;
+  --blue: #2A20D2;
+  --sun: #F2B40C;
+  --band: #0E1220;
+  --ok: #55D98D;
+  /* type */
+  --sans: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  /* layout */
+  --pad: clamp(18px, 4.6vw, 76px);
+  --max: 1500px;
+  --hd: 72px;
+  --sec-y: clamp(60px, 7.4vw, 116px);
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  interpolate-size: allow-keywords;
+
+  /* Names used by pages that have not been ported yet. They resolve to the
+     new tokens so those pages pick up the palette and type. Remove each alias
+     once nothing references it. */
+  --indigo: var(--navy);
+  --indigo-accent: var(--blue);
+  --indigo-dark: var(--navy);
+  --indigo-soft: var(--lav);
+  --yellow: var(--sun);
+  --cream: var(--bg);
+  --white: var(--card);
+  --ink-muted: var(--mute);
+  --red: #B42318;
+  --red-on-dark: #FCA5A5;
+  --green: var(--ok);
+  --cell-hi: var(--lav);
+  --font-display: var(--sans);
+  --font-mono: var(--sans);
+  --pad-x: var(--pad);
+  --maxw: var(--max);
+  --radius-btn: 999px;
+  --radius-card: 16px;
+  --radius-tag: 999px;
+  --border-ink: 1px solid var(--line);
+  --focus-ring: var(--blue);
+}
+@media (max-width: 1080px) { :root { --hd: 68px; } }
+
+html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; scroll-behavior: smooth; scroll-padding-top: calc(var(--hd) + 12px); }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+@media (max-width: 720px) { body { font-size: 16.5px; } }
+::selection { background: var(--navy); color: #fff; }
+:focus-visible { outline: 2.5px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+
+/* Element resets apply inside ported areas only (.nx), so pages that still
+   rely on browser defaults are not disturbed. :where() keeps specificity at 0. */
+:where(.nx), :where(.nx) *, :where(.nx) *::before, :where(.nx) *::after { box-sizing: border-box; }
+:where(.nx) img { display: block; max-width: 100%; height: auto; }
+:where(.nx) a { color: inherit; text-decoration: none; }
+:where(.nx) button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+:where(.nx) :where(h1, h2, h3, p, ul, address) { margin: 0; }
+:where(.nx) ul { padding: 0; list-style: none; }
+:where(.nx) address { font-style: normal; }
+
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; left: 12px; top: -80px; z-index: 200; padding: 12px 18px; background: var(--navy); color: #fff; border-radius: 999px; font-weight: 600; text-decoration: none; }
+.skip:focus { top: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important; }
+}

@@ -29,8 +29,9 @@ const PageLayout = ({ children }) => {
 
   return (
     <div className="min-h-screen" onClick={trackConversionLinkClick}>
+      <a className="skip" href="#main">Skip to content</a>
       <Navbar />
-      <main>
+      <main id="main">
         {children}
       </main>
       <Footer />
