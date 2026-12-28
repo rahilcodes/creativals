@@ -179,7 +179,7 @@ const IndustryPageTemplate = ({ industry }) => {
               <SecLabel n={faqSec}>Questions</SecLabel>
               <h2 className="h2">
                 {`Things ${industry.faqSubject || `${industry.title.toLowerCase()} owners`}`}<br />
-                <span className="dim">owners ask us<Dot /></span>
+                <span className="dim">ask us<Dot /></span>
               </h2>
             </Rv>
             <div className="faq-list">

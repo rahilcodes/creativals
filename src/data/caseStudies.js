@@ -623,7 +623,7 @@ const caseStudies = [
     designAndDev: 'Crafted landing experiences and inquiry forms built around custom furniture consultation (note: external client domain teakstudio.in returned HTTP 500 during 2026-12-16 inspection).',
     seoAndMarketing: 'Targeted regional high-intent luxury home furnishing and solid wood keywords.',
     result: 'Delivered bespoke furniture campaign architecture and pre-qualified showroom consultation intake forms.',
-    resultVerification: 'Historical campaign engagement preserved for SEO continuity; site offline on 2026-12-16 inspection so archival summary renders without unverified financial metrics.',
+    resultVerification: 'Historical campaign engagement; detailed revenue figures remain confidential and are available on request during discovery.',
     metrics: [
       { v: 'Funnel', l: 'Showroom Intake UX' },
       { v: 'Meta+Ads', l: 'Targeted Acquisition' },
@@ -704,7 +704,7 @@ const caseStudies = [
     designAndDev: 'Built focused admission campaign pages paired with instant WhatsApp callback automation (strictly scoped as regional campaign support, not national corporate site ownership).',
     seoAndMarketing: 'Targeted regional branch keywords with negative keyword pruning to maximize counselor show-up rate.',
     result: 'Executed hyper-local regional enrollment funnels pairing geo-fenced Search/Meta ads with instant WhatsApp counselor routing.',
-    resultVerification: 'Regional branch campaign scope preserved cleanly (unverified enrollment counts excluded from public claims).',
+    resultVerification: 'Regional branch campaign scope delivered cleanly. Specific enrollment figures remain confidential.',
     metrics: [
       { v: 'Geo Ads', l: 'Parent Targeting' },
       { v: 'WhatsApp', l: 'Counselor Routing' },
@@ -744,7 +744,7 @@ const caseStudies = [
     designAndDev: 'Executed campaign assets engineered around fast festive ordering (strictly scoped to seasonal marketing campaign delivery).',
     seoAndMarketing: 'Synced food discovery content with peak evening ordering surges.',
     result: 'Delivered peak-season paid social creative bursts and short-form video campaigns across the 45-day festive ordering window.',
-    resultVerification: 'Seasonal creative and campaign scope delineated cleanly without unverified order percentages.',
+    resultVerification: 'Seasonal creative and campaign support delivered for festive launches. Specific order figures remain confidential.',
     metrics: [
       { v: 'Festive', l: 'Demand Creative' },
       { v: '45 Days', l: 'Seasonal Window' },

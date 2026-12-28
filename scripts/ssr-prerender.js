@@ -414,11 +414,12 @@ async function run() {
         timeout: 45000,
       });
       await page.waitForFunction(
-        () =>
-          document.getElementById('breadcrumb-schema') &&
+        (isHome) =>
+          (isHome || document.getElementById('breadcrumb-schema')) &&
           document.querySelector('link[rel="canonical"]') &&
           document.querySelector('main h1'),
-        { timeout: 15000 }
+        { timeout: 15000 },
+        route === '/'
       );
       await new Promise((r) => setTimeout(r, 200));
       const rawHtml = await page.content();

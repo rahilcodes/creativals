@@ -17,10 +17,10 @@ import FinalCTA from '../components/home/FinalCTA';
 
 const HomePage = () => {
   useSEO({
-    title: 'AI & Full-Service Digital Growth Agency | Creativals',
-    description: 'Full-service digital growth agency for custom websites, Shopify, technical & local SEO, paid ads, branding & creative, and AI CRM automation.',
-    keywords: 'full service digital growth agency, web development seo branding ads agency, custom websites shopify wordpress, technical seo geo ai automation, creativals',
-    abstract: 'Creativals is a full-service digital growth agency founded in 2019 in Hyderabad, serving SaaS, e-commerce, healthcare, education, and B2B brands globally.',
+    title: 'Web Development, SEO & Growth Agency Hyderabad | Creativals',
+    description: 'Hyderabad-based web development, Shopify, technical SEO, Google Ads, branding & AI automation agency serving brands across India, US, UK, Canada & UAE.',
+    keywords: 'web development company hyderabad, seo agency hyderabad, shopify ecommerce development, google ads ppc agency, branding creative ai automation, creativals',
+    abstract: 'Creativals is a full-service web development, SEO, paid ads, branding, and AI automation agency founded in 2019 in Kondapur, Hyderabad, serving brands globally.',
     ogLocale: 'en_US',
     alternates: HREFLANG_ALTERNATES,
     schema: [orgSchema(), webSiteSchema(), faqSchema(HOME_FAQS)].filter(Boolean),

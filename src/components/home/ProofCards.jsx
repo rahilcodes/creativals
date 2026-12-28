@@ -114,7 +114,7 @@ const ProofCards = () => {
   return (
     <section id="proof" className="sec sec-tint nx">
       <div className="wrap">
-        <Rv as="header" className="sec-head">
+        <Rv as="div" className="sec-head">
           <SecLabel n="03">Multi-service portfolio</SecLabel>
           <h2 className="h2">Real client outcomes.<br /><span className="dim">Across websites, search, brand &amp; AI<Dot /></span></h2>
           <div className="sec-side">

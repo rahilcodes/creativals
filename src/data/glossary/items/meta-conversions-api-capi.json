@@ -43,7 +43,7 @@
       "heading": "Defining Meta Conversions API (CAPI) in Practice",
       "paragraphs": [
         "Direct server-to-server integration sending verified website and offline CRM lifecycle events to Meta Ads without relying solely on fragile browser cookies. Syncing CRM-qualified lead stages via CAPI stops Meta algorithms from optimizing blindly toward cheap spam form fills.",
-        "Inside modern paid media architecture, Meta Conversions API (CAPI) directly shapes signal quality quality. Connecting backend margin and qualified CRM milestones back to acquisition platforms stops smart bidding from chasing cheap unqualified clicks."
+        "Inside modern paid media architecture, Meta Conversions API (CAPI) directly shapes signal quality. Connecting backend margin and qualified CRM milestones back to acquisition platforms stops smart bidding from chasing cheap unqualified clicks."
       ],
       "bullets": [
         "Meta Conversions API (CAPI) Category: Paid Media (Signal Quality).",

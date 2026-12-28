@@ -87,18 +87,21 @@ const Hero = () => {
       if (!on || !ink) return;
       ink.style.width = `${on.offsetWidth}px`;
       ink.style.transform = `translateX(${on.offsetLeft}px)`;
+      if (touched && tabs.scrollWidth > tabs.clientWidth + 4) {
+        on.scrollIntoView({ behavior: isCalm() ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+      }
     };
     place();
     window.addEventListener('resize', place);
     if (document.fonts?.ready) document.fonts.ready.then(place);
     return () => window.removeEventListener('resize', place);
-  }, [viewId]);
+  }, [viewId, touched]);
 
   return (
     <section id="top" className="hero nx">
       <div className="wrap hero-in">
-        <p className="eyebrow">{`Full-Service Digital Growth Agency · Est. ${PROOF_FACTS.foundingYear}`}</p>
-        <h1 className="h1">Full-Service Digital Growth Partner <em>That Scales Revenue<Dot /></em></h1>
+        <p className="eyebrow">{`Web Development, SEO & Growth Agency · Hyderabad HQ · Est. ${PROOF_FACTS.foundingYear}`}</p>
+        <h1 className="h1">Web Development, SEO &amp; Growth Agency <em>in Hyderabad &amp; Worldwide<Dot /></em></h1>
         <p className="lede">
           Websites &amp; e-commerce, technical &amp; local SEO, performance ads, branding &amp; creative, and AI CRM automation, unified under one senior team for businesses in India, the US, UK, Canada, and UAE.
         </p>
@@ -111,12 +114,13 @@ const Hero = () => {
 
       <div className="wrap hero-meta">
         <div className="hero-svc">
-          {AGENCY_CATEGORIES.map((cat, i) => (
+          {AGENCY_CATEGORIES.map((cat) => (
             <React.Fragment key={cat.id}>
               <Link to={`/services#${cat.id}`}>{cat.shortTitle}</Link>
-              {i < AGENCY_CATEGORIES.length - 1 && <span aria-hidden="true">·</span>}
+              <span aria-hidden="true">·</span>
             </React.Fragment>
           ))}
+          <Link to="/services/website-maintenance">Website Maintenance</Link>
         </div>
         <nav className="mkts" aria-label="Choose market hub">
           <span className="mkts-l">Markets:</span>

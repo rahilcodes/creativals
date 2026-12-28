@@ -54,7 +54,7 @@ const LeakCalculator = () => {
   return (
     <section className="sec sec-lav nx">
       <div className="wrap">
-        <Rv as="header" className="sec-head">
+        <Rv as="div" className="sec-head">
           <SecLabel n="02">Conversion leak diagnostic</SecLabel>
           <h2 className="h2">
             Slow pages &amp; manual follow-up<br />

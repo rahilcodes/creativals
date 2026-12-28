@@ -127,7 +127,7 @@ const HyderabadAgencyPage = () => {
               >
                 Get Free Hyderabad Audit <Arr />
               </a>
-              <Link className="btn btn-line" to="/pricing">View INR Pricing <Arr /></Link>
+              <Link className="btn btn-line" to="/pricing?market=in">View INR Pricing <Arr /></Link>
               <a
                 className="tlink"
                 href={CALENDLY_URL}
@@ -261,7 +261,7 @@ const HyderabadAgencyPage = () => {
                 Share your website or campaign goal. Pick an instant WhatsApp brief, email audit summary, or book a 30-min call directly with our Kondapur team.
               </p>
               <div className="cta-row">
-                <Link className="btn btn-paper" to="/pricing">Explore Pricing Tiers <Arr /></Link>
+                <Link className="btn btn-paper" to="/pricing?market=in">Explore Pricing Tiers <Arr /></Link>
                 <a className="btn btn-ghost" href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="hyderabad_bottom_calendly">Book 30-Min Call <Arr /></a>
               </div>
             </Rv>

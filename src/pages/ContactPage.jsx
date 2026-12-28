@@ -19,6 +19,28 @@ const SERVICE_NEEDED_OPTIONS = [
   'Website Maintenance & Speed Support',
 ];
 
+function matchServiceOption(raw) {
+  if (!raw) return null;
+  const q = decodeURIComponent(raw).toLowerCase().replace(/[-_]+/g, ' ').trim();
+  const exact = SERVICE_NEEDED_OPTIONS.find((opt) => opt.toLowerCase() === q);
+  if (exact) return exact;
+  if (/(mainten|hosting|server|care|speed|support)/.test(q)) return 'Website Maintenance & Speed Support';
+  if (/(autom|whatsapp|chatbot|crm|n8n|ai agent|workflow)/.test(q)) return 'AI, WhatsApp & CRM Automation';
+  if (/(brand|logo|ui|ux|design|graphic|packaging|creative|video)/.test(q)) return 'Branding, UI/UX & Creative Design';
+  if (/(seo|organic|local|maps|gbp|geo|search engine|ranking)/.test(q)) return 'SEO & Organic Growth (Technical / Local / AI GEO)';
+  if (/(ads|ppc|paid|meta|google ads|marketing|social|lead gen)/.test(q)) return 'Digital Marketing & Paid Advertising (Google / Meta)';
+  if (/(web|site|ecommerce|e commerce|shopify|wordpress|portal|app|react)/.test(q)) return 'Website & E-Commerce Development';
+  return null;
+}
+
+function isValidPhone(raw) {
+  const trimmed = raw.trim();
+  if (!trimmed) return true;
+  if (!/^\+?[\d\s().-]+$/.test(trimmed)) return false;
+  const digits = trimmed.replace(/\D/g, '');
+  return digits.length >= 7 && digits.length <= 15;
+}
+
 const BUDGET_OPTIONS = [
   'Prefer to discuss on call',
   'India Retainer (₹25,000 – ₹55,000+/mo)',
@@ -44,12 +66,12 @@ const STEPS = [
 ];
 
 const CONTACTS = [
-  { label: 'Call India Desk', value: DESKS.india.phoneDisplay, href: `tel:${DESKS.india.phoneE164}`, track: 'phone_cta_click' },
-  { label: 'WhatsApp India', value: DESKS.india.phoneDisplay, href: WA_INDIA, track: 'whatsapp_cta_click' },
-  { label: 'Call USA Desk', value: DESKS.usa.phoneDisplay, href: `tel:${DESKS.usa.phoneE164}`, track: 'phone_cta_click' },
-  { label: 'WhatsApp USA / Global', value: DESKS.usa.phoneDisplay, href: WA_USA, track: 'whatsapp_cta_click' },
-  { label: 'Email Growth Desk', value: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}`, track: 'email_cta_click' },
-  { label: 'Book a 30-Min Call', value: 'calendly.com/smmcreativals', href: CALENDLY_URL, track: 'calendly_cta_click' },
+  { label: 'Call India Desk', value: DESKS.india.phoneDisplay, href: `tel:${DESKS.india.phoneE164}` },
+  { label: 'WhatsApp India', value: DESKS.india.phoneDisplay, href: WA_INDIA },
+  { label: 'Call USA Desk', value: DESKS.usa.phoneDisplay, href: `tel:${DESKS.usa.phoneE164}` },
+  { label: 'WhatsApp USA / Global', value: DESKS.usa.phoneDisplay, href: WA_USA },
+  { label: 'Email Growth Desk', value: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
+  { label: 'Book a 30-Min Call', value: 'calendly.com/smmcreativals', href: CALENDLY_URL },
 ];
 
 const GLOBAL_MARKETS = ['HYDERABAD HQ', 'INDIA', 'USA', 'UAE / DUBAI', 'CANADA', 'MALAYSIA', 'AUSTRALIA', 'UK READY'];
@@ -77,7 +99,8 @@ const ContactPage = () => {
   const { hash } = useLocation();
   const isHydrated = useSyncExternalStore(subscribeEmpty, getClientTrue, getServerFalse);
   const [marketOverride, setMarketOverride] = useState(null);
-  const [form, setForm] = useState({ name: '', business: '', email: '', phone: '', serviceType: SERVICE_NEEDED_OPTIONS[0], budget: BUDGET_OPTIONS[0], msg: null, hpWebsite: '' });
+  const [serviceOverride, setServiceOverride] = useState(null);
+  const [form, setForm] = useState({ name: '', business: '', email: '', phone: '', budget: BUDGET_OPTIONS[0], msg: null, hpWebsite: '' });
   const [errors, setErrors] = useState({});
   const [submission, setSubmission] = useState(null);
   const [submitting, setSubmitting] = useState(false);
@@ -103,6 +126,8 @@ const ContactPage = () => {
       : industry
         ? `Industry Vertical: ${industry}`
         : '';
+  const matchedService = matchServiceOption(service || plan);
+  const selectedService = serviceOverride ?? matchedService ?? SERVICE_NEEDED_OPTIONS[0];
   const market = marketOverride ?? (urlMarket === 'global' || urlMarket === 'us' ? 'global' : urlMarket === 'uae' ? 'uae' : 'india');
   const displayMsg = form.msg ?? (prefillTopic ? `Interested in ${prefillTopic}. Please review our website and share next steps.` : '');
 
@@ -114,9 +139,9 @@ const ContactPage = () => {
   }, [isHydrated, plan, service, industry, hash]);
 
   useSEO({
-    title: 'Contact Creativals | Global Web, SEO & Growth Desk',
-    description: 'Book a 30-min strategy call or submit a diagnostic website scope. Dedicated USA/Global (+1), UAE, and India HQ (+91) engineering desks.',
-    keywords: 'contact creativals, global digital marketing agency contact, book web strategy call, hyderabad agency headquarters',
+    title: 'Contact Creativals Hyderabad | Kondapur HQ & Global Desk',
+    description: 'Visit or contact Creativals in Kondapur, Hyderabad (+91 799 700 1700) for websites, SEO, ads & automation. Global US/UK/UAE desks available.',
+    keywords: 'contact creativals hyderabad, digital marketing agency kondapur contact, book web strategy call hyderabad, creativals phone number',
     schema: CONTACT_SCHEMA,
   });
 
@@ -135,6 +160,7 @@ const ContactPage = () => {
       form.business.trim() ? `Business / Website URL: ${form.business.trim()}` : null,
       form.email.trim() ? `Work Email: ${form.email.trim()}` : null,
       form.phone.trim() ? `Phone / WhatsApp: ${form.phone.trim()}` : null,
+      `Service Needed: ${selectedService}`,
       `Preferred Desk: ${DESKS[market]?.label || market}`,
       displayMsg.trim() ? `Goal / Brief: ${displayMsg.trim()}` : null,
     ],
@@ -145,13 +171,15 @@ const ContactPage = () => {
     const er = {};
     if (!form.name.trim()) er.name = 'Your name is required.';
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) er.email = 'Please enter a valid work email address.';
+    if (!isValidPhone(form.phone)) er.phone = 'Please enter a valid phone number (7–15 digits).';
     setErrors(er);
     if (Object.keys(er).length > 0) return;
 
-    const cleanBusiness = form.business.trim() || 'New Business / No Website Yet';
-    const scopeLabel = prefillTopic || form.serviceType || 'General Growth Diagnostic';
+    const trimmedBusiness = form.business.trim();
+    const cleanBusiness = trimmedBusiness || 'New Business / No Website Yet';
+    const scopeLabel = prefillTopic || selectedService || 'General Growth Diagnostic';
     const combinedNotes = [
-      `Primary Service: ${form.serviceType}`,
+      `Primary Service: ${selectedService}`,
       `Budget Range: ${form.budget}`,
       displayMsg ? `Notes: ${displayMsg}` : null,
     ].filter(Boolean).join('\n');
@@ -169,16 +197,18 @@ const ContactPage = () => {
       notes: combinedNotes,
       hp_website: form.hpWebsite,
     });
-    trackEvent('generate_lead', {
-      location: 'contact_page',
-      business: cleanBusiness,
-      market,
-      topic: scopeLabel,
-      email_dispatched: result.emailDispatched,
-      server_delivered: result.serverDelivered,
-      webhook_delivered: result.webhookDelivered,
-    });
-    trackEvent('lead_form_submit', { location: 'contact_page', business: cleanBusiness, market, topic: scopeLabel });
+    if (result.emailDispatched) {
+      trackEvent('generate_lead', {
+        location: 'contact_page',
+        business: cleanBusiness,
+        market,
+        topic: scopeLabel,
+        email_dispatched: true,
+        server_delivered: result.serverDelivered,
+        webhook_delivered: result.webhookDelivered,
+      });
+      trackEvent('lead_form_submit', { location: 'contact_page', business: cleanBusiness, market, topic: scopeLabel });
+    }
     setSubmitting(false);
     setSubmission(result);
   };
@@ -186,6 +216,7 @@ const ContactPage = () => {
   const targetWa = DESKS[market]?.whatsappUrl || WA_INDIA;
   const uiState = getSubmissionUiState(submission);
   const emailSentOk = uiState === 'sent';
+  const trimmedBusiness = form.business.trim();
 
   return (
     <div>
@@ -195,18 +226,18 @@ const ContactPage = () => {
           <div>
             <p className="eyebrow">
               <span className="cv-live" suppressHydrationWarning style={{ background: isOnline ? 'var(--ok)' : 'var(--sun)' }} />
-              <span suppressHydrationWarning>{isOnline ? 'Desks online, EST / GMT / GST / IST overlap' : 'Submit brief 24/7 or pick a live calendar slot'}</span>
+              <span suppressHydrationWarning>{isOnline ? 'Hyderabad HQ online · Mon–Sat, 10 AM–7 PM IST' : 'Kondapur, Hyderabad HQ · Submit brief 24/7'}</span>
             </p>
             <h1 className="h1">
-              Let's architect your<br />
-              <em>growth system<Dot /></em>
+              Talk to our team<br />
+              <em>in Hyderabad<Dot /></em>
             </h1>
             <p className="lede">
-              Share your website URL and growth objectives, we'll run a full technical, conversion, and search visibility diagnostic and meet with a clear roadmap.
+              Visit our Kondapur headquarters or connect online from anywhere. Share your website or goal and we&apos;ll send back a clear, practical plan within 2 business hours.
             </p>
             <div className="phero-cta">
               <a href="#audit-form" className="btn btn-ink">
-                Submit Scope Brief <Arr down />
+                Send Project Brief <Arr down />
               </a>
               <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="contact_hero_calendly" className="btn btn-line">
                 Book 30-Min Strategy Call <Arr />
@@ -232,7 +263,7 @@ const ContactPage = () => {
 
           <div className="duo" style={{ alignItems: 'start' }}>
             {/* LEFT: 2-Step CRM-Safe Lead Form */}
-            <form id="audit-form" data-qa="contact-audit-form" data-qa-state={uiState} onSubmit={handleSubmit} noValidate className="panel cv-form">
+            <form id="audit-form" method="POST" action={CHANNELS.enquiryEndpoint} data-qa="contact-audit-form" data-qa-state={uiState} onSubmit={handleSubmit} noValidate className="panel cv-form">
               {prefillTopic && (
                 <div className="cv-flag">
                   <span>
@@ -244,12 +275,12 @@ const ContactPage = () => {
               {!submission ? (
                 <>
                   <div>
-                    <span className="cx-label">Select Region Desk</span>
+                    <span className="cx-label">Office / Region Desk</span>
                     <div className="seg">
                       {[
+                        { id: 'india', label: 'Hyderabad HQ (+91)' },
                         { id: 'global', label: 'US / Global (+1)' },
                         { id: 'uae', label: 'UAE / Dubai' },
-                        { id: 'india', label: 'India HQ (+91)' },
                       ].map((opt) => {
                         const active = market === opt.id;
                         return (
@@ -268,28 +299,28 @@ const ContactPage = () => {
                   </div>
                   <div className="fgrid">
                     <div>
-                      <label className="cx-label" htmlFor="ct-name">Your full name *</label>
-                      <input id="ct-name" className="cx-input" type="text" autoComplete="name" value={form.name} onChange={setField('name')} placeholder="Full name" aria-invalid={!!errors.name} />
+                      <label className="cx-label" htmlFor="ct-name">Your name *</label>
+                      <input id="ct-name" name="name" required className="cx-input" type="text" autoComplete="name" value={form.name} onChange={setField('name')} placeholder="Full name" aria-invalid={!!errors.name} />
                       {errors.name && <span className="cv-err">{errors.name}</span>}
                     </div>
                     <div>
                       <label className="cx-label" htmlFor="ct-email">Work email *</label>
-                      <input id="ct-email" className="cx-input" type="email" autoComplete="email" value={form.email} onChange={setField('email')} placeholder="you@company.com" aria-invalid={!!errors.email} />
+                      <input id="ct-email" name="email" required className="cx-input" type="email" autoComplete="email" value={form.email} onChange={setField('email')} placeholder="you@company.com" aria-invalid={!!errors.email} />
                       {errors.email && <span className="cv-err">{errors.email}</span>}
                     </div>
                   </div>
                   <div className="fgrid">
                     <div>
-                      <label className="cx-label" htmlFor="ct-service">Service Needed</label>
-                      <select id="ct-service" className="cx-input" value={form.serviceType} onChange={setField('serviceType')} style={{ cursor: 'pointer' }}>
+                      <label className="cx-label" htmlFor="ct-service">Service needed</label>
+                      <select id="ct-service" name="serviceType" className="cx-input" value={selectedService} onChange={(e) => setServiceOverride(e.target.value)} style={{ cursor: 'pointer' }}>
                         {SERVICE_NEEDED_OPTIONS.map((opt) => (
                           <option key={opt} value={opt}>{opt}</option>
                         ))}
                       </select>
                     </div>
                     <div>
-                      <label className="cx-label" htmlFor="ct-budget">Estimated Budget Range (Optional)</label>
-                      <select id="ct-budget" className="cx-input" value={form.budget} onChange={setField('budget')} style={{ cursor: 'pointer' }}>
+                      <label className="cx-label" htmlFor="ct-budget">Budget range (optional)</label>
+                      <select id="ct-budget" name="budget" className="cx-input" value={form.budget} onChange={setField('budget')} style={{ cursor: 'pointer' }}>
                         {BUDGET_OPTIONS.map((opt) => (
                           <option key={opt} value={opt}>{opt}</option>
                         ))}
@@ -298,24 +329,25 @@ const ContactPage = () => {
                   </div>
                   <div className="fgrid">
                     <div>
-                      <label className="cx-label" htmlFor="ct-business">Business Name or Website URL (Optional)</label>
-                      <input id="ct-business" className="cx-input" type="text" autoComplete="organization" value={form.business} onChange={setField('business')} placeholder="https://yourcompany.com" />
+                      <label className="cx-label" htmlFor="ct-business">Company or website URL (optional)</label>
+                      <input id="ct-business" name="business" className="cx-input" type="text" autoComplete="organization" value={form.business} onChange={setField('business')} placeholder="https://yourcompany.com" />
                     </div>
                     <div>
-                      <label className="cx-label" htmlFor="ct-phone">Phone / WhatsApp (Optional for global email-first)</label>
-                      <input id="ct-phone" className="cx-input" type="tel" autoComplete="tel" value={form.phone} onChange={setField('phone')} placeholder="+1 / +44 / +971 / +91..." />
+                      <label className="cx-label" htmlFor="ct-phone">Phone / WhatsApp (optional)</label>
+                      <input id="ct-phone" name="phone" className="cx-input" type="tel" autoComplete="tel" value={form.phone} onChange={setField('phone')} placeholder="+91 98xxx xxxxx / +1..." aria-invalid={!!errors.phone} />
+                      {errors.phone && <span className="cv-err">{errors.phone}</span>}
                     </div>
                   </div>
                   <div>
-                    <label className="cx-label" htmlFor="ct-msg">Project Goals &amp; Timeline (Optional)</label>
-                    <textarea id="ct-msg" className="cx-input" rows={3} value={displayMsg} onChange={setField('msg')} placeholder="New website/Shopify build, SEO & AI search visibility, paid ads, branding, or CRM automation..." style={{ resize: 'vertical' }} />
+                    <label className="cx-label" htmlFor="ct-msg">Project details (optional)</label>
+                    <textarea id="ct-msg" name="notes" className="cx-input" rows={3} value={displayMsg} onChange={setField('msg')} placeholder="New website, SEO, Google Ads, branding, or automation..." style={{ resize: 'vertical' }} />
                   </div>
                   <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, overflow: 'hidden' }}>
                     <label htmlFor="ct-hp-web">Company Website Mirror</label>
                     <input id="ct-hp-web" type="text" name="hp_website" tabIndex={-1} autoComplete="off" value={form.hpWebsite} onChange={setField('hpWebsite')} />
                   </div>
                   <button type="submit" disabled={submitting} className="btn btn-ink cv-full">
-                    {submitting ? 'Sending to hello@creativals.com…' : <>Send Scope to Creativals <Arr /></>}
+                    {submitting ? 'Sending to hello@creativals.com…' : <>Send Message <Arr /></>}
                   </button>
                   <div className="cv-row">
                     <span className="fine" style={{ marginTop: 0 }}>
@@ -346,10 +378,10 @@ const ContactPage = () => {
                   </div>
                   <p>
                     {emailSentOk
-                      ? <>Enquiry sent successfully to <strong className="cv-hi">{CONTACT_EMAIL}</strong> for <strong className="cv-hi">{form.business}</strong>. Need an immediate slot? Pick an instant option below:</>
+                      ? <>Enquiry sent successfully to <strong className="cv-hi">{CONTACT_EMAIL}</strong>{trimmedBusiness ? <> for <strong className="cv-hi">{trimmedBusiness}</strong></> : null}. Need an immediate slot? Pick an instant option below:</>
                       : submission.storedOnServer
-                        ? <>Your brief for <strong className="cv-hi">{form.business}</strong> is saved safely in our server backup, but automatic email delivery could not confirm right now. Click <strong>Send Now on Regional WhatsApp</strong> or <strong>Send Copy via Email</strong> below so our desk sees it immediately:</>
-                        : <>Automatic email delivery is unavailable from this connection right now (your draft for <strong className="cv-hi">{form.business}</strong> is saved on this device). Click <strong>Send Now on Regional WhatsApp</strong> or <strong>Send Copy via Email</strong> below so our team receives it immediately:</>}
+                        ? <>Your brief{trimmedBusiness ? <> for <strong className="cv-hi">{trimmedBusiness}</strong></> : null} is saved safely in our server backup, but automatic email delivery could not confirm right now. Click <strong>Send Now on Regional WhatsApp</strong> or <strong>Send Copy via Email</strong> below so our desk sees it immediately:</>
+                        : <>Automatic email delivery is unavailable from this connection right now (your draft{trimmedBusiness ? <> for <strong className="cv-hi">{trimmedBusiness}</strong></> : null} is saved on this device). Click <strong>Send Now on Regional WhatsApp</strong> or <strong>Send Copy via Email</strong> below so our team receives it immediately:</>}
                   </p>
                   {emailSentOk ? (
                     <a href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="contact_step2_calendly" className="btn btn-paper cv-full">
@@ -415,7 +447,7 @@ const ContactPage = () => {
                     href={c.href}
                     target={c.href.startsWith('http') ? '_blank' : undefined}
                     rel={c.href.startsWith('http') ? 'noreferrer' : undefined}
-                    onClick={() => c.track && trackEvent(c.track, { location: 'contact_card' })}
+                    data-track-location="contact_card"
                     className="pt"
                   >
                     <div className="pt-k">{c.label}</div>

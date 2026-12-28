@@ -33,6 +33,17 @@
     "primaryKeyword": "digital marketing agency for small businesses"
   },
   {
+    "slug": "ecommerce-development-hyderabad",
+    "route": "/ecommerce-development-hyderabad",
+    "title": "Ecommerce Development Company in Hyderabad | Creativals",
+    "h1": "Ecommerce Website Development Company in Hyderabad",
+    "eyebrow": "Kondapur, Hyderabad HQ · Shopify & WooCommerce Engineering",
+    "heroSub": "Most online stores fail quietly after launch because bloated themes stall on 4G phones, COD returns eat margin, and abandoned carts go unrecovered. From our Kondapur, Hyderabad HQ, Creativals engineers conversion-first Shopify and WooCommerce storefronts wired directly to Indian and global payment gateways, WhatsApp recovery, and technical SEO.",
+    "category": "E-Commerce Development",
+    "tags": [],
+    "primaryKeyword": "ecommerce website development company in hyderabad"
+  },
+  {
     "slug": "enterprise-ppc",
     "route": "/enterprise-ppc",
     "title": "Enterprise PPC Management & Multi-Market Ads | Creativals",
@@ -77,6 +88,17 @@
     "primaryKeyword": "franchise website audit checklist"
   },
   {
+    "slug": "google-ads-agency-hyderabad",
+    "route": "/google-ads-agency-hyderabad",
+    "title": "Google Ads Agency in Hyderabad | PPC & CRO | Creativals",
+    "h1": "Google Ads Agency in Hyderabad Built Around Qualified Leads",
+    "eyebrow": "Kondapur, Hyderabad HQ · Paid Search & Conversion Engineering",
+    "heroSub": "Most PPC accounts bleed budget because automated defaults bid on job seekers, DIY searches, and brand terms you already rank for organically—then drop paid clicks onto slow homepages. From our Kondapur, Hyderabad HQ, Creativals pairs tight Google Ads architecture with dedicated landing pages and CRM revenue attribution.",
+    "category": "Google Ads & PPC",
+    "tags": [],
+    "primaryKeyword": "google ads agency in hyderabad"
+  },
+  {
     "slug": "google-ads-management",
     "route": "/google-ads-management",
     "title": "Google Ads Management & Campaign Optimization | Creativals",
@@ -101,7 +123,7 @@
   {
     "slug": "graphic-design-agency-hyderabad",
     "route": "/graphic-design-agency-hyderabad",
-    "title": "Graphic Design Agency Near Me | Hyderabad | Creativals",
+    "title": "Graphic Design Agency in Hyderabad | Creativals",
     "h1": "Graphic Design Agency Built for Ads, Brands & Conversions",
     "eyebrow": "Kondapur, Hyderabad HQ · Commercial Design Studio",
     "heroSub": "When you search for a reliable graphic design agency near you, you rarely just need one flyer — you need consistent ad creatives, crisp pitch decks, print-ready packaging, and social graphics that actually win attention. From our Kondapur studio, Creativals ships commercial design tied straight to marketing performance.",
@@ -163,6 +185,39 @@
     "category": "Social Media Marketing",
     "tags": [],
     "primaryKeyword": "social media marketing agency in hyderabad"
+  },
+  {
+    "slug": "ui-ux-design-agency-hyderabad",
+    "route": "/ui-ux-design-agency-hyderabad",
+    "title": "UI/UX Design Agency in Hyderabad | Figma & CRO | Creativals",
+    "h1": "UI/UX Design Agency in Hyderabad Built to Ship & Convert",
+    "eyebrow": "Kondapur, Hyderabad HQ · Product & Conversion Design",
+    "heroSub": "Pretty Dribbble shots collapse the moment real copy, mobile viewports, and database states arrive. From our Kondapur, Hyderabad HQ, Creativals pairs user-journey architecture, conversion copy hierarchy, and modular Figma design systems with direct engineering collaboration so designs launch exactly as approved.",
+    "category": "UI/UX & Product Design",
+    "tags": [],
+    "primaryKeyword": "ui ux design agency in hyderabad"
+  },
+  {
+    "slug": "web-application-development-hyderabad",
+    "route": "/web-application-development-hyderabad",
+    "title": "Web Application Development Company Hyderabad | Creativals",
+    "h1": "Web Application Development Company in Hyderabad",
+    "eyebrow": "Kondapur, Hyderabad HQ · Full-Stack Product & Portal Engineering",
+    "heroSub": "Off-the-shelf SaaS tools break the moment your operations need custom booking rules, multi-branch permissions, or automated WhatsApp workflows. From our Kondapur, Hyderabad HQ, Creativals architects maintainable web applications, internal dashboards, and client portals using React, Next.js, Node/Laravel, and structured APIs.",
+    "category": "Web Applications & Portals",
+    "tags": [],
+    "primaryKeyword": "web application development company in hyderabad"
+  },
+  {
+    "slug": "website-development-cost-hyderabad",
+    "route": "/website-development-cost-hyderabad",
+    "title": "Website Development Cost in Hyderabad (2026) | Creativals",
+    "h1": "Website Development Cost in Hyderabad (2026 Guide)",
+    "eyebrow": "Kondapur, Hyderabad HQ · Transparent 2026 INR Benchmarks",
+    "heroSub": "Comparing website quotes in Hyderabad can feel confusing when one vendor charges ₹15,000 and another quotes ₹2,80,000 for what sounds like a '10-page website.' Here are the exact published 2026 INR benchmarks Creativals uses across build architectures—along with hosting, GST, milestone terms, and hidden-cost traps to check before signing.",
+    "category": "Pricing & Budgeting",
+    "tags": [],
+    "primaryKeyword": "website development cost in hyderabad"
   },
   {
     "slug": "what-is-digital-pr-and-how-can-it-impact-my-business",

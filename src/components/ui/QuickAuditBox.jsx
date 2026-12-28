@@ -8,8 +8,16 @@ import {
   trackEvent,
   mono,
 } from './primitives';
-import { DESKS } from '../../config/organization';
+import { CHANNELS, DESKS } from '../../config/organization';
 import { buildBriefMailto, getSubmissionUiState, submitLeadToPipeline } from '../../utils/leadPipeline';
+
+function isValidPhone(raw) {
+  const trimmed = raw.trim();
+  if (!trimmed) return true;
+  if (!/^\+?[\d\s().-]+$/.test(trimmed)) return false;
+  const digits = trimmed.replace(/\D/g, '');
+  return digits.length >= 7 && digits.length <= 15;
+}
 
 const DEFAULT_GOALS = [
   'Website & E-Commerce Development',
@@ -43,6 +51,7 @@ const QuickAuditBox = ({
     email: '',
     phone: '',
     goal: initialGoal,
+    message: '',
     hpWebsite: '',
   });
   const [errors, setErrors] = useState({});
@@ -60,6 +69,7 @@ const QuickAuditBox = ({
     form.siteOrBrand.trim() ? `Brand / URL: ${form.siteOrBrand.trim()}` : null,
     form.email.trim() ? `Work Email: ${form.email.trim()}` : null,
     form.phone.trim() ? `Phone / WhatsApp: ${form.phone.trim()}` : null,
+    form.message.trim() ? `Message: ${form.message.trim()}` : null,
     `Target Market Desk: ${MARKET_DESKS.find((m) => m.id === market)?.label || market}`,
   ];
 
@@ -74,6 +84,7 @@ const QuickAuditBox = ({
     const nextErrors = {};
     if (!form.name.trim()) nextErrors.name = 'Please enter your name.';
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) nextErrors.email = 'Enter a valid work email.';
+    if (!isValidPhone(form.phone)) nextErrors.phone = 'Enter a valid phone number (7–15 digits).';
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
@@ -89,18 +100,21 @@ const QuickAuditBox = ({
       website: cleanSite,
       market,
       scope: form.goal,
+      notes: form.message.trim(),
       hp_website: form.hpWebsite,
     });
-    trackEvent('generate_lead', {
-      location: source,
-      goal: form.goal,
-      market,
-      email_dispatched: result.emailDispatched,
-      server_delivered: result.serverDelivered,
-      webhook_delivered: result.webhookDelivered,
-      page_path: typeof window !== 'undefined' ? window.location.pathname : '/',
-    });
-    trackEvent('lead_form_submit', { location: source, goal: form.goal, market });
+    if (result.emailDispatched) {
+      trackEvent('generate_lead', {
+        location: source,
+        goal: form.goal,
+        market,
+        email_dispatched: true,
+        server_delivered: result.serverDelivered,
+        webhook_delivered: result.webhookDelivered,
+        page_path: typeof window !== 'undefined' ? window.location.pathname : '/',
+      });
+      trackEvent('lead_form_submit', { location: source, goal: form.goal, market });
+    }
     setSubmitting(false);
     setSubmission(result);
   };
@@ -112,6 +126,8 @@ const QuickAuditBox = ({
 
   return (
     <form
+      method="POST"
+      action={CHANNELS.enquiryEndpoint}
       data-qa="quick-audit-form"
       data-qa-state={uiState}
       onSubmit={handleSubmit}
@@ -174,12 +190,12 @@ const QuickAuditBox = ({
           <div className="cx-grid2" style={{ gap: 14 }}>
             <div>
               <label className="cx-label" htmlFor={`${uid}-name`}>Your Name *</label>
-              <input id={`${uid}-name`} className="cx-input" type="text" autoComplete="name" value={form.name} onChange={setField('name')} placeholder="Full name" aria-invalid={!!errors.name} />
+              <input id={`${uid}-name`} name="name" required className="cx-input" type="text" autoComplete="name" value={form.name} onChange={setField('name')} placeholder="Full name" aria-invalid={!!errors.name} />
               {errors.name && <span style={errStyle}>{errors.name}</span>}
             </div>
             <div>
               <label className="cx-label" htmlFor={`${uid}-email`}>Work Email *</label>
-              <input id={`${uid}-email`} className="cx-input" type="email" autoComplete="email" value={form.email} onChange={setField('email')} placeholder="you@company.com" aria-invalid={!!errors.email} />
+              <input id={`${uid}-email`} name="email" required className="cx-input" type="email" autoComplete="email" value={form.email} onChange={setField('email')} placeholder="you@company.com" aria-invalid={!!errors.email} />
               {errors.email && <span style={errStyle}>{errors.email}</span>}
             </div>
           </div>
@@ -187,12 +203,18 @@ const QuickAuditBox = ({
           <div className="cx-grid2" style={{ gap: 14 }}>
             <div>
               <label className="cx-label" htmlFor={`${uid}-brand`}>Website URL or Company (Optional)</label>
-              <input id={`${uid}-brand`} className="cx-input" type="text" autoComplete="organization" value={form.siteOrBrand} onChange={setField('siteOrBrand')} placeholder="yourbrand.com or leave blank if new" />
+              <input id={`${uid}-brand`} name="business" className="cx-input" type="text" autoComplete="organization" value={form.siteOrBrand} onChange={setField('siteOrBrand')} placeholder="yourbrand.com or leave blank if new" />
             </div>
             <div>
               <label className="cx-label" htmlFor={`${uid}-phone`}>Phone / WhatsApp (Optional)</label>
-              <input id={`${uid}-phone`} className="cx-input" type="tel" autoComplete="tel" value={form.phone} onChange={setField('phone')} placeholder="+1 / +44 / +971 / +91..." />
+              <input id={`${uid}-phone`} name="phone" className="cx-input" type="tel" autoComplete="tel" value={form.phone} onChange={setField('phone')} placeholder="+91 98xxx xxxxx / +1..." aria-invalid={!!errors.phone} />
+              {errors.phone && <span style={errStyle}>{errors.phone}</span>}
             </div>
+          </div>
+
+          <div>
+            <label className="cx-label" htmlFor={`${uid}-msg`}>Message (Optional)</label>
+            <textarea id={`${uid}-msg`} name="notes" className="cx-input" rows={2} value={form.message} onChange={setField('message')} placeholder="Briefly share your goal, pages, or timeline..." style={{ resize: 'vertical' }} />
           </div>
 
           <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, overflow: 'hidden' }}>

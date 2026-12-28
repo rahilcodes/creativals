@@ -36,7 +36,7 @@ const LeadershipTrustBand = () => {
   return (
     <section id="difference" className="sec sec-tint nx">
       <div className="wrap">
-        <Rv as="header" className="sec-head">
+        <Rv as="div" className="sec-head">
           <SecLabel n="06">Why Creativals &amp; senior team</SecLabel>
           <h2 className="h2">Senior specialists do the work.<br /><span className="dim">You own every asset from Day 1<Dot /></span></h2>
           <div className="sec-side">

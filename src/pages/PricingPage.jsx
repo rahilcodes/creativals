@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { faqSchema } from '../config/schema';
 import { PRICING_BY_MARKET, CURRENCIES } from '../config/pricingConfig';
@@ -23,9 +23,9 @@ const PROJECT_MODELS = [
     cat: '01 · Fixed-Scope Projects',
     title: 'Websites, E-Commerce & Brand Identity',
     desc: 'Custom websites, WordPress builds, Shopify stores, web apps, or complete visual branding delivered against milestone schedules.',
-    details: 'India retainers start from ₹25,000/mo; standalone website, e-commerce, and international milestone quotes (INR / USD / GBP / CAD / AED) are tailored upfront in a written proposal.',
-    timeline: 'Typical delivery: 3–8 weeks',
-    to: '/contact#service=Website%20%26%20E-Commerce%20Build',
+    details: 'India project ranges: business websites ₹45,000–₹1,10,000 (2–4 wks), Shopify/WooCommerce ₹85,000–₹2,60,000 (3–6 wks), custom React/Next.js ₹1,20,000–₹2,80,000 (4–7 wks), web portals ₹3,00,000–₹8,50,000+ (8–14 wks). International USD hybrid builds start at $3,200.',
+    timeline: 'Typical delivery: 2–14 weeks by scope',
+    to: '/contact?service=Website%20%26%20E-Commerce%20Development',
     cta: 'Request Project Quote',
   },
   {
@@ -34,7 +34,7 @@ const PROJECT_MODELS = [
     desc: 'Compounding organic search, Google & Meta acquisition, creative content, and CRM/WhatsApp automation running on clear monthly sprints.',
     details: 'India retainers start at ₹25,000/mo (Foundation) and ₹55,000/mo (Growth Engine). International retainers are scoped around channel breadth and timezone overlap.',
     timeline: 'Month-to-month post-onboarding',
-    to: '/contact#service=Full-Service%20Growth%20Retainer',
+    to: '/contact?service=Full-Service%20Growth%20Partner',
     cta: 'Request Retainer Scope',
   },
   {
@@ -47,6 +47,32 @@ const PROJECT_MODELS = [
     cta: 'Explore Website Care',
   },
 ];
+
+// Documented ranges from guides/website-development-cost-india-2026.json & tools/website-cost-estimator-*.json
+const PROJECT_PRICE_ROWS = [
+  ['Business / Service Website', '₹45,000 – ₹1,10,000', '$3,200 – $5,000', '2–4 weeks'],
+  ['Shopify / WooCommerce Store', '₹85,000 – ₹2,60,000', '$4,800 – $7,500', '3–6 weeks'],
+  ['Custom React / Next.js Site', '₹1,20,000 – ₹2,80,000', '$6,500 – $11,500', '4–7 weeks'],
+  ['Web App / Multi-Role Portal', '₹3,00,000 – ₹8,50,000+', '$11,500 – $20,000', '8–14 weeks'],
+];
+
+const MARKET_PARAM_MAP = {
+  in: 'india',
+  india: 'india',
+  inr: 'india',
+  us: 'global',
+  usa: 'global',
+  usd: 'global',
+  global: 'global',
+  uk: 'uk',
+  gbp: 'uk',
+  ca: 'canada',
+  canada: 'canada',
+  cad: 'canada',
+  ae: 'uae',
+  uae: 'uae',
+  aed: 'uae',
+};
 
 const CMP_ROWS = [
   ['Web & Storefront Scope', 'High-converting landing page or audit', 'Multi-page conversion funnels & CRO', 'Custom React, Shopify, or WP architecture'],
@@ -65,9 +91,12 @@ const FAQS = [
 ];
 
 const PricingPage = () => {
+  const [searchParams] = useSearchParams();
   const [storedMarketCode] = useMarketPreference('global');
   const [manualMarket, setManualMarket] = useState(null);
-  const market = manualMarket || PRICING_KEY_BY_MARKET[storedMarketCode] || 'global';
+  const rawQueryMarket = (searchParams.get('market') || searchParams.get('currency') || '').toLowerCase();
+  const urlMarketKey = MARKET_PARAM_MAP[rawQueryMarket] || null;
+  const market = manualMarket || urlMarketKey || PRICING_KEY_BY_MARKET[storedMarketCode] || 'global';
 
   const selectMarketTab = (id) => {
     setManualMarket(id);
@@ -198,6 +227,36 @@ const PricingPage = () => {
                 </Link>
               </article>
             ))}
+          </div>
+
+          <div className="cmp cmp-4" style={{ marginTop: 'clamp(34px, 4vw, 56px)' }}>
+            <div className="cmp-row cmp-head">
+              <div>Project Type</div>
+              <div className="cmp-us">India (INR) Range</div>
+              <div>Global Hybrid (USD)</div>
+              <div>Typical Timeline</div>
+            </div>
+            {PROJECT_PRICE_ROWS.map(([type, inr, usd, timeline]) => (
+              <div key={type} className="cmp-row">
+                <div className="cmp-a">{type}</div>
+                <div className="cmp-us" data-col="India (INR) Range">{inr}</div>
+                <div className="cmp-b" data-col="Global Hybrid (USD)">{usd}</div>
+                <div className="cmp-b" data-col="Typical Timeline">{timeline}</div>
+              </div>
+            ))}
+          </div>
+          <div className="own">
+            <p className="fine" style={{ margin: 0 }}>
+              Indicative build ranges exclude 18% GST (India) and third-party hosting, domain, or SaaS licenses.
+            </p>
+            <div className="btn-row">
+              <Link to={market === 'india' ? '/tools/website-cost-estimator-india' : '/tools/website-cost-estimator-global'} className="btn btn-line btn-sm">
+                Estimate Your Build Cost <Arr />
+              </Link>
+              <Link to="/guides/website-development-cost-india-2026" className="btn btn-line btn-sm">
+                Read 2026 Cost Guide <Arr />
+              </Link>
+            </div>
           </div>
         </div>
       </section>

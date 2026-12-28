@@ -9,8 +9,34 @@ import { ORG, MAPS_DIRECTIONS_URL } from './organization.js';
 
 const BASE = ORG.url;
 
+const ORG_REF = {
+  '@type': 'Organization',
+  '@id': `${BASE}/#organization`,
+  name: ORG.name,
+  url: BASE,
+};
+
+// Single source of truth for countries served (matches all 8 country hubs in countryHubs.js).
+const AREA_SERVED_COUNTRIES = [
+  'India',
+  'United States',
+  'United Kingdom',
+  'Canada',
+  'United Arab Emirates',
+  'Australia',
+  'Malaysia',
+  'Guyana',
+];
+
+const GUIDE_SLUGS = new Set([
+  'google-page-experience-guide',
+  'franchise-marketing-guide',
+  'what-is-digital-pr-and-how-can-it-impact-my-business',
+  'request-for-proposal-rfp-templates',
+]);
+
 // Organization + LocalBusiness. ProfessionalService is a LocalBusiness subtype,
-// so ["Organization","ProfessionalService"] covers both requirements.
+// so ["Organization","ProfessionalService"] covers both requirements on the homepage ONLY.
 export const orgSchema = () => {
   const schema = {
     '@context': 'https://schema.org',
@@ -32,14 +58,7 @@ export const orgSchema = () => {
       },
     ],
     address: { '@type': 'PostalAddress', ...ORG.address },
-    areaServed: [
-      { '@type': 'Country', name: 'India' },
-      { '@type': 'Country', name: 'United States' },
-      { '@type': 'Country', name: 'United Kingdom' },
-      { '@type': 'Country', name: 'Canada' },
-      { '@type': 'Country', name: 'United Arab Emirates' },
-      { '@type': 'Country', name: 'Australia' },
-    ],
+    areaServed: AREA_SERVED_COUNTRIES.map((name) => ({ '@type': 'Country', name })),
     ...(ORG.geo
       ? {
           geo: {
@@ -89,27 +108,36 @@ export const webSiteSchema = () => ({
 
 export const serviceSchema = (service, { basePath = '/services' } = {}) => {
   const pathUrl = service.route || `${basePath}/${service.slug}`;
+  const absUrl = pathUrl.startsWith('http') ? pathUrl : `${BASE}${pathUrl}`;
+  const cleanSlug = (service.slug || pathUrl.replace(/^\/+/, '')).replace(/\/+$/, '');
+
+  // Informational guide pages should be typed as Article, not Service (#108).
+  if (GUIDE_SLUGS.has(cleanSlug)) {
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: service.h1 || service.title,
+      description: service.metaDesc || service.description || service.heroSub,
+      image: service.image || `${BASE}/og-default.png`,
+      url: absUrl,
+      mainEntityOfPage: { '@type': 'WebPage', '@id': absUrl },
+      author: ORG_REF,
+      publisher: {
+        ...ORG_REF,
+        logo: { '@type': 'ImageObject', url: ORG.logo },
+      },
+    };
+  }
+
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: service.title || service.h1,
-    serviceType: service.serviceType || service.title || service.h1,
+    serviceType: service.serviceType || service.category || service.title || service.h1,
     description: service.metaDesc || service.description || service.heroSub,
-    url: pathUrl.startsWith('http') ? pathUrl : `${BASE}${pathUrl}`,
-    provider: {
-      '@type': 'Organization',
-      '@id': `${BASE}/#organization`,
-      name: ORG.name,
-      url: BASE,
-    },
-    areaServed: [
-      { '@type': 'Country', name: 'India' },
-      { '@type': 'Country', name: 'United States' },
-      { '@type': 'Country', name: 'United Kingdom' },
-      { '@type': 'Country', name: 'Canada' },
-      { '@type': 'Country', name: 'United Arab Emirates' },
-      { '@type': 'Country', name: 'Australia' },
-    ],
+    url: absUrl,
+    provider: ORG_REF,
+    areaServed: AREA_SERVED_COUNTRIES.map((name) => ({ '@type': 'Country', name })),
   };
 };
 
@@ -145,70 +173,44 @@ export const aboutPageSchema = () => ({
   about: { '@id': `${BASE}/#organization` },
 });
 
+// Landing pages emit Service + areaServed referencing the single homepage Organization
+// (#105, #106) instead of duplicating ProfessionalService/LocalBusiness entities.
 export const localAgencySchema = ({
   path = '/digital-marketing-agency-hyderabad',
   name = `${ORG.name} — Hyderabad`,
   description = 'Hyderabad digital marketing, SEO, Google Ads, custom website, WordPress, Shopify, and AI automation agency headquartered in Kondapur, Hyderabad.',
 } = {}) => {
   const pageUrl = `${BASE}${path}`;
-  const schema = {
+  return {
     '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
-    '@id': `${pageUrl}#localbusiness`,
+    '@type': 'Service',
+    '@id': `${pageUrl}#service`,
     name,
     url: pageUrl,
-    logo: ORG.logo,
-    image: ORG.logo,
     description,
-    hasMap: MAPS_DIRECTIONS_URL,
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-        opens: '10:00',
-        closes: '19:00',
-      },
-    ],
-    address: { '@type': 'PostalAddress', ...ORG.address },
-    ...(ORG.geo
-      ? {
-          geo: {
-            '@type': 'GeoCoordinates',
-            latitude: ORG.geo.latitude,
-            longitude: ORG.geo.longitude,
-          },
-        }
-      : {}),
+    provider: ORG_REF,
     areaServed: [
       { '@type': 'City', name: 'Hyderabad' },
       { '@type': 'City', name: 'Secunderabad' },
       { '@type': 'State', name: 'Telangana' },
       { '@type': 'Country', name: 'India' },
     ],
-    parentOrganization: { '@id': `${BASE}/#organization` },
-    sameAs: ORG.sameAs,
   };
-  if (ORG.email) schema.email = ORG.email;
-  if (ORG.phone) schema.telephone = ORG.phone;
-  return schema;
 };
 
 export const countryHubSchema = (hub) => ({
   '@context': 'https://schema.org',
-  '@type': 'ProfessionalService',
-  '@id': `${BASE}${hub.path}#regionalhub`,
-  name: `${ORG.name} — ${hub.countryName}`,
+  '@type': 'Service',
+  '@id': `${BASE}${hub.path}#service`,
+  name: `Digital marketing and web development for ${hub.countryName}`,
   url: `${BASE}${hub.path}`,
   description: hub.metaDesc,
-  logo: ORG.logo,
-  image: ORG.logo,
-  areaServed: { '@type': 'Country', name: hub.countryName },
+  provider: ORG_REF,
+  areaServed: {
+    '@type': hub.code === 'fl' ? 'State' : 'Country',
+    name: hub.countryName,
+  },
   availableLanguage: ['English'],
-  address: { '@type': 'PostalAddress', ...ORG.address },
-  parentOrganization: { '@id': `${BASE}/#organization` },
-  sameAs: ORG.sameAs,
-  ...(ORG.email ? { email: ORG.email } : {}),
-  ...(hub.deskPhone ? { telephone: hub.deskPhone.replace(/\s+/g, '') } : {}),
 });
 
 export const clientProjectSchema = (client) => ({
@@ -313,7 +315,7 @@ export const definedTermSchema = (term) => {
     '@context': 'https://schema.org',
     '@type': 'DefinedTerm',
     name: term.term || term.h1 || term.title,
-    description: term.metaDesc || term.definition || term.description || term.heroSub,
+    description: term.definition || term.heroSub || term.description || term.metaDesc,
     url: pathUrl.startsWith('http') ? pathUrl : `${BASE}${pathUrl}`,
     inDefinedTermSet: `${BASE}/glossary`,
   };
@@ -322,22 +324,15 @@ export const definedTermSchema = (term) => {
 export const locationServiceSchema = (loc) => {
   const pathUrl = loc.route || `/locations/${loc.slug}`;
   const absUrl = pathUrl.startsWith('http') ? pathUrl : `${BASE}${pathUrl}`;
+  const areaName = loc.areaServed || loc.locationName || loc.h1 || loc.title;
   return {
     '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
-    '@id': `${absUrl}#locationservice`,
-    name: `${ORG.name} — ${loc.locationName || loc.h1 || loc.title}`,
+    '@type': 'Service',
+    '@id': `${absUrl}#service`,
+    name: `Digital marketing and web development for ${loc.locationName || loc.h1 || loc.title}`,
     description: loc.metaDesc || loc.description || loc.heroSub,
     url: absUrl,
-    logo: ORG.logo,
-    image: ORG.logo,
-    address: { '@type': 'PostalAddress', ...ORG.address },
-    areaServed: loc.areaServed
-      ? { '@type': loc.areaServedType || 'Place', name: loc.areaServed }
-      : { '@type': 'Place', name: loc.locationName || loc.h1 },
-    parentOrganization: { '@id': `${BASE}/#organization` },
-    sameAs: ORG.sameAs,
-    ...(ORG.email ? { email: ORG.email } : {}),
-    ...(ORG.phone ? { telephone: ORG.phone } : {}),
+    provider: ORG_REF,
+    areaServed: { '@type': loc.areaServedType || 'Place', name: areaName },
   };
 };

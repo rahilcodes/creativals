@@ -52,8 +52,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Glampinn Valley's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Glampinn Valley's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -129,8 +129,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Cmr Group Institutions's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Cmr Group Institutions's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -206,8 +206,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Learniz's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Learniz's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -238,7 +238,7 @@ export const CASE_STUDY_SEO_BY_SLUG = {
     "seoDesc": "Computational Engineering & B2B Technical Web Presence. Architecture, 4-phase delivery, KPI tracking framework & verified FAQs by Creativals.",
     "h1Sub": "Computational Engineering & B2B Technical Web Presence",
     "executionDeepDive": [
-      "Highly specialized engineering and simulation consultancies struggle when generic agency copywaters down genuine mathematical or CAD/CAE depth. CurlVee Techno Labs required a crisp B2B web presence presenting computational modeling capabilities authoritatively to global R&D and manufacturing engineering buyers.",
+      "Highly specialized engineering and simulation consultancies struggle when generic agency copy waters down genuine mathematical or CAD/CAE depth. CurlVee Techno Labs required a crisp B2B web presence presenting computational modeling capabilities authoritatively to global R&D and manufacturing engineering buyers.",
       "Clean information architecture groups simulation domains logically, surfaces credibility signals upfront, and makes technical discovery calls straightforward for engineering managers evaluating outsourced analysis partners."
     ],
     "buildPhases": [
@@ -283,8 +283,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Curlvee's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Curlvee's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -360,8 +360,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Hotel Sky International's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Hotel Sky International's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -437,8 +437,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Nexhouz's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Nexhouz's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -514,8 +514,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Amego Home Studio's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Amego Home Studio's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -591,8 +591,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Shield Lock And Key's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Shield Lock And Key's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -668,8 +668,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on One Stop Realty's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from One Stop Realty's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -745,8 +745,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Quick Cell Repairs's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Quick Cell Repairs's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -822,8 +822,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Embun Teratai's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Embun Teratai's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -899,8 +899,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Gore Rabell's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Gore Rabell's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -976,8 +976,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Invitivals's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Invitivals's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -1053,8 +1053,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Karthikeya Books's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Karthikeya Books's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -1130,8 +1130,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Teak Studio's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Teak Studio's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -1207,8 +1207,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Mra Motors's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Mra Motors's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -1284,8 +1284,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Aakash Institute's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Aakash Institute's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",
@@ -1361,8 +1361,8 @@ export const CASE_STUDY_SEO_BY_SLUG = {
         "a": "We start with a technical and competitive audit tailored to your exact market and stack, deliver a clear milestone scope covering UX, engineering, SEO, and conversion tracking, and hand over 100% ownership on launch."
       },
       {
-        "q": "Do you publish unverified revenue or ad-spend claims on Pista House's case study?",
-        "a": "No. Following our strict integrity policy, we only show live verifiable builds, architectural deliverables, and transparent measurement frameworks — never fabricated or unaudited revenue numbers."
+        "q": "Why are private revenue or ad-spend numbers omitted from Pista House's case study?",
+        "a": "We keep confidential client revenue and ad-spend data private unless cleared for publication. Public case studies focus on the deliverables, architecture, and tracking setup we built."
       },
       {
         "q": "Which regions can book a comparable build or growth engagement?",

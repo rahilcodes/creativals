@@ -1,6 +1,6 @@
 // Auto-assembled bespoke SEO enrichment for all 43 verified client profiles.
 // Factual architecture notes, 4-phase delivery, KPI frameworks, FAQs & verified internal links.
-// Zero fabricated client revenue/traffic statistics.
+// Public profiles focus on delivered architecture, scope, and measurement setup.
 
 export const CLIENT_SEO_BY_SLUG = {
   "nexdesk": {
@@ -16,7 +16,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Nexdesk across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Nexdesk across India."
       },
       {
         "step": "02",
@@ -59,7 +59,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Nexdesk's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -94,7 +94,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for LandlordShares across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for LandlordShares across India."
       },
       {
         "step": "02",
@@ -137,7 +137,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on LandlordShares's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -172,7 +172,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for One Nine Rezo across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for One Nine Rezo across India."
       },
       {
         "step": "02",
@@ -215,7 +215,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on One Nine Rezo's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -250,7 +250,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Shangrilas My Casa across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Shangrilas My Casa across India."
       },
       {
         "step": "02",
@@ -293,7 +293,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Shangrilas My Casa's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -328,7 +328,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Realtor Shakir across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Realtor Shakir across USA."
       },
       {
         "step": "02",
@@ -371,7 +371,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Realtor Shakir's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -406,7 +406,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Casa Nuvo Investments across Guyana."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Casa Nuvo Investments across Guyana."
       },
       {
         "step": "02",
@@ -449,7 +449,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Casa Nuvo Investments's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -484,7 +484,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for DG Consultancy across Guyana."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for DG Consultancy across Guyana."
       },
       {
         "step": "02",
@@ -527,7 +527,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on DG Consultancy's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -562,7 +562,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Brewed Roots Coffee across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Brewed Roots Coffee across USA."
       },
       {
         "step": "02",
@@ -605,7 +605,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Brewed Roots Coffee's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -640,7 +640,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for D'yana's Mobile Pet Service across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for D'yana's Mobile Pet Service across USA."
       },
       {
         "step": "02",
@@ -683,7 +683,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on D'yana's Mobile Pet Service's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -713,12 +713,12 @@ export const CLIENT_SEO_BY_SLUG = {
       "Dog owners researching obedience and behavior modification programs evaluate trainer methodology, safety reassurance, and local convenience before requesting an assessment. Happy Jack's Training organizes program tiers on WordPress around clear behavioral outcomes and straightforward consultation booking.",
       "Local visibility for specialty US training services relies on focused service-page headings, crisp FAQ coverage answering owner objections, and structured conversion tracking separating phone clicks from intake forms."
     ],
-    "marketContext": "Note: This profile documents historical project build scope; external footer link outreach is excluded pending independent domain hygiene verification.",
+    "marketContext": "Clear trainer credentials, safety protocols, and structured evaluation intake help pet owners move from search to booking with confidence.",
     "buildPhases": [
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Happy Jack's Training across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Happy Jack's Training across USA."
       },
       {
         "step": "02",
@@ -761,7 +761,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Happy Jack's Training's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -796,7 +796,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Rawdah Express across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Rawdah Express across USA."
       },
       {
         "step": "02",
@@ -839,7 +839,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Rawdah Express's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -874,7 +874,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Al-Amin Center of Florida across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Al-Amin Center of Florida across USA."
       },
       {
         "step": "02",
@@ -917,7 +917,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Al-Amin Center of Florida's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -952,7 +952,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for The Hydi Booking Console across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for The Hydi Booking Console across India."
       },
       {
         "step": "02",
@@ -995,7 +995,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on The Hydi Booking Console's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1030,7 +1030,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for R9 Convention across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for R9 Convention across India."
       },
       {
         "step": "02",
@@ -1073,7 +1073,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on R9 Convention's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1108,7 +1108,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Decent Lodge across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Decent Lodge across India."
       },
       {
         "step": "02",
@@ -1151,7 +1151,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Decent Lodge's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1186,7 +1186,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Saadhya Global School across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Saadhya Global School across India."
       },
       {
         "step": "02",
@@ -1229,7 +1229,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Saadhya Global School's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1264,7 +1264,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for TKR College of Engineering across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for TKR College of Engineering across India."
       },
       {
         "step": "02",
@@ -1307,7 +1307,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on TKR College of Engineering's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1342,7 +1342,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Dr. Keerti's Multispeciality Dental across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Dr. Keerti's Multispeciality Dental across India."
       },
       {
         "step": "02",
@@ -1385,7 +1385,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Dr. Keerti's Multispeciality Dental's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1420,7 +1420,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for BPL Baseball Malaysia across Malaysia."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for BPL Baseball Malaysia across Malaysia."
       },
       {
         "step": "02",
@@ -1463,7 +1463,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on BPL Baseball Malaysia's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1498,7 +1498,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Motoysss across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Motoysss across India."
       },
       {
         "step": "02",
@@ -1541,7 +1541,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Motoysss's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1576,7 +1576,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Ansera AI across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Ansera AI across USA."
       },
       {
         "step": "02",
@@ -1619,7 +1619,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Ansera AI's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1654,7 +1654,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Lady Fauzia Co. across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Lady Fauzia Co. across India."
       },
       {
         "step": "02",
@@ -1697,7 +1697,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Lady Fauzia Co.'s profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1732,7 +1732,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for BeSURE Business Consulting across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for BeSURE Business Consulting across India."
       },
       {
         "step": "02",
@@ -1775,7 +1775,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on BeSURE Business Consulting's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1810,7 +1810,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Rentop across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Rentop across India."
       },
       {
         "step": "02",
@@ -1853,7 +1853,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Rentop's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1888,7 +1888,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Fura Furniture across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Fura Furniture across USA."
       },
       {
         "step": "02",
@@ -1931,7 +1931,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Fura Furniture's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -1966,7 +1966,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Miami Boat Lifts across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Miami Boat Lifts across USA."
       },
       {
         "step": "02",
@@ -2009,7 +2009,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Miami Boat Lifts's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -2044,7 +2044,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Scrapwala Hyderabad across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Scrapwala Hyderabad across India."
       },
       {
         "step": "02",
@@ -2087,7 +2087,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Scrapwala Hyderabad's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -2122,7 +2122,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for MR Scrap Buyer across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for MR Scrap Buyer across India."
       },
       {
         "step": "02",
@@ -2165,7 +2165,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on MR Scrap Buyer's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -2195,12 +2195,12 @@ export const CLIENT_SEO_BY_SLUG = {
       "Community organizations in Gainesville, Florida rely on clean, dependable websites to communicate prayer schedules, educational classes, civic outreach, and event announcements to diverse member families. The ICCG portal structures ongoing WordPress publishing cleanly so core information stays reachable on phones.",
       "Architecture prioritizes legible scheduling blocks, straightforward navigation labels, and accessible community notices without visually distracting templates."
     ],
-    "marketContext": "Note: Historical build record only; external footer link outreach is paused until the organization confirms full domain security hygiene.",
+    "marketContext": "Community organizations rely on clear event updates, mobile-friendly navigation, and accessible contact details to serve members reliably.",
     "buildPhases": [
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Islamic Community Center of Gainesville across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Islamic Community Center of Gainesville across USA."
       },
       {
         "step": "02",
@@ -2243,7 +2243,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Islamic Community Center of Gainesville's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -2434,7 +2434,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for CMR High School across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for CMR High School across India."
       },
       {
         "step": "02",
@@ -2477,7 +2477,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on CMR High School's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -2512,7 +2512,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Crazee Marios across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Crazee Marios across USA."
       },
       {
         "step": "02",
@@ -2555,7 +2555,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Crazee Marios's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -2590,7 +2590,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Tour Hyderabad across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Tour Hyderabad across India."
       },
       {
         "step": "02",
@@ -2633,7 +2633,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Tour Hyderabad's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -2668,7 +2668,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Quadri Law Firm across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Quadri Law Firm across India."
       },
       {
         "step": "02",
@@ -2711,7 +2711,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Quadri Law Firm's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -2746,7 +2746,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Student First Overseas across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Student First Overseas across India."
       },
       {
         "step": "02",
@@ -2789,7 +2789,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Student First Overseas's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -2824,7 +2824,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Mailpro Solutions across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Mailpro Solutions across India."
       },
       {
         "step": "02",
@@ -2867,7 +2867,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Mailpro Solutions's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -2902,7 +2902,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Elixir Artistry across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Elixir Artistry across India."
       },
       {
         "step": "02",
@@ -2945,7 +2945,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Elixir Artistry's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -2980,7 +2980,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Gopuppy across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Gopuppy across India."
       },
       {
         "step": "02",
@@ -3023,7 +3023,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Gopuppy's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -3058,7 +3058,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Elite Architecture across Guyana."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Elite Architecture across Guyana."
       },
       {
         "step": "02",
@@ -3101,7 +3101,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Elite Architecture's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -3136,7 +3136,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Persis Cafe across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Persis Cafe across India."
       },
       {
         "step": "02",
@@ -3179,7 +3179,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Persis Cafe's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -3209,12 +3209,12 @@ export const CLIENT_SEO_BY_SLUG = {
       "Brick-and-mortar specialty retail stores in the US depend on local search accuracy, store-hours visibility, and crisp mobile category previews to drive high-intent walk-in visits. Airbee USA (PlugMart Smoke Shop) leverages a structured WordPress retail experience aligned with local visibility and social discovery.",
       "Age-appropriate compliance cues, legible location blocks, and fast mobile loading help nearby customers find stock categories and directions without friction."
     ],
-    "marketContext": "Note: Historical portfolio build documentation; active external link outreach is excluded until independent domain security remediation is confirmed.",
+    "marketContext": "Specialty retailers attract more qualified local foot traffic when store hours, product categories, and mobile directions are easy to scan.",
     "buildPhases": [
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Airbee USA (PlugMart Smoke Shop) across USA."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Airbee USA (PlugMart Smoke Shop) across USA."
       },
       {
         "step": "02",
@@ -3257,7 +3257,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Airbee USA (PlugMart Smoke Shop)'s profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [
@@ -3292,7 +3292,7 @@ export const CLIENT_SEO_BY_SLUG = {
       {
         "step": "01",
         "title": "Discovery & Intent Audit",
-        "detail": "Mapped competitor gaps, buyer objections, and live domain hygiene for Hotel Sky Park across India."
+        "detail": "Mapped competitor gaps, buyer objections, and existing site structure for Hotel Sky Park across India."
       },
       {
         "step": "02",
@@ -3335,7 +3335,7 @@ export const CLIENT_SEO_BY_SLUG = {
       },
       {
         "q": "Why aren't private client revenue or analytics numbers published on Hotel Sky Park's profile?",
-        "a": "We strictly avoid publishing unverified or confidential client revenue, conversion, or ad-spend statistics publicly. Anonymized benchmarks and scoped projections are shared privately during discovery calls."
+        "a": "Client revenue, conversion, and ad-spend figures remain confidential unless approved for publication. Relevant benchmarks and scope expectations are shared during discovery calls."
       }
     ],
     "relatedLinks": [

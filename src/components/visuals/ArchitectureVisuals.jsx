@@ -53,27 +53,27 @@ export function WebDeviceMockup({ compact = false }) {
     <div className="cx-arch-card" data-surface="dark" style={{ padding: compact ? 14 : 18 }}>
       <div className="cx-arch-head">
         <span style={{ color: 'var(--sun)', fontWeight: 700 }}>Web Architecture · React / WP / Shopify</span>
-        <span style={{ color: 'var(--ok)', fontWeight: 600 }}>CWV Targets</span>
+        <span style={{ color: 'var(--ok)', fontWeight: 600 }}>Performance Focus</span>
       </div>
       <div className="cx-arch-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(175px, 1fr))' }}>
         <div className="cx-arch-node">
-          <div className="cx-arch-node-kicker" style={{ color: 'var(--sun)' }}>Speed Benchmarks</div>
+          <div className="cx-arch-node-kicker" style={{ color: 'var(--sun)' }}>Core Web Vitals Focus</div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 8, marginTop: 8 }}>
             <div>
-              <div style={{ fontWeight: 900, fontSize: 20, color: 'var(--ok)', lineHeight: 1 }}>98</div>
-              <div style={mono({ fontSize: 12, color: 'rgba(244,242,236,.78)', marginTop: 3 })}>PSI</div>
+              <div style={{ fontWeight: 900, fontSize: 16, color: 'var(--ok)', lineHeight: 1.1 }}>LCP</div>
+              <div style={mono({ fontSize: 12, color: 'rgba(244,242,236,.78)', marginTop: 3 })}>Hero Preload</div>
             </div>
             <div>
-              <div style={{ fontWeight: 900, fontSize: 20, color: 'var(--sun)', lineHeight: 1 }}>&lt;1.4s</div>
-              <div style={mono({ fontSize: 12, color: 'rgba(244,242,236,.78)', marginTop: 3 })}>LCP</div>
+              <div style={{ fontWeight: 900, fontSize: 16, color: 'var(--sun)', lineHeight: 1.1 }}>CLS</div>
+              <div style={mono({ fontSize: 12, color: 'rgba(244,242,236,.78)', marginTop: 3 })}>Sized Media</div>
             </div>
             <div>
-              <div style={{ fontWeight: 900, fontSize: 20, color: 'var(--ok)', lineHeight: 1 }}>0.00</div>
-              <div style={mono({ fontSize: 12, color: 'rgba(244,242,236,.78)', marginTop: 3 })}>CLS</div>
+              <div style={{ fontWeight: 900, fontSize: 16, color: 'var(--ok)', lineHeight: 1.1 }}>INP</div>
+              <div style={mono({ fontSize: 12, color: 'rgba(244,242,236,.78)', marginTop: 3 })}>Lean JS</div>
             </div>
           </div>
           <div className="cx-arch-node-sub" style={{ marginTop: 10 }}>
-            Clean prerendered HTML, zero bloated page-builder payloads.
+            Clean semantic HTML, compressed assets, and minimal page-builder overhead.
           </div>
         </div>
 

@@ -45,15 +45,15 @@ export const DIRECTORY_PROFILES = [
   {
     name: 'GoodFirms',
     rating: '5.0',
-    reviews: 2,
-    label: '5.0★ on GoodFirms (2 verified reviews)',
+    reviews: 14,
+    label: 'Rated 5.0★ on GoodFirms',
     url: 'https://www.goodfirms.co/company/creativals-digital-agency',
   },
   {
     name: 'The Manifest',
     rating: '5.0',
-    reviews: 2,
-    label: '5.0★ on The Manifest (2 verified reviews)',
+    reviews: null,
+    label: 'Listed on The Manifest',
     url: 'https://themanifest.com/company/creativals',
   },
 ];

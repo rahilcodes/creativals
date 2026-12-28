@@ -1,8 +1,9 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Arr } from './ui/ds';
+import { CALENDLY_URL, WA_INDIA, waLink } from './ui/primitives';
 import { AGENCY_CATEGORIES } from '../data/serviceCatalog';
-import { PROOF_FACTS } from '../config/organization';
+import { DESKS, PROOF_FACTS } from '../config/organization';
 
 const WORK_MENU_CATEGORIES = [
   { to: '/case-studies', title: 'All Work & Case Studies', desc: 'Explore our multi-service portfolio across 7 categories' },
@@ -77,6 +78,7 @@ const Navbar = () => {
   const [megaOn, setMegaOn] = useState(false); // desktop panel open: dim the page
   const [prevPath, setPrevPath] = useState(null);
   const closeT = useRef(null);
+  const hoverOpenedRef = useRef({ name: null, at: 0 });
   const hdRef = useRef(null);
   const progRef = useRef(null);
   const live = useRef({ open: null, menu: false });
@@ -99,8 +101,21 @@ const Navbar = () => {
     clearTimeout(closeT.current);
     closeT.current = setTimeout(() => show(null), 200);
   };
-  const hoverOpen = (name) => { if (!isSheet()) show(name); };
+  const hoverOpen = (name, e) => {
+    if (isSheet()) return;
+    if (open !== name) hoverOpenedRef.current = { name, at: e?.timeStamp ?? 0 };
+    show(name);
+  };
   const hoverClose = () => { if (!isSheet()) closeSoon(); };
+  const toggleChevron = (name, isOpen, e) => {
+    const ts = e?.timeStamp ?? 0;
+    if (!isSheet() && isOpen && hoverOpenedRef.current.name === name && ts - hoverOpenedRef.current.at < 500) {
+      hoverOpenedRef.current = { name: null, at: 0 };
+      return;
+    }
+    hoverOpenedRef.current = { name: null, at: 0 };
+    show(isOpen ? null : name);
+  };
 
   /* Scroll-driven states are set as classes directly so scrolling never
      re-renders the header: soft shadow once scrolled, slide away on the way
@@ -168,9 +183,9 @@ const Navbar = () => {
   const withMega = (label, to, name, panel) => {
     const on = open === name;
     return (
-      <div className={`nav-i has-mega${on ? ' is-open' : ''}`} onMouseEnter={() => hoverOpen(name)}>
+      <div className={`nav-i has-mega${on ? ' is-open' : ''}`} onMouseEnter={(e) => hoverOpen(name, e)}>
         <Link className={`nav-l${isActive(to) ? ' is-current' : ''}`} to={to} aria-current={isActive(to) ? 'page' : undefined}>{label}</Link>
-        <button className="nav-t" type="button" aria-expanded={on} aria-controls={`mega-${name}`} aria-label={`${label} menu`} onClick={() => show(on ? null : name)}>
+        <button className="nav-t" type="button" aria-expanded={on} aria-controls={`mega-${name}`} aria-label={`${label} menu`} onClick={(e) => toggleChevron(name, on, e)}>
           <Chevron />
         </button>
         <div className="mega" id={`mega-${name}`}>
@@ -265,8 +280,33 @@ const Navbar = () => {
             ))}
 
             {plain('Contact', '/contact')}
+
+            {menu && (
+              <div className="nav-mob-cta">
+                <a className="btn btn-ink" href={`tel:${DESKS.india.phoneE164}`} data-track-location="mobile_menu_phone" onClick={() => setMenu(false)}>
+                  {`Call ${DESKS.india.phoneDisplay}`} <Arr />
+                </a>
+                <a className="btn btn-line" href={waLink('Hi Creativals! I want to discuss a project.', WA_INDIA)} target="_blank" rel="noreferrer" data-track-location="mobile_menu_whatsapp" onClick={() => setMenu(false)}>
+                  WhatsApp Hyderabad Desk <Arr />
+                </a>
+                <a className="btn btn-line" href={CALENDLY_URL} target="_blank" rel="noreferrer" data-track-location="mobile_menu_calendly" onClick={() => setMenu(false)}>
+                  Book 30-Min Strategy Call <Arr />
+                </a>
+                <Link className="btn btn-line" to="/contact#audit-form" data-track-location="mobile_menu_audit" onClick={() => setMenu(false)}>
+                  Get Free Growth Audit
+                </Link>
+              </div>
+            )}
           </nav>
 
+          <div className="hd-contact" onMouseEnter={hoverClose}>
+            <a className="hd-phone" href={`tel:${DESKS.india.phoneE164}`} data-track-location="header_phone" aria-label={`Call Creativals Hyderabad ${DESKS.india.phoneDisplay}`}>
+              {DESKS.india.phoneDisplay}
+            </a>
+            <a className="hd-wa" href={waLink('Hi Creativals! I want to discuss a project.', WA_INDIA)} target="_blank" rel="noreferrer" data-track-location="header_whatsapp" aria-label="Chat with Creativals on WhatsApp">
+              WA
+            </a>
+          </div>
           <Link to="/contact#audit-form" className="btn btn-ink btn-sm hd-cta" onMouseEnter={hoverClose}>Request Audit <Arr /></Link>
           <button className="burger" type="button" aria-label="Toggle menu" aria-expanded={menu} aria-controls="nav" onClick={() => { setMenu(!menu); show(null); }}>
             <span /><span />

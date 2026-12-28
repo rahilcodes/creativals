@@ -108,7 +108,7 @@ const ClientsHubPage = () => {
                 <div className="case-body">
                   <div className="case-meta" style={{ flexWrap: 'wrap', alignItems: 'center' }}>
                     <span className="case-tag">{c.industry}</span>
-                    <span className="tag">{`${c.country} · ${c.domainStatus}`}</span>
+                    <span className="tag">{c.country}</span>
                   </div>
                   <h3 className="case-t">{c.client}</h3>
                   <p className="case-p">{noDash(c.summary)}</p>

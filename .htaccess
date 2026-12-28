@@ -1,34 +1,56 @@
+# Prevent directory listing and mod_dir /dist/ slash redirect loops (#115)
+Options -Indexes
+DirectorySlash Off
+
 # Branded 404 ErrorDocument served directly from dist/404.html with real HTTP 404 status
 ErrorDocument 404 /dist/404.html
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
 
-# ── Canonical host: www -> apex (301, preserves path + query) ───────────────
+# ── Block public access to Vite build manifest (#114) ───────────────────────
+RewriteRule (^|/)\.vite(/|$) - [F,L]
+
+# ── Bare directory URLs -> real 404 (prevents LiteSpeed /dist/<dir>/ loop #115) ──
+RewriteRule ^(?:assets|api|fonts|logos|work)/?$ - [R=404,L]
+
+# ── Direct requests to /404 or /404.html -> real HTTP 404 (#116) ────────────
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteCond %{THE_REQUEST} \s/+404(?:\.html)?[\s?] [NC]
+RewriteRule ^ - [R=404,L]
+
+# ── 301 redirects: legacy URLs & consolidated routes (before host rule for 1-hop #121) ──
+# Old singular prefixes -> current plural routes (slugs are identical)
+RewriteRule ^service/(.+)$ https://creativals.com/services/$1 [R=301,L]
+RewriteRule ^industry/(.+)$ https://creativals.com/industries/$1 [R=301,L]
+RewriteRule ^about/?$ https://creativals.com/about-us [R=301,L]
+RewriteRule ^seo/?$ https://creativals.com/services/search-engine-optimization [R=301,L]
+RewriteRule ^team/(mohammed-rahil-azeez|mohammed-rian-azeez|syed-ahmed|mohammed-farhan-azeez|syed-ahmed-ali-shadab)/?$ https://creativals.com/$1 [R=301,L]
+RewriteRule ^automations/?$ https://creativals.com/services/workflow-automations [R=301,L]
+RewriteRule ^academy/?$ https://learn.creativals.com/ [R=301,L]
+# Pages removed until verified content exists (CLAUDE.md content policy)
+RewriteRule ^success-stories/?$ https://creativals.com/results [R=301,L]
+RewriteRule ^client-reviews/?$ https://creativals.com/results [R=301,L]
+RewriteRule ^(?:portfolio|work|websites-portfolio)/?$ https://creativals.com/case-studies [R=301,L]
+RewriteRule ^case-studies/gmr-group-institutions/?$ https://creativals.com/case-studies/cmr-group-institutions [R=301,L]
+
+# ── Canonical host: www -> apex (301, preserves path + query, strips trailing slash in 1 hop #121) ──
 RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
-RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
+RewriteRule ^(.*?)/?$ https://%1/$1 [R=301,L]
 
 # ── Duplicate homepage canonicalization (301, 1 hop) ────────────────────────
 RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
-RewriteRule ^index\.html$ / [R=301,L]
+RewriteRule ^index\.html$ https://creativals.com/ [R=301,L]
 
 RewriteCond %{QUERY_STRING} (^|&)p=\d+(&|$) [NC]
-RewriteRule ^$ /? [R=301,L]
+RewriteRule ^$ https://creativals.com/? [R=301,L]
 
-# ── 301 redirects: legacy URLs & consolidated routes ────────────────────────
-# Old singular prefixes -> current plural routes (slugs are identical)
-RewriteRule ^service/(.+)$ /services/$1 [R=301,L]
-RewriteRule ^industry/(.+)$ /industries/$1 [R=301,L]
-RewriteRule ^about/?$ /about-us [R=301,L]
-RewriteRule ^seo/?$ /services/search-engine-optimization [R=301,L]
-RewriteRule ^team/(mohammed-rahil-azeez|mohammed-rian-azeez|syed-ahmed|mohammed-farhan-azeez|syed-ahmed-ali-shadab)/?$ /$1 [R=301,L]
-RewriteRule ^automations/?$ /services/workflow-automations [R=301,L]
-RewriteRule ^academy/?$ https://learn.creativals.com/ [R=301,L]
-# Pages removed until verified content exists (CLAUDE.md content policy)
-RewriteRule ^success-stories/?$ /results [R=301,L]
-RewriteRule ^client-reviews/?$ /results [R=301,L]
-RewriteRule ^(?:portfolio|work|websites-portfolio)/?$ /case-studies [R=301,L]
-RewriteRule ^case-studies/gmr-group-institutions/?$ /case-studies/cmr-group-institutions [R=301,L]
+# ── Dead legacy URLs from Common Crawl audit (#120) ─────────────────────────
+RewriteRule ^lead-generation-services/?$ https://creativals.com/services/lead-generation-funnels [R=301,L]
+RewriteRule ^ecommerce-seo/?$ https://creativals.com/services/search-engine-optimization [R=301,L]
+RewriteRule ^ui-ux-design/?$ https://creativals.com/services/ui-ux-design [R=301,L]
+RewriteRule ^white-label-reputation-management/?$ https://creativals.com/services/local-maps-gbp [R=301,L]
+RewriteRule ^careers/?$ https://creativals.com/join-us [R=301,L]
 
 # ── Audited GSC legacy 301 redirects (restored legacy URLs moved to live pages) ──
 RewriteRule ^franchise-ppc/?$ /services/google-ads-ppc [R=301,L]
@@ -90,9 +112,16 @@ RewriteRule (?:casino|kazino|kasiino|kasyno|pin-?up|pin-?ap|pinco|pinko|1win|mos
 # ── Block direct access to private lead storage or SMTP config directories if present ──
 RewriteRule (?:^|/)(?:\.leads|private_leads|private_config)(?:/|$) - [F,L]
 
+# ── Redirect direct *.html requests to clean URLs (#117, exclude 404/index/Google verification) ──
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+RewriteCond %1 !^(?:404|index)$ [NC]
+RewriteCond %1 !^google[a-z0-9]+$ [NC]
+RewriteRule ^ https://creativals.com/%1 [R=301,L]
+
 # ── Trailing slash -> clean URL (canonical form, except root) ───────────────
 RewriteCond %{REQUEST_URI} !^/dist/
-RewriteRule ^(.+)/$ /$1 [R=301,L]
+RewriteRule ^(.+)/$ https://creativals.com/$1 [R=301,L]
 
 # ── Everything else serves from the built site in /dist ─────────────────────
 RewriteCond %{REQUEST_URI} !^/dist/

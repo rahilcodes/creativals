@@ -17,6 +17,11 @@
 .nav-l:hover, .nav-i.is-open .nav-l { color: var(--blue); }
 .nav-t { display: grid; place-items: center; width: 22px; height: 40px; margin-right: 4px; transition: transform .25s var(--ease); }
 .nav-i.is-open .nav-t { transform: rotate(180deg); color: var(--blue); }
+.hd-contact { display: inline-flex; align-items: center; gap: 8px; flex: none; }
+.hd-phone { font-size: 14.5px; font-weight: 600; white-space: nowrap; color: var(--ink); transition: color .2s; }
+.hd-phone:hover { color: var(--blue); }
+.hd-wa { display: inline-grid; place-items: center; min-width: 38px; height: 36px; padding: 0 10px; border: 1.5px solid var(--ink); border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--ink); white-space: nowrap; transition: background .2s, color .2s, border-color .2s; }
+.hd-wa:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
 .hd-cta.btn { background: none; border-color: var(--ink); color: var(--ink); white-space: nowrap; transition: background .3s, color .3s, border-color .3s; }
 .hd-cta.btn:hover, .hd.is-deep .hd-cta.btn { background: var(--navy); border-color: var(--navy); color: #fff; }
 .burger { display: none; }
@@ -64,13 +69,11 @@
   .hd.is-menu .burger span:last-child { transform: translateY(-5px) rotate(-45deg); }
   .nav { position: fixed; inset: var(--hd) 0 0 0; display: none; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0; padding: 8px var(--pad) 60px; overflow-y: auto; overscroll-behavior: contain; background: var(--bg); }
   .hd.is-menu .nav { display: flex; }
-  .hd.is-menu .nav > * { animation: navin .5s var(--ease) both; }
-  .hd.is-menu .nav > :nth-child(2) { animation-delay: .04s; }
-  .hd.is-menu .nav > :nth-child(3) { animation-delay: .08s; }
-  .hd.is-menu .nav > :nth-child(4) { animation-delay: .12s; }
-  .hd.is-menu .nav > :nth-child(5) { animation-delay: .16s; }
-  .hd.is-menu .nav > :nth-child(6) { animation-delay: .2s; }
-  .hd.is-menu .nav > :nth-child(n+7) { animation-delay: .24s; }
+  @media (prefers-reduced-motion: no-preference) {
+    .hd.is-menu .nav > * { animation: navin .22s var(--ease) both; }
+  }
+  .nav-mob-cta { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; padding-top: 8px; }
+  .nav-mob-cta .btn { width: 100%; justify-content: center; }
   .nav-i { flex-wrap: wrap; border-bottom: 1px solid var(--line); }
   .nav-l, .nav-i:not(.has-mega) .nav-l { flex: 1; padding: 17px 0; font-size: 26px; font-weight: 500; letter-spacing: -.03em; }
   .nav-t { width: 52px; height: 56px; margin: 0; }
@@ -83,12 +86,18 @@
   .mcol li a { padding: 9px 0; font-size: 16.5px; }
   .mlink { padding: 13px 0; }
 }
-@keyframes navin { from { opacity: 0; transform: translateY(14px); } }
+@keyframes navin { from { opacity: .92; transform: translateY(8px); } }
+@media (min-width: 1081px) { .nav-mob-cta { display: none; } }
+@media (max-width: 1220px) {
+  .hd-phone { display: none; }
+}
 @media (max-width: 720px) {
   .logo { font-size: 26px; }
+  .hd-contact { gap: 6px; }
+  .hd-wa { min-width: 40px; height: 40px; padding: 0 10px; font-size: 12px; }
   .hd-cta.btn { min-height: 40px; padding: 0 13px; font-size: 14px; gap: 6px; }
 }
-@media (max-width: 380px) { .hd-cta .arr { display: none; } }
+@media (max-width: 380px) { .hd-cta .arr { display: none; } .hd-wa { display: none; } }
 
 /* ── closing band + footer: one deep indigo field ──────────────────────── */
 .cta, .ft { background: var(--navy); color: #fff; }
@@ -188,6 +197,7 @@
 .dock-item small { display: block; margin-top: 2px; font-size: 13px; color: var(--mute); }
 .dock-item:hover b { color: var(--blue); }
 @media (max-width: 720px) {
+  main#main { padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px)); }
   .dock { left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); padding: 8px; border-radius: 999px; background: rgba(251, 248, 243, .94); border: 1px solid var(--line); box-shadow: 0 14px 40px -18px rgba(13, 13, 16, .55); transform: translateY(140%); }
   .dock.is-on { transform: none; }
   .dock-a { flex: 1 1 0; min-height: 46px; color: var(--ink); }

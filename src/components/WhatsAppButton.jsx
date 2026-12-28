@@ -32,7 +32,7 @@ const ContactDock = () => {
     const paint = () => {
       queued = false;
       const end = document.querySelector('.cta, .ft');
-      const nearEnd = end ? end.getBoundingClientRect().top < window.innerHeight * 0.9 : false;
+      const nearEnd = end ? end.getBoundingClientRect().top < window.innerHeight : false;
       const on = window.scrollY > 520 && !nearEnd;
       el.classList.toggle('is-on', on);
       if (!on) setOpen(false);

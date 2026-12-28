@@ -1,20 +1,38 @@
+# Prevent directory listing and mod_dir /dist/ slash redirect loops (#115)
+Options -Indexes
+DirectorySlash Off
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
 
   # 0a. Canonical host: www -> apex (root .htaccess rules don't inherit here).
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
-  RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
+  RewriteRule ^(.*?)/?$ https://%1/$1 [R=301,L]
 
-  # 0b. Direct external requests to /dist/... 301 to the clean URL. Internal
-  #     rewrites from the root .htaccess don't change THE_REQUEST, so this
-  #     only fires for genuinely typed/linked /dist URLs.
-  RewriteCond %{THE_REQUEST} \s/+dist/ [NC]
-  RewriteRule ^(.*)$ /$1 [R=301,L]
+  # 0b. Block public access to Vite build manifest (#114).
+  RewriteRule (^|/)\.vite(/|$) - [F,L]
 
-  # 0. Direct requests to /404 or /404.html return real HTTP 404.
+  # 0b2. Direct external requests to /dist/... 301 to the clean URL. Internal
+  #      rewrites from the root .htaccess don't change THE_REQUEST, so this
+  #      only fires for genuinely typed/linked /dist URLs.
+  RewriteCond %{ENV:REDIRECT_STATUS} ^$
+  RewriteCond %{THE_REQUEST} \s/+dist/(.*)[\s?] [NC]
+  RewriteRule ^ https://creativals.com/%1 [R=301,L]
+
+  # 0. Direct external requests to /404 or /404.html return real HTTP 404
+  #    using ErrorDocument 404 /dist/404.html without a 500 loop (#116).
+  RewriteCond %{ENV:REDIRECT_STATUS} ^$
   RewriteCond %{THE_REQUEST} \s/+404(?:\.html)?[\s?] [NC]
   RewriteRule ^ - [R=404,L]
+
+  # 0d. Redirect direct external *.html requests to clean URLs (#117),
+  #     excluding 404.html, index.html, and Google verification files.
+  RewriteCond %{ENV:REDIRECT_STATUS} ^$
+  RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+  RewriteCond %1 !^(?:404|index)$ [NC]
+  RewriteCond %1 !^google[a-z0-9]+$ [NC]
+  RewriteRule ^ https://creativals.com/%1 [R=301,L]
 
   # 0c. Block direct HTTP access to internal API libraries, private logs, or SMTP config.
   RewriteRule ^api/(?:phpmailer|\.leads|private_leads|private_config)(?:/|$) - [F,L]

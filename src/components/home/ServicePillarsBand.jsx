@@ -20,7 +20,7 @@ const ServicePillarsBand = () => {
   return (
     <section id="services" className="sec nx">
       <div className="wrap">
-        <Rv as="header" className="sec-head">
+        <Rv as="div" className="sec-head">
           <SecLabel n="02">Full-service capabilities</SecLabel>
           <h2 className="h2">Five core disciplines.<br /><span className="dim">One connected growth system<Dot /></span></h2>
           <div className="sec-side">

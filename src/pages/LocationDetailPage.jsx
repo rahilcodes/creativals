@@ -94,13 +94,13 @@ const LocationDetailPage = ({ collection: propCollection, slugOverride }) => {
         <div className="wrap">
           <div className="panel">
             <div className="panel-k">
-              HONEST HEADQUARTERS DISCLOSURE · ZERO VIRTUAL BRANCHES
+              DELIVERY MODEL · HYDERABAD HEADQUARTERS
             </div>
             <h2 className="panel-t">
               {noDash(`How ${ORG.name} delivers for ${marketLabel}`)}
             </h2>
             <p style={{ maxWidth: '52em' }}>
-              {noDash(`${ORG.name} serves ${marketLabel} directly from our sole physical headquarters in Kondapur, Hyderabad — with zero rented coworking pins or synthetic local storefronts.`)}
+              {noDash(`${ORG.name} serves ${marketLabel} remotely from our headquarters in Kondapur, Hyderabad.`)}
             </p>
             <address className="hb-addr" style={{ fontWeight: 600 }}>
               {FULL_ADDRESS}

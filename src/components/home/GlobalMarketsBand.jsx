@@ -39,7 +39,7 @@ const GlobalMarketsBand = () => {
   return (
     <section id="markets" className="sec nx">
       <div className="wrap">
-        <Rv as="header" className="sec-head">
+        <Rv as="div" className="sec-head">
           <SecLabel n="07">International delivery desks</SecLabel>
           <h2 className="h2">Built in Hyderabad.<br /><span className="dim">Aligned to your time zone<Dot /></span></h2>
           <div className="sec-side">

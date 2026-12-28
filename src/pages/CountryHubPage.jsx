@@ -77,7 +77,8 @@ const CountryHubPage = ({ marketCode = 'us' }) => {
     description: hub.metaDesc,
     ogLocale: hub.ogLocale,
     keywords: `digital marketing agency ${hub.countryName}, web development ${hub.countryName}, seo services ${hub.countryName}, branding automation ${hub.countryName}, creativals`,
-    alternates: HREFLANG_ALTERNATES,
+    // /fl is a US sub-region with no ISO country hreflang; omit non-reciprocal alternates (#112).
+    alternates: hub.code === 'fl' ? null : HREFLANG_ALTERNATES,
     schema: [countryHubSchema(hub), faqSchema(hub.faqs)].filter(Boolean),
   });
 

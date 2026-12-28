@@ -1,42 +1,54 @@
 # Creativals
 
-> Creativals is a full-service digital growth agency headquartered in Hyderabad, India (est. 2019), serving 192+ brands across 7 countries with regional hubs for India, USA, UK, Canada, and UAE across Website & E-Commerce Development, SEO & Organic Growth, Digital Marketing, Branding & Creative, and AI Automation.
+> Creativals is a full-service digital growth agency headquartered in Hyderabad, India (est. 2019), serving brands across 8 active regional market hubs (India, United States, United Kingdom, Canada, United Arab Emirates, Australia, Malaysia, and Guyana) plus a Florida cluster, spanning Website & E-Commerce Development, SEO & Organic Growth, Digital Marketing, Branding & Creative, and AI Automation.
 
 ## Headquarters & Contact Desks
 - Organization: Creativals
 - Headquarters: B 609, B-Block, Asian Sun City, Behind AMB Mall, Forest Dept Colony, Kothaguda X Road, Kondapur, Hyderabad, Telangana 500084, India
-- Country Hubs: India (`/in`), United States (`/us`), United Kingdom (`/uk`), Canada (`/ca`), United Arab Emirates (`/ae`)
+- Regional Hubs: [India](https://creativals.com/in), [United States](https://creativals.com/us), [United Kingdom](https://creativals.com/uk), [Canada](https://creativals.com/ca), [United Arab Emirates](https://creativals.com/ae), [Australia](https://creativals.com/au), [Malaysia](https://creativals.com/my), [Guyana](https://creativals.com/gy), [Florida](https://creativals.com/fl)
 - Email: hello@creativals.com
 - WhatsApp (India): +91 79970 01700
 - WhatsApp (USA / Global): +1 628 628 4743
 - Canonical Website: https://creativals.com/
 
-## Full-Service Agency Categories (36 Integrated Capabilities)
+## Full-Service Agency Categories (39 Integrated Capabilities)
 - [Services Overview](https://creativals.com/services): 5 core growth categories — Websites & E-Commerce, SEO & Organic Growth, Digital Marketing, Branding & Creative Services, and AI Automation & Business Systems.
-- [Website & E-Commerce Development](https://creativals.com/services/custom-websites): Custom websites, WordPress, Shopify, WooCommerce, Web Apps, and Website Maintenance (`https://creativals.com/services/hosting-server-ops`).
-- [SEO & Organic Growth](https://creativals.com/services/search-engine-optimization): Technical SEO, Local Maps (`https://creativals.com/services/local-maps-gbp`), International Hreflang, E-Commerce SEO, Content Strategy, and AI Search Visibility / GEO (`https://creativals.com/services/ai-seo-geo`).
-- [Digital Marketing & Advertising](https://creativals.com/services/google-ads-ppc): Google Ads, Meta/LinkedIn Paid Social, Social Media Marketing, Conversion Rate Optimization (CRO), Lead Funnels, Email & WhatsApp Marketing.
-- [Branding & Creative Services](https://creativals.com/services/brand-identity): Brand Identity, Logo Design, UI/UX Design, Social Media Graphics, Video Editing, Product Photography (`https://creativals.com/services/photography`), and Packaging Design.
-- [AI Automation & Business Systems](https://creativals.com/services/workflow-automations): n8n Workflow Automations, AI Chatbots (`https://creativals.com/services/ai-chatbots`), HubSpot/Zoho CRM Integrations, and WhatsApp Business API qualification.
+- [Website & E-Commerce Development](https://creativals.com/services/custom-websites): Custom websites, [WordPress](https://creativals.com/services/wordpress-development), [Shopify](https://creativals.com/services/shopify-development), [WooCommerce](https://creativals.com/services/woocommerce-development), [Web Apps](https://creativals.com/services/web-app-development), and [Website Maintenance](https://creativals.com/services/website-maintenance).
+- [SEO & Organic Growth](https://creativals.com/services/search-engine-optimization): [Technical SEO](https://creativals.com/services/technical-seo), [Local Maps & GBP](https://creativals.com/services/local-maps-gbp), [International SEO](https://creativals.com/services/international-seo), and [AI Search Visibility / GEO](https://creativals.com/services/ai-seo-geo).
+- [Digital Marketing & Advertising](https://creativals.com/services/google-ads-ppc): Google Ads, [Paid Social Ads](https://creativals.com/services/paid-social-ads), [Social Media Management](https://creativals.com/services/social-media-management), [Conversion Rate Optimization](https://creativals.com/services/conversion-optimization), [Lead Generation Funnels](https://creativals.com/services/lead-generation-funnels), and [Email Marketing](https://creativals.com/services/email-marketing).
+- [Branding & Creative Services](https://creativals.com/services/brand-identity): Brand Identity, [Logo Design](https://creativals.com/services/logo-design), [UI/UX Design](https://creativals.com/services/ui-ux-design), [Social Media Graphics](https://creativals.com/services/social-media-graphics), [Product Photography](https://creativals.com/services/photography), and [Print & Packaging](https://creativals.com/services/print-packaging).
+- [AI Automation & Business Systems](https://creativals.com/services/workflow-automations): n8n Workflow Automations, [AI Chatbots](https://creativals.com/services/ai-chatbots), [CRM Management](https://creativals.com/services/crm-management), [API Integrations](https://creativals.com/services/api-integrations), and [WhatsApp & SMS Marketing](https://creativals.com/services/whatsapp-sms-marketing).
 
-## International Country Hubs & Hyderabad HQ Pages
-- [India Hub (/in)](https://creativals.com/in): INR (₹) tiers, Kondapur HQ & pan-India web, D2C & acquisition systems.
-- [United States Desk (/us)](https://creativals.com/us): USD ($) scoped SaaS, Shopify & technical SEO/RevOps pods with EST/PST overlap.
-- [United Kingdom Desk (/uk)](https://creativals.com/uk): GBP (£) scoped custom web, WordPress/Shopify & technical SEO with GMT/BST overlap.
-- [Canada Hub (/ca)](https://creativals.com/ca): CAD ($) web engineering, local SEO & verified Burnaby/Toronto/Canadian execution.
-- [UAE & Dubai Hub (/ae)](https://creativals.com/ae): AED/USD scopes, GST timezone synergy & WhatsApp CRM workflows.
-- [Digital Marketing Agency in Hyderabad](https://creativals.com/digital-marketing-agency-hyderabad) | [SEO Company Hyderabad](https://creativals.com/seo-company-hyderabad) | [Web Development Hyderabad](https://creativals.com/website-development-company-hyderabad)
+## Regional Market Hubs & Hyderabad HQ Pages
+- [India Hub](https://creativals.com/in): INR tiers, Kondapur HQ & pan-India web, D2C & acquisition systems.
+- [United States Desk](https://creativals.com/us): USD scoped SaaS, Shopify & technical SEO/RevOps pods with EST/PST overlap.
+- [United Kingdom Desk](https://creativals.com/uk): GBP scoped custom web, WordPress/Shopify & technical SEO with GMT/BST overlap.
+- [Canada Hub](https://creativals.com/ca): CAD web engineering, local SEO & North American collaboration.
+- [UAE & Dubai Hub](https://creativals.com/ae): AED/USD scopes, GST timezone synergy & WhatsApp CRM workflows.
+- [Australia Hub](https://creativals.com/au): AUD scoped web builds, suburb SEO & Perth/East Coast overlap.
+- [Malaysia Hub](https://creativals.com/my): MYR/USD web engineering, multilingual SEO & WhatsApp buyer flows.
+- [Guyana Hub](https://creativals.com/gy): Next.js platforms, local Map Pack SEO & corporate web systems.
+- [Florida Hub](https://creativals.com/fl): South Florida & Gainesville web, local SEO & lead funnels.
+- [Digital Marketing Agency in Hyderabad](https://creativals.com/digital-marketing-agency-hyderabad): Full-service Hyderabad HQ overview.
+- [SEO Company Hyderabad](https://creativals.com/seo-company-hyderabad): Technical, local & GEO search execution in Hyderabad.
+- [Web Development Hyderabad](https://creativals.com/website-development-company-hyderabad): Custom web & e-commerce engineering in Hyderabad.
+
+## Content Hubs & Free Tools
+- [Growth Guides](https://creativals.com/guides): In-depth implementation guides across SEO, web performance & paid acquisition.
+- [Comparisons](https://creativals.com/compare): Side-by-side platform, tool & strategy comparisons.
+- [Playbooks](https://creativals.com/playbooks): Operational execution playbooks for growth and engineering teams.
+- [Glossary](https://creativals.com/glossary): Technical SEO, GEO, web performance & marketing definitions.
+- [Solutions](https://creativals.com/solutions): Use-case-specific digital growth solutions.
+- [Tools & Calculators](https://creativals.com/tools): Free interactive marketing, SEO & unit-economics calculators.
+- [Locations Directory](https://creativals.com/locations): Service-area pages across priority global cities.
 
 ## Portfolio, Case Studies & Client Proofs
 - [Case Studies Index](https://creativals.com/case-studies): Deep architectural case breakdowns across hospitality, education, B2B SaaS, real estate, and commerce.
-- [Verified Client Portfolio Hub](https://creativals.com/clients): Dedicated profiles for live verified Creativals client builds across 7 countries.
-- [Full Client Directory](https://creativals.com/results): Filterable directory of 192+ reconciled brands across 22+ industries.
+- [Verified Client Portfolio Hub](https://creativals.com/clients): Dedicated profiles for 43 verified live Creativals client builds.
+- [Full Client Directory](https://creativals.com/results): Filterable directory of Creativals brand engagements.
 
-## Key Industries, Pricing & Playbooks
+## Key Industries, Pricing & Company
 - [Schools & Educational Institutes](https://creativals.com/industries/schools-colleges) | [Healthcare](https://creativals.com/industries/healthcare) | [Real Estate](https://creativals.com/industries/real-estate) | [E-commerce & D2C](https://creativals.com/industries/ecommerce-brands) | [B2B SaaS](https://creativals.com/industries/saas-tech) | [Hotels & Resorts](https://creativals.com/industries/hotels-resorts)
-- [Packages & Pricing](https://creativals.com/pricing): India tiers from INR 25,000/mo and INR 55,000/mo; international scopes tailored across USD, GBP, CAD, and AED.
+- [Packages & Pricing](https://creativals.com/pricing): India tiers from INR 25,000/mo and INR 55,000/mo; international scopes tailored across USD, GBP, CAD, AED, AUD, and MYR.
 - [Engineering & Growth Blog](https://creativals.com/blog) | [About Creativals](https://creativals.com/about-us) | [Contact & Free Audit](https://creativals.com/contact)
-
-## Crawler & Index Policy
-- Search & AI Crawlers Permitted: Googlebot, Bingbot, GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended, ClaudeBot.
 - Sitemap: https://creativals.com/sitemap.xml

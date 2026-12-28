@@ -69,12 +69,20 @@ function buildSyncBreadcrumbs(pathname) {
 export const useBreadcrumbSchema = () => {
   const { pathname } = useLocation();
   const pushHead = useHeadCollector();
+  const cleanPath = (pathname || '/').replace(/\/+$/, '') || '/';
+  const isHome = cleanPath === '/';
 
-  if (pushHead) {
+  if (pushHead && !isHome) {
     pushHead({ breadcrumbSchema: JSON.stringify(breadcrumbSchema(buildSyncBreadcrumbs(pathname))) });
   }
 
   useEffect(() => {
+    if (isHome) {
+      const existing = document.getElementById('breadcrumb-schema');
+      if (existing) existing.remove();
+      return undefined;
+    }
+
     let cancelled = false;
 
     const resolveName = async (seg, prevSeg, fullPath) => {
@@ -120,5 +128,5 @@ export const useBreadcrumbSchema = () => {
     })();
 
     return () => { cancelled = true; };
-  }, [pathname]);
+  }, [pathname, isHome]);
 };

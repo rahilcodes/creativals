@@ -63,7 +63,7 @@ const MORE_VERTICALS = [
 const IndustriesGrid = () => (
   <section id="industries" className="sec nx">
     <div className="wrap">
-      <Rv as="header" className="sec-head">
+      <Rv as="div" className="sec-head">
         <SecLabel n="05">Industries we serve</SecLabel>
         <h2 className="h2">Engineered around<br /><span className="dim">high-intent verticals<Dot /></span></h2>
         <div className="sec-side">

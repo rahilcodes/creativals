@@ -65,7 +65,7 @@ const ClientProfilePage = () => {
 
           <div className="phero-in">
             <div>
-              <p className="eyebrow">{`${client.industry} · ${client.country} · ${client.domainStatus}`}</p>
+              <p className="eyebrow">{`${client.industry} · ${client.country}`}</p>
               <h1 className="h1">
                 {client.client}
                 {seo?.h1Sub && (
@@ -117,8 +117,8 @@ const ClientProfilePage = () => {
               />
               <p className="phero-note">
                 {client.linkable
-                  ? `Domain Status: ${client.domainStatus} (${client.domain}) · Audited ${client.verifiedAt}`
-                  : `Operational Tool / Portal (${client.domain}) · External public linking restricted`}
+                  ? `${client.domain} · Reviewed ${client.verifiedAt}`
+                  : `Internal portal (${client.domain}) · External public linking restricted`}
               </p>
             </div>
           </div>
@@ -215,7 +215,7 @@ const ClientProfilePage = () => {
           <section className="sec nx">
             <div className="wrap">
               <header className="sec-head">
-                <SecLabel n="04">Measurement framework (no fabricated stats)</SecLabel>
+                <SecLabel n="04">Measurement framework</SecLabel>
                 <h2 className="h2 h2-sm">{`KPIs Tracked for ${client.country} ${client.industry} Projects`}</h2>
               </header>
               <div className="pts">

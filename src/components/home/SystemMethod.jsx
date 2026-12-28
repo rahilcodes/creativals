@@ -21,7 +21,7 @@ const SystemMethod = () => {
   return (
     <section id="system" className="sec sec-lav nx">
       <div className="wrap">
-        <Rv as="header" className="sec-head">
+        <Rv as="div" className="sec-head">
           <SecLabel n="04">Our working process</SecLabel>
           <h2 className="h2">How strategy, design &amp; ads<br /><span className="dim">turn clicks into customers<Dot /></span></h2>
           <div className="sec-side">
