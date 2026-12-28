@@ -57,8 +57,42 @@ for (const [collection, cfg] of Object.entries(COLLECTION_CONFIG)) {
 // ── 1+2. Routes from the router + dynamic collections ────────────────────────
 const { routePaths, urls: allUrls, errors } = getExpandedRoutes();
 
-// Exclude noindex thin/teaser/unpopulated hub routes from sitemaps
-const urls = allUrls.filter(({ url }) => !NOINDEX_ROUTES.has(url));
+// v3.7 reversible crawl-budget focus: exclude 28 zero-impression (90d GSC)
+// /locations/* URLs from sitemap-locations.xml (they also emit noindex, follow
+// in src/pages/LocationDetailPage.jsx). Remove entries to re-enable anytime.
+const DEFERRED_ZERO_IMPRESSION_LOCATIONS = new Set([
+  '/locations/abu-dhabi',
+  '/locations/andaman-and-nicobar-islands',
+  '/locations/andhra-pradesh',
+  '/locations/assam',
+  '/locations/coimbatore',
+  '/locations/dadra-and-nagar-haveli-and-daman-and-diu',
+  '/locations/delhi-ncr',
+  '/locations/goa',
+  '/locations/haryana',
+  '/locations/jharkhand',
+  '/locations/kolkata',
+  '/locations/madhya-pradesh',
+  '/locations/maharashtra',
+  '/locations/manipur',
+  '/locations/meghalaya',
+  '/locations/mizoram',
+  '/locations/odisha',
+  '/locations/puducherry',
+  '/locations/punjab',
+  '/locations/rajasthan',
+  '/locations/surat',
+  '/locations/tamil-nadu',
+  '/locations/telangana',
+  '/locations/uttar-pradesh',
+  '/locations/uttarakhand',
+  '/locations/vijayawada',
+  '/locations/visakhapatnam',
+  '/locations/west-bengal',
+]);
+
+// Exclude noindex thin/teaser/unpopulated hub routes + deferred 0-impression locations from sitemaps
+const urls = allUrls.filter(({ url }) => !NOINDEX_ROUTES.has(url) && !DEFERRED_ZERO_IMPRESSION_LOCATIONS.has(url));
 
 // ── Real <lastmod> from git: single git log pass + dirtyFiles override ───────
 const today = new Date().toISOString().split('T')[0];

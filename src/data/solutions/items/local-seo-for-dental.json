@@ -196,6 +196,16 @@
       "to": "/services/local-maps-gbp",
       "tag": "Free Tool",
       "label": "Google Maps & GBP Optimization"
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad"
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad"
     }
   ]
 }

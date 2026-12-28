@@ -198,6 +198,16 @@
       "to": "/case-studies/embun-teratai",
       "tag": "Live Proof",
       "label": "Embun Teratai Case Study"
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad"
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad"
     }
   ]
 }

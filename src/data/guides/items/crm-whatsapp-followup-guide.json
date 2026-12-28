@@ -162,6 +162,18 @@
       "tag": "CRM Ops",
       "label": "HubSpot & Zoho Integration",
       "note": "Clean pipeline attribution and rep handoff rules."
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad",
+      "note": "Full-funnel growth, SEO, and paid acquisition from Kondapur."
+    },
+    {
+      "to": "/web-application-development-hyderabad",
+      "tag": "Hyderabad Apps",
+      "label": "Web Application Development Hyderabad",
+      "note": "Custom React/Node SaaS portals and internal tools."
     }
   ],
   "route": "/guides/crm-whatsapp-followup-guide"

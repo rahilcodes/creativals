@@ -45,7 +45,8 @@
       "bullets": [
         "Pay Google directly from your own business card or GST billing profile—never let an agency bundle ad spend and management fees invisibly.",
         "Start hyper-focused on 1 to 2 core high-margin offerings rather than spreading a ₹40,000 budget thin across twelve service categories.",
-        "Pair Search campaigns with a sub-2s conversion landing page; lifting landing conversion rate from 4% to 10% cuts effective CPA by 60% without touching CPCs."
+        "Pair Search campaigns with a sub-2s conversion landing page; lifting landing conversion rate from 4% to 10% cuts effective CPA by 60% without touching CPCs.",
+        "Official docs: Google Ads budget & bidding basics — https://support.google.com/google-ads/answer/2375420"
       ]
     },
     {
@@ -157,6 +158,18 @@
       "tag": "Tracking",
       "label": "GA4 & GCLID Attribution",
       "note": "Ensure every ad rupee maps cleanly to qualified pipeline."
+    },
+    {
+      "to": "/google-ads-agency-hyderabad",
+      "tag": "Hyderabad PPC",
+      "label": "Google Ads Agency Hyderabad",
+      "note": "High-intent Search, PMax, and conversion tracking."
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India",
+      "note": "Pan-India growth retainers and engineering from Hyderabad."
     }
   ],
   "route": "/guides/google-ads-budget-guide-india"

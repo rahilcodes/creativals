@@ -8,12 +8,12 @@
     "Custom Websites",
     "Schools & Colleges"
   ],
-  "metaTitle": "Custom Websites for Schools & Colleges | Creativals",
+  "metaTitle": "React & Next.js School Portal Builds | Creativals",
   "metaDesc": "Custom React and Next.js institutional web portals for schools, colleges, and EdTech brands—built for speed, accessibility, and admissions.",
-  "primaryKeyword": "custom website development for schools and colleges",
+  "primaryKeyword": "custom school and college portal development",
   "eyebrow": "Institutional Web Engineering",
   "title": "Custom Websites for Schools & Colleges",
-  "h1": "Custom Websites for Schools & Colleges",
+  "h1": "Custom School & College Web Portal Engineering",
   "h1Accent": "built for peak admissions traffic.",
   "heroSub": "Replace sluggish, vulnerable theme templates with custom-engineered institutional platforms handling results-day traffic surges, multi-campus routing, and role-based EdTech product demos.",
   "stats": [
@@ -193,6 +193,21 @@
       "to": "/tools/website-cost-estimator-india",
       "tag": "Free Calculator",
       "label": "Website Cost Estimator India"
+    },
+    {
+      "to": "/website-development-company-hyderabad",
+      "tag": "Hyderabad Web",
+      "label": "Website Development Company Hyderabad"
+    },
+    {
+      "to": "/web-application-development-hyderabad",
+      "tag": "Hyderabad Apps",
+      "label": "Web Application Development Hyderabad"
+    },
+    {
+      "to": "/website-development-cost-hyderabad",
+      "tag": "2026 Pricing",
+      "label": "Website Development Cost Hyderabad"
     }
   ]
 }

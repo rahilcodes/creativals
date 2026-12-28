@@ -197,6 +197,16 @@
       "to": "/industries/healthcare",
       "tag": "Industry Hub",
       "label": "Healthcare Growth Overview"
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad"
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad"
     }
   ]
 }

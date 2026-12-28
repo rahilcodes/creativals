@@ -162,6 +162,18 @@
       "tag": "SEO",
       "label": "BOFU SaaS SEO Execution",
       "note": "Comparison hubs and organic demo acquisition."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
+    },
+    {
+      "to": "/web-application-development-hyderabad",
+      "tag": "Hyderabad Apps",
+      "label": "Web Application Development Hyderabad",
+      "note": "Custom React/Node SaaS portals and internal tools."
     }
   ],
   "route": "/guides/b2b-saas-organic-pipeline-guide"

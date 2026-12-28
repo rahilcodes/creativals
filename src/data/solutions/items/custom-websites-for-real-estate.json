@@ -200,6 +200,16 @@
       "to": "/tools/website-cost-estimator-global",
       "tag": "Free Calculator",
       "label": "Website Cost Estimator"
+    },
+    {
+      "to": "/website-development-company-hyderabad",
+      "tag": "Hyderabad Web",
+      "label": "Website Development Company Hyderabad"
+    },
+    {
+      "to": "/web-application-development-hyderabad",
+      "tag": "Hyderabad Apps",
+      "label": "Web Application Development Hyderabad"
     }
   ]
 }

@@ -45,7 +45,8 @@
       "bullets": [
         "Verify robots.txt never blocks JS/CSS chunks needed for rendering while excluding internal search, cart, and admin paths.",
         "Confirm every indexable URL self-canonicalizes cleanly with matching protocol (https) and trailing-slash convention.",
-        "Ensure zero noindex pages leak into any child sitemap XML file—sitemaps and meta robots directives must never contradict each other."
+        "Ensure zero noindex pages leak into any child sitemap XML file—sitemaps and meta robots directives must never contradict each other.",
+        "Official docs: Google Search technical requirements — https://developers.google.com/search/docs/essentials/technical"
       ]
     },
     {
@@ -167,6 +168,18 @@
       "tag": "Growth",
       "label": "SEO Strategy & Execution",
       "note": "Turn clean technical foundations into compounding pipeline."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
+    },
+    {
+      "to": "/website-development-company-hyderabad",
+      "tag": "Hyderabad Web",
+      "label": "Website Development Company Hyderabad",
+      "note": "Custom React, WordPress, and high-converting business sites."
     }
   ],
   "route": "/guides/technical-seo-audit-guide-2026"

@@ -45,7 +45,8 @@
       "bullets": [
         "Inline matched route CSS directly into <head> via <style data-inlined-css> during build prerendering so the browser paints styled pixels on Packet 1.",
         "Subset Google Fonts/variable fonts locally to /fonts/*.woff2 with preconnect eliminated and preload restricted strictly to the 1–2 primary display/body weights.",
-        "Never wrap above-the-fold hero headings in opacity: 0 reveal animations waiting for IntersectionObserver JS on initial mount."
+        "Never wrap above-the-fold hero headings in opacity: 0 reveal animations waiting for IntersectionObserver JS on initial mount.",
+        "Reference: Official Web.dev Core Web Vitals thresholds (LCP, INP, CLS) — https://web.dev/articles/vitals"
       ]
     },
     {
@@ -152,6 +153,18 @@
       "tag": "Server Ops",
       "label": "TTFB & Edge Caching",
       "note": "Accelerate origin server response times worldwide."
+    },
+    {
+      "to": "/website-development-company-hyderabad",
+      "tag": "Hyderabad Web",
+      "label": "Website Development Company Hyderabad",
+      "note": "Custom React, WordPress, and high-converting business sites."
+    },
+    {
+      "to": "/web-application-development-hyderabad",
+      "tag": "Hyderabad Apps",
+      "label": "Web Application Development Hyderabad",
+      "note": "Custom React/Node SaaS portals and internal tools."
     }
   ],
   "route": "/playbooks/core-web-vitals-lcp-inp-playbook"

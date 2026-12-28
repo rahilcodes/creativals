@@ -45,7 +45,8 @@
       "bullets": [
         "Send outbound CTA events (whatsapp_cta_click, calendly_cta_click) with transport_type: \"beacon\" so fast tab switches or external redirects never drop the hit.",
         "Explicitly isolate non-commercial routes like /join-us (careers) so job-seeker clicks fire career_apply_click rather than polluting commercial Key Events imported into Google Ads.",
-        "Maintain a strict event naming taxonomy in snake_case with zero raw PII (emails, phone numbers, names) sent inside GA4 event parameters."
+        "Maintain a strict event naming taxonomy in snake_case with zero raw PII (emails, phone numbers, names) sent inside GA4 event parameters.",
+        "Reference: Google Analytics 4 server-side tagging docs — https://developers.google.com/tag-platform/tag-manager/server-side"
       ]
     },
     {
@@ -156,6 +157,18 @@
       "tag": "CRM",
       "label": "CRM Attribution Pipelines",
       "note": "Pass GCLID and UTM source through every deal stage."
+    },
+    {
+      "to": "/google-ads-agency-hyderabad",
+      "tag": "Hyderabad PPC",
+      "label": "Google Ads Agency Hyderabad",
+      "note": "High-intent Search, PMax, and conversion tracking."
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India",
+      "note": "Pan-India growth retainers and engineering from Hyderabad."
     }
   ],
   "route": "/playbooks/ga4-server-side-conversion-tracking"

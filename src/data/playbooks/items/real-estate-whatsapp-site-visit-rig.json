@@ -1,12 +1,12 @@
 {
   "slug": "real-estate-whatsapp-site-visit-rig",
   "category": "WhatsApp API",
-  "metaTitle": "Real Estate WhatsApp Site-Visit Automation Rig | Creativals",
+  "metaTitle": "Real Estate Site-Visit WhatsApp SOP | Creativals",
   "metaDesc": "Step-by-step SOP for qualifying real estate leads on WhatsApp: instant floorplan delivery, budget verification, site-visit slot booking, and CRM sync.",
-  "primaryKeyword": "real estate whatsapp site visit rig",
+  "primaryKeyword": "real estate whatsapp site visit sop template",
   "keywords": "real estate whatsapp automation playbook, property site visit whatsapp bot, builder crm whatsapp sop",
   "eyebrow": "Property Sales SOP",
-  "h1": "The Real Estate WhatsApp Site-Visit Closing Rig",
+  "h1": "SOP: Real Estate WhatsApp Site-Visit Automation Sequence",
   "h1Accent": "turning ad clicks into Saturday walkthroughs.",
   "heroSub": "Stop burning telecaller hours on cold, unreachable property leads. Deploy an automated WhatsApp Cloud API rig that delivers floorplans instantly, filters buyer budgets, and books weekend site visits.",
   "stats": [
@@ -45,7 +45,8 @@
       "bullets": [
         "Prioritize live outbound telecalling exclusively toward prospects who open the brochure or tap qualification buttons on WhatsApp.",
         "Include RERA registration numbers, clear starting price brackets, and exact micro-market landmarks right inside the opening message so mismatched buyers self-filter gracefully.",
-        "Route multi-project developer leads dynamically to the exact branch sales team based on project_id metadata."
+        "Route multi-project developer leads dynamically to the exact branch sales team based on project_id metadata.",
+        "Reference: Meta WhatsApp Cloud API documentation — https://developers.facebook.com/docs/whatsapp/cloud-api/"
       ]
     },
     {
@@ -156,6 +157,18 @@
       "tag": "n8n Ops",
       "label": "n8n Lead Routing",
       "note": "Real-time Meta/Google lead ingestion into Zoho & HubSpot."
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad",
+      "note": "Full-funnel growth, SEO, and paid acquisition from Kondapur."
+    },
+    {
+      "to": "/web-application-development-hyderabad",
+      "tag": "Hyderabad Apps",
+      "label": "Web Application Development Hyderabad",
+      "note": "Custom React/Node SaaS portals and internal tools."
     }
   ],
   "route": "/playbooks/real-estate-whatsapp-site-visit-rig"

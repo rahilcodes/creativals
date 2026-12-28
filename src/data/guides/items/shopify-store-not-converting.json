@@ -18,10 +18,22 @@
     "Meta CAPI + GA4 Ecommerce"
   ],
   "stats": [
-    { "value": "70%+", "label": "Mobile Share of D2C Traffic" },
-    { "value": "<2.0s", "label": "Product Page Render Goal" },
-    { "value": "1-Hr", "label": "WhatsApp Cart Recovery Window" },
-    { "value": "OTP", "label": "COD RTO Risk Filter" }
+    {
+      "value": "70%+",
+      "label": "Mobile Share of D2C Traffic"
+    },
+    {
+      "value": "<2.0s",
+      "label": "Product Page Render Goal"
+    },
+    {
+      "value": "1-Hr",
+      "label": "WhatsApp Cart Recovery Window"
+    },
+    {
+      "value": "OTP",
+      "label": "COD RTO Risk Filter"
+    }
   ],
   "sections": [
     {
@@ -59,12 +71,37 @@
   "table": {
     "title": "Shopify Funnel Stage Diagnostic Benchmark",
     "subtitle": "Diagnose which exact stage of your store funnel is underperforming so fixes target the true leak.",
-    "columns": ["Funnel Metric", "Warning Signal", "Primary Culprit", "Priority CRO Action"],
+    "columns": [
+      "Funnel Metric",
+      "Warning Signal",
+      "Primary Culprit",
+      "Priority CRO Action"
+    ],
     "rows": [
-      ["Landing -> Product View", "High bounce from collection/ad LP", "Slow hero script, weak offer match, poor category filtering", "Optimize collection hero, add price/size filters, match ad hook"],
-      ["Product View -> Add to Cart", "Under 5% ATC rate on cold traffic", "Unclear sizing, hidden shipping/returns, weak social proof", "Add sticky mobile ATC, pincode/shipping clarity & real buyer photos"],
-      ["Add to Cart -> Checkout", "Shoppers stall inside cart drawer", "Surprise shipping fees or broken discount code box", "Show shipping threshold progress bar & clear total estimate"],
-      ["Checkout -> Purchase", "High drop-off at payment step", "Missing UPI/express wallets, forced login, gateway timeout", "Enable guest checkout, Razorpay/Shop Pay & COD OTP verification"]
+      [
+        "Landing -> Product View",
+        "High bounce from collection/ad LP",
+        "Slow hero script, weak offer match, poor category filtering",
+        "Optimize collection hero, add price/size filters, match ad hook"
+      ],
+      [
+        "Product View -> Add to Cart",
+        "Under 5% ATC rate on cold traffic",
+        "Unclear sizing, hidden shipping/returns, weak social proof",
+        "Add sticky mobile ATC, pincode/shipping clarity & real buyer photos"
+      ],
+      [
+        "Add to Cart -> Checkout",
+        "Shoppers stall inside cart drawer",
+        "Surprise shipping fees or broken discount code box",
+        "Show shipping threshold progress bar & clear total estimate"
+      ],
+      [
+        "Checkout -> Purchase",
+        "High drop-off at payment step",
+        "Missing UPI/express wallets, forced login, gateway timeout",
+        "Enable guest checkout, Razorpay/Shop Pay & COD OTP verification"
+      ]
     ]
   },
   "checklistTitle": "Pre-Scale Shopify CRO Implementation Order",
@@ -105,10 +142,42 @@
     }
   ],
   "relatedLinks": [
-    { "to": "/services/shopify-development", "tag": "Service", "label": "Custom Shopify Development", "note": "Liquid speed & CRO engineering" },
-    { "to": "/industries/ecommerce-brands", "tag": "Vertical", "label": "E-Commerce & D2C Growth", "note": "Full-funnel D2C acquisition & LTV" },
-    { "to": "/services/email-marketing", "tag": "Retention", "label": "Email & Klaviyo Lifecycle Flows", "note": "Cart recovery & repeat purchase" },
-    { "to": "/clients/motoysss", "tag": "Live Store", "label": "Motoysss Retail Case Profile", "note": "Fast catalog & direct order UX" }
+    {
+      "to": "/services/shopify-development",
+      "tag": "Service",
+      "label": "Custom Shopify Development",
+      "note": "Liquid speed & CRO engineering"
+    },
+    {
+      "to": "/industries/ecommerce-brands",
+      "tag": "Vertical",
+      "label": "E-Commerce & D2C Growth",
+      "note": "Full-funnel D2C acquisition & LTV"
+    },
+    {
+      "to": "/services/email-marketing",
+      "tag": "Retention",
+      "label": "Email & Klaviyo Lifecycle Flows",
+      "note": "Cart recovery & repeat purchase"
+    },
+    {
+      "to": "/clients/motoysss",
+      "tag": "Live Store",
+      "label": "Motoysss Retail Case Profile",
+      "note": "Fast catalog & direct order UX"
+    },
+    {
+      "to": "/ecommerce-development-hyderabad",
+      "tag": "Hyderabad Ecom",
+      "label": "Ecommerce Development Hyderabad",
+      "note": "Shopify, WooCommerce, and custom D2C storefronts."
+    },
+    {
+      "to": "/ui-ux-design-agency-hyderabad",
+      "tag": "Hyderabad UX",
+      "label": "UI/UX Design Agency Hyderabad",
+      "note": "Figma design systems, prototyping, and CRO audits."
+    }
   ],
   "defaultGoal": "Website & E-Commerce Development"
 }

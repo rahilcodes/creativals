@@ -1,4 +1,5 @@
 import React, { useId, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import {
   WA_INDIA,
   WA_USA,
@@ -43,6 +44,8 @@ const QuickAuditBox = ({
   subtitle = 'Step 1 logs your audit brief securely to our desk (no dropped leads). Step 2 unlocks direct Calendar booking & Regional WhatsApp.',
 }) => {
   const uid = useId();
+  const { pathname } = useLocation();
+  const originPage = pathname || '/';
   const initialGoal = goalOptions.includes(defaultGoal) ? defaultGoal : goalOptions[0];
   const [market, setMarket] = useState('global');
   const [form, setForm] = useState({
@@ -65,6 +68,7 @@ const QuickAuditBox = ({
 
   const summaryLines = [
     `Audit / Growth Scope Request: ${form.goal}`,
+    `Originating Page: ${originPage} (${source})`,
     form.name.trim() ? `Name: ${form.name.trim()}` : null,
     form.siteOrBrand.trim() ? `Brand / URL: ${form.siteOrBrand.trim()}` : null,
     form.email.trim() ? `Work Email: ${form.email.trim()}` : null,
@@ -89,6 +93,11 @@ const QuickAuditBox = ({
     if (Object.keys(nextErrors).length > 0) return;
 
     const cleanSite = form.siteOrBrand.trim() || 'New Build / No Website Yet';
+    const combinedNotes = [
+      `Originating Page: ${originPage}`,
+      `Form Source: ${source}`,
+      form.message.trim() ? `Notes: ${form.message.trim()}` : null,
+    ].filter(Boolean).join('\n');
 
     setSubmitting(true);
     const result = await submitLeadToPipeline({
@@ -100,7 +109,7 @@ const QuickAuditBox = ({
       website: cleanSite,
       market,
       scope: form.goal,
-      notes: form.message.trim(),
+      notes: combinedNotes,
       hp_website: form.hpWebsite,
     });
     if (result.emailDispatched) {
@@ -111,9 +120,9 @@ const QuickAuditBox = ({
         email_dispatched: true,
         server_delivered: result.serverDelivered,
         webhook_delivered: result.webhookDelivered,
-        page_path: typeof window !== 'undefined' ? window.location.pathname : '/',
+        page_path: originPage,
       });
-      trackEvent('lead_form_submit', { location: source, goal: form.goal, market });
+      trackEvent('lead_form_submit', { location: source, goal: form.goal, market, page_path: originPage });
     }
     setSubmitting(false);
     setSubmission(result);
@@ -221,6 +230,8 @@ const QuickAuditBox = ({
             <label htmlFor={`${uid}-hp-web`}>Website Mirror</label>
             <input id={`${uid}-hp-web`} type="text" name="hp_website" tabIndex={-1} autoComplete="off" value={form.hpWebsite} onChange={setField('hpWebsite')} />
           </div>
+          <input type="hidden" name="source" value={source} />
+          <input type="hidden" name="source_page" value={originPage} />
           <button type="submit" disabled={submitting} className="cx-btn cx-btn-yellow" style={{ width: '100%' }}>
             {submitting ? 'Sending to hello@creativals.com…' : 'Send Audit Request →'}
           </button>

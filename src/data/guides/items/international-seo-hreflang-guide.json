@@ -45,7 +45,8 @@
       "bullets": [
         "Never use auto-redirecting IP geolocation walls on Googlebot—serve clean static regional URLs and let users switch markets manually via persistent preference controls.",
         "Use only valid ISO 639-1 language and ISO 3166-1 Alpha-2 country codes (en-IN, en-US, en-GB, en-CA, en-AE, en-AU)—never invent invalid state tags like \"en-FL\" or \"en-UK\" (the valid ISO country code for the UK is GB!).",
-        "Keep regional canonicals self-referencing on each market page—never canonicalize /uk back to /in, or Google will de-index /uk entirely."
+        "Keep regional canonicals self-referencing on each market page—never canonicalize /uk back to /in, or Google will de-index /uk entirely.",
+        "Official docs: Google localized versions (hreflang) — https://developers.google.com/search/docs/specialty/international/localized-versions"
       ]
     },
     {
@@ -168,6 +169,18 @@
       "tag": "US Hub",
       "label": "Explore US Market Architecture",
       "note": "See a live localized Creativals regional hub."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India",
+      "note": "Pan-India growth retainers and engineering from Hyderabad."
     }
   ],
   "route": "/guides/international-seo-hreflang-guide"

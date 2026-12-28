@@ -45,7 +45,8 @@
       "bullets": [
         "Design System vs Template Skinning: Bespoke component design tailored to buyer trust takes 2–3x longer than editing prebuilt Elementor demos.",
         "SSR & SEO Migration Safety: Preserving existing rankings via 301 redirect matrices and prerendered HTML adds critical engineering QA.",
-        "Integrations: Connecting Razorpay, HubSpot/Zoho, Calendly, or WhatsApp Cloud API moves a build from static brochureware into an active lead machine."
+        "Integrations: Connecting Razorpay, HubSpot/Zoho, Calendly, or WhatsApp Cloud API moves a build from static brochureware into an active lead machine.",
+        "Official docs: WordPress Developer Handbook — https://developer.wordpress.org/"
       ]
     },
     {
@@ -162,6 +163,24 @@
       "tag": "Portals",
       "label": "Enterprise Web Portals",
       "note": "Custom booking consoles, LMS, and B2B dealer dashboards."
+    },
+    {
+      "to": "/website-development-company-hyderabad",
+      "tag": "Hyderabad Web",
+      "label": "Website Development Company Hyderabad",
+      "note": "Custom React, WordPress, and high-converting business sites."
+    },
+    {
+      "to": "/website-development-cost-hyderabad",
+      "tag": "2026 Pricing",
+      "label": "Website Development Cost Hyderabad",
+      "note": "Realistic INR ranges for business, WordPress, and custom builds."
+    },
+    {
+      "to": "/web-application-development-hyderabad",
+      "tag": "Hyderabad Apps",
+      "label": "Web Application Development Hyderabad",
+      "note": "Custom React/Node SaaS portals and internal tools."
     }
   ],
   "route": "/guides/website-development-cost-india-2026"

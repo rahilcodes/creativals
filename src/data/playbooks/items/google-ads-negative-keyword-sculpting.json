@@ -45,7 +45,8 @@
       "bullets": [
         "Maintain centralized Shared Negative Lists at the MCC/Account level: Universal Trash (jobs, careers, free, torrent, pdf, meaning), DIY/Student (tutorial, syllabus, youtube, salary), and Out-of-Geography exclusions.",
         "Use Negative Exact ([term]) carefully when blocking an off-target singular query without accidentally blocking a closely related winning commercial phrase.",
-        "Remember that Google Ads negative keywords do NOT match close variants—you must explicitly exclude plural, misspelled, and spacing variations (e.g., both \"freelancer\" and \"freelancers\")."
+        "Remember that Google Ads negative keywords do NOT match close variants—you must explicitly exclude plural, misspelled, and spacing variations (e.g., both \"freelancer\" and \"freelancers\").",
+        "Reference: Google Ads negative keyword matching documentation — https://support.google.com/google-ads/answer/2453972"
       ]
     },
     {
@@ -156,6 +157,18 @@
       "tag": "CRO",
       "label": "Paid Search Conversion Audits",
       "note": "Turn sculpted clicks into qualified CRM deals."
+    },
+    {
+      "to": "/google-ads-agency-hyderabad",
+      "tag": "Hyderabad PPC",
+      "label": "Google Ads Agency Hyderabad",
+      "note": "High-intent Search, PMax, and conversion tracking."
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad",
+      "note": "Full-funnel growth, SEO, and paid acquisition from Kondapur."
     }
   ],
   "route": "/playbooks/google-ads-negative-keyword-sculpting"

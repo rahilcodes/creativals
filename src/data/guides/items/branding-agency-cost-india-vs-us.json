@@ -162,6 +162,18 @@
       "tag": "Packaging",
       "label": "Packaging & Print Design",
       "note": "Retail dielines and unboxing craft for D2C and F&B brands."
+    },
+    {
+      "to": "/ui-ux-design-agency-hyderabad",
+      "tag": "Hyderabad UX",
+      "label": "UI/UX Design Agency Hyderabad",
+      "note": "Figma design systems, prototyping, and CRO audits."
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India",
+      "note": "Pan-India growth retainers and engineering from Hyderabad."
     }
   ],
   "route": "/guides/branding-agency-cost-india-vs-us"

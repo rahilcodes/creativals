@@ -45,7 +45,8 @@
       "bullets": [
         "Populate ORG.sameAs strictly with real, verified social and third-party directory profiles (LinkedIn, GoodFirms, The Manifest, DesignRush).",
         "Never fabricate AggregateRating or Review JSON-LD stars unless displaying genuine, policy-compliant first-party or third-party reviews visible on the exact page.",
-        "Emit JSON-LD inside initial SSR/prerendered HTML <head> so crawlers read structured entities without waiting for client hydration."
+        "Emit JSON-LD inside initial SSR/prerendered HTML <head> so crawlers read structured entities without waiting for client hydration.",
+        "Official docs: Google structured data intro — https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
       ]
     },
     {
@@ -169,6 +170,18 @@
       "tag": "SSR",
       "label": "Custom SSR Web Builds",
       "note": "Clean crawler-ready structured data on every static snapshot."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
+    },
+    {
+      "to": "/website-development-company-hyderabad",
+      "tag": "Hyderabad Web",
+      "label": "Website Development Company Hyderabad",
+      "note": "Custom React, WordPress, and high-converting business sites."
     }
   ],
   "route": "/guides/schema-markup-implementation-guide"

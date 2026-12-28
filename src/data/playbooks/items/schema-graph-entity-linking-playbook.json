@@ -45,7 +45,8 @@
       "bullets": [
         "Ensure every @id URL fragment resolves or belongs to a real canonical URL on your domain rather than broken 404 paths.",
         "Attach areaServed arrays consistently using Schema.org Country, State, or City objects rather than free-text strings where regional hubs apply.",
-        "Include mainEntityOfPage referencing the exact canonical page URL on every Article and WebPage graph node."
+        "Include mainEntityOfPage referencing the exact canonical page URL on every Article and WebPage graph node.",
+        "Reference: Schema.org Organization & Service vocabulary — https://schema.org/Organization"
       ]
     },
     {
@@ -162,6 +163,18 @@
       "tag": "SSR",
       "label": "SSR Head & Schema Delivery",
       "note": "Zero-duplication metadata and JSON-LD in first-byte HTML."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India",
+      "note": "Pan-India growth retainers and engineering from Hyderabad."
     }
   ],
   "route": "/playbooks/schema-graph-entity-linking-playbook"

@@ -155,6 +155,18 @@
       "tag": "Messaging",
       "label": "Conversion Copywriting",
       "note": "Clear positioning and objection-handling copy that sells."
+    },
+    {
+      "to": "/ui-ux-design-agency-hyderabad",
+      "tag": "Hyderabad UX",
+      "label": "UI/UX Design Agency Hyderabad",
+      "note": "Figma design systems, prototyping, and CRO audits."
+    },
+    {
+      "to": "/google-ads-agency-hyderabad",
+      "tag": "Hyderabad PPC",
+      "label": "Google Ads Agency Hyderabad",
+      "note": "High-intent Search, PMax, and conversion tracking."
     }
   ],
   "route": "/guides/high-converting-landing-page-guide"

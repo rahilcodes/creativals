@@ -197,6 +197,16 @@
       "to": "/industries/healthcare",
       "tag": "Industry Hub",
       "label": "Healthcare Growth Overview"
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad"
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India"
     }
   ]
 }

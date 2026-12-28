@@ -197,6 +197,16 @@
       "to": "/industries/healthcare",
       "tag": "Industry Hub",
       "label": "Healthcare Growth Overview"
+    },
+    {
+      "to": "/google-ads-agency-hyderabad",
+      "tag": "Hyderabad PPC",
+      "label": "Google Ads Agency Hyderabad"
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India"
     }
   ]
 }

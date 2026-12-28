@@ -162,6 +162,18 @@
       "tag": "Vertical",
       "label": "B2B & Enterprise Growth",
       "note": "Multi-stakeholder pipeline architecture for Indian & global B2B."
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India",
+      "note": "Pan-India growth retainers and engineering from Hyderabad."
+    },
+    {
+      "to": "/google-ads-agency-hyderabad",
+      "tag": "Hyderabad PPC",
+      "label": "Google Ads Agency Hyderabad",
+      "note": "High-intent Search, PMax, and conversion tracking."
     }
   ],
   "route": "/guides/b2b-lead-generation-cost-india"

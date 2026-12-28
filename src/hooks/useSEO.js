@@ -20,12 +20,14 @@ export const useSEO = ({
   noindex = false,
   robotsContent,
   alternates = null,
+  canonical = null,
 }) => {
   const { pathname } = useLocation();
   const pushHead = useHeadCollector();
 
   if (pushHead) {
     const clean = (pathname || '/').replace(/\/+$/, '') || '/';
+    const canonicalUrl = canonical || (clean === '/' ? `${ORG.url}/` : `${ORG.url}${clean}`);
     const patch = {
       image: image || DEFAULT_OG_IMAGE,
       ogLocale: ogLocale || (clean === '/' ? 'en_US' : 'en_IN'),
@@ -35,7 +37,8 @@ export const useSEO = ({
           ? `${ORG.name} — Global Digital Marketing & Web Growth Agency`
           : `${ORG.name} — digital marketing & web growth agency`),
       ogType: ogType || 'website',
-      ogUrl: clean === '/' ? `${ORG.url}/` : `${ORG.url}${clean}`,
+      ogUrl: canonicalUrl,
+      canonical: canonicalUrl,
       noindex: Boolean(noindex),
       robotsContent: robotsContent || (noindex ? 'noindex, follow' : ''),
       alternates: Array.isArray(alternates) ? alternates : null,
@@ -107,9 +110,17 @@ export const useSEO = ({
       if (existingRobots) existingRobots.remove();
     }
 
-    // Open Graph / Twitter card (og:url mirrors the canonical URL exactly)
+    // Open Graph / Twitter card + canonical URL (query-safe)
     const clean = pathname.replace(/\/+$/, '') || '/';
-    setMeta('og:url', clean === '/' ? `${ORG.url}/` : `${ORG.url}${clean}`, true);
+    const canonicalUrl = canonical || (clean === '/' ? `${ORG.url}/` : `${ORG.url}${clean}`);
+    setMeta('og:url', canonicalUrl, true);
+    let canonicalLink = document.querySelector('link[rel="canonical"]');
+    if (!canonicalLink) {
+      canonicalLink = document.createElement('link');
+      canonicalLink.rel = 'canonical';
+      document.head.appendChild(canonicalLink);
+    }
+    canonicalLink.href = canonicalUrl;
     setMeta('og:type', ogType || 'website', true);
     setMeta('og:site_name', ORG.name, true);
     setMeta('og:locale', ogLocale || (clean === '/' ? 'en_US' : 'en_IN'), true);
@@ -147,5 +158,5 @@ export const useSEO = ({
         else robotsTag.remove();
       }
     };
-  }, [title, description, keywords, schema, abstract, image, ogLocale, ogAlt, ogType, noindex, robotsContent, alternates, pathname]);
+  }, [title, description, keywords, schema, abstract, image, ogLocale, ogAlt, ogType, noindex, robotsContent, alternates, canonical, pathname]);
 };

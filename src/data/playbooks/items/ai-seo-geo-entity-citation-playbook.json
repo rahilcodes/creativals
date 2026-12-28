@@ -45,7 +45,8 @@
       "bullets": [
         "Connect every Service, Article, DefinedTerm, and WebApplication JSON-LD block back to your root #organization @id rather than creating orphan Organization objects.",
         "Link every Article schema author to a dedicated, crawlable Person leadership profile page containing real credentials and LinkedIn sameAs.",
-        "Audit external mentions on GoodFirms, The Manifest, DesignRush, Clutch, and Crunchbase so founding dates and service focus match 1-to-1."
+        "Audit external mentions on GoodFirms, The Manifest, DesignRush, Clutch, and Crunchbase so founding dates and service focus match 1-to-1.",
+        "Reference: Google Search AI Features & structured data guidance — https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
       ]
     },
     {
@@ -152,6 +153,18 @@
       "tag": "SEO",
       "label": "Commercial BOFU Content",
       "note": "Build citation-worthy comparisons and transparent pricing hubs."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India",
+      "note": "Pan-India growth retainers and engineering from Hyderabad."
     }
   ],
   "route": "/playbooks/ai-seo-geo-entity-citation-playbook"

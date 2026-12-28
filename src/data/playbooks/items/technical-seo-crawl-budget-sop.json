@@ -45,7 +45,8 @@
       "bullets": [
         "Never block a URL in robots.txt if it already carries a noindex tag you need Google to drop from the index—let Googlebot crawl the noindex directive first, then block later.",
         "Strip internal <a href> links pointing to sort-order or print parameters so crawlers cannot even discover synthetic combinations.",
-        "Ensure XML sitemaps contain strictly 200 OK, self-canonical, indexable URLs—zero 301s, zero 404s, zero noindex routes."
+        "Ensure XML sitemaps contain strictly 200 OK, self-canonical, indexable URLs—zero 301s, zero 404s, zero noindex routes.",
+        "Reference: Google Search Console crawl budget guide — https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget"
       ]
     },
     {
@@ -157,6 +158,18 @@
       "tag": "Infra",
       "label": "Server Response Tuning",
       "note": "Keep origin TTFB under 200ms during peak bot crawls."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
+    },
+    {
+      "to": "/website-development-company-hyderabad",
+      "tag": "Hyderabad Web",
+      "label": "Website Development Company Hyderabad",
+      "note": "Custom React, WordPress, and high-converting business sites."
     }
   ],
   "route": "/playbooks/technical-seo-crawl-budget-sop"

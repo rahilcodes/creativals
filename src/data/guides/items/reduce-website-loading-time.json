@@ -18,10 +18,22 @@
     "Edge CDN Cache Rules"
   ],
   "stats": [
-    { "value": "<2.5s", "label": "Google Good LCP Threshold" },
-    { "value": "<200ms", "label": "Google Good INP Threshold" },
-    { "value": "<0.1", "label": "Google Good CLS Threshold" },
-    { "value": "HTTP/3", "label": "Edge Asset Delivery Standard" }
+    {
+      "value": "<2.5s",
+      "label": "Google Good LCP Threshold"
+    },
+    {
+      "value": "<200ms",
+      "label": "Google Good INP Threshold"
+    },
+    {
+      "value": "<0.1",
+      "label": "Google Good CLS Threshold"
+    },
+    {
+      "value": "HTTP/3",
+      "label": "Edge Asset Delivery Standard"
+    }
   ],
   "sections": [
     {
@@ -36,7 +48,8 @@
         "Fix Edge HTML Caching & TTFB: Serve static/prerendered HTML from CDN edge nodes with clean stale-while-revalidate headers rather than hitting origin PHP/Node on every anonymous visit.",
         "Eliminate Page-Builder DOM Bloat: Heavy WordPress themes (Elementor, Divi, WPBakery) often generate 3,000+ DOM nodes and 25+ CSS files; migrating key landing templates to native Gutenberg or static React slashes payload size.",
         "Self-Host & Preload Subsetted Fonts: Replace multi-weight Google Fonts round-trips with local WOFF2 subsets and font-display: swap to stop invisible text flash.",
-        "Fix Hero Image Discovery & Decoding: Convert PNG/JPEG banners to properly sized WebP/AVIF, never lazy-load the above-the-fold hero image, and add explicit width/height attributes to hold CLS near 0.00."
+        "Fix Hero Image Discovery & Decoding: Convert PNG/JPEG banners to properly sized WebP/AVIF, never lazy-load the above-the-fold hero image, and add explicit width/height attributes to hold CLS near 0.00.",
+        "Official docs: Optimize Largest Contentful Paint — https://web.dev/articles/optimize-lcp"
       ]
     },
     {
@@ -58,12 +71,37 @@
   "table": {
     "title": "Core Web Vitals Bottleneck & Engineering Remediation Matrix",
     "subtitle": "Match each failing Core Web Vital metric to its exact engineering root cause and fix.",
-    "columns": ["Metric", "Good Target", "Common Root Cause", "Direct Code / Infra Fix"],
+    "columns": [
+      "Metric",
+      "Good Target",
+      "Common Root Cause",
+      "Direct Code / Infra Fix"
+    ],
     "rows": [
-      ["TTFB (Server Response)", "< 400 ms", "Uncached PHP/DB queries or distant origin server", "CDN HTML caching, Redis object cache, or static prerendered HTML"],
-      ["LCP (Largest Contentful Paint)", "< 2.5s (aim <1.8s)", "Lazy-loaded hero, unoptimized 2 MB PNG, render-blocking CSS", "WebP hero <=120 KB, fetchpriority='high', inline critical CSS"],
-      ["INP (Interaction to Next Paint)", "< 200 ms", "Heavy GTM pixels, bloated JS hydration, long main-thread tasks", "Code-split routes, delay non-critical scripts, trim DOM depth"],
-      ["CLS (Cumulative Layout Shift)", "< 0.10 (aim <0.02)", "Images missing dimensions, late webfont swap, injected banners", "Explicit width/height, self-hosted WOFF2, reserved ad/CTA slots"]
+      [
+        "TTFB (Server Response)",
+        "< 400 ms",
+        "Uncached PHP/DB queries or distant origin server",
+        "CDN HTML caching, Redis object cache, or static prerendered HTML"
+      ],
+      [
+        "LCP (Largest Contentful Paint)",
+        "< 2.5s (aim <1.8s)",
+        "Lazy-loaded hero, unoptimized 2 MB PNG, render-blocking CSS",
+        "WebP hero <=120 KB, fetchpriority='high', inline critical CSS"
+      ],
+      [
+        "INP (Interaction to Next Paint)",
+        "< 200 ms",
+        "Heavy GTM pixels, bloated JS hydration, long main-thread tasks",
+        "Code-split routes, delay non-critical scripts, trim DOM depth"
+      ],
+      [
+        "CLS (Cumulative Layout Shift)",
+        "< 0.10 (aim <0.02)",
+        "Images missing dimensions, late webfont swap, injected banners",
+        "Explicit width/height, self-hosted WOFF2, reserved ad/CTA slots"
+      ]
     ]
   },
   "checklistTitle": "Step-by-Step Website Speed Hardening Sequence",
@@ -104,10 +142,42 @@
     }
   ],
   "relatedLinks": [
-    { "to": "/services/technical-seo", "tag": "Service", "label": "Technical SEO & Core Web Vitals", "note": "Code-level speed & crawl fixes" },
-    { "to": "/services/hosting-server-ops", "tag": "Infra", "label": "Managed Hosting & Server Ops", "note": "Edge CDN, caching & uptime" },
-    { "to": "/services/wordpress-development", "tag": "Engineering", "label": "Bloat-Free WordPress Builds", "note": "Native Gutenberg over heavy builders" },
-    { "to": "/google-page-experience-guide", "tag": "Resource", "label": "Google Page Experience Guide", "note": "How CWV impacts search visibility" }
+    {
+      "to": "/services/technical-seo",
+      "tag": "Service",
+      "label": "Technical SEO & Core Web Vitals",
+      "note": "Code-level speed & crawl fixes"
+    },
+    {
+      "to": "/services/hosting-server-ops",
+      "tag": "Infra",
+      "label": "Managed Hosting & Server Ops",
+      "note": "Edge CDN, caching & uptime"
+    },
+    {
+      "to": "/services/wordpress-development",
+      "tag": "Engineering",
+      "label": "Bloat-Free WordPress Builds",
+      "note": "Native Gutenberg over heavy builders"
+    },
+    {
+      "to": "/google-page-experience-guide",
+      "tag": "Resource",
+      "label": "Google Page Experience Guide",
+      "note": "How CWV impacts search visibility"
+    },
+    {
+      "to": "/website-development-company-hyderabad",
+      "tag": "Hyderabad Web",
+      "label": "Website Development Company Hyderabad",
+      "note": "Custom React, WordPress, and high-converting business sites."
+    },
+    {
+      "to": "/website-development-cost-hyderabad",
+      "tag": "2026 Pricing",
+      "label": "Website Development Cost Hyderabad",
+      "note": "Realistic INR ranges for business, WordPress, and custom builds."
+    }
   ],
   "defaultGoal": "Website & E-Commerce Development"
 }

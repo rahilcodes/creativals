@@ -142,6 +142,7 @@ const ContactPage = () => {
     title: 'Contact Creativals Hyderabad | Kondapur HQ & Global Desk',
     description: 'Visit or contact Creativals in Kondapur, Hyderabad (+91 799 700 1700) for websites, SEO, ads & automation. Global US/UK/UAE desks available.',
     keywords: 'contact creativals hyderabad, digital marketing agency kondapur contact, book web strategy call hyderabad, creativals phone number',
+    canonical: `${ORG.url}/contact`,
     schema: CONTACT_SCHEMA,
   });
 
@@ -178,8 +179,10 @@ const ContactPage = () => {
     const trimmedBusiness = form.business.trim();
     const cleanBusiness = trimmedBusiness || 'New Business / No Website Yet';
     const scopeLabel = prefillTopic || selectedService || 'General Growth Diagnostic';
+    const originatingParam = service ? `service=${service}` : plan ? `plan=${plan}` : industry ? `industry=${industry}` : '';
     const combinedNotes = [
       `Primary Service: ${selectedService}`,
+      originatingParam ? `Landing Param: ${originatingParam}` : null,
       `Budget Range: ${form.budget}`,
       displayMsg ? `Notes: ${displayMsg}` : null,
     ].filter(Boolean).join('\n');
@@ -203,11 +206,13 @@ const ContactPage = () => {
         business: cleanBusiness,
         market,
         topic: scopeLabel,
+        landing_service: selectedService,
+        ...(originatingParam ? { originating_param: originatingParam } : {}),
         email_dispatched: true,
         server_delivered: result.serverDelivered,
         webhook_delivered: result.webhookDelivered,
       });
-      trackEvent('lead_form_submit', { location: 'contact_page', business: cleanBusiness, market, topic: scopeLabel });
+      trackEvent('lead_form_submit', { location: 'contact_page', business: cleanBusiness, market, topic: scopeLabel, landing_service: selectedService });
     }
     setSubmitting(false);
     setSubmission(result);
@@ -346,6 +351,8 @@ const ContactPage = () => {
                     <label htmlFor="ct-hp-web">Company Website Mirror</label>
                     <input id="ct-hp-web" type="text" name="hp_website" tabIndex={-1} autoComplete="off" value={form.hpWebsite} onChange={setField('hpWebsite')} />
                   </div>
+                  <input type="hidden" name="source" value="contact_page_form" />
+                  <input type="hidden" name="originating_service" value={prefillTopic || selectedService} />
                   <button type="submit" disabled={submitting} className="btn btn-ink cv-full">
                     {submitting ? 'Sending to hello@creativals.com…' : <>Send Message <Arr /></>}
                   </button>

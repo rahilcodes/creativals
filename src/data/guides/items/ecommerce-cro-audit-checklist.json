@@ -45,7 +45,8 @@
       "bullets": [
         "Place size guides and fit assurance directly beside size pills—never hidden inside footer links.",
         "Display star ratings linked smoothly to verified photo reviews rather than unverified anonymous badges.",
-        "Show accepted payment icons (UPI, GPay, PhonePe, Visa/Mastercard, COD) right under the primary Buy CTA to remove checkout uncertainty early."
+        "Show accepted payment icons (UPI, GPay, PhonePe, Visa/Mastercard, COD) right under the primary Buy CTA to remove checkout uncertainty early.",
+        "Official docs: Shopify storefront performance guide — https://shopify.dev/docs/storefronts/themes/best-practices/performance"
       ]
     },
     {
@@ -162,6 +163,18 @@
       "tag": "Recovery",
       "label": "WhatsApp Cart & COD Recovery",
       "note": "Recover abandoned checkouts and verify COD orders automatically."
+    },
+    {
+      "to": "/ecommerce-development-hyderabad",
+      "tag": "Hyderabad Ecom",
+      "label": "Ecommerce Development Hyderabad",
+      "note": "Shopify, WooCommerce, and custom D2C storefronts."
+    },
+    {
+      "to": "/ui-ux-design-agency-hyderabad",
+      "tag": "Hyderabad UX",
+      "label": "UI/UX Design Agency Hyderabad",
+      "note": "Figma design systems, prototyping, and CRO audits."
     }
   ],
   "route": "/guides/ecommerce-cro-audit-checklist"

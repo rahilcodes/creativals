@@ -197,6 +197,16 @@
       "to": "/industries/healthcare",
       "tag": "Industry Hub",
       "label": "Healthcare Growth Overview"
+    },
+    {
+      "to": "/ui-ux-design-agency-hyderabad",
+      "tag": "Hyderabad UX",
+      "label": "UI/UX Design Agency Hyderabad"
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad"
     }
   ]
 }

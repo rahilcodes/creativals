@@ -197,6 +197,16 @@
       "to": "/tools/ad-budget-roi-calculator",
       "tag": "Free Calculator",
       "label": "Ad Budget ROI Calculator"
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad"
+    },
+    {
+      "to": "/ui-ux-design-agency-hyderabad",
+      "tag": "Hyderabad UX",
+      "label": "UI/UX Design Agency Hyderabad"
     }
   ]
 }

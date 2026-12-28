@@ -194,6 +194,16 @@
       "to": "/tools/seo-roi-calculator",
       "tag": "Free Calculator",
       "label": "SEO ROI Calculator"
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad"
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad"
     }
   ]
 }

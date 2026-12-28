@@ -16,6 +16,41 @@ import {
 import { Arr, noDash } from '../components/ui/ds';
 import '../styles/pages/hubs.css';
 
+// v3.7 reversible crawl-budget focus: 28 /locations/* slugs with 0 impressions
+// in GSC 90d (2026-09-27 to 2026-12-26). They remain live (HTTP 200) with
+// noindex, follow and are excluded from sitemap-locations.xml. Remove a slug
+// here and in scripts/generate-sitemap.js to re-enable indexing anytime.
+const NOINDEX_ZERO_IMPRESSION_LOCATIONS = new Set([
+  'abu-dhabi',
+  'andaman-and-nicobar-islands',
+  'andhra-pradesh',
+  'assam',
+  'coimbatore',
+  'dadra-and-nagar-haveli-and-daman-and-diu',
+  'delhi-ncr',
+  'goa',
+  'haryana',
+  'jharkhand',
+  'kolkata',
+  'madhya-pradesh',
+  'maharashtra',
+  'manipur',
+  'meghalaya',
+  'mizoram',
+  'odisha',
+  'puducherry',
+  'punjab',
+  'rajasthan',
+  'surat',
+  'tamil-nadu',
+  'telangana',
+  'uttar-pradesh',
+  'uttarakhand',
+  'vijayawada',
+  'visakhapatnam',
+  'west-bengal',
+]);
+
 const LocationDetailPage = ({ collection: propCollection, slugOverride }) => {
   const params = useParams();
   const { pathname } = useLocation();
@@ -24,6 +59,7 @@ const LocationDetailPage = ({ collection: propCollection, slugOverride }) => {
   const slug = slugOverride || params.slug || cleanPath.replace(/^\/+/, '');
   const { item, exists } = useProgrammaticItem(collection, slug);
   const marketLabel = item?.locationName || item?.h1 || item?.title || slug;
+  const isDeferredLocation = collection === 'locations' && NOINDEX_ZERO_IMPRESSION_LOCATIONS.has(slug);
 
   useSEO({
     title: item?.metaTitle || item?.title || 'Regional Digital Agency Hub | Creativals',
@@ -33,7 +69,8 @@ const LocationDetailPage = ({ collection: propCollection, slugOverride }) => {
       item?.heroSub ||
       'Full-stack digital marketing, SEO, custom web development, and AI automation delivered from Creativals Hyderabad HQ.',
     keywords: item?.keywords || item?.primaryKeyword || '',
-    noindex: !exists,
+    noindex: !exists || isDeferredLocation,
+    robotsContent: !exists || isDeferredLocation ? 'noindex, follow' : undefined,
     schema: item
       ? [
           locationServiceSchema({

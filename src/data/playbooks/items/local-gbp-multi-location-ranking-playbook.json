@@ -45,7 +45,8 @@
       "bullets": [
         "Never stuff city names or service keywords into your Google Business Profile Business Name unless they are permanently printed on your legal storefront signage and GST registration—keyword stuffing triggers instant bulk suspensions.",
         "Maintain one unified Google Business Profile Location Group (Organization folder) rather than scattering branch profiles across personal employee Gmail accounts.",
-        "Upload authentic branch storefront exterior signage photos and interior team shots for every branch to avoid video-verification rejections."
+        "Upload authentic branch storefront exterior signage photos and interior team shots for every branch to avoid video-verification rejections.",
+        "Reference: Google Business Profile representation guidelines — https://support.google.com/business/answer/3038177"
       ]
     },
     {
@@ -152,6 +153,18 @@
       "tag": "Reviews",
       "label": "Automated Review Requests",
       "note": "Build steady post-visit review velocity ethically."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad",
+      "note": "Full-funnel growth, SEO, and paid acquisition from Kondapur."
     }
   ],
   "route": "/playbooks/local-gbp-multi-location-ranking-playbook"

@@ -45,7 +45,8 @@
       "bullets": [
         "Never spin up location or industry pages for verticals where your company has zero verified expertise or proof.",
         "Auto-noindex collection hubs while empty (0 items) so Google never crawls thin \"Coming Soon\" shells.",
-        "Run deterministic build-time scripts validating every JSON item and rendered dist/ HTML snapshot before deployment."
+        "Run deterministic build-time scripts validating every JSON item and rendered dist/ HTML snapshot before deployment.",
+        "Reference: Google Search spam policies (scaled content & doorway pages) — https://developers.google.com/search/docs/essentials/spam-policies"
       ]
     },
     {
@@ -163,6 +164,18 @@
       "tag": "Engineering",
       "label": "SSR & Build Pipelines",
       "note": "Fast static prerendering with automated QA scripts."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India",
+      "note": "Pan-India growth retainers and engineering from Hyderabad."
     }
   ],
   "route": "/playbooks/programmatic-seo-anti-spam-governance"

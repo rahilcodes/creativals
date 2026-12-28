@@ -45,7 +45,8 @@
       "bullets": [
         "Keep exact price, stock status, GTIN/SKU, and currency inside Product JSON-LD matching visible HTML identically so Google Shopping Merchant Center automated item updates never disapprove SKUs.",
         "Display concrete fulfillment signals directly below the Add-to-Cart button: estimated delivery window, free shipping threshold, and easy return window.",
-        "Use concise scannable accordion tabs for technical specs, fabric/ingredients, and care instructions rather than 1,500-word walls of tiny text."
+        "Use concise scannable accordion tabs for technical specs, fabric/ingredients, and care instructions rather than 1,500-word walls of tiny text.",
+        "Reference: Shopify theme performance & Liquid best practices — https://shopify.dev/docs/storefronts/themes/best-practices/performance"
       ]
     },
     {
@@ -152,6 +153,18 @@
       "tag": "Visuals",
       "label": "Product & Brand Photography",
       "note": "Studio and lifestyle assets built for mobile swipe clarity."
+    },
+    {
+      "to": "/ecommerce-development-hyderabad",
+      "tag": "Hyderabad Ecom",
+      "label": "Ecommerce Development Hyderabad",
+      "note": "Shopify, WooCommerce, and custom D2C storefronts."
+    },
+    {
+      "to": "/ui-ux-design-agency-hyderabad",
+      "tag": "Hyderabad UX",
+      "label": "UI/UX Design Agency Hyderabad",
+      "note": "Figma design systems, prototyping, and CRO audits."
     }
   ],
   "route": "/playbooks/ecommerce-pdp-speed-merchandising-sop"

@@ -45,7 +45,8 @@
       "bullets": [
         "Move heavy review carousels and UGC galleries below the fold with native IntersectionObserver lazy loading.",
         "Build your slide-out AJAX cart drawer natively in theme Liquid featuring a live free-shipping progress bar and 1-click complementary cross-sells.",
-        "Disable automatic currency-converter popups that hijack the viewport on first mobile paint."
+        "Disable automatic currency-converter popups that hijack the viewport on first mobile paint.",
+        "Reference: Shopify Checkout extensibility documentation — https://shopify.dev/docs/api/checkout-extensions"
       ]
     },
     {
@@ -157,6 +158,18 @@
       "tag": "Recovery",
       "label": "WhatsApp Cart & COD Workflows",
       "note": "Recover lost checkouts and cut RTO shipping losses."
+    },
+    {
+      "to": "/ecommerce-development-hyderabad",
+      "tag": "Hyderabad Ecom",
+      "label": "Ecommerce Development Hyderabad",
+      "note": "Shopify, WooCommerce, and custom D2C storefronts."
+    },
+    {
+      "to": "/ui-ux-design-agency-hyderabad",
+      "tag": "Hyderabad UX",
+      "label": "UI/UX Design Agency Hyderabad",
+      "note": "Figma design systems, prototyping, and CRO audits."
     }
   ],
   "route": "/playbooks/shopify-cro-checkout-recovery-playbook"

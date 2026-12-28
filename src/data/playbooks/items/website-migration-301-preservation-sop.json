@@ -45,7 +45,8 @@
       "bullets": [
         "Preserve winning URL slugs unchanged whenever possible; zero redirect beats even a clean 301 redirect.",
         "Never bulk-redirect 40 old service or blog URLs to the homepage—Google treats mass homepage redirects as Soft 404s and drops accumulated link authority.",
-        "Password-protect staging environments and verify staging noindex headers never leak into the production build artifact."
+        "Password-protect staging environments and verify staging noindex headers never leak into the production build artifact.",
+        "Reference: Google site move with URL changes guide — https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
       ]
     },
     {
@@ -152,6 +153,18 @@
       "tag": "DNS & Rules",
       "label": "Server & Redirect Operations",
       "note": "Clean Apache/Nginx/Cloudflare rule deployments."
+    },
+    {
+      "to": "/website-development-company-hyderabad",
+      "tag": "Hyderabad Web",
+      "label": "Website Development Company Hyderabad",
+      "note": "Custom React, WordPress, and high-converting business sites."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
     }
   ],
   "route": "/playbooks/website-migration-301-preservation-sop"

@@ -45,7 +45,8 @@
       "bullets": [
         "Break LCP into its four sub-parts: TTFB (<500ms), Resource Load Delay, Resource Load Duration, and Element Render Delay—fix the slowest bottleneck first.",
         "Never apply loading=\"lazy\" to your above-the-fold hero image or logo; mark the hero LCP image fetchpriority=\"high\".",
-        "Self-host WOFF2 fonts with font-display: swap and explicit size-adjust fallbacks so headline reflow causes zero CLS jump."
+        "Self-host WOFF2 fonts with font-display: swap and explicit size-adjust fallbacks so headline reflow causes zero CLS jump.",
+        "Official docs: Web.dev Core Web Vitals metrics — https://web.dev/articles/vitals"
       ]
     },
     {
@@ -149,6 +150,18 @@
       "tag": "Infra",
       "label": "Server & Cloudflare Optimization",
       "note": "Eliminate slow origin TTFB bottlenecks."
+    },
+    {
+      "to": "/website-development-company-hyderabad",
+      "tag": "Hyderabad Web",
+      "label": "Website Development Company Hyderabad",
+      "note": "Custom React, WordPress, and high-converting business sites."
+    },
+    {
+      "to": "/web-application-development-hyderabad",
+      "tag": "Hyderabad Apps",
+      "label": "Web Application Development Hyderabad",
+      "note": "Custom React/Node SaaS portals and internal tools."
     }
   ],
   "route": "/guides/core-web-vitals-optimization-guide"

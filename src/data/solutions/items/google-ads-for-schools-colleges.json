@@ -193,6 +193,16 @@
       "to": "/tools/ad-budget-roi-calculator",
       "tag": "Free Calculator",
       "label": "Ad Budget ROI Calculator"
+    },
+    {
+      "to": "/google-ads-agency-hyderabad",
+      "tag": "Hyderabad PPC",
+      "label": "Google Ads Agency Hyderabad"
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad"
     }
   ]
 }

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useSyncExternalStore } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { faqSchema } from '../config/schema';
@@ -90,12 +90,19 @@ const FAQS = [
   { q: 'Can we start with a standalone website, brand redesign, or maintenance plan?', a: 'Yes. Many partners engage Creativals first for a fixed-milestone website, Shopify build, branding suite, or website care plan before adding ongoing SEO, Google Ads, or workflow automation.' },
 ];
 
+const subscribeEmpty = () => () => {};
+const getClientTrue = () => true;
+const getServerFalse = () => false;
+
 const PricingPage = () => {
   const [searchParams] = useSearchParams();
   const [storedMarketCode] = useMarketPreference('global');
   const [manualMarket, setManualMarket] = useState(null);
-  const rawQueryMarket = (searchParams.get('market') || searchParams.get('currency') || '').toLowerCase();
+  // Gate query-param reading on hydration so initial client render matches SSR byte-for-byte (fixes React #418).
+  const isHydrated = useSyncExternalStore(subscribeEmpty, getClientTrue, getServerFalse);
+  const rawQueryMarket = isHydrated ? (searchParams.get('market') || searchParams.get('currency') || '').toLowerCase() : '';
   const urlMarketKey = MARKET_PARAM_MAP[rawQueryMarket] || null;
+
   const market = manualMarket || urlMarketKey || PRICING_KEY_BY_MARKET[storedMarketCode] || 'global';
 
   const selectMarketTab = (id) => {

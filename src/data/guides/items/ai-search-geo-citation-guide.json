@@ -45,7 +45,8 @@
       "bullets": [
         "Never hide critical specifications, pricing tiers, or product comparisons inside canvas graphics or unrendered JavaScript modals.",
         "Cite only verifiable, consistent metrics across your site—contradictory brand counts (\"192+\" on one page, inflated placeholder figures on another) erode entity confidence.",
-        "Maintain clean, verified directory profiles (GoodFirms, The Manifest, DesignRush, LinkedIn, Clutch) linked via Organization sameAs schema so external consensus backs your domain."
+        "Maintain clean, verified directory profiles (GoodFirms, The Manifest, DesignRush, LinkedIn, Clutch) linked via Organization sameAs schema so external consensus backs your domain.",
+        "Official docs: Google AI features & website visibility — https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
       ]
     },
     {
@@ -157,6 +158,18 @@
       "tag": "Content",
       "label": "BOFU Commercial SEO",
       "note": "High-trust comparison and pricing hubs built for buyer shortlists."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India",
+      "note": "Pan-India growth retainers and engineering from Hyderabad."
     }
   ],
   "route": "/guides/ai-search-geo-citation-guide"

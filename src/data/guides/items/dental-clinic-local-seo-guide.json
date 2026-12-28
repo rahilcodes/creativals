@@ -157,6 +157,18 @@
       "tag": "Web UX",
       "label": "High-Speed Clinic Websites",
       "note": "Fast mobile booking experiences built around doctor trust."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad",
+      "note": "Technical SEO, local Maps, and commercial content sprints."
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad",
+      "note": "Full-funnel growth, SEO, and paid acquisition from Kondapur."
     }
   ],
   "route": "/guides/dental-clinic-local-seo-guide"

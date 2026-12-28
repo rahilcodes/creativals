@@ -45,7 +45,8 @@
       "bullets": [
         "Theme Customization vs Bespoke Liquid: Modifying a vetted OS 2.0 theme (Dawn/Prestige/Impulse) cuts build cost by 50% while delivering fast checkout reliability.",
         "ERP & 3PL Middleware: Syncing NetSuite, SAP, or regional warehouse APIs adds dedicated webhook engineering hours.",
-        "Shopify Plus Checkout Extensions: Custom post-purchase upsells and script migrations require Shopify Functions experience."
+        "Shopify Plus Checkout Extensions: Custom post-purchase upsells and script migrations require Shopify Functions experience.",
+        "Official docs: Shopify developer documentation — https://shopify.dev/docs"
       ]
     },
     {
@@ -162,6 +163,18 @@
       "tag": "Scopes",
       "label": "Global USD / GBP / INR Scopes",
       "note": "Compare regional delivery tracks and milestone models."
+    },
+    {
+      "to": "/ecommerce-development-hyderabad",
+      "tag": "Hyderabad Ecom",
+      "label": "Ecommerce Development Hyderabad",
+      "note": "Shopify, WooCommerce, and custom D2C storefronts."
+    },
+    {
+      "to": "/website-development-cost-hyderabad",
+      "tag": "2026 Pricing",
+      "label": "Website Development Cost Hyderabad",
+      "note": "Realistic INR ranges for business, WordPress, and custom builds."
     }
   ],
   "route": "/guides/shopify-development-cost-us-uk-india"

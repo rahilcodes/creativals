@@ -196,6 +196,16 @@
       "to": "/clients/dr-keertis-dental",
       "tag": "Live Proof",
       "label": "Dr. Keerti's Dental Profile"
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "Hyderabad SEO",
+      "label": "SEO Company Hyderabad"
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India"
     }
   ]
 }

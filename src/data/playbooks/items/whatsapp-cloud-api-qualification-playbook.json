@@ -45,7 +45,8 @@
       "bullets": [
         "Verify webhook X-Hub-Signature-256 HMAC headers on every incoming Meta Cloud API POST request before processing state.",
         "Return HTTP 200 OK to Meta within 3 seconds of webhook receipt—process LLM or CRM lookups asynchronously so Meta never retries duplicate events.",
-        "Handle incoming non-text message types gracefully (voice notes, PDFs, images) with a friendly fallback routing to human reps."
+        "Handle incoming non-text message types gracefully (voice notes, PDFs, images) with a friendly fallback routing to human reps.",
+        "Reference: Meta WhatsApp Business Platform docs — https://developers.facebook.com/docs/whatsapp/cloud-api/"
       ]
     },
     {
@@ -157,6 +158,18 @@
       "tag": "Orchestration",
       "label": "n8n Automation Pipelines",
       "note": "Reliable state management and CRM syncing."
+    },
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad",
+      "note": "Full-funnel growth, SEO, and paid acquisition from Kondapur."
+    },
+    {
+      "to": "/web-application-development-hyderabad",
+      "tag": "Hyderabad Apps",
+      "label": "Web Application Development Hyderabad",
+      "note": "Custom React/Node SaaS portals and internal tools."
     }
   ],
   "route": "/playbooks/whatsapp-cloud-api-qualification-playbook"
