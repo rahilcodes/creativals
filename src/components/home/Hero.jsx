@@ -51,6 +51,7 @@ const Hero = () => {
   const tabsRef = useRef(null);
   const inkRef = useRef(null);
   const touchX = useRef(null);
+  const scrollTabRef = useRef(false);
 
   const view = HERO_VIEWS.find((v) => v.id === viewId) || HERO_VIEWS[0];
   const sites = sitesFor(view);
@@ -66,7 +67,7 @@ const Hero = () => {
     if (i < 0) { t = (tabAt - 1 + HERO_VIEWS.length) % HERO_VIEWS.length; i = sitesFor(HERO_VIEWS[t]).length - 1; }
     pick(HERO_VIEWS[t].id, i);
   };
-  const byHand = (fn) => { setAuto(false); fn(); };
+  const byHand = (fn) => { setAuto(false); scrollTabRef.current = true; fn(); };
 
   /* Autoplay is an enhancement: off for reduced motion, review mode and the
      prerender snapshot, and it stops for good on the first manual change. */
@@ -80,22 +81,27 @@ const Hero = () => {
 
   /* Sliding underline under the selected tab. */
   useLayoutEffect(() => {
-    const place = () => {
+    const place = (shouldScroll = false) => {
       const tabs = tabsRef.current;
       const ink = inkRef.current;
       const on = tabs && tabs.querySelector('[aria-selected="true"]');
       if (!on || !ink) return;
       ink.style.width = `${on.offsetWidth}px`;
       ink.style.transform = `translateX(${on.offsetLeft}px)`;
-      if (touched && tabs.scrollWidth > tabs.clientWidth + 4) {
-        on.scrollIntoView({ behavior: isCalm() ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+      if (shouldScroll && tabs.scrollWidth > tabs.clientWidth + 4) {
+        // Scroll only the horizontal tab strip so the window never jumps vertically.
+        const targetLeft = on.offsetLeft - (tabs.clientWidth - on.offsetWidth) / 2;
+        tabs.scrollTo({ left: Math.max(0, targetLeft), behavior: isCalm() ? 'auto' : 'smooth' });
       }
     };
-    place();
-    window.addEventListener('resize', place);
-    if (document.fonts?.ready) document.fonts.ready.then(place);
-    return () => window.removeEventListener('resize', place);
-  }, [viewId, touched]);
+    const shouldScroll = scrollTabRef.current;
+    scrollTabRef.current = false;
+    place(shouldScroll);
+    const onResize = () => place(false);
+    window.addEventListener('resize', onResize);
+    if (document.fonts?.ready) document.fonts.ready.then(() => place(false));
+    return () => window.removeEventListener('resize', onResize);
+  }, [viewId]);
 
   return (
     <section id="top" className="hero nx">
