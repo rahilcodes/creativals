@@ -57,7 +57,7 @@ const ServicePageTemplate = ({ service }) => {
           <div>
             <p className="eyebrow">{`${service.category} · ${service.title}`}</p>
             <h1 className="h1">
-              {headRest.length > 0 ? noDash(headLine1) : <EndDot>{headLine1}</EndDot>}
+              {headRest.length > 0 ? `${noDash(headLine1)} ` : <EndDot>{headLine1}</EndDot>}
               {headRest.length > 0 && (
                 <>
                   <br />

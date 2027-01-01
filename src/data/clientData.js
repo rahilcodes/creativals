@@ -414,7 +414,7 @@ export const HERO_CASE_STUDIES = [
 export const AGGREGATE_STATS = [
   { value: 192,  suffix: '+',    label: 'Brands Served',            color: '#A855F7' },
   { value: 7,    suffix: '',     label: 'Countries',                color: '#38BDF8' },
-  { value: 22,   suffix: '+',    label: 'Industries',               color: '#22C55E' },
+  { value: 13,   suffix: '',     label: 'Priority Industries',      color: '#22C55E' },
   { value: 100,  suffix: '+',    label: 'Live Sites Audited',       color: '#EC4899' },
   { value: 2019, suffix: '',     label: 'Founded in Hyderabad',     color: '#F97316' },
 ];

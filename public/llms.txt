@@ -1,6 +1,6 @@
 # Creativals
 
-> Creativals is a full-service digital growth agency headquartered in Hyderabad, India (est. 2019), serving brands across 8 active regional market hubs (India, United States, United Kingdom, Canada, United Arab Emirates, Australia, Malaysia, and Guyana) plus a Florida cluster, spanning Website & E-Commerce Development, SEO & Organic Growth, Digital Marketing, Branding & Creative, and AI Automation.
+> Creativals is a full-service digital growth agency headquartered in Hyderabad, India (est. 2019), with verified client work across 7 countries and 8 active regional market hubs (India, United States, United Kingdom, Canada, United Arab Emirates, Australia, Malaysia, and Guyana) plus a Florida cluster, spanning 39 integrated capabilities across 5 core categories: Website & E-Commerce Development, SEO & Organic Growth, Digital Marketing, Branding & Creative, and AI Automation.
 
 ## Headquarters & Contact Desks
 - Organization: Creativals
@@ -32,6 +32,15 @@
 - [Digital Marketing Agency in Hyderabad](https://creativals.com/digital-marketing-agency-hyderabad): Full-service Hyderabad HQ overview.
 - [SEO Company Hyderabad](https://creativals.com/seo-company-hyderabad): Technical, local & GEO search execution in Hyderabad.
 - [Web Development Hyderabad](https://creativals.com/website-development-company-hyderabad): Custom web & e-commerce engineering in Hyderabad.
+- [Branding Agency Hyderabad](https://creativals.com/branding-agency-hyderabad): Visual identity, packaging & brand systems in Hyderabad.
+- [Social Media Marketing Agency Hyderabad](https://creativals.com/social-media-marketing-agency-hyderabad): Full-funnel Instagram, LinkedIn, Meta Ads & DM-to-WhatsApp growth.
+- [Graphic Design Agency Hyderabad](https://creativals.com/graphic-design-agency-hyderabad): Ad creative, campaign visuals & design systems for scaling brands.
+- [Digital Marketing for Small Businesses](https://creativals.com/digital-marketing-agency-for-small-businesses): Cashflow-focused SEO, local Ads & lead funnels for SMEs.
+- [Ecommerce Development Hyderabad](https://creativals.com/ecommerce-development-hyderabad): Fast Shopify, WooCommerce & D2C storefronts built to convert.
+- [Web Application Development Hyderabad](https://creativals.com/web-application-development-hyderabad): Custom React, SaaS portals & workflow web applications.
+- [UI/UX Design Agency Hyderabad](https://creativals.com/ui-ux-design-agency-hyderabad): Figma design systems, product UX & conversion-focused interfaces.
+- [Google Ads Agency Hyderabad](https://creativals.com/google-ads-agency-hyderabad): Search, Display & PPC engineered around qualified pipeline.
+- [Website Development Cost Hyderabad](https://creativals.com/website-development-cost-hyderabad): Transparent 2026 INR pricing guide for websites & web apps.
 
 ## Content Hubs & Free Tools
 - [Growth Guides](https://creativals.com/guides): In-depth implementation guides across SEO, web performance & paid acquisition.
@@ -47,7 +56,7 @@
 - [Verified Client Portfolio Hub](https://creativals.com/clients): Dedicated profiles for 43 verified live Creativals client builds.
 - [Full Client Directory](https://creativals.com/results): Filterable directory of Creativals brand engagements.
 
-## Key Industries, Pricing & Company
+## Key Industries (13 Priority Verticals), Pricing & Company
 - [Schools & Educational Institutes](https://creativals.com/industries/schools-colleges) | [Healthcare](https://creativals.com/industries/healthcare) | [Real Estate](https://creativals.com/industries/real-estate) | [E-commerce & D2C](https://creativals.com/industries/ecommerce-brands) | [B2B SaaS](https://creativals.com/industries/saas-tech) | [Hotels & Resorts](https://creativals.com/industries/hotels-resorts)
 - [Packages & Pricing](https://creativals.com/pricing): India tiers from INR 25,000/mo and INR 55,000/mo; international scopes tailored across USD, GBP, CAD, AED, AUD, and MYR.
 - [Engineering & Growth Blog](https://creativals.com/blog) | [About Creativals](https://creativals.com/about-us) | [Contact & Free Audit](https://creativals.com/contact)

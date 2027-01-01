@@ -21,7 +21,7 @@ const ExperimentsPage = () => {
           <div>
             <p className="eyebrow">Live · The Innovation Hub</p>
             <h1 className="h1">
-              We don't guess.<br />
+              We don't guess. <br />
               <em>We experiment<Dot /></em>
             </h1>
             <p className="lede">

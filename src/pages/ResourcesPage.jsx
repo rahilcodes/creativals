@@ -43,7 +43,7 @@ const ResourcesPage = () => {
           <div>
             <p className="eyebrow">The resource vault</p>
             <h1 className="h1">
-              Raw assets<br />
+              Raw assets <br />
               <em>for revenue<Dot /></em>
             </h1>
             <p className="lede">

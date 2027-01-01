@@ -21,7 +21,7 @@ const RAHIL_PILLARS = [
   {
     num: '03',
     title: 'Strategic Partnerships',
-    desc: 'Building long-term, high-trust relationships with business founders across India, US, UAE, and 6+ global markets.',
+    desc: `Building long-term, high-trust relationships with business founders across ${PROOF_FACTS.countriesServedCount} countries worldwide.`,
   },
   {
     num: '04',

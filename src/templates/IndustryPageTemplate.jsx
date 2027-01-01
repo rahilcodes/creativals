@@ -33,7 +33,7 @@ const IndustryPageTemplate = ({ industry }) => {
           <div>
             <p className="eyebrow">{`Vertical Playbook · ${industry.title}`}</p>
             <h1 className="h1">
-              {noDash(headLine1)}<br />
+              {`${noDash(headLine1)} `}<br />
               <em><EndDot>{headLine2}</EndDot></em>
             </h1>
             <p className="lede">{noDash(industry.heroSub)}</p>

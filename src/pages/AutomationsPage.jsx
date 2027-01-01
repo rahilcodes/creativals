@@ -26,7 +26,7 @@ const AutomationsPage = () => {
           <div>
             <p className="eyebrow">Backend Architecture</p>
             <h1 className="h1">
-              Stop relying on humans<br />
+              Stop relying on humans <br />
               <em>for robotic tasks<Dot /></em>
             </h1>
             <p className="lede">

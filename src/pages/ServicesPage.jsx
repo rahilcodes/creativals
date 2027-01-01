@@ -66,7 +66,7 @@ const ServicesPage = () => {
           <div>
             <p className="eyebrow">{`${PROOF_FACTS.serviceCategoriesCount} Core Categories · ${PROOF_FACTS.serviceCount} Capabilities · Global & India`}</p>
             <h1 className="h1">
-              Five capabilities.<br />
+              Five capabilities. <br />
               <em>One full-service agency<Dot /></em>
             </h1>
             <p className="lede">
@@ -193,6 +193,11 @@ const ServicesPage = () => {
               ['/franchise-seo-audit', 'Franchise SEO Audit'],
               ['/google-ads-management', 'Google Ads Management'],
               ['/enterprise-seo-audit', 'Enterprise SEO Audit'],
+              ['/branding-agency-hyderabad', 'Branding Agency Hyderabad'],
+              ['/social-media-marketing-agency-hyderabad', 'Social Media Marketing Hyderabad'],
+              ['/graphic-design-agency-hyderabad', 'Graphic Design Agency Hyderabad'],
+              ['/digital-marketing-agency-for-small-businesses', 'Small Business Digital Marketing'],
+              ['/services/website-maintenance', 'Website Maintenance & Care'],
             ].map(([to, label]) => (
               <Link key={to} to={to}>{label}</Link>
             ))}

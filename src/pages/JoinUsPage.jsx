@@ -68,7 +68,7 @@ const JoinUsPage = () => {
     if (Object.keys(nextErr).length > 0) return;
 
     setSubmitting(true);
-    trackEvent('career_apply_submit', { role: selectedRole, funnel_type: 'careers' });
+    trackEvent('career_apply_submit', { role: selectedRole, enquiry_type: 'career', funnel_type: 'careers' });
     const res = await submitLeadToPipeline({
       source: 'join_us_hr_form',
       leadType: 'careers_application',
@@ -108,7 +108,7 @@ const JoinUsPage = () => {
               Careers · Engineering, Growth &amp; Creative · Hyderabad HQ &amp; Remote
             </p>
             <h1 className="h1">
-              Build systems that<br />
+              Build systems that <br />
               <em>actually convert<Dot /></em>
             </h1>
             <p className="lede">

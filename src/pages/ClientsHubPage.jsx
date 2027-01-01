@@ -36,7 +36,7 @@ const ClientsHubPage = () => {
           <div>
             <p className="eyebrow"><span>{`Live Domain-Verified Client Portfolio (${VERIFIED_CLIENTS.length} Profiles)`}</span></p>
             <h1 className="h1">
-              43+ live client sites.<br />
+              43+ live client sites. <br />
               <em>Every domain checked<Dot /></em>
             </h1>
             <p className="lede">

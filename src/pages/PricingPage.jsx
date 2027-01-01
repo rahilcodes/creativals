@@ -128,7 +128,7 @@ const PricingPage = () => {
           <div>
             <p className="eyebrow">{`Scoped by Market & Scope · Zero Lock-In · ${PROOF_FACTS.replySla}`}</p>
             <h1 className="h1">
-              Clear project &amp; growth pricing.<br />
+              Clear project &amp; growth pricing. <br />
               <em>Full Day-1 ownership<Dot /></em>
             </h1>
             <p className="lede">

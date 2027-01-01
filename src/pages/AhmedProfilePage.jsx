@@ -4,6 +4,7 @@ import { faqSchema } from '../config/schema';
 import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import LeadershipPlaybooksSection from '../components/ui/LeadershipPlaybooksSection';
+import { PROOF_FACTS } from '../config/organization';
 import '../styles/pages/about.css';
 
 const AHMED_GUIDES = [
@@ -72,10 +73,10 @@ const AHMED_PILLARS = [
 ];
 
 const AHMED_METRICS = [
-  { value: '192+', label: 'Client Accounts Served' },
+  { value: PROOF_FACTS.brandsServed, label: 'Client Accounts Served' },
   { value: 'GA4+CRM', label: 'Full Attribution Stack' },
-  { value: '22+', label: 'Industries Executed' },
-  { value: '7', label: 'Countries Reached' },
+  { value: `${PROOF_FACTS.industriesCount}`, label: 'Priority Industries' },
+  { value: `${PROOF_FACTS.countriesServedCount}`, label: 'Countries Reached' },
 ];
 
 const AHMED_LAWS = [

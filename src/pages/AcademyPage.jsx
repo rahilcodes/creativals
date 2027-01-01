@@ -42,7 +42,7 @@ const AcademyPage = () => {
           <div>
             <p className="eyebrow">The Growth Academy</p>
             <h1 className="h1">
-              Learn the math<br />
+              Learn the math <br />
               <em>behind the millions<Dot /></em>
             </h1>
             <p className="lede">

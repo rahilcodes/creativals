@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Arr, Dot, Rv, SecLabel } from '../ui/ds';
+import { PROOF_FACTS } from '../../config/organization';
 
 const PRIORITY_INDUSTRIES = [
   {
@@ -57,7 +58,7 @@ const MORE_VERTICALS = [
   { to: '/industries/restaurants', label: 'Restaurants & Cafes' },
   { to: '/industries/b2b-enterprise', label: 'B2B & Enterprise' },
   { to: '/industries/fitness', label: 'Fitness & Wellness' },
-  { to: '/industries', label: 'View All 9 Industry Playbooks' },
+  { to: '/industries', label: `View All ${PROOF_FACTS.industriesCount} Industry Playbooks` },
 ];
 
 const IndustriesGrid = () => (
@@ -67,7 +68,7 @@ const IndustriesGrid = () => (
         <SecLabel n="05">Industries we serve</SecLabel>
         <h2 className="h2">Engineered around<br /><span className="dim">high-intent verticals<Dot /></span></h2>
         <div className="sec-side">
-          <Link className="btn btn-line" to="/industries">Explore All 9 Industry Playbooks <Arr /></Link>
+          <Link className="btn btn-line" to="/industries">{`Explore All ${PROOF_FACTS.industriesCount} Industry Playbooks `}<Arr /></Link>
         </div>
       </Rv>
 

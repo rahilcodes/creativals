@@ -39,7 +39,7 @@ export function ProgrammaticHero({
           {eyebrow && <p className="eyebrow">{eyebrow}</p>}
 
           <h1 className={`h1${isLong ? ' pg-h1-long' : ''}`}>
-            {noDash(h1)}
+            {h1Accent ? `${noDash(h1)} ` : noDash(h1)}
             {h1Accent && (
               <>
                 <br />

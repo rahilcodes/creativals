@@ -5,6 +5,7 @@ import { getAllArticles } from '../data/blogArticles';
 import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
 import { CasePreviewFrame } from '../components/visuals/ArchitectureVisuals';
+import { PROOF_FACTS } from '../config/organization';
 import '../styles/pages/blog.css';
 
 const ARTICLES = getAllArticles();
@@ -33,7 +34,7 @@ const BlogPage = () => {
           <div>
             <p className="eyebrow">Creativals Insights &amp; Playbooks</p>
             <h1 className="h1">
-              Engineering,<br />
+              Engineering, <br />
               <em>growth &amp; code<Dot /></em>
             </h1>
             <p className="lede">
@@ -156,7 +157,7 @@ const BlogPage = () => {
             <a href={waLink('Hi! I visited your blog and want to consult on a web/app development project.')} target="_blank" rel="noreferrer" className="btn btn-paper">
               Get Free Growth Audit <Arr />
             </a>
-            <Link to="/services" className="btn btn-ghost">Explore All 36 Services <Arr /></Link>
+            <Link to="/services" className="btn btn-ghost">{`Explore All ${PROOF_FACTS.serviceCount} Services `}<Arr /></Link>
             <Link to="/pricing" className="btn btn-ghost">Compare Pricing Plans <Arr /></Link>
           </div>
           <div className="blog-links">

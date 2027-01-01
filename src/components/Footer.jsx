@@ -14,6 +14,7 @@ const SERVICE_LINKS = [
   { to: '/services/technical-seo', label: 'Technical SEO & AI Search' },
   { to: '/services/google-ads-ppc', label: 'Google Ads & Paid Social' },
   { to: '/services/custom-websites', label: 'Custom Web Development' },
+  { to: '/services/wordpress-development', label: 'WordPress Development' },
   { to: '/services/shopify-development', label: 'Shopify & E-Commerce' },
   { to: '/services/brand-identity', label: 'Branding & Creative Design' },
   { to: '/services/workflow-automations', label: 'AI & CRM Automation' },
@@ -140,7 +141,7 @@ const Footer = () => {
               We build systems that scale businesses, not just run ads. Strategy, tech, and creative, unified.
               Yes, we built this website too. <span className="accent">Notice how you're still reading?</span>
             </p>
-            <p className="fine">192+ brands served · 7 countries · Est. 2019</p>
+            <p className="fine">{`${PROOF_FACTS.brandsServed} brands served · ${PROOF_FACTS.countriesServedCount} countries · Est. ${PROOF_FACTS.foundingYear}`}</p>
             <Link className="ft-led" to="/mohammed-rahil-azeez">Led by Mohammed Rahil Azeez →</Link>
             {ORG.sameAs?.length > 0 && (
               <div className="ft-soc">

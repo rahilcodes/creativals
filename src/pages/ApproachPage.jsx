@@ -83,7 +83,7 @@ const ApproachPage = () => {
           <div>
             <p className="eyebrow">Proprietary system · 5 steps · One outcome</p>
             <h1 className="h1">
-              The Creativals<br />
+              The Creativals <br />
               <em>Growth Engine™</em>
             </h1>
             <p className="lede">

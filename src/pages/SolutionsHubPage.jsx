@@ -9,6 +9,7 @@ import {
   ProgrammaticHero,
 } from '../components/ui/ProgrammaticSections';
 import { Arr, Dot, Rv, SecLabel, noDash } from '../components/ui/ds';
+import { PROOF_FACTS } from '../config/organization';
 
 const SERVICE_LABELS = {
   seo: 'SEO & Organic',
@@ -321,7 +322,7 @@ const SolutionsHubPage = () => {
               </h3>
               <p>
                 {items.length === 0
-                  ? 'Browse our 36 core services and verified industry pages while the full 75-blueprint solutions index builds.'
+                  ? `Browse our ${PROOF_FACTS.serviceCount} core services and verified industry pages while the full solutions index builds.`
                   : 'Try clearing one filter or request a tailored custom scope directly from our Kondapur engineering & growth desk.'}
               </p>
               <div className="btn-row" style={{ marginTop: 20 }}>
@@ -374,7 +375,7 @@ const SolutionsHubPage = () => {
             </h2>
             <div className="sec-side">
               <p className="lede">
-                Every vertical in our matrix combines live deployment insights from our 192+ brand engagements across India, the USA, the UK, Canada, the UAE, Malaysia, Australia, and Guyana, eliminating wasted ad spend, slow mobile experiences, and regulatory friction.
+                {`Every vertical in our matrix combines live deployment insights from our ${PROOF_FACTS.brandsServed} brand engagements across ${PROOF_FACTS.countriesServedCount} countries (India, the USA, Canada, the UAE, Malaysia, Australia, and Guyana), eliminating wasted ad spend, slow mobile experiences, and regulatory friction.`}
               </p>
             </div>
           </Rv>

@@ -18,7 +18,7 @@ const HERO_STATS = [
   { v: PROOF_FACTS.brandsServed, l: `Brands Served Since ${PROOF_FACTS.foundingYear}` },
   { v: `${PROOF_FACTS.verifiedClientProfiles}+`, l: 'Verified Client Profiles' },
   { v: `${PROOF_FACTS.countriesServedCount}`, l: 'Countries Delivered' },
-  { v: '22+', l: 'Industries' },
+  { v: `${PROOF_FACTS.industriesCount}`, l: 'Priority Industries' },
 ];
 
 const WINS = ALL_CLIENTS.filter((c) => c.badge).map((c) => `${c.name}, ${c.badge.text}`);
@@ -60,7 +60,7 @@ const ResultsPage = () => {
           <div>
             <p className="eyebrow">Verified client roster · Filterable index</p>
             <h1 className="h1">
-              {`${PROOF_FACTS.brandsServed} brands scaled`}<br />
+              {`${PROOF_FACTS.brandsServed} brands scaled `}<br />
               <em>{`across ${PROOF_FACTS.countriesServedCount} countries`}<Dot /></em>
             </h1>
             <p className="lede">

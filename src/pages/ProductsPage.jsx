@@ -2,6 +2,7 @@ import React from 'react';
 import { useSEO } from '../hooks/useSEO';
 import { waLink } from '../components/ui/primitives';
 import { Arr, Dot, Rv, SecLabel } from '../components/ui/ds';
+import { PROOF_FACTS } from '../config/organization';
 import '../styles/pages/tools.css';
 
 const WA_MSG = 'Hi! I want to learn more about the internal tools you build for clients.';
@@ -29,7 +30,7 @@ const PRODUCTS = [
     status: 'Internal',
     live: false,
     tilt: '',
-    desc: 'An internal library of 500+ high-converting landing page blocks tested in live campaigns across 22+ industries. We deploy winning layouts in minutes.',
+    desc: `An internal library of 500+ high-converting landing page blocks tested in live campaigns across ${PROOF_FACTS.industriesCount} priority industries. We deploy winning layouts in minutes.`,
   },
 ];
 
@@ -48,7 +49,7 @@ const ProductsPage = () => {
           <div>
             <p className="eyebrow">Technology &amp; Engineering</p>
             <h1 className="h1">
-              We don't just<br />use software.<br />
+              We don't just <br />use software. <br />
               <em>We build it<Dot /></em>
             </h1>
             <p className="lede">

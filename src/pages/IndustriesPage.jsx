@@ -68,7 +68,7 @@ const IndustriesPage = () => {
           <div>
             <p className="eyebrow">{`${industries.length} industries · ${PROOF_FACTS.brandsServed} brands served since ${PROOF_FACTS.foundingYear}`}</p>
             <h1 className="h1">
-              Industry growth systems.<br />
+              Industry growth systems. <br />
               <em>Built for real buyer intent<Dot /></em>
             </h1>
             <p className="lede">

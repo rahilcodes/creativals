@@ -114,7 +114,7 @@ const AboutPage = () => {
           <div>
             <p className="eyebrow">Inside Creativals · Est. 2019 · Hyderabad, India</p>
             <h1 className="h1">
-              We don't run campaigns.<br />
+              We don't run campaigns. <br />
               <em>We build growth engines<Dot /></em>
             </h1>
             <p className="lede">

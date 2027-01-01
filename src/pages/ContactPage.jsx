@@ -234,7 +234,7 @@ const ContactPage = () => {
               <span suppressHydrationWarning>{isOnline ? 'Hyderabad HQ online · Mon–Sat, 10 AM–7 PM IST' : 'Kondapur, Hyderabad HQ · Submit brief 24/7'}</span>
             </p>
             <h1 className="h1">
-              Talk to our team<br />
+              Talk to our team <br />
               <em>in Hyderabad<Dot /></em>
             </h1>
             <p className="lede">

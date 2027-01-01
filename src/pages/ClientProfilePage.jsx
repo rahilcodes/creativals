@@ -67,10 +67,8 @@ const ClientProfilePage = () => {
             <div>
               <p className="eyebrow">{`${client.industry} · ${client.country}`}</p>
               <h1 className="h1">
-                {client.client}
-                {seo?.h1Sub && (
-                  <span className="h1-sub">{noDash(seo.h1Sub)}</span>
-                )}
+                {seo?.h1Sub ? `${client.client} ` : client.client}
+                {seo?.h1Sub && <span className="h1-sub">{noDash(seo.h1Sub)}</span>}
               </h1>
               <p className="lede">{noDash(client.summary)}</p>
 

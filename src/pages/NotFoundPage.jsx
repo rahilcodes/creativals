@@ -19,7 +19,7 @@ const NotFoundPage = () => {
         <div>
           <p className="eyebrow">Error 404 · Page not found</p>
           <h1 className="h1">
-            This page<br />
+            This page <br />
             <em>ghosted you<Dot /></em>
           </h1>
           <p className="lede">

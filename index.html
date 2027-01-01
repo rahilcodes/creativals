@@ -19,6 +19,9 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       (function(){
+        var host = (window.location.hostname || '').toLowerCase();
+        var isLocal = !host || host === 'localhost' || host === '127.0.0.1' || host === '0.0.0.0' || host === '[::1]' || host === '::1' || /\.(local|localhost)$/.test(host);
+        if (isLocal) return;
         var loaded = false;
         function loadGtm() {
           if (loaded) return;

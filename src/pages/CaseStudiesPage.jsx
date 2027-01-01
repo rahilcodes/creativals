@@ -128,7 +128,7 @@ const CaseStudiesPage = () => {
           <div>
             <p className="eyebrow">Unified Agency Portfolio · 7 Disciplines</p>
             <h1 className="h1">
-              Full-service work.<br />
+              Full-service work. <br />
               <em>Verified client craft<Dot /></em>
             </h1>
             <p className="lede">

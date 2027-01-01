@@ -49,8 +49,10 @@ export const trackConversionLinkClick = (event) => {
   const isCareerPage = pagePath.startsWith('/join-us') || link.dataset.trackFunnel === 'careers';
 
   if (isCareerPage) {
-    if (href.startsWith('mailto:') || href.includes('wa.me/')) {
-      trackEvent('career_apply_click', { location, page_path: pagePath });
+    if (href.includes('wa.me/')) {
+      trackEvent('career_whatsapp_click', { location, page_path: pagePath, enquiry_type: 'career', funnel_type: 'careers', link_url: href.split('?')[0] });
+    } else if (href.startsWith('mailto:')) {
+      trackEvent('career_apply_click', { location, page_path: pagePath, enquiry_type: 'career', funnel_type: 'careers' });
     }
     return;
   }

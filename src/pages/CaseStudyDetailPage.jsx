@@ -69,10 +69,8 @@ const CaseStudyDetailPage = () => {
             <div>
               <p className="eyebrow">{`${cs.industry} · ${cs.country}`}</p>
               <h1 className="h1">
-                {cs.client}
-                {seo?.h1Sub && (
-                  <span className="h1-sub">{noDash(seo.h1Sub)}</span>
-                )}
+                {seo?.h1Sub ? `${cs.client} ` : cs.client}
+                {seo?.h1Sub && <span className="h1-sub">{noDash(seo.h1Sub)}</span>}
               </h1>
               <p className="lede lede-strong">{noDash(cs.headline)}</p>
               <p className="lede">{noDash(cs.overview)}</p>
