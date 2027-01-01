@@ -12,148 +12,147 @@
     "usa",
     "austin",
     "texas",
-    "saas",
-    "ecommerce"
+    "revops",
+    "cpg"
   ],
-  "metaTitle": "Austin SaaS Web, Shopify CRO & SEO Agency | Creativals",
-  "metaDesc": "Custom React/WordPress builds, Technical SEO, n8n/HubSpot automation, and D2C CRO for Austin, Domain & Silicon Hills growth teams.",
-  "primaryKeyword": "austin silicon hills saas web and shopify cro",
-  "eyebrow": "Austin Commercial Metro · CST (-06:00) Morning Overlap · USD ($)",
-  "h1": "Web, SEO & RevOps Pods",
+  "metaTitle": "Austin RevOps, SaaS Web & Texas CPG Pod | Creativals",
+  "metaDesc": "n8n and HubSpot RevOps, React SaaS hubs and CPG Shopify stores for Austin, Round Rock and Domain teams. CST morning sync, USD ($) billing, W-8 docs.",
+  "primaryKeyword": "austin hubspot revops saas web and cpg shopify",
+  "eyebrow": "Central Texas · Silicon Hills · CST/CDT Morning Sync · USD ($)",
+  "h1": "RevOps, SaaS Web & CPG Craft",
   "h1Accent": "for Austin Growth Teams",
-  "heroSub": "Helping Downtown Austin SaaS teams, Domain tech companies, South Congress D2C Shopify brands, and Central Texas service operators scale lean with dedicated React engineering, BOFU SEO, and n8n/HubSpot RevOps.",
+  "heroSub": "Austin founders prize lean execution, working code, and measurable pipeline over six-figure coastal retainers. Creativals plugs senior React engineers, BOFU search architects, and self-hosted n8n/HubSpot builders directly into Downtown, Domain, and Round Rock teams across Central Time mornings.",
   "stats": [
     {
-      "v": "CST Sync",
-      "l": "Morning Live Window"
+      "v": "CST/CDT",
+      "l": "8AM–12PM Live Window"
     },
     {
-      "v": "Lean GTM",
-      "l": "Zero Agency Bloat"
+      "v": "W-8 Series",
+      "l": "Clean US Vendor Docs"
     },
     {
-      "v": "USD $",
-      "l": "Milestone Clarity"
+      "v": "USD ($)",
+      "l": "Fixed Sprint Scopes"
     }
   ],
   "badges": [
-    "Silicon Hills SaaS Web",
-    "Shopify & CPG D2C CRO",
-    "n8n + HubSpot RevOps",
-    "Texas Local Map SEO"
+    "Self-Hosted n8n + HubSpot",
+    "Austin CPG & Beverage D2C",
+    "Silicon Hills BOFU SEO",
+    "TDPSA & ADA Hygiene"
   ],
   "primaryCtaLabel": "Request Austin Scope →",
-  "defaultGoal": "Custom Website / Web App Build",
+  "defaultGoal": "AI, WhatsApp & CRM Automation",
   "sections": [
     {
-      "id": "corridors",
-      "eyebrow": "Market Geography",
-      "heading": "Economic Corridors & Digital Demand in Austin",
+      "id": "texas-founder-ethos",
+      "eyebrow": "Central Texas Context",
+      "heading": "Stretching Runway Across Silicon Hills Without Coastal Agency Tax",
       "paragraphs": [
-        "Within Austin, digital purchasing journeys cluster heavily through Downtown Austin-2nd Street SaaS & venture core, North Austin Domain tech hub, South Congress-East Austin consumer D2C and hospitality scene, and Round Rock-Cedar Park commercial corridors.",
-        "Across North Austin Domain tech hub, outdated brochure templates fail mobile Core Web Vitals checks and leak urgent phone or WhatsApp enquiries straight to faster competitors."
+        "Between Downtown's 2nd Street software cluster, North Austin's Domain campuses, and fast-growing suburbs from Cedar Park to Lakeway, Austin operators move fast and scrutinize every vendor dollar against pipeline payback.",
+        "Hiring separate freelancers for frontend React builds, comparison SEO, Shopify subscriptions, and HubSpot workflows introduces endless Slack ping-pong. Consolidating web engineering, organic demand, and n8n automation inside one Hyderabad HQ pod trims handoff drag while protecting Series A or bootstrapped runway."
       ]
     },
     {
-      "id": "verticals",
-      "eyebrow": "Sector Fit",
-      "heading": "Industry Playbooks Built for Austin",
+      "id": "austin-growth-tracks",
+      "eyebrow": "Verified Remits",
+      "heading": "Four Practical Playbooks Built for Central Texas Operators",
       "paragraphs": [
-        "Our Austin engagements focus on sectors where we have direct delivery experience."
+        "Our Austin engagements align around software, specialty consumer goods, and growing regional services:"
       ],
       "bullets": [
-        "Bootstrapped & Venture B2B SaaS Startups: Austin founders stretch runway smartly by deploying our React/Vite and Technical SEO pod to ship comparison hubs, free calculators, and product redesigns fast.",
-        "CPG, Food, Beverage & Lifestyle Shopify Brands: Austin's booming specialty beverage and consumer retail scene scales direct-to-consumer subscriptions and retail locators on crisp Shopify storefronts.",
-        "Central Texas Dental, MedSpa & Real Estate Teams: Rapid population growth across Austin, Round Rock, and Lakeway creates prime Map Pack opportunities for modern clinic and brokerage sites.",
-        "Regional Trade Contractors & Advisory Firms: Replacing dated WordPress themes with sub-1.5s mobile conversion flows turns local searchers into booked consultations."
+        "Self-Hosted n8n, HubSpot & Webhook RevOps: Eliminate escalating Zapier task bills by migrating trial-signup alerts, Clearbit/Apollo enrichment, Calendly routing, and Slack deal notifications into clean self-hosted n8n pipelines owned inside your cloud.",
+        "B2B SaaS Comparison Hubs & Fast React Marketing Sites: Ship interactive calculators, competitor alternative pages, integration directories, and AI-readable documentation built for ChatGPT/Perplexity discovery alongside traditional Google SERPs.",
+        "Austin CPG, Specialty Beverage & Retail Shopify Stores: Recurring subscription UX, retail store locators for Central Texas grocers, wholesale B2B inquiry gates, and sharp mobile product stories backed by live US beverage work (Brewed Roots Coffee).",
+        "Williamson & Travis County Clinics, MedSpas & Contractors: Fast bilingual English/Spanish intake flows reaching expanding Round Rock, Georgetown, Pflugerville, and South Congress neighborhoods with clear SMS follow-up."
       ]
     },
     {
-      "id": "vernacular-speed",
-      "eyebrow": "Technical & Local SEO",
-      "heading": "Vernacular Query Patterns & Core Web Vitals",
+      "id": "texas-privacy-ada",
+      "eyebrow": "US Compliance",
+      "heading": "TDPSA Privacy Hygiene, ADA Title III Checks & US Vendor Paperwork",
       "paragraphs": [
-        "Austin's founder culture prizes pragmatic ROI, clean American copy, and fast execution over stiff corporate bureaucracy — plus English/Spanish coverage for growing Central Texas consumer services.",
-        "Uniting frontend engineering, Technical SEO, and n8n/HubSpot automation inside one pod eliminates handoff lag for lean Austin marketing directors.",
-        "Prioritizing Silicon Hills SaaS Web, Shopify & CPG D2C CRO, n8n + HubSpot RevOps, Texas Local Map SEO alongside clean Austin, TX, USA structured data helps organizations around Downtown Austin-2nd Street SaaS & venture core convert mobile visitors without sacrificing page speed or crawl clarity."
+        "With the Texas Data Privacy and Security Act (TDPSA) in effect alongside ongoing ADA Title III web-accessibility litigation across US commercial sites, Austin builds ship with plain-language cookie opt-out links, semantic heading trees, descriptive alt attributes, keyboard-navigable forms, and WCAG-aligned color contrast from launch.",
+        "Finance and procurement teams receive standard USD ($) invoices, executed NDAs, IP-assignment clauses, and IRS W-8 series vendor documentation so onboarding finishes quickly."
       ]
     },
     {
-      "id": "delivery-pricing",
-      "eyebrow": "Engagement Model",
-      "heading": "Collaboration Schedule & Commercial Terms",
+      "id": "austin-hq-clarity",
+      "eyebrow": "Accountability & Proof",
+      "heading": "Kondapur HQ Engineering, US Phone Desk & Live US Builds",
       "paragraphs": [
-        "Daily CST morning overlap (08:00–12:00 Austin time) backed by our US phone desk (+1 628 628 4743) and honest Kondapur HQ engineering in transparent USD ($) scopes. Our Kondapur studio supports Austin organizations directly via scheduled video sprints without fabricating local storefront pins.",
-        "Backed by US specialty beverage commerce (Brewed Roots Coffee), California AI SaaS UX (Ansera AI), and US brokerage/trade platforms (Gore-Rabell, Miami Boat Lifts). Backed by 43 domain-verified live builds across 7 countries within our 192+ brand track record, every deliverable ships under client ownership."
+        "All code, strategy, and creative execute remotely from our Kondapur, Hyderabad studio—no rented Congress Avenue virtual suites. Reach our Americas desk on +1 628 628 4743 or book morning Central Time sprint check-ins (8:00 AM–12:00 PM CST/CDT).",
+        "Inspect live US production sites across specialty beverage retail (Brewed Roots Coffee), California AI SaaS UX (Ansera AI), Florida brokerages (Gore-Rabell, Realtor Shakir), and coastal trades (Miami Boat Lifts) directly in our portfolio."
       ]
     }
   ],
   "table": {
-    "title": "Growth Scope Tiers for Austin",
-    "subtitle": "Comparing foundation, acquisition, and automation tracks across Austin.",
+    "title": "Austin Stack & Runway Comparison",
+    "subtitle": "Where consolidated sprint engineering outperforms fragmented US contractor stacks.",
     "columns": [
-      "Growth Pillar",
-      "Best Suited For",
-      "Deliverable Focus"
+      "Central Texas Segment",
+      "Common Bottleneck",
+      "Target Architecture"
     ],
     "rows": [
       [
-        "Bootstrapped & Venture B2B SaaS Startups",
-        "Downtown Austin-2nd Street SaaS & venture core buyers",
-        "Silicon Hills SaaS Web with GA4 tracking"
+        "Downtown / Domain SaaS",
+        "Expensive Zapier tiers & slow Webflow demos",
+        "Self-hosted n8n + static React + HubSpot routing"
       ],
       [
-        "CPG, Food, Beverage & Lifestyle Shopify Brands",
-        "North Austin Domain tech hub demand",
-        "Shopify & CPG D2C CRO + schema clarity"
+        "East Austin / SoCo CPG",
+        "One-off Shopify orders with weak repeat share",
+        "Subscription flows + grocer locator + retention SMS"
       ],
       [
-        "Central Texas Dental, MedSpa & Real Estate Teams",
-        "Regional Austin intent",
-        "n8n + HubSpot RevOps eliminating aggregator fees"
+        "Round Rock / Lakeway Local",
+        "Outdated themes missing Spanish/mobile demand",
+        "Fast bilingual service UX + local Pack hygiene"
       ],
       [
-        "Regional Trade Contractors & Advisory Firms",
-        "Growth-stage Austin teams",
-        "Texas Local Map SEO with Day-1 IP control"
+        "Regional B2B Advisory",
+        "Founders answering unqualified inbox inquiries",
+        "Work-email intake gates + auto Calendly booking"
       ]
     ]
   },
-  "checklistTitle": "Four-Stage Execution Cadence in Austin",
+  "checklistTitle": "How Austin Teams Ramp Up in Four Sprints",
   "steps": [
     {
-      "title": "Diagnostic Baseline · Austin",
-      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Downtown Austin-2nd Street SaaS & venture core while verifying clean GA4 and Search Console telemetry."
+      "title": "Tooling & Funnel Triage (CST Morning)",
+      "desc": "Map current HubSpot lifecycle stages, Zapier spend, site Lighthouse bottlenecks, and high-intent search gaps during an 8:00–12:00 Central Time kickoff call."
     },
     {
-      "title": "Speed & Schema · Bootstrapped & Venture B2B SaaS Startups",
-      "desc": "Ship sub-1.5s mobile pages and Silicon Hills SaaS Web tailored to Austin device and network conditions with full repo ownership."
+      "title": "RevOps & Accessibility Foundation",
+      "desc": "Stand up clean n8n webhook flows, TDPSA privacy opt-out copy, and ADA-aware semantic markup across primary landing templates."
     },
     {
-      "title": "Demand Capture · CPG, Food, Beverage & Lifestyle Shopify Brands",
-      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Austin phrasing."
+      "title": "High-Intent Pages & Subscription UX",
+      "desc": "Deploy SaaS comparison hubs, interactive calculators, or Shopify CPG store-locator modules directly inside your GitHub repository via reviewed PRs."
     },
     {
-      "title": "Lifecycle Sync · CRM & Retention",
-      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Austin sales desks respond within minutes."
+      "title": "Pipeline Velocity & Monthly Review",
+      "desc": "Measure held demo calls, subscription take-rate, and non-branded search clicks inside GA4 and CRM dashboards—adjusting backlog priorities monthly."
     }
   ],
   "faqs": [
     {
-      "q": "Where does Creativals execute work for Austin clients?",
-      "a": "Our Kondapur studio supports Austin organizations directly via scheduled video sprints without fabricating local storefront pins. Teams across Downtown Austin-2nd Street SaaS & venture core collaborate directly with our Kondapur, Hyderabad strategists and engineers via scheduled video sprints and shared Slack/WhatsApp channels."
+      "q": "Can your US vendor paperwork satisfy an Austin SaaS startup's finance team?",
+      "a": "Yes. We provide standard W-8 series vendor tax forms (as applicable to your procurement checklist), clear mutual NDAs, explicit Day-1 intellectual property assignment, and USD ($) milestone invoices payable via standard international wire rails."
     },
     {
-      "q": "Which Austin sectors see the fastest digital ROI with your pod?",
-      "a": "Businesses across Austin operating in Bootstrapped & Venture B2B SaaS Startups and CPG, Food, Beverage & Lifestyle Shopify Brands typically unlock immediate gains by fixing slow mobile pages, Map Pack gaps, and unrouted enquiries. Backed by US specialty beverage commerce (Brewed Roots Coffee), California AI SaaS UX (Ansera AI), and US brokerage/trade platforms (Gore-Rabell, Miami Boat Lifts)."
+      "q": "Do you have engineers sitting in Austin, Texas?",
+      "a": "No. We work transparently out of Kondapur, Hyderabad, India—never claiming a virtual mailbox on Congress Avenue. Morning Central Time windows (8:00 AM–12:00 PM CST/CDT) and our US phone line (+1 628 628 4743) keep daily communication tight."
     },
     {
-      "q": "How does Creativals handle bilingual or regional queries across Austin?",
-      "a": "Austin's founder culture prizes pragmatic ROI, clean American copy, and fast execution over stiff corporate bureaucracy — plus English/Spanish coverage for growing Central Texas consumer services. Structuring separate clean URLs and localized schema prevents keyword cannibalization across North Austin Domain tech hub."
+      "q": "Can you replace expensive Zapier plans with self-hosted n8n workflows?",
+      "a": "Yes. We deploy n8n inside your own cloud environment, migrate multi-step CRM enrichment and Slack alert automations cleanly, add error-retry webhooks, and hand full admin documentation to your ops lead."
     },
     {
-      "q": "Who owns the website code, domains, and ad accounts for Austin projects?",
-      "a": "Every Austin client retains 100% Day-1 administrative ownership of GitHub repositories, domain registrars, GA4 properties, Google Ads, and CRM instances."
+      "q": "Which live US websites prove your team's production quality?",
+      "a": "Our portfolio features verified US production builds including Brewed Roots Coffee (specialty beverage commerce), Gore-Rabell Real Estate, Realtor Shakir, Miami Boat Lifts, Happy Jacks Training, and Dyana's Mobile Pet Service."
     }
   ],
   "relatedLinks": [
@@ -161,25 +160,25 @@
       "to": "/us",
       "label": "United States Hub (/us)",
       "tag": "Country Hub",
-      "note": "US Web Engineering, SEO & RevOps"
-    },
-    {
-      "to": "/locations/san-francisco",
-      "label": "San Francisco Hub",
-      "tag": "US Peer",
-      "note": "California AI & SaaS engineering"
+      "note": "US engineering, USD scopes & live US builds"
     },
     {
       "to": "/services/workflow-automations",
-      "label": "n8n & CRM Automation",
+      "label": "n8n & Workflow Automation",
       "tag": "Service",
-      "note": "HubSpot, Zapier & AI lead routing"
+      "note": "Cut Zapier bloat & wire HubSpot cleanly"
     },
     {
-      "to": "/industries/ecommerce-brands",
-      "label": "D2C & Shopify Growth",
-      "tag": "Vertical",
-      "note": "Subscription & checkout CRO"
+      "to": "/services/ai-seo-geo",
+      "label": "AI Search & GEO",
+      "tag": "Service",
+      "note": "Win citations in ChatGPT & Perplexity"
+    },
+    {
+      "to": "/clients/brewed-roots-coffee",
+      "label": "Brewed Roots Coffee",
+      "tag": "Live US Proof",
+      "note": "Verified US specialty beverage storefront"
     }
   ]
 }

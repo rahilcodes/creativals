@@ -14,21 +14,21 @@
     "saas",
     "kannada"
   ],
-  "metaTitle": "Web Engineering & Growth Studio Bengaluru | Creativals",
-  "metaDesc": "Custom React/Next.js product sites, Technical SEO, AI search (GEO), and HubSpot/n8n automation for Koramangala, Indiranagar & Whitefield teams.",
-  "primaryKeyword": "web engineering and growth studio bengaluru",
-  "eyebrow": "Bengaluru Commercial Metro · React/Next.js & RevOps · INR (₹) Scoped",
-  "h1": "Web Engineering & Growth Studio",
-  "h1Accent": "for Bengaluru Teams",
-  "heroSub": "Built for Koramangala SaaS founders, Indiranagar D2C labels, Whitefield enterprise platforms, and HSR Layout product startups — complementing our dedicated Bangalore digital marketing hub with deep frontend speed, Technical SEO, and n8n RevOps.",
+  "metaTitle": "React & Next.js Web Engineering Bengaluru | Creativals",
+  "metaDesc": "Custom React, Next.js, WordPress and n8n RevOps engineering for Koramangala, Indiranagar and Whitefield teams, delivered remotely from Hyderabad HQ.",
+  "primaryKeyword": "react nextjs web engineering studio bengaluru",
+  "eyebrow": "Remote for Bengaluru · React, Next.js & RevOps · INR (₹)",
+  "h1": "React & Next.js Web Engineering",
+  "h1Accent": "for Bengaluru Product Teams",
+  "heroSub": "Dedicated frontend engineering, headless CMS architecture, GitHub PR delivery, and n8n/HubSpot integration for Koramangala, Indiranagar, HSR Layout, and Whitefield tech teams — separate from our full-service Bangalore marketing agency hub.",
   "stats": [
     {
       "v": "<1.2s",
       "l": "React/Vite LCP"
     },
     {
-      "v": "AI GEO",
-      "l": "LLM Search Citations"
+      "v": "GitHub PR",
+      "l": "Day-1 Repo Ownership"
     },
     {
       "v": "n8n+CRM",
@@ -98,23 +98,23 @@
     "rows": [
       [
         "Seed-to-Series B SaaS & AI Startups",
-        "Koramangala 4th–8th Block startup cluster buyers",
-        "SaaS Marketing Websites with GA4 tracking"
+        "Koramangala & HSR Layout product teams",
+        "React/Next.js marketing builds + interactive ROI tools"
       ],
       [
-        "Indiranagar & HSR Consumer D2C Brands",
-        "Indiranagar D2C and design studios demand",
-        "BOFU Comparison SEO + schema clarity"
+        "Headless CMS & Performance Rebuilds",
+        "Indiranagar design & engineering leads",
+        "Git-managed WordPress/Next.js + Core Web Vitals 95+"
       ],
       [
-        "Multi-Branch Dental, Dermatology & Orthopedic Clinics",
-        "Regional Bengaluru intent",
-        "Shopify Plus & D2C CRO eliminating aggregator fees"
+        "RevOps & CRM Workflow Plumbing",
+        "Whitefield & Electronic City B2B ops",
+        "Self-hosted n8n, HubSpot & Slack lead routing"
       ],
       [
-        "East & North Bengaluru KRERA Residential Projects",
-        "Growth-stage Bengaluru teams",
-        "HubSpot & n8n Pipelines with Day-1 IP control"
+        "KRERA & Clinic Web Architecture",
+        "Sarjapur, Hebbal & South Bengaluru",
+        "Fast mobile intake forms + structured schema"
       ]
     ]
   },
@@ -133,7 +133,7 @@
       "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Bengaluru phrasing."
     },
     {
-      "title": "CRM & Retention · CRM & Retention",
+      "title": "CRM & Retention Wiring",
       "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Bengaluru sales desks respond within minutes."
     }
   ],
@@ -158,9 +158,9 @@
   "relatedLinks": [
     {
       "to": "/digital-marketing-agency-bangalore",
-      "label": "Strategic Bangalore Agency Page",
-      "tag": "Flagship Hub",
-      "note": "Full Bangalore digital marketing & paid media hub"
+      "label": "Bangalore Digital Marketing Hub",
+      "tag": "Marketing Hub",
+      "note": "Full-service SaaS SEO, GEO, paid ads & demand gen"
     },
     {
       "to": "/locations/karnataka",

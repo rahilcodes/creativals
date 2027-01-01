@@ -11,148 +11,149 @@
     "global",
     "uk",
     "london",
-    "gmt",
+    "wordpress",
+    "ecommerce",
+    "cro",
     "gbp"
   ],
-  "metaTitle": "London Web Engineering, Technical SEO & CRO | Creativals",
-  "metaDesc": "Bespoke React, Shopify & WordPress engineering, Technical SEO, and HubSpot RevOps for Shoreditch, Soho & City of London teams — GBP (£) scoped.",
-  "primaryKeyword": "london gmt web engineering and technical seo pod",
-  "eyebrow": "London Commercial Metro · 08:30–14:30 GMT/BST Overlap · GBP (£) Scoped",
-  "h1": "UK-Ready Web & Technical SEO",
+  "metaTitle": "WordPress, Ecommerce & CRO Agency London | Creativals",
+  "metaDesc": "Remote WordPress agency, Shopify ecommerce builds & conversion optimisation for London teams. 08:30-14:30 GMT overlap, UK GDPR hygiene, GBP (£) scopes.",
+  "primaryKeyword": "wordpress ecommerce and conversion optimisation agency london",
+  "eyebrow": "Greater London · Zone 1 to Canary Wharf · 08:30–14:30 GMT/BST · GBP (£)",
+  "h1": "WordPress, Ecommerce & CRO",
   "h1Accent": "for London Teams",
-  "heroSub": "Giving Shoreditch SaaS startups, Soho partner agencies, Mayfair/Marylebone private clinics, and London Shopify merchants senior React, WordPress, and Technical SEO capacity with full GMT/BST morning-to-afternoon overlap — without Zone 1 agency overheads.",
+  "heroSub": "London marketing directors choose Creativals when Zone 1 agency retainers stop justifying slow Gutenberg builds, leaking checkout funnels, and sluggish ticket turnarounds. Senior React, WordPress, Shopify, and conversion optimisation specialists collaborate synchronously across GMT/BST mornings directly from our Kondapur, Hyderabad HQ.",
   "stats": [
     {
-      "v": "6 Hrs",
-      "l": "Daily GMT Overlap"
+      "v": "6h Live",
+      "l": "GMT/BST Morning Window"
     },
     {
-      "v": "UK GDPR",
-      "l": "Privacy-First UX"
+      "v": "PECR + AA",
+      "l": "UK GDPR & WCAG Hygiene"
     },
     {
-      "v": "GBP £",
-      "l": "Fixed Milestones"
+      "v": "GBP (£)",
+      "l": "Milestone Invoices"
     }
   ],
   "badges": [
-    "Shoreditch SaaS & Fintech",
-    "Agency White-Label Pods",
-    "UK GDPR & WCAG Craft",
-    "Shopify Plus & D2C CRO"
+    "WordPress Agency London",
+    "Ecommerce Agency London",
+    "Conversion Optimisation London",
+    "NDA White-Label Capacity"
   ],
-  "primaryCtaLabel": "Request London Scope →",
+  "primaryCtaLabel": "Request London Brief →",
   "defaultGoal": "Custom Website / Web App Build",
   "sections": [
     {
-      "id": "corridors",
-      "eyebrow": "District Breakdown",
-      "heading": "Key Business Districts & Buyer Zones in London",
+      "id": "london-buying-realities",
+      "eyebrow": "Capital Commercial Context",
+      "heading": "Why Central London Retainers Break Down at Execution Speed",
       "paragraphs": [
-        "High-intent commercial traffic in London originates across Shoreditch-Old Street tech & SaaS cluster, Soho-Fitzrovia creative & PR partner agencies, City of London-Canary Wharf fintech & consulting firms, and Marylebone-Kensington private medical & retail brands.",
-        "Buyers comparing providers around Soho-Fitzrovia creative & PR partner agencies verify mobile speed, transparent scope details, and local credibility within seconds of opening a search result."
+        "Operating inside Shoreditch, Soho, Fitzrovia, Marylebone, or the City carries intense commercial overhead. Businesses seeking a dependable WordPress agency in London or a conversion optimisation agency in London frequently pay steep day rates only to have strategy handed off to junior freelancers once the pitch closes.",
+        "We replace layered account management with direct access to engineers, technical SEOs, and UX designers across 08:30 to 14:30 GMT/BST. Standups, staging reviews, Figma handoffs, and pull requests happen inside your normal London working morning while afternoon builds continue asynchronously ahead of the next day's standup."
       ]
     },
     {
-      "id": "verticals",
-      "eyebrow": "Vertical Strategy",
-      "heading": "How Verified Verticals Win in London",
+      "id": "london-capabilities",
+      "eyebrow": "Three Specialist Remits",
+      "heading": "Custom WordPress, Ecommerce Builds & Conversion Optimisation",
       "paragraphs": [
-        "Our London engagements focus on sectors where we have direct delivery experience."
+        "London buyers typically engage our pod around three distinct commercial bottlenecks where code quality directly dictates margin:"
       ],
       "bullets": [
-        "Shoreditch SaaS, Fintech & B2B Platforms: Fast React/Next.js product marketing sites, interactive ROI calculators, and Technical SEO built to scale UK and European enterprise pipeline.",
-        "Soho & Fitzrovia Creative, Brand & PR Agencies: Partner transparently under NDA with our senior React, Gutenberg WordPress, Shopify, and Technical SEO engineers to expand delivery capacity cleanly.",
-        "Marylebone & Canary Wharf Private Clinics & Dental: CQC-aware British clinical copywriting, consultant bio architecture, and local London borough Map Pack SEO.",
-        "London D2C Shopify & Multi-Currency Retail: Sub-1.4s mobile PDPs, GBP/EUR currency UX, and Klaviyo retention systems tuned for competitive UK paid acquisition."
+        "Bespoke WordPress Agency Support for London Publishers, B2B & Clinics: Clean custom Gutenberg block themes replacing fragile Elementor or Divi stacks, tightened plugin inventories, structured CQC-conscious clinical pages around Marylebone and Harley Street, and Git-managed staging workflows.",
+        "Shopify & WooCommerce Ecommerce Agency Engineering for London Brands: Sub-1.5s mobile product pages, GBP/EUR multi-currency handling via Shopify Markets, checkout friction removal, clean merchant feed hygiene, and Klaviyo lifecycle automation protecting paid search ROAS.",
+        "Conversion Optimisation Audits & Experimentation Sprints: Heuristic teardowns of landing pages, session-recording triage, copy hierarchy adjustments grounded in British English idiom, form-field trimming, and GA4 server-side funnel instrumentation for Shoreditch SaaS and Canary Wharf advisory desks.",
+        "NDA Partner Pods for Soho & Clerkenwell Creative Studios: Quiet white-label engineering capacity when retained PR, brand, or design houses win sudden React, WordPress, or Technical SEO scopes without wanting permanent London headcount."
       ]
     },
     {
-      "id": "vernacular-speed",
-      "eyebrow": "Search Behavior",
-      "heading": "Voice Search, Regional Scripts & Speed",
+      "id": "uk-compliance-editorial",
+      "eyebrow": "Compliance & Editorial QA",
+      "heading": "UK GDPR, PECR Consent Gates & British English Precision",
       "paragraphs": [
-        "London engagements demand crisp British English spelling and idiom, understated editorial authority, and strict UK GDPR / PECR cookie consent hygiene.",
-        "Every UK build ships with clean semantic HTML, explicit PECR-compliant cookie/consent gates, British English copy QA, and Day-1 GitHub ownership.",
-        "Prioritizing Shoreditch SaaS & Fintech, Agency White-Label Pods, UK GDPR & WCAG Craft, Shopify Plus & D2C CRO alongside clean London, United Kingdom structured data helps organizations around Shoreditch-Old Street tech & SaaS cluster convert mobile visitors without sacrificing page speed or crawl clarity."
+        "Sloppy cookie banners and US-spelled templates erode trust instantaneously with London B2B procurement leads and legal teams. Before any staging release goes live, our QA checklist enforces strict PECR prior-consent gating before analytics tags fire, plain-English UK GDPR privacy notices, and accessible WCAG 2.2 AA colour contrast and keyboard focus states.",
+        "Editorial review swaps Americanisms for natural British phrasing across headlines, checkout buttons, error messages, and meta tags—keeping Shoreditch product marketers and Westminster policy teams free from embarrassing copy fixes post-launch."
       ]
     },
     {
-      "id": "delivery-pricing",
-      "eyebrow": "HQ & Scoping",
-      "heading": "Honest Remote Governance & Currency Fit",
+      "id": "london-governance",
+      "eyebrow": "Transparency & Proof",
+      "heading": "Honest Hyderabad HQ Delivery, Sterling Billing & Day-1 IP",
       "paragraphs": [
-        "Collaborate synchronously across 08:30–14:30 GMT/BST London hours from our Hyderabad HQ (we never rent fake Shoreditch or Regent Street virtual addresses), billed transparently in GBP (£). Every London client keeps Day-1 IP control while collaborating with our real Hyderabad HQ team.",
-        "Backed by live Commonwealth/English-market builds including Shield Lock & Key (Australia), Quick Cell Repairs (Canada), and enterprise B2B platforms (CurlVee, Ansera AI). Across 192+ archived client engagements and 43 audited live profiles, our pod prioritizes verified shipping code over unbacked claims."
+        "We never rent a Regent Street mailbox or invent a +44 virtual switchboard. Every London project is staffed out of our single physical office in Kondapur, Hyderabad, scoped cleanly in GBP (£) via fixed-milestone build contracts or flexible rolling monthly retainers without punitive exit clauses.",
+        "Client organisations retain Day-1 administrative control of GitHub repositories, Cloudflare DNS, GA4, Merchant Center, and WordPress hosting. English-market production references you can inspect live today include Shield Lock & Key in Australia, Quick Cell Repairs in Canada, CurlVee, and Ansera AI."
       ]
     }
   ],
   "table": {
-    "title": "London Growth Architecture Summary",
-    "subtitle": "Structured breakdown of web, search, and automation priorities in London.",
+    "title": "London Engagement Scopes by Commercial Problem",
+    "subtitle": "Mapping London buyer remits to concrete technical outputs and acceptance checks.",
     "columns": [
-      "Module",
-      "Buyer Context",
-      "Technical Standard"
+      "Remit",
+      "Typical London District",
+      "Key Acceptance Check"
     ],
     "rows": [
       [
-        "Shoreditch SaaS, Fintech & B2B Platforms",
-        "Shoreditch-Old Street tech & SaaS cluster buyers",
-        "Shoreditch SaaS & Fintech with GA4 tracking"
+        "Custom WordPress Block Theme",
+        "Marylebone, Holborn & Westminster firms",
+        "Zero builder bloat, Core Web Vitals green on mobile"
       ],
       [
-        "Soho & Fitzrovia Creative, Brand & PR Agencies",
-        "Soho-Fitzrovia creative & PR partner agencies demand",
-        "Agency White-Label Pods + schema clarity"
+        "Shopify / WooCommerce Build",
+        "East London, Camden & West End merchants",
+        "GBP/EUR checkout QA, clean Merchant Center schema"
       ],
       [
-        "Marylebone & Canary Wharf Private Clinics & Dental",
-        "Regional London intent",
-        "UK GDPR & WCAG Craft eliminating aggregator fees"
+        "Conversion Optimisation Sprint",
+        "Shoreditch SaaS & Canary Wharf B2B",
+        "GA4 funnel events verified, testable hypotheses shipped"
       ],
       [
-        "London D2C Shopify & Multi-Currency Retail",
-        "Growth-stage London teams",
-        "Shopify Plus & D2C CRO with Day-1 IP control"
+        "White-Label Studio Capacity",
+        "Soho, Fitzrovia & Clerkenwell agencies",
+        "NDA-protected PRs delivered in GMT/BST morning window"
       ]
     ]
   },
-  "checklistTitle": "Launch Checklist Tailored to London",
+  "checklistTitle": "London Onboarding Sequence (Weeks 1 to 4)",
   "steps": [
     {
-      "title": "Audit & Benchmark · London",
-      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Shoreditch-Old Street tech & SaaS cluster while verifying clean GA4 and Search Console telemetry."
+      "title": "Baseline Diagnostics & PECR Review",
+      "desc": "Map existing mobile speed bottlenecks, consent-banner script leaks, WordPress plugin debt, and Search Console click-loss patterns before writing code."
     },
     {
-      "title": "Build & Migrate · Shoreditch SaaS, Fintech & B2B Platforms",
-      "desc": "Ship sub-1.5s mobile pages and Shoreditch SaaS & Fintech tailored to London device and network conditions with full repo ownership."
+      "title": "Prioritised CRO Hypothesis Backlog",
+      "desc": "Rank high-impact landing, cart, and enquiry-form fixes against traffic volume so the quickest London revenue leaks get resolved first."
     },
     {
-      "title": "Rank & Acquire · Soho & Fitzrovia Creative, Brand & PR Agencies",
-      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for London phrasing."
+      "title": "Staging Build & British Copy QA",
+      "desc": "Ship WordPress Gutenberg templates, Shopify Liquid refinements, or React routes on password-protected staging with full spelling and accessibility sign-off."
     },
     {
-      "title": "Automate & Retain · CRM & Retention",
-      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so London sales desks respond within minutes."
+      "title": "Controlled Cutover & Cohort Check",
+      "desc": "Launch outside peak UK trading hours, validate redirect parity, confirm live checkout/form routing into HubSpot or Klaviyo, and review 30-day funnel lift."
     }
   ],
   "faqs": [
     {
-      "q": "Does Creativals maintain a physical office inside London?",
-      "a": "No — Creativals does not have a physical office in London. All work is delivered remotely from our headquarters in Kondapur, Hyderabad. Every London client keeps Day-1 IP control while collaborating with our real Hyderabad HQ team. Collaborate synchronously across 08:30–14:30 GMT/BST London hours from our Hyderabad HQ (we never rent fake Shoreditch or Regent Street virtual addresses), billed transparently in GBP (£)."
+      "q": "Can Creativals operate as a dedicated WordPress agency for London businesses remotely?",
+      "a": "Yes. Most WordPress projects require zero on-site presence. Working synchronously across 08:30–14:30 GMT/BST from our Hyderabad HQ lets us review staging sites live with London stakeholders, push clean custom Gutenberg code via Git, and maintain strict plugin hygiene without Zone 1 agency markups."
     },
     {
-      "q": "What industries in London fit Creativals' verified capabilities best?",
-      "a": "In London, our strongest verified vertical alignment covers Shoreditch SaaS, Fintech & B2B Platforms, Soho & Fitzrovia Creative, Brand & PR Agencies, Marylebone & Canary Wharf Private Clinics & Dental, and London D2C Shopify & Multi-Currency Retail. Every sector recommendation relies on live client systems rather than speculative vertical claims."
+      "q": "How does your conversion optimisation work differ from generic UX redesigns?",
+      "a": "Rather than repainting pages based on opinion, our CRO workflow starts inside GA4 funnel drop-offs, form abandonment data, mobile scroll heatmaps, and real Search Console intent. We isolate specific friction points—unclear pricing framing, slow variant switching, clumsy mobile checkouts—and deploy targeted fixes you can measure cleanly."
     },
     {
-      "q": "How do language preferences and local search habits shape London SEO?",
-      "a": "London engagements demand crisp British English spelling and idiom, understated editorial authority, and strict UK GDPR / PECR cookie consent hygiene. Every UK build ships with clean semantic HTML, explicit PECR-compliant cookie/consent gates, British English copy QA, and Day-1 GitHub ownership."
+      "q": "Do you actually hold a physical street address inside London?",
+      "a": "No. Creativals runs every discipline from our single engineering and design headquarters in Kondapur, Hyderabad, India. We deliberately avoid virtual-office leases in Shoreditch or Mayfair so billing stays transparent and direct."
     },
     {
-      "q": "How quickly can a London business launch a new website or growth retainer?",
-      "a": "Discovery and technical auditing begin within 48 hours of scoping. Most London retainers operate monthly without lock-in contracts, while custom React, WordPress, or Shopify builds ship against clear milestone dates."
+      "q": "What payment currency and billing cadence apply to London ecommerce engagements?",
+      "a": "Projects are quoted directly in GBP (£). Website builds, WordPress migrations, and Shopify CRO sprints run on fixed milestone invoices tied to staging sign-off, while ongoing optimisation and SEO retainers run month-to-month."
     }
   ],
   "relatedLinks": [
@@ -163,22 +164,22 @@
       "note": "UK GDPR, GMT overlap & GBP (£) scopes"
     },
     {
-      "to": "/locations/manchester",
-      "label": "Manchester Metro Hub",
-      "tag": "UK Peer",
-      "note": "Northern Powerhouse SaaS, D2C & clinics"
-    },
-    {
-      "to": "/services/technical-seo",
-      "label": "Technical SEO & CWV",
+      "to": "/services/wordpress-development",
+      "label": "WordPress Development",
       "tag": "Service",
-      "note": "Clean crawl architecture & schema"
+      "note": "Custom Gutenberg themes & plugin cleanup"
     },
     {
-      "to": "/industries/b2b-enterprise",
-      "label": "B2B & Partner Agencies",
-      "tag": "Vertical",
-      "note": "White-label engineering & RevOps pods"
+      "to": "/services/conversion-optimization",
+      "label": "Conversion Optimisation",
+      "tag": "Service",
+      "note": "Funnel teardowns, CRO sprints & GA4 tracking"
+    },
+    {
+      "to": "/services/shopify-development",
+      "label": "Shopify Development",
+      "tag": "Service",
+      "note": "Fast UK ecommerce storefronts & checkout UX"
     }
   ]
 }

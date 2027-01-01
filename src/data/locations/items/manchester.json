@@ -11,148 +11,148 @@
     "global",
     "uk",
     "manchester",
-    "ecommerce",
-    "gbp"
+    "d2c",
+    "retail",
+    "salford"
   ],
-  "metaTitle": "Manchester Shopify CRO, SaaS Web & UK SEO | Creativals",
-  "metaDesc": "High-speed Shopify storefronts, React/WordPress engineering, Technical SEO, and CRM automation for Northern Quarter, Spinningfields & Salford teams.",
-  "primaryKeyword": "manchester northern quarter shopify cro and web agency",
-  "eyebrow": "Manchester Metro Hub · Spinningfields–Northern Quarter–MediaCity · GBP (£)",
-  "h1": "Shopify CRO & Web Systems",
-  "h1Accent": "for Manchester Brands",
-  "heroSub": "Supporting Manchester's powerhouse D2C e-commerce brands, Spinningfields advisory firms, Northern Quarter digital agencies, and Greater Manchester private clinics with senior engineering and 08:30–14:30 GMT/BST overlap.",
+  "metaTitle": "Manchester D2C Retail, MediaCity & Web Pod | Creativals",
+  "metaDesc": "Direct-to-consumer fashion & homeware Shopify engineering, Salford B2B portals & Greater Manchester borough SEO. Straight-talking GBP (£) delivery.",
+  "primaryKeyword": "manchester d2c retail shopify and b2b web pod",
+  "eyebrow": "Greater Manchester · Northern Quarter · Spinningfields · MediaCityUK",
+  "h1": "D2C Retail & B2B Web Craft",
+  "h1Accent": "for Manchester Operators",
+  "heroSub": "Northern England's commercial engine does not tolerate padded slide decks or endless discovery workshops. Creativals gives Ancoats fashion labels, MediaCityUK producers, Spinningfields partnerships, and Stockport-to-Altrincham service operators lean engineering wired straight to sales.",
   "stats": [
     {
-      "v": "08:30–14:30",
-      "l": "GMT/BST Live"
+      "v": "Liquid",
+      "l": "App-Free Shopify Speed"
     },
     {
-      "v": "D2C CRO",
-      "l": "UK Shopify Speed"
+      "v": "10 Boroughs",
+      "l": "Local Search Coverage"
     },
     {
-      "v": "GBP £",
-      "l": "Zero Lock-In"
+      "v": "No Lock-In",
+      "l": "Monthly GBP (£) Terms"
     }
   ],
   "badges": [
-    "Manchester Fashion & D2C",
-    "MediaCity & SaaS Web",
-    "Spinningfields B2B Firms",
-    "Greater Manchester Clinics"
+    "Fashion & Homeware D2C",
+    "Ancoats Studio White-Label",
+    "MediaCity B2B Portals",
+    "Stockport & Trafford SEO"
   ],
-  "primaryCtaLabel": "Request Manchester Scope →",
+  "primaryCtaLabel": "Scope Manchester Build →",
   "defaultGoal": "Website & E-Commerce Development",
   "sections": [
     {
-      "id": "corridors",
-      "eyebrow": "Market Overview",
-      "heading": "Digital Maturity & Growth Hubs in Manchester",
+      "id": "northern-commerce-dna",
+      "eyebrow": "Regional Reality",
+      "heading": "Apparel, Homeware & Trade Speed Across Greater Manchester",
       "paragraphs": [
-        "Buyer evaluation cycles inside Manchester span Spinningfields-Deansgate corporate, legal & financial firms, Northern Quarter & Ancoats D2C fashion/creative studios, MediaCityUK Salford tech & media teams, and South Manchester/Altrincham clinics & trades.",
-        "When landing UX, schema clarity, and automated follow-up operate together, businesses across Manchester turn existing search traffic into measurable pipeline."
+        "Few European cities concentrate as much online retail know-how per square mile as Manchester. From Trafford Park fulfilment warehouses to Ancoats studios and Salford Quays media offices, commercial operators track net contribution margin after returns, payment fees, and paid social CPMs rather than vanity awards.",
+        "Most D2C bottlenecks start inside overgrown storefronts: twenty-two stacked Shopify apps injecting megabytes of blocking scripts on every mobile product view. Stripping redundant scripts back into native Liquid sections immediately trims page weight and improves Meta and Google Shopping click-to-cart economics."
       ]
     },
     {
-      "id": "verticals",
-      "eyebrow": "Industry Focus",
-      "heading": "Priority Industries Driving Manchester ROI",
+      "id": "greater-manchester-playbooks",
+      "eyebrow": "Borough & Sector Breakdown",
+      "heading": "Where Our Engineering Fits Greater Manchester Best",
       "paragraphs": [
-        "Our Manchester engagements focus on sectors where we have direct delivery experience."
+        "Instead of pitching a vague national brochure, our scopes match how distinct Manchester hubs actually buy:"
       ],
       "bullets": [
-        "Manchester Apparel, Beauty & Consumer Shopify Brands: Manchester leads UK fast-fashion and consumer D2C. We eliminate heavy theme apps, achieve sub-1.5s mobile PDPs, and pair Google Shopping hygiene with Klaviyo retention.",
-        "Ancoats & Northern Quarter Digital/PR Agencies: Flexible white-label React, WordPress, and Technical SEO capacity that scales smoothly with client wins.",
-        "Spinningfields Legal, Accounting & Property Advisors: Authoritative, UK-GDPR-compliant corporate portals and consultation booking flows.",
-        "Greater Manchester Clinics, Trades & Local Services: Capturing Trafford, Salford, Stockport, and Didsbury searches with suburb-specific service pages and GBP optimization."
+        "Fast-Moving Apparel, Footwear & Homeware Labels: Lean collection filtering, instant colour-swatch switching, Klarna/Clearpay checkout placement, and automated post-purchase size-exchange messaging that curbs return friction.",
+        "Spinningfields & Deansgate Advisory Partnerships: Crisp corporate websites for Manchester solicitors, accountants, insolvency specialists, and commercial surveyors needing clear enquiry triage and UK-GDPR compliant document portals.",
+        "MediaCityUK & Salford Quays B2B Production/Tech: Interactive showreel hubs, fast static marketing sites, and clean technical case libraries built so video-heavy portfolios still load quickly on commuter 4G.",
+        "Outer Borough Trades, Dental & Multi-Town Services: Structured local landing pages differentiating Altrincham, Didsbury, Stockport, Bury, Bolton, and Trafford without cookie-cutter doorway copy."
       ]
     },
     {
-      "id": "vernacular-speed",
-      "eyebrow": "Semantics & Speed",
-      "heading": "Regional Search Semantics & Mobile UX",
+      "id": "straight-talking-qa",
+      "eyebrow": "Performance & Tone",
+      "heading": "Mobile Commuter Speed & Straight Northern Copy",
       "paragraphs": [
-        "Manchester's commercial and e-commerce ecosystem values straight-talking British English copy, measurable checkout ROI, and zero-fluff engineering delivery.",
-        "Replacing bloated Shopify apps with clean Liquid/React sections immediately recovers mobile Lighthouse scores and lowers cost per acquisition.",
-        "Prioritizing Manchester Fashion & D2C, MediaCity & SaaS Web, Spinningfields B2B Firms, Greater Manchester Clinics alongside clean Manchester, United Kingdom structured data helps organizations around Spinningfields-Deansgate corporate convert mobile visitors without sacrificing page speed or crawl clarity."
+        "Overly corporate jargon falls flat across Manchester buyers. Product copy, quote forms, and service descriptions stay concise, price-transparent, and focused on turnaround times, warranties, and real delivery boundaries.",
+        "On mobile networks across Piccadilly trains and suburban bus routes, compressing hero media to WebP, lazy-loading lookbook grids, and keeping interaction latency tight yields noticeably steadier browse-to-basket ratios."
       ]
     },
     {
-      "id": "delivery-pricing",
-      "eyebrow": "Workflow & Fees",
-      "heading": "Day-to-Day Coordination & Retainer Structure",
+      "id": "manchester-working-model",
+      "eyebrow": "Remote Honesty",
+      "heading": "One Kondapur Team, Live Morning Syncs, VAT-Clear Billing",
       "paragraphs": [
-        "Full 08:30–14:30 GMT/BST live overlap directly from Kondapur, Hyderabad HQ (no local Deansgate virtual addresses), priced transparently in GBP (£). Instead of renting fake virtual offices in Manchester, our senior specialists execute directly from Asian Sun City, Kondapur.",
-        "Supported by live apparel Shopify work (Lady Fauzia Co.), Commonwealth trade/service UX (Shield Lock & Key), and UK-ready SaaS sites (CurlVee, Ansera AI). Backed by 43 domain-verified live builds across 7 countries within our 192+ brand track record, every deliverable ships under client ownership."
+        "We operate openly from Kondapur, Hyderabad — zero rented Deansgate virtual suites or fabricated 0161 switchboards. Manchester founders work directly with senior engineers from 08:30 until 14:30 GMT/BST across Slack, Teams, or Google Meet.",
+        "Every build leaves source code, Klaviyo flows, analytics properties, and ad accounts registered to your UK company entity from day one. Relevant live retail and B2B work includes Lady Fauzia Co. (editorial apparel Shopify), Shield Lock & Key, and CurlVee."
       ]
     }
   ],
   "table": {
-    "title": "Strategic Priorities for Manchester Brands",
-    "subtitle": "How Manchester operators sequence web engineering, search visibility, and CRM capture.",
+    "title": "Manchester Operational Priorities vs Common Leaks",
+    "subtitle": "Where commercial margins recover fastest once storefront and local bottlenecks are cleared.",
     "columns": [
-      "Layer",
-      "Market Signal",
-      "Execution Standard"
+      "Operator Type",
+      "Typical Margin Leak",
+      "Practical Remediation"
     ],
     "rows": [
       [
-        "Manchester Apparel, Beauty & Consumer Shopify Brands",
-        "Spinningfields-Deansgate corporate buyers",
-        "Manchester Fashion & D2C with GA4 tracking"
+        "Online Fashion & Homeware",
+        "Bloated third-party Shopify scripts slowing PDP taps",
+        "Native Liquid sections + swatch speed + cart drawer UX"
       ],
       [
-        "Ancoats & Northern Quarter Digital/PR Agencies",
-        "legal & financial firms demand",
-        "MediaCity & SaaS Web + schema clarity"
+        "Northern Quarter Studio",
+        "Turning away dev work during pitch surges",
+        "NDA React & WordPress sprint overflow under fixed fees"
       ],
       [
-        "Spinningfields Legal, Accounting & Property Advisors",
-        "Regional Manchester intent",
-        "Spinningfields B2B Firms eliminating aggregator fees"
+        "Spinningfields Advisory",
+        "Slow legacy CMS hindering partner edits",
+        "Structured WordPress/React rebuild + enquiry qualification"
       ],
       [
-        "Greater Manchester Clinics, Trades & Local Services",
-        "Growth-stage Manchester teams",
-        "Greater Manchester Clinics with Day-1 IP control"
+        "Trafford / Stockport Services",
+        "Generic city page failing outer-town pack queries",
+        "Borough-specific service routes + verified review cadence"
       ]
     ]
   },
-  "checklistTitle": "Quarter-One Milestones for Manchester",
+  "checklistTitle": "30-Day Delivery Rhythm for Manchester",
   "steps": [
     {
-      "title": "Discovery & Telemetry · Manchester",
-      "desc": "Audit existing rankings, Core Web Vitals, and competitor gaps across Spinningfields-Deansgate corporate while verifying clean GA4 and Search Console telemetry."
+      "title": "Script & Checkout Weight Audit",
+      "desc": "Inventory every active app, pixel, and font blocking mobile product cards, noting exact kilobytes removable without losing store functionality."
     },
     {
-      "title": "Core Platform Ship · Manchester Apparel, Beauty & Consumer Shopify Brands",
-      "desc": "Ship sub-1.5s mobile pages and Manchester Fashion & D2C tailored to Manchester device and network conditions with full repo ownership."
+      "title": "Native Code Refactor on Duplicate Theme",
+      "desc": "Rebuild sliders, quick-add drawers, and sticky bars directly inside theme code so live Manchester shoppers see zero disruption during QA."
     },
     {
-      "title": "Search Authority · Ancoats & Northern Quarter Digital/PR Agencies",
-      "desc": "Publish localized service architecture, structured FAQ/LocalBusiness schema, and high-intent acquisition tuned for Manchester phrasing."
+      "title": "Borough / Category Architecture Refresh",
+      "desc": "Tighten collection filters for retail brands or publish genuinely distinct Greater Manchester borough pages for regional clinics and trades."
     },
     {
-      "title": "Conversion Scale · CRM & Retention",
-      "desc": "Connect web forms and ad enquiries directly into CRM pipelines and instant messaging follow-ups so Manchester sales desks respond within minutes."
+      "title": "Retention Flow & Return Triage Wiring",
+      "desc": "Connect order events cleanly into Klaviyo/email post-purchase guidance, size-swap links, and abandoned-cart prompts tracked directly in GA4."
     }
   ],
   "faqs": [
     {
-      "q": "Where does Creativals execute work for Manchester clients?",
-      "a": "Instead of renting fake virtual offices in Manchester, our senior specialists execute directly from Asian Sun City, Kondapur. Teams across Spinningfields-Deansgate corporate collaborate directly with our Kondapur, Hyderabad strategists and engineers via scheduled video sprints and shared Slack/WhatsApp channels."
+      "q": "Can you refactor our bloated Shopify theme without disrupting live weekend sales?",
+      "a": "Yes. All Liquid, CSS, and JavaScript cleanups run on a cloned duplicate theme first. Once mobile speed tests and checkout QA pass cleanly with your team, we publish during low-traffic UK hours—typically early Tuesday morning—with instant rollback safety."
     },
     {
-      "q": "Which Manchester sectors see the fastest digital ROI with your pod?",
-      "a": "Businesses across Manchester operating in Manchester Apparel, Beauty & Consumer Shopify Brands and Ancoats & Northern Quarter Digital/PR Agencies typically unlock immediate gains by fixing slow mobile pages, Map Pack gaps, and unrouted enquiries. Supported by live apparel Shopify work (Lady Fauzia Co.), Commonwealth trade/service UX (Shield Lock & Key), and UK-ready SaaS sites (CurlVee, Ansera AI)."
+      "q": "Why do you skip renting a Manchester city-centre virtual address?",
+      "a": "Pretending to staff an office on Deansgate when work ships from Hyderabad damages trust immediately. Being upfront lets us offer direct senior engineering access, realistic GMT/BST overlap, and transparent GBP (£) fees with zero coworking markup."
     },
     {
-      "q": "How does Creativals handle bilingual or regional queries across Manchester?",
-      "a": "Manchester's commercial and e-commerce ecosystem values straight-talking British English copy, measurable checkout ROI, and zero-fluff engineering delivery. Structuring separate clean URLs and localized schema prevents keyword cannibalization across legal & financial firms."
+      "q": "Do you cover towns outside Manchester city centre like Stockport, Altrincham and Bolton?",
+      "a": "Yes. When building regional SEO structures for Greater Manchester clinics or trades, we create distinct pages tied to actual service areas, local transport corridors, and customer FAQs rather than swapping town names inside identical boilerplate."
     },
     {
-      "q": "Who owns the website code, domains, and ad accounts for Manchester projects?",
-      "a": "Every Manchester client retains 100% Day-1 administrative ownership of GitHub repositories, domain registrars, GA4 properties, Google Ads, and CRM instances."
+      "q": "What happens to our code and ad accounts if we pause a monthly retainer?",
+      "a": "Nothing gets locked away. Every Git repository, theme zip, domain record, Search Console property, and paid media account belongs to your legal entity from Day 1, and retainers carry no multi-quarter cancellation penalty."
     }
   ],
   "relatedLinks": [
@@ -160,25 +160,25 @@
       "to": "/uk",
       "label": "United Kingdom Hub (/uk)",
       "tag": "Country Hub",
-      "note": "Full UK service & GBP (£) pricing"
+      "note": "Cross-UK pricing & GMT collaboration"
     },
     {
       "to": "/locations/london",
       "label": "London Metro Hub",
       "tag": "UK Peer",
-      "note": "Shoreditch SaaS & Soho agency pods"
+      "note": "WordPress, ecommerce & CRO for London"
     },
     {
       "to": "/services/shopify-development",
-      "label": "Shopify Development",
+      "label": "Shopify Engineering",
       "tag": "Service",
-      "note": "Clean Liquid UX & checkout speed"
+      "note": "App debloat, Liquid UX & faster PDPs"
     },
     {
       "to": "/industries/ecommerce-brands",
-      "label": "D2C & E-Commerce",
+      "label": "D2C & Retail Playbook",
       "tag": "Vertical",
-      "note": "UK ROAS protection & lifecycle retention"
+      "note": "Paid acquisition margin & retention flows"
     }
   ]
 }

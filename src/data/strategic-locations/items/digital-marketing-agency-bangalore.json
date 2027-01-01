@@ -7,12 +7,12 @@
   "category": "Metro Hub · Tech & SaaS",
   "primaryKeyword": "digital marketing agency in bangalore",
   "keywords": "digital marketing agency in bangalore, seo agency bengaluru, saas marketing agency bangalore, web development company bengaluru",
-  "metaTitle": "Digital Marketing Agency in Bangalore | SaaS | Creativals",
-  "metaDesc": "Growth engineering, B2B SaaS SEO, AI Search (GEO), and custom React/Shopify builds for Bengaluru startups and tech brands—delivered from Hyderabad HQ.",
-  "eyebrow": "Bengaluru SaaS, AI & D2C Delivery Desk",
-  "h1": "Digital Marketing Agency for Bangalore Tech, SaaS & D2C Teams",
-  "h1Accent": "Engineering-grade SEO, GEO & conversion funnels—zero fluff.",
-  "heroSub": "Serving founders across Koramangala, Indiranagar, HSR Layout, and Whitefield remotely from our Kondapur, Hyderabad HQ with zero inflated agency overhead and full IST alignment.",
+  "metaTitle": "Bangalore Digital Marketing, Ads & GEO | Creativals",
+  "metaDesc": "Full-service digital marketing agency for Bangalore SaaS & D2C teams: B2B SEO, AI Search (GEO), Google Ads, LinkedIn ABM & funnel attribution.",
+  "eyebrow": "Bangalore Demand Gen, SEO, GEO & Paid Media Desk",
+  "h1": "Digital Marketing Agency in Bangalore",
+  "h1Accent": "SEO, AI Search (GEO) & paid acquisition without fluff.",
+  "heroSub": "Driving pipeline across Koramangala, Indiranagar, HSR Layout, and Whitefield via search authority, paid media, and attribution — backed remotely by our Kondapur, Hyderabad HQ. Looking for pure React/Next.js builds? See our Bengaluru web engineering page below.",
   "lastmod": "2026-12-20",
   "badges": [
     "Remote Pod from Hyderabad HQ",
@@ -106,6 +106,7 @@
     }
   ],
   "relatedLinks": [
+    { "to": "/locations/bengaluru", "tag": "Engineering", "label": "Bengaluru Web Engineering Page", "note": "Dedicated React, Next.js & n8n build scope" },
     { "to": "/industries/saas-tech", "tag": "Vertical", "label": "B2B SaaS & AI Playbook", "note": "Technical SEO, GEO & demo CRO" },
     { "to": "/services/ai-seo-geo", "tag": "AI Search", "label": "AI Search & GEO Optimization", "note": "Win citations in ChatGPT & Perplexity" },
     { "to": "/services/workflow-automations", "tag": "RevOps", "label": "n8n & Workflow Automations", "note": "Connect forms, CRM & Slack alerts" },

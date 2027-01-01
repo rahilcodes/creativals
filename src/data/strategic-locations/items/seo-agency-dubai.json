@@ -7,12 +7,12 @@
   "category": "GCC Hub · UAE",
   "primaryKeyword": "seo agency in dubai",
   "keywords": "seo agency in dubai, dubai seo company, technical seo uae, ai search optimization dubai, bilingual seo agency uae",
-  "metaTitle": "SEO Agency in Dubai & UAE | Technical & GEO | Creativals",
-  "metaDesc": "Technical SEO, local Maps visibility, AI Search (GEO), and WhatsApp-ready conversion architecture for Dubai & UAE brands—delivered from India HQ.",
-  "eyebrow": "Dubai & UAE Cross-Border SEO Desk",
-  "h1": "SEO & AI Search Agency Serving Dubai & UAE Businesses",
-  "h1Accent": "High-intent organic rankings, WhatsApp funnels & AED transparency.",
-  "heroSub": "Delivering technical SEO, Google Business Profile authority, Arabic-English URL architecture, and AI Search (GEO) from our Hyderabad HQ—just 1.5 hours from GST with honest remote collaboration.",
+  "metaTitle": "SEO Agency in Dubai | Maps & Technical SEO | Creativals",
+  "metaDesc": "Dedicated SEO agency in Dubai: Technical SEO, Google Maps Pack, bilingual EN/AR hreflang & community keyword hubs to cut AED ad CPC reliance.",
+  "eyebrow": "Dubai Organic Search, Maps & Technical SEO Desk",
+  "h1": "SEO Agency in Dubai",
+  "h1Accent": "Organic rankings, Google Maps & bilingual hreflang architecture.",
+  "heroSub": "Helping Dubai brokerages, clinics, and B2B firms cut high-CPC AED ad reliance through technical SEO and Maps visibility — delivered remotely from Hyderabad HQ. Need RTL web or WhatsApp bots? See our Dubai web and automation page below.",
   "lastmod": "2026-12-20",
   "badges": [
     "1.5h Timezone Overlap (GST)",
@@ -106,6 +106,7 @@
     }
   ],
   "relatedLinks": [
+    { "to": "/locations/dubai", "tag": "Web & Bots", "label": "Dubai RTL Web & WhatsApp Page", "note": "Bilingual builds & WhatsApp Business API" },
     { "to": "/ae", "tag": "Market Hub", "label": "UAE Market Hub (/ae)", "note": "AED tiers & GCC delivery overview" },
     { "to": "/services/international-seo", "tag": "Capability", "label": "International & Hreflang SEO", "note": "Multi-language & cross-border setup" },
     { "to": "/services/technical-seo", "tag": "Engineering", "label": "Technical SEO & Core Web Vitals", "note": "Fix crawl traps & mobile speed" },

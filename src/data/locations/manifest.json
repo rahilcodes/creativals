@@ -110,10 +110,10 @@
   {
     "slug": "austin",
     "route": "/locations/austin",
-    "title": "Austin SaaS Web, Shopify CRO & SEO Agency | Creativals",
-    "h1": "Web, SEO & RevOps Pods",
-    "eyebrow": "Austin Commercial Metro · CST (-06:00) Morning Overlap · USD ($)",
-    "heroSub": "Helping Downtown Austin SaaS teams, Domain tech companies, South Congress D2C Shopify brands, and Central Texas service operators scale lean with dedicated React engineering, BOFU SEO, and n8n/HubSpot RevOps.",
+    "title": "Austin RevOps, SaaS Web & Texas CPG Pod | Creativals",
+    "h1": "RevOps, SaaS Web & CPG Craft",
+    "eyebrow": "Central Texas · Silicon Hills · CST/CDT Morning Sync · USD ($)",
+    "heroSub": "Austin founders prize lean execution, working code, and measurable pipeline over six-figure coastal retainers. Creativals plugs senior React engineers, BOFU search architects, and self-hosted n8n/HubSpot builders directly into Downtown, Domain, and Round Rock teams across Central Time mornings.",
     "category": "Global Commercial Metro",
     "tags": [
       "metro",
@@ -121,18 +121,18 @@
       "usa",
       "austin",
       "texas",
-      "saas",
-      "ecommerce"
+      "revops",
+      "cpg"
     ],
-    "primaryKeyword": "austin silicon hills saas web and shopify cro"
+    "primaryKeyword": "austin hubspot revops saas web and cpg shopify"
   },
   {
     "slug": "bengaluru",
     "route": "/locations/bengaluru",
-    "title": "Web Engineering & Growth Studio Bengaluru | Creativals",
-    "h1": "Web Engineering & Growth Studio",
-    "eyebrow": "Bengaluru Commercial Metro · React/Next.js & RevOps · INR (₹) Scoped",
-    "heroSub": "Built for Koramangala SaaS founders, Indiranagar D2C labels, Whitefield enterprise platforms, and HSR Layout product startups — complementing our dedicated Bangalore digital marketing hub with deep frontend speed, Technical SEO, and n8n RevOps.",
+    "title": "React & Next.js Web Engineering Bengaluru | Creativals",
+    "h1": "React & Next.js Web Engineering",
+    "eyebrow": "Remote for Bengaluru · React, Next.js & RevOps · INR (₹)",
+    "heroSub": "Dedicated frontend engineering, headless CMS architecture, GitHub PR delivery, and n8n/HubSpot integration for Koramangala, Indiranagar, HSR Layout, and Whitefield tech teams — separate from our full-service Bangalore marketing agency hub.",
     "category": "Indian Commercial Metro",
     "tags": [
       "metro",
@@ -142,7 +142,7 @@
       "saas",
       "kannada"
     ],
-    "primaryKeyword": "web engineering and growth studio bengaluru"
+    "primaryKeyword": "react nextjs web engineering studio bengaluru"
   },
   {
     "slug": "bihar",
@@ -313,10 +313,10 @@
   {
     "slug": "dubai",
     "route": "/locations/dubai",
-    "title": "AI Search GEO & Performance Engineering Dubai | Creativals",
-    "h1": "AI Search & Web Engineering",
-    "eyebrow": "Dubai Commercial Metro · GST (+04:00) Synergy · AED / USD Scoped",
-    "heroSub": "Just 1.5 hours behind Hyderabad HQ, Creativals builds bilingual Arabic-English RTL web platforms, AI search (GEO) citation systems, and WhatsApp Business API qualification flows for DIFC, Business Bay, Marina, and Palm Jumeirah leaders — complementing our strategic Dubai SEO page.",
+    "title": "Dubai RTL Web & WhatsApp Automation | Creativals",
+    "h1": "RTL Web & WhatsApp Automation",
+    "eyebrow": "Remote for Dubai · RTL Web & WhatsApp API · GST (+04:00) · AED / USD",
+    "heroSub": "Building bilingual Arabic-English RTL web platforms, Tabby/Tamara-ready storefronts, and WhatsApp Business API qualification bots for DIFC, Business Bay, and Dubai Marina — separate from our dedicated Dubai SEO Agency and UAE national hub.",
     "category": "Global Commercial Metro",
     "tags": [
       "metro",
@@ -327,7 +327,7 @@
       "whatsapp",
       "geo"
     ],
-    "primaryKeyword": "ai search geo and performance engineering dubai"
+    "primaryKeyword": "dubai rtl web design and whatsapp api automation"
   },
   {
     "slug": "goa",
@@ -607,20 +607,22 @@
   {
     "slug": "london",
     "route": "/locations/london",
-    "title": "London Web Engineering, Technical SEO & CRO | Creativals",
-    "h1": "UK-Ready Web & Technical SEO",
-    "eyebrow": "London Commercial Metro · 08:30–14:30 GMT/BST Overlap · GBP (£) Scoped",
-    "heroSub": "Giving Shoreditch SaaS startups, Soho partner agencies, Mayfair/Marylebone private clinics, and London Shopify merchants senior React, WordPress, and Technical SEO capacity with full GMT/BST morning-to-afternoon overlap — without Zone 1 agency overheads.",
+    "title": "WordPress, Ecommerce & CRO Agency London | Creativals",
+    "h1": "WordPress, Ecommerce & CRO",
+    "eyebrow": "Greater London · Zone 1 to Canary Wharf · 08:30–14:30 GMT/BST · GBP (£)",
+    "heroSub": "London marketing directors choose Creativals when Zone 1 agency retainers stop justifying slow Gutenberg builds, leaking checkout funnels, and sluggish ticket turnarounds. Senior React, WordPress, Shopify, and conversion optimisation specialists collaborate synchronously across GMT/BST mornings directly from our Kondapur, Hyderabad HQ.",
     "category": "Global Commercial Metro",
     "tags": [
       "metro",
       "global",
       "uk",
       "london",
-      "gmt",
+      "wordpress",
+      "ecommerce",
+      "cro",
       "gbp"
     ],
-    "primaryKeyword": "london gmt web engineering and technical seo pod"
+    "primaryKeyword": "wordpress ecommerce and conversion optimisation agency london"
   },
   {
     "slug": "lucknow",
@@ -681,20 +683,21 @@
   {
     "slug": "manchester",
     "route": "/locations/manchester",
-    "title": "Manchester Shopify CRO, SaaS Web & UK SEO | Creativals",
-    "h1": "Shopify CRO & Web Systems",
-    "eyebrow": "Manchester Metro Hub · Spinningfields–Northern Quarter–MediaCity · GBP (£)",
-    "heroSub": "Supporting Manchester's powerhouse D2C e-commerce brands, Spinningfields advisory firms, Northern Quarter digital agencies, and Greater Manchester private clinics with senior engineering and 08:30–14:30 GMT/BST overlap.",
+    "title": "Manchester D2C Retail, MediaCity & Web Pod | Creativals",
+    "h1": "D2C Retail & B2B Web Craft",
+    "eyebrow": "Greater Manchester · Northern Quarter · Spinningfields · MediaCityUK",
+    "heroSub": "Northern England's commercial engine does not tolerate padded slide decks or endless discovery workshops. Creativals gives Ancoats fashion labels, MediaCityUK producers, Spinningfields partnerships, and Stockport-to-Altrincham service operators lean engineering wired straight to sales.",
     "category": "Global Commercial Metro",
     "tags": [
       "metro",
       "global",
       "uk",
       "manchester",
-      "ecommerce",
-      "gbp"
+      "d2c",
+      "retail",
+      "salford"
     ],
-    "primaryKeyword": "manchester northern quarter shopify cro and web agency"
+    "primaryKeyword": "manchester d2c retail shopify and b2b web pod"
   },
   {
     "slug": "manipur",
@@ -753,10 +756,10 @@
   {
     "slug": "miami",
     "route": "/locations/miami",
-    "title": "Miami & South Florida Web, SEO & Lead Agency | Creativals",
-    "h1": "Web & Local Growth Proof",
-    "eyebrow": "Miami & South Florida Metro · EST (-05:00) Overlap · 7 Live FL Clients",
-    "heroSub": "Anchored by real South Florida production builds — including Miami Boat Lifts, Realtor Shakir in Palm Beach County, and Crazee Marios in Lake Worth — Creativals delivers bilingual English/Spanish web craft and local Map Pack authority.",
+    "title": "Miami-Dade Bilingual Web & Local CRO | Creativals",
+    "h1": "Bilingual Web Design & Local CRO",
+    "eyebrow": "Miami-Dade · Brickell · Coral Gables · Doral · EST (-05:00)",
+    "heroSub": "Built for Brickell advisory firms, Coral Gables clinics, Doral trade operators, and coastal marine brands (proven by Miami Boat Lifts). Looking across all 7 live Florida client builds? See our Florida statewide hub below.",
     "category": "Global Commercial Metro",
     "tags": [
       "metro",
@@ -767,7 +770,7 @@
       "spanish",
       "est"
     ],
-    "primaryKeyword": "miami south florida bilingual web and local seo"
+    "primaryKeyword": "miami dade bilingual web design and local cro"
   },
   {
     "slug": "mizoram",
@@ -789,10 +792,10 @@
   {
     "slug": "mumbai",
     "route": "/locations/mumbai",
-    "title": "Enterprise SEO & Ecommerce Agency Mumbai | Creativals",
-    "h1": "Enterprise SEO & Commerce",
-    "eyebrow": "Mumbai Commercial Metro · Technical SEO & Shopify CRO · INR (₹)",
-    "heroSub": "Engineered for Lower Parel D2C flagships, BKC financial and B2B advisory firms, Andheri media/creator brands, and Thane-Powai MahaRERA developers — complementing our flagship Mumbai marketing page with deep technical SEO and conversion engineering.",
+    "title": "Technical SEO & MahaRERA Web Mumbai | Creativals",
+    "h1": "Technical SEO & Portal Builds",
+    "eyebrow": "Mumbai Technical SEO & Enterprise Web · INR (₹) Scoped",
+    "heroSub": "Focused on crawl architecture, schema hygiene, Core Web Vitals, and MahaRERA property/advisory web portals across BKC, Lower Parel, Powai, and Thane — separate from our full-service Mumbai D2C & paid acquisition agency hub.",
     "category": "Indian Commercial Metro",
     "tags": [
       "metro",
@@ -803,7 +806,7 @@
       "marathi",
       "ecommerce"
     ],
-    "primaryKeyword": "enterprise seo and ecommerce agency mumbai"
+    "primaryKeyword": "technical seo and maharera web engineering mumbai"
   },
   {
     "slug": "nagaland",
@@ -882,10 +885,10 @@
   {
     "slug": "perth",
     "route": "/locations/perth",
-    "title": "Perth WA Web Design, Suburb SEO & Trade CRO | Creativals",
-    "h1": "Proven Local Web & Suburb SEO",
-    "eyebrow": "Perth & Western Australia · Only 2.5h Ahead of HQ · Live WA Proof",
-    "heroSub": "With Perth running just 2.5 hours ahead of our Hyderabad HQ and anchored by our verified live WA client Shield Lock & Key (shieldlockandkey.com.au), Creativals gives Perth trades, clinics, property teams, and retailers near-real-time digital delivery.",
+    "title": "Shopify Developer Perth & WA Suburb SEO | Creativals",
+    "h1": "Shopify Developer & Local Web",
+    "eyebrow": "Western Australia · AWST (+08:00) · Live Proof: shieldlockandkey.com.au",
+    "heroSub": "Because Western Australia sits just 2.5 hours ahead of Hyderabad, Perth retailers, trades, and West Perth firms get near full-day live collaboration—backed directly by our verified live WA production site Shield Lock & Key (shieldlockandkey.com.au).",
     "category": "Global Commercial Metro",
     "tags": [
       "metro",
@@ -893,10 +896,10 @@
       "australia",
       "perth",
       "wa",
-      "awst",
-      "aud"
+      "shopify",
+      "awst"
     ],
-    "primaryKeyword": "perth wa suburb local seo and trade web design"
+    "primaryKeyword": "shopify developer perth and wa suburb seo"
   },
   {
     "slug": "puducherry",
@@ -1070,10 +1073,10 @@
   {
     "slug": "sydney",
     "route": "/locations/sydney",
-    "title": "Sydney Web Engineering, Suburb SEO & CRO | Creativals",
-    "h1": "High-Speed Web & Growth",
-    "eyebrow": "Sydney Commercial Metro · AEST/AEDT Afternoon Overlap · AUD ($)",
-    "heroSub": "Giving Surry Hills startups, Sydney CBD advisory firms, Parramatta clinics and trades, and Bondi/Northern Beaches Shopify merchants senior React, WordPress, and local SEO execution — backed by verified Australian live proof in Perth WA.",
+    "title": "Sydney SaaS Web, Clinic SEO & RevOps Studio | Creativals",
+    "h1": "SaaS Web, Clinic SEO & RevOps",
+    "eyebrow": "New South Wales · Barangaroo · Macquarie Park · Parramatta · AEST/AEDT",
+    "heroSub": "Sydney teams face some of the highest Google Ads CPCs in the APAC region. Creativals replaces ad-spend dependency with durable organic search architecture, fast React marketing sites, and clean HubSpot lead routing—working AEST/AEDT afternoons directly from Hyderabad HQ.",
     "category": "Global Commercial Metro",
     "tags": [
       "metro",
@@ -1081,10 +1084,10 @@
       "australia",
       "sydney",
       "nsw",
-      "aest",
-      "aud"
+      "aedt",
+      "saas"
     ],
-    "primaryKeyword": "sydney cbd web engineering and suburb seo studio"
+    "primaryKeyword": "sydney cbd saas web and ahpra clinic seo"
   },
   {
     "slug": "tamil-nadu",
@@ -1203,10 +1206,10 @@
   {
     "slug": "vancouver",
     "route": "/locations/vancouver",
-    "title": "Vancouver & Burnaby Next.js Web & Local SEO | Creativals",
-    "h1": "Verified Next.js & Local UX",
-    "eyebrow": "Vancouver & Lower Mainland · PST Sync · Live Burnaby BC Proof",
-    "heroSub": "Anchored by our live Next.js conversion build for Quick Cell Repairs in Burnaby (quickcellrepairs.ca), Creativals equips Greater Vancouver retail, tech, hospitality, and clinic brands with high-speed web architecture and local Map Pack visibility.",
+    "title": "Vancouver & Burnaby Next.js & Map Pack | Creativals",
+    "h1": "Next.js Web & Map Pack SEO",
+    "eyebrow": "Metro Vancouver · Burnaby · Richmond · Surrey · PST (-08:00)",
+    "heroSub": "Metro Vancouver local execution anchored by live Burnaby build Quick Cell Repairs (quickcellrepairs.ca) — sub-second mobile UX, click-to-call conversion, and Lower Mainland GBP visibility. For national Canadian scopes, see our Canada hub below.",
     "category": "Global Commercial Metro",
     "tags": [
       "metro",
@@ -1217,7 +1220,7 @@
       "bc",
       "pst"
     ],
-    "primaryKeyword": "vancouver burnaby nextjs web and local conversion seo"
+    "primaryKeyword": "vancouver burnaby nextjs web and lower mainland map pack"
   },
   {
     "slug": "vijayawada",
