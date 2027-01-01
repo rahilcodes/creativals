@@ -44,6 +44,9 @@
 
 ## Content Hubs & Free Tools
 - [Growth Guides](https://creativals.com/guides): In-depth implementation guides across SEO, web performance & paid acquisition.
+  - [School & College Admission Marketing Strategy India](https://creativals.com/guides/school-college-admission-marketing-strategy-india): Admissions funnel blueprint covering local SEO/GBP, WhatsApp Cloud API follow-up hygiene, landing pages & KPIs.
+  - [Shopify vs Custom Ecommerce India (2027)](https://creativals.com/guides/shopify-vs-custom-ecommerce-india-2027): Architecture & TCO guide comparing Shopify OS 2.0 vs custom React/headless using published INR build & maintenance ranges.
+  - [How to Audit a Digital Agency Before Hiring in India](https://creativals.com/guides/how-to-audit-digital-agency-before-hiring-india): Buyer checklist covering GA4/GSC ownership, code access, exit terms, spam policies & metric red flags.
 - [Comparisons](https://creativals.com/compare): Side-by-side platform, tool & strategy comparisons.
 - [Playbooks](https://creativals.com/playbooks): Operational execution playbooks for growth and engineering teams.
 - [Glossary](https://creativals.com/glossary): Technical SEO, GEO, web performance & marketing definitions.

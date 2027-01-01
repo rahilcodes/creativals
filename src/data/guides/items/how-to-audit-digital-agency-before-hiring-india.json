@@ -1,0 +1,211 @@
+{
+  "slug": "how-to-audit-digital-agency-before-hiring-india",
+  "route": "/guides/how-to-audit-digital-agency-before-hiring-india",
+  "date": "2027-01-01",
+  "lastmod": "2027-01-01",
+  "category": "Growth Strategy",
+  "metaTitle": "How to Audit a Digital Agency in India | Creativals",
+  "metaDesc": "Buyer's checklist for auditing SEO, web & marketing agencies in India: GA4/GSC ownership, code access, exit terms, realistic timelines & red flags.",
+  "primaryKeyword": "how to audit digital agency before hiring india",
+  "keywords": "how to audit digital agency india, seo agency red flags india, questions to ask web development agency, agency ownership checklist",
+  "eyebrow": "Founder Due-Diligence Checklist",
+  "h1": "How to Audit a Digital Agency Before Hiring in India",
+  "h1Accent": "protect ownership, budgets and timelines.",
+  "heroSub": "A practical buyer's audit covering Google Analytics and Search Console admin control, source-code ownership, contract exit terms, realistic delivery timelines, and deceptive metric red flags before paying any advance.",
+  "primaryCtaLabel": "Request an Honest Agency Review",
+  "stats": [
+    {
+      "v": "Admin Access",
+      "l": "GA4, GSC & Ad Accounts"
+    },
+    {
+      "v": "Full Repo",
+      "l": "Source Code & DNS Control"
+    },
+    {
+      "v": "Clean Exit",
+      "l": "Plain Handover Clauses"
+    },
+    {
+      "v": "Zero Spam",
+      "l": "Policy-Safe SEO Standards"
+    }
+  ],
+  "badges": [
+    "Buyer Checklist",
+    "Red Flags Guide",
+    "Account Ownership"
+  ],
+  "defaultGoal": "SEO & Organic Search Growth",
+  "sections": [
+    {
+      "id": "account-and-analytics-ownership",
+      "eyebrow": "Asset Protection",
+      "heading": "Auditing Account Ownership Across Domains, GA4, Search Console and Ad Platforms",
+      "paragraphs": [
+        "Most expensive agency disputes in India begin not with weak creative work, but with missing administrative ownership. When a relationship ends abruptly, founders regularly discover that their domain registrar, Cloudflare DNS, Google Ads billing account, Meta Business Manager, or analytics history sits under an agency employee's personal login. Rebuilding historical conversion data or rescuing a locked domain disrupts revenue far more than switching vendors.",
+        "Before approving any kickoff invoice, verify that your own company email holds root Administrator ownership across every digital property and that the agency receives delegated partner access only. Use Google's official Analytics setup documentation at https://support.google.com/analytics/answer/9304153 to verify proper GA4 property ownership, data stream configuration, and user permission roles. Apply the same principle to Google Search Console, Tag Manager, ad billing cards, and CRM workspaces so media spend invoices come directly from Google or Meta into your corporate accounting ledger."
+      ],
+      "bullets": [
+        "Confirm your business entity owns the domain registrar account, DNS panel, SSL management, and hosting billing portal from Day 1.",
+        "Verify root Administrator rights in Google Analytics 4 and Search Console before granting scoped editor access to agency team members.",
+        "Pay Google Ads and Meta Ads spend directly from your corporate card rather than transferring bundled media money into an agency bank account.",
+        "Record all third-party licenses, paid fonts, plugins, and automation API keys in a shared asset sheet owned internally."
+      ]
+    },
+    {
+      "id": "code-ownership-and-exit-terms",
+      "eyebrow": "Engineering & Contracts",
+      "heading": "Inspecting Source-Code Ownership, CMS Freedom and Contract Exit Clauses",
+      "paragraphs": [
+        "Website and custom portal proposals often sound interchangeable until you examine what happens after final payment. Some vendors deploy sites onto locked proprietary builders or private agency hosting accounts without handing over raw Git repositories, editable design files, or clean export tools. That arrangement traps growing companies into paying perpetual ransom fees for minor text updates or security patches.",
+        "Ask every prospective web agency to put ownership and exit language in plain English inside the Statement of Work. Upon milestone completion, your company should own the full source-code repository, Figma or design source assets, staging deployment notes, and database export permissions. Define notice periods, final asset transfer windows, and revocation procedures upfront—including clear written handoff steps so an incoming internal developer or future agency can take over smoothly without rebuilding from scratch."
+      ],
+      "bullets": [
+        "Source Code & Git: Require commits inside a client-owned repository or written transfer upon milestone sign-off.",
+        "Technical Performance Standards: Anchor launch QA to objective Google Core Web Vitals metrics documented at https://web.dev/articles/vitals instead of vague promises of fast design.",
+        "Plain Exit Terms: Verify cancellation notice periods, unearned balance refunds, and exact handover deliverables in the contract draft.",
+        "No Hostage Clauses: Confirm credential removal, DNS access continuity, and database backups remain protected regardless of relationship changes."
+      ]
+    },
+    {
+      "id": "realistic-timelines-and-spam-policies",
+      "eyebrow": "Execution Reality",
+      "heading": "Separating Realistic Delivery Timelines From Policy-Violating SEO Shortcuts",
+      "paragraphs": [
+        "High-pressure sales calls thrive on artificial urgency and impossible promises. Any vendor guaranteeing fixed top search positions, overnight organic traffic leaps, or bulk directory backlinks exposes your domain to manual penalties and wasted capital. Search algorithms evaluate content quality, technical crawlability, genuine brand authority, and competitor activity over time—none of which an external agency can command unilaterally.",
+        "Benchmark every SEO proposal against Google's official Search spam policies at https://developers.google.com/search/docs/essentials/spam-policies before approving link-building or scaled content retainers. Look for concrete, verifiable workplans covering technical crawl fixes, internal linking, structured data, search-intent page builds, and honest CRM attribution instead of mysterious monthly backlink counts. On development builds, expect realistic phased milestones separating architecture sign-off, responsive staging QA, redirect mapping, and live launch verification rather than rushed single-week clones."
+      ],
+      "bullets": [
+        "Healthy SEO Onboarding: Technical baseline crawl, Search Console inspection, analytics verification, and priority backlog mapped clearly.",
+        "Unsafe SEO Shortcuts: Automated blog spinning, paid private blog networks, bulk spun guest posts, or misleading doorway city pages.",
+        "Realistic Website Milestones: Staged reviews covering wireframes, mobile QA, speed checks, redirects, and post-launch monitoring.",
+        "Honest Attribution: Link organic and paid work directly to verified leads, sales calls, or orders rather than raw search impression screenshots."
+      ]
+    },
+    {
+      "id": "fake-metric-red-flags",
+      "eyebrow": "Verification Tactics",
+      "heading": "Spotting Fake Metrics, Unverified Portfolios and Bait-and-Switch Staffing",
+      "paragraphs": [
+        "Slide decks can hide almost anything. Unverified screenshots showing massive impression spikes, cherry-picked branded keyword rankings, unattributed percentage claims, and cropped analytics charts tell you nothing about whether a prospective agency generates real business outcomes. Equally common is bait-and-switch staffing, where a senior founder pitches on discovery calls and immediately hands your account to rotating junior interns once the invoice clears.",
+        "Run simple live verification checks before deciding. Open claimed client websites directly on your phone to test real loading speed, mobile usability, copy clarity, and footer legitimacy. Ask which specific team members will write code, manage search console issues, optimize campaigns, and attend review calls. Request to see anonymized live tool walkthroughs—such as a real Search Console query report or clean Git commit history—instead of polished static PDFs."
+      ]
+    }
+  ],
+  "table": {
+    "title": "Agency Evaluation Matrix: Good Practice vs Red Flag",
+    "subtitle": "Quick buyer scorecard for reviewing web, SEO, and performance marketing proposals in India.",
+    "columns": [
+      "Audit Area",
+      "Good Practice (Green Flag)",
+      "Red Flag (Pause or Walk Away)"
+    ],
+    "rows": [
+      [
+        "GA4, GSC & Ad Account Ownership",
+        "Client holds root Administrator access; agency receives delegated partner permissions",
+        "Agency insists on creating accounts under its own email or holds billing history hostage"
+      ],
+      [
+        "Media Spend Billing",
+        "Direct corporate card payments to Google/Meta with agency management fee listed separately",
+        "Bundled lump-sum ad invoices with zero raw platform billing visibility"
+      ],
+      [
+        "Website & Source Code Control",
+        "Client owns full Git repository, design files, domain DNS, and hosting credentials",
+        "Proprietary lock-in CMS or refusal to release source code after final payment"
+      ],
+      [
+        "SEO Compliance & Claims",
+        "Follows Google Search Essentials, prioritizes technical hygiene and real buyer intent",
+        "Promises fixed top rankings, buys bulk backlink packages, or spins doorway pages"
+      ],
+      [
+        "Reporting & Metrics",
+        "Links shipped work to verified inquiries, qualified pipeline, calls, or ecommerce orders",
+        "Sends automated impression PDFs, vanity follower totals, or branded-query screenshots"
+      ],
+      [
+        "Staffing & Delivery Lead",
+        "Named engineers, SEO specialists, and strategists join the diagnostic call directly",
+        "Only commission-driven sales reps attend; refuses to name actual execution staff"
+      ],
+      [
+        "Exit & Handover Terms",
+        "Clear written notice window, asset transfer checklist, and zero exit penalty traps",
+        "Rigid long-term lock-in contracts with vague cancellation or handover language"
+      ]
+    ]
+  },
+  "checklistTitle": "Four Live Verification Checks Before Paying Any Advance",
+  "steps": [
+    {
+      "title": "Test Live Portfolio Sites on Your Mobile Phone",
+      "desc": "Open actual linked client domains on mobile data to inspect page speed, broken links, visual polish, and working forms."
+    },
+    {
+      "title": "Inspect Permission Scopes in Your Proposal",
+      "desc": "Confirm written language keeping domain DNS, GA4, Search Console, GitHub, and ad accounts inside your corporate ownership."
+    },
+    {
+      "title": "Meet the Actual Practitioners Assigned to Your Account",
+      "desc": "Ask the lead developer, SEO specialist, or media buyer to explain the first prioritized fixes for your live site."
+    },
+    {
+      "title": "Confirm Exit, Refund and Handover Language",
+      "desc": "Read the exact cancellation notice clause and list of files, repositories, and historical reports delivered upon exit."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should we ask a prospective agency for admin access or should we grant partner access?",
+      "a": "Always retain root Administrator ownership yourself and grant scoped partner or editor access to the agency. That lets you revoke permissions cleanly after handover without losing historical analytics or ad data."
+    },
+    {
+      "q": "What is a fair way to spot fake SEO results inside a sales presentation?",
+      "a": "Look past cropped screenshot charts and ask whether traffic gains came from branded company-name queries or non-branded commercial searches, and verify whether reported leads match real sales outcomes rather than spam form fills."
+    },
+    {
+      "q": "Why should ad spend never be routed through an agency bank account by default?",
+      "a": "Direct corporate billing preserves official GST invoices, transparent spend visibility, and historical campaign learning inside your own Google or Meta accounts even if you later change marketing partners."
+    },
+    {
+      "q": "Is it reasonable for an agency to ask for an initial foundation phase?",
+      "a": "Yes, a clear scoping or initial foundation window helps teams finish audits, tracking fixes, and technical builds cleanly—provided billing terms, deliverables, and post-foundation exit options are documented plainly upfront."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "to": "/digital-marketing-agency-hyderabad",
+      "tag": "Hyderabad HQ",
+      "label": "Digital Marketing Agency Hyderabad",
+      "note": "See how our Kondapur team runs transparent full-funnel engagements."
+    },
+    {
+      "to": "/seo-company-hyderabad",
+      "tag": "SEO Execution",
+      "label": "SEO Company Hyderabad",
+      "note": "Policy-safe technical, local, and commercial search execution."
+    },
+    {
+      "to": "/digital-marketing-agency-india",
+      "tag": "India Desk",
+      "label": "Digital Marketing Agency India",
+      "note": "Pan-India growth retainers and web engineering with clear terms."
+    },
+    {
+      "to": "/pricing",
+      "tag": "Pricing",
+      "label": "Creativals Scopes & Pricing",
+      "note": "Review transparent deliverables and Day-1 ownership standards."
+    },
+    {
+      "to": "/contact",
+      "tag": "Get Started",
+      "label": "Speak With Our Delivery Team",
+      "note": "Ask ownership, timeline, or technical audit questions directly."
+    }
+  ]
+}

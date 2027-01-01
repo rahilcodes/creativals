@@ -14,6 +14,8 @@
 .pg-body { min-width: 0; max-width: 46em; }
 .pg-body p { font-size: 17px; line-height: 1.68; }
 .pg-body p + p { margin-top: 14px; }
+.pg-body a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.pg-body a:hover { color: var(--navy); }
 .pg-body .ticks { gap: 12px; margin-top: 22px; font-size: 16.5px; line-height: 1.55; color: var(--ink); }
 
 /* comparison table with any number of columns */

@@ -10,6 +10,32 @@ import '../../styles/pages/programmatic.css';
 /* A label's typed trailing arrow is drawn as the <Arr /> icon instead. */
 const stripArrow = (label) => (typeof label === 'string' ? label.replace(/\s*[→↗]\s*$/, '') : label);
 
+const OFFICIAL_DOC_URL_RE = /(https:\/\/(?:support\.google\.com|developers\.google\.com|developers\.facebook\.com|shopify\.dev|web\.dev|developer\.wordpress\.org|schema\.org)[^\s<>")]+)/g;
+
+function renderWithCitations(text) {
+  const clean = noDash(text);
+  if (typeof clean !== 'string' || !clean.includes('https://')) return clean;
+  const parts = [];
+  let last = 0;
+  for (const m of clean.matchAll(OFFICIAL_DOC_URL_RE)) {
+    const start = m.index ?? 0;
+    const raw = m[1];
+    const url = raw.replace(/[.,;:!?]+$/, '');
+    const trailing = raw.slice(url.length);
+    if (start > last) parts.push(clean.slice(last, start));
+    parts.push(
+      <a key={`${start}-${url}`} href={url} target="_blank" rel="noopener noreferrer">
+        {url}
+      </a>
+    );
+    if (trailing) parts.push(trailing);
+    last = start + raw.length;
+  }
+  if (last === 0) return clean;
+  if (last < clean.length) parts.push(clean.slice(last));
+  return parts;
+}
+
 export function ProgrammaticHero({
   eyebrow,
   h1,
@@ -105,13 +131,13 @@ export function NarrativeSections({ sections = [], startNum = 1, surface = 'crea
               <div className="pg-body">
                 {Array.isArray(sec.paragraphs) &&
                   sec.paragraphs.map((p, pIdx) => (
-                    <p key={pIdx}>{noDash(p)}</p>
+                    <p key={pIdx}>{renderWithCitations(p)}</p>
                   ))}
-                {sec.body && <p>{noDash(sec.body)}</p>}
+                {sec.body && <p>{renderWithCitations(sec.body)}</p>}
                 {Array.isArray(sec.bullets) && sec.bullets.length > 0 && (
                   <ul className="ticks">
                     {sec.bullets.map((b, bIdx) => (
-                      <li key={bIdx}>{noDash(b)}</li>
+                      <li key={bIdx}>{renderWithCitations(b)}</li>
                     ))}
                   </ul>
                 )}
@@ -268,13 +294,13 @@ export function RelatedLinksSection({ links = [], title = 'Related Capabilities 
   );
 }
 
-export function AuditConsultationBand({ source = 'programmatic_page', defaultGoal, heading, subtitle }) {
+export function AuditConsultationBand({ source = 'programmatic_page', defaultGoal, heading, subtitle, secNum = '05' }) {
   return (
     <section className="cta nx">
       <div className="wrap">
         <div className="pg-band">
           <Rv>
-            <SecLabel n="05">Next step</SecLabel>
+            <SecLabel n={secNum}>Next step</SecLabel>
             <h2 className="h2">
               Ready to ship<br />
               <span className="dim">measurable growth?</span>

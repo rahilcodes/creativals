@@ -52,6 +52,14 @@ const GuideDetailPage = ({ slugOverride }) => {
     );
   }
 
+  const fmt = (n) => String(n).padStart(2, '0');
+  let nextNum = 1 + (Array.isArray(item.sections) ? item.sections.length : 0);
+  const tableNum = item.table ? fmt(nextNum++) : null;
+  const checklistItems = item.steps || item.checklist;
+  const checklistNum = Array.isArray(checklistItems) && checklistItems.length > 0 ? fmt(nextNum++) : null;
+  const faqNum = Array.isArray(item.faqs) && item.faqs.length > 0 ? fmt(nextNum++) : null;
+  const ctaNum = fmt(nextNum);
+
   return (
     <div>
       <ProgrammaticHero
@@ -74,13 +82,13 @@ const GuideDetailPage = ({ slugOverride }) => {
           subtitle={item.table.subtitle}
           columns={item.table.columns}
           rows={item.table.rows}
-          secNum="03"
+          secNum={tableNum}
         />
       )}
-      <ChecklistCardsSection title={item.checklistTitle || 'Diagnostic Action Checklist'} items={item.steps || item.checklist} secNum="04" />
-      <FAQSection faqs={item.faqs} secNum="05" />
+      <ChecklistCardsSection title={item.checklistTitle || 'Diagnostic Action Checklist'} items={checklistItems} secNum={checklistNum} />
+      <FAQSection faqs={item.faqs} secNum={faqNum} />
       <RelatedLinksSection links={item.relatedLinks} collection="guides" currentSlug={slug} />
-      <AuditConsultationBand source={`guide:${slug}`} defaultGoal={item.defaultGoal || 'SEO & Organic Search Growth'} />
+      <AuditConsultationBand source={`guide:${slug}`} defaultGoal={item.defaultGoal || 'SEO & Organic Search Growth'} secNum={ctaNum} />
     </div>
   );
 };
